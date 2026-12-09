@@ -13,7 +13,7 @@ data/
   crawls/ policies/      crawler output
   labels/                our hand labels (committed)
 models/                  fine-tuned checkpoints (gitignored)
-notebooks/               01_data_prep, 02_train_models
+notebooks/               01_data_prep, 02_train_models, 03_llm_baseline
 src/policy_practice/
   models/                predict.py: load trained models for the pipeline
   claims/                Track A: segmentation, certainty rules, claim building
@@ -50,6 +50,12 @@ playwright install chromium
 3. Run `notebooks/02_train_models.ipynb`. It trains the category, polarity and purpose
    models (settings in `configs/train.yaml`) and saves each best checkpoint plus
    `meta.json` to `models/<task>/`. Training never reads the test split.
+
+4. Run `notebooks/03_llm_baseline.ipynb`. It scores the same tasks zero-shot with free local
+   LLMs (Qwen2.5-7B-Instruct in 4-bit and Qwen2.5-1.5B-Instruct) by asking a Yes/No question
+   per label, tunes thresholds on validation, and saves validation and test probabilities to
+   `results/baseline/`. It needs a GPU with about 7 GB free and downloads about 18 GB of
+   weights the first time; the full run takes about 20 minutes.
 
 The pipeline loads a trained model with
 `policy_practice.models.predict.Classifier("models/<task>")`.

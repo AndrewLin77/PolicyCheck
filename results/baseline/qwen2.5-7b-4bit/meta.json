@@ -1,0 +1,59 @@
+{
+  "hf_id": "Qwen/Qwen2.5-7B-Instruct",
+  "four_bit": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "peak_gpu_gib": 5.91,
+  "test_seconds": 1073.9,
+  "test_prompts": 19477,
+  "seconds_per_policy": 26.85,
+  "api_cost_usd": 0.0,
+  "max_text_tokens": 400,
+  "thresholds": {
+    "category": {
+      "First Party Collection/Use": 0.05,
+      "Third Party Sharing/Collection": 0.1,
+      "User Choice/Control": 0.05,
+      "User Access, Edit and Deletion": 0.05,
+      "Data Retention": 0.4,
+      "Data Security": 0.3,
+      "Policy Change": 0.85,
+      "Do Not Track": 0.5,
+      "International and Specific Audiences": 0.05,
+      "Other": 0.15
+    },
+    "polarity": {
+      "Does Not": 0.05
+    },
+    "purpose": {
+      "advertising": 0.05,
+      "analytics": 0.25,
+      "service": 0.25,
+      "legal": 0.05,
+      "other": 0.7
+    }
+  },
+  "questions": {
+    "category": {
+      "First Party Collection/Use": "Does this text describe how or why the website or company itself collects or uses user information?",
+      "Third Party Sharing/Collection": "Does this text describe user information being shared with, sold to, or collected by third parties (other companies, partners, advertisers, service providers)?",
+      "User Choice/Control": "Does this text describe choices or controls users have over their information, such as opting in or opting out?",
+      "User Access, Edit and Deletion": "Does this text describe whether users can access, edit, correct, or delete their information?",
+      "Data Retention": "Does this text describe how long user information is stored or retained?",
+      "Data Security": "Does this text describe how user information is protected or secured?",
+      "Policy Change": "Does this text describe whether or how users are told about changes to the privacy policy?",
+      "Do Not Track": "Does this text describe whether the website honors Do Not Track signals?",
+      "International and Specific Audiences": "Does this text describe practices for specific groups of users, such as children, Europeans, or California residents?",
+      "Other": "Is this text introductory or generic, contact information, or otherwise not about a specific data practice?"
+    },
+    "polarity": {
+      "Does Not": "Does this text state that the company does NOT collect, use, share, or do something with user information (a negated practice)?"
+    },
+    "purpose": {
+      "advertising": "Is user information shared with or collected by third parties for advertising or marketing?",
+      "analytics": "Is user information shared with or collected by third parties for analytics or research?",
+      "service": "Is user information shared with or collected by third parties to provide, operate, secure, or personalize the service or its features?",
+      "legal": "Is user information shared with third parties for legal requirements (such as law enforcement or court orders) or because of a merger or acquisition?",
+      "other": "Is user information shared with or collected by third parties for some other specific stated purpose?"
+    }
+  }
+}

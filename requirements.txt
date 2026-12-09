@@ -15,8 +15,14 @@ nltk
 playwright
 tldextract
 
-# LLM baseline + report writer
+# LLM baseline (local open models, 4-bit) + report writer
+accelerate
+bitsandbytes
 anthropic
+
+# Notebooks + plots
+jupyter
+matplotlib
 
 # Utilities
 pyyaml
