@@ -1,4 +1,5 @@
 # Shared training config for all three PrivBERT classifiers (see spec: Models and labels)
+# Data: data/processed/opp115/{category,polarity,purpose}.jsonl + splits.json (scripts/prepare_opp115.py)
 base_model: mukund/privbert
 lr: 2.0e-5
 batch_size: 16
@@ -15,6 +16,7 @@ tasks:
   polarity:
     input: sentence
     labels: [Does, Does Not]
-  recipient:
+  purpose:              # spec's "recipient" model, trained on OPP-115's Purpose attribute
     input: sentence
-    labels: [advertisers, analytics, social_networks, unnamed, other]
+    multilabel: true
+    labels: [advertising, analytics, service, legal, other]   # none = no stated purpose

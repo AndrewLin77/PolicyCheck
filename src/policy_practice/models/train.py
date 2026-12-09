@@ -11,7 +11,7 @@ def train(task: str, config_path: str = "configs/train.yaml"):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--task", choices=["category", "polarity", "recipient"], required=True)
+    ap.add_argument("--task", choices=["category", "polarity", "purpose"], required=True)
     ap.add_argument("--config", default="configs/train.yaml")
     args = ap.parse_args()
     train(args.task, args.config)

@@ -12,3 +12,5 @@ data/crawls/**
 data/policies/**
 models/**
 !**/.gitkeep
+!data/processed/**/
+!data/processed/opp115/splits.json

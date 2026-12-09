@@ -1,1 +1,1 @@
-"""PrivBERT fine-tuning (shared code for category, polarity, recipient)."""
+"""PrivBERT fine-tuning (shared code for category, polarity, purpose)."""

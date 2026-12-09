@@ -15,7 +15,7 @@ data/
 models/                  fine-tuned checkpoints (gitignored)
 notebooks/               Colab training notebooks
 src/policy_practice/
-  data/                  OPP-115 loading + splits
+  data/                  OPP-115 loading, datasets, by-policy splits
   models/                PrivBERT fine-tuning, thresholds, inference
   claims/                Track A: segmentation, certainty rules, claim building
   crawler/               Track B: Playwright crawl, policy fetch
@@ -39,3 +39,16 @@ pip install -r requirements.txt
 pip install -e .
 playwright install chromium
 ```
+
+## Data prep
+
+Download OPP-115 from usableprivacy.org and unzip it into `data/raw/opp115/` (so that
+`data/raw/opp115/OPP-115/sanitized_policies/` exists), then:
+
+```
+python scripts/prepare_opp115.py
+```
+
+This writes `category.jsonl`, `polarity.jsonl`, `purpose.jsonl` and `splits.json` to
+`data/processed/opp115/`. `splits.json` (65/10/40 by policy, seed 42) is created once and
+reused. Commit it so both teammates train and test on the same policies.

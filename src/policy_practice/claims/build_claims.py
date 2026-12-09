@@ -1,5 +1,5 @@
 """Category classifier -> keep Third Party Sharing paragraphs -> sentences ->
-polarity + recipient + certainty -> Claim records."""
+polarity + purpose + certainty -> Claim records."""
 from dataclasses import dataclass
 
 
@@ -7,7 +7,7 @@ from dataclasses import dataclass
 class Claim:
     sentence: str
     polarity: str        # "Does" | "Does Not"
-    recipient: str       # "advertisers" | "analytics" | ...
+    purposes: list[str]  # purpose groups, e.g. ["advertising"]; [] = none stated
     certainty: str       # "definite" | "hedged" | "vague"
     has_exception: bool
     paragraph_idx: int

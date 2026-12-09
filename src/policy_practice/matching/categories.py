@@ -1,10 +1,9 @@
-"""Map Tracker Radar categories onto recipient classes predicted by the recipient model."""
+"""Map Tracker Radar categories onto the purpose groups predicted by the purpose model
+(see policy_practice.data.opp115.PURPOSE_GROUPS). Categories not listed are left out of verdicts."""
 
-RADAR_TO_RECIPIENT = {
-    "Advertising": "advertisers",
-    "Ad Motivated Tracking": "advertisers",
+RADAR_TO_PURPOSE = {
+    "Advertising": "advertising",
+    "Ad Motivated Tracking": "advertising",
     "Analytics": "analytics",
     "Audience Measurement": "analytics",
-    "Social - Share": "social_networks",
-    "Social - Comment": "social_networks",
 }
