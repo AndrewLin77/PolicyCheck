@@ -1,0 +1,24 @@
+# Models
+torch
+transformers
+datasets
+scikit-learn
+numpy
+pandas
+
+# Text processing
+beautifulsoup4
+lxml
+nltk
+
+# Crawler
+playwright
+tldextract
+
+# LLM baseline + report writer
+anthropic
+
+# Utilities
+pyyaml
+tqdm
+pytest

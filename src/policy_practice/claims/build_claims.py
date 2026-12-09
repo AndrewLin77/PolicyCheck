@@ -1,0 +1,17 @@
+"""Category classifier -> keep Third Party Sharing paragraphs -> sentences ->
+polarity + recipient + certainty -> Claim records."""
+from dataclasses import dataclass
+
+
+@dataclass
+class Claim:
+    sentence: str
+    polarity: str        # "Does" | "Does Not"
+    recipient: str       # "advertisers" | "analytics" | ...
+    certainty: str       # "definite" | "hedged" | "vague"
+    has_exception: bool
+    paragraph_idx: int
+
+
+def build_claims(policy_html: str) -> list[Claim]:
+    raise NotImplementedError

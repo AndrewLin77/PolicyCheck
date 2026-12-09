@@ -1,0 +1,12 @@
+crawler:
+  internal_pages: 3
+  headless: true
+  timeout_ms: 30000
+paths:
+  tracker_radar: data/raw/tracker_radar
+  crawls: data/crawls
+  policies: data/policies
+  models: models
+  results: results
+report:
+  llm_model: claude-sonnet-5-5

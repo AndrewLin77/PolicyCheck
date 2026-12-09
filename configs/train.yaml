@@ -1,0 +1,20 @@
+# Shared training config for all three PrivBERT classifiers (see spec: Models and labels)
+base_model: mukund/privbert
+lr: 2.0e-5
+batch_size: 16
+epochs: 4
+max_length: 512
+seed: 42
+select_best_by: val_macro_f1
+
+tasks:
+  category:
+    input: paragraph
+    multilabel: true
+    tune_thresholds: true   # per-label thresholds tuned on validation
+  polarity:
+    input: sentence
+    labels: [Does, Does Not]
+  recipient:
+    input: sentence
+    labels: [advertisers, analytics, social_networks, unnamed, other]
