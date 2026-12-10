@@ -1,22 +1,31 @@
 # Shared training config for all three PrivBERT classifiers (see spec: Models and labels)
-# Data: data/processed/opp115/{category,polarity,purpose}.jsonl + splits.json (scripts/prepare_opp115.py)
+# Used by notebooks/02_train_models.ipynb. Data comes from notebooks/01_data_prep.ipynb.
 base_model: mukund/privbert
+data_dir: data/processed/opp115
+output_dir: models          # checkpoints go to models/<task>/
 lr: 2.0e-5
 batch_size: 16
-epochs: 4
-max_length: 512
+epochs: 4                   # default; tasks can override
+warmup_ratio: 0.1
+weight_decay: 0.01
 seed: 42
-select_best_by: val_macro_f1
+select_best_by: val_macro_f1   # over labels that occur in validation
 
 tasks:
   category:
     input: paragraph
     multilabel: true
+    max_length: 512
+    epochs: 10              # still improving at 4 (val F1 0.42 -> 0.57 at 10, 0.61 tuned)
     tune_thresholds: true   # per-label thresholds tuned on validation
   polarity:
     input: sentence
-    labels: [Does, Does Not]
-  purpose:              # spec's "recipient" model, trained on OPP-115's Purpose attribute
+    multilabel: false
+    max_length: 128
+    class_weights: balanced # "Does Not" is ~7% of training sentences
+  purpose:                  # spec's "recipient" model, trained on OPP-115's Purpose attribute
     input: sentence
     multilabel: true
-    labels: [advertising, analytics, service, legal, other]   # none = no stated purpose
+    max_length: 128
+    tune_thresholds: true
+    # labels: advertising, analytics, service, legal, other; none = no stated purpose
