@@ -2,6 +2,7 @@ crawler:
   internal_pages: 3
   headless: true
   timeout_ms: 30000
+  dwell_ms: 3000          # extra wait on each page for delayed tags, after the network settles
 paths:
   tracker_radar: data/raw/tracker_radar
   crawls: data/crawls
