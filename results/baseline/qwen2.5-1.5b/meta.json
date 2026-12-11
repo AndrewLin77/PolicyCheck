@@ -10,26 +10,26 @@
   "max_text_tokens": 400,
   "thresholds": {
     "category": {
-      "First Party Collection/Use": 0.9,
-      "Third Party Sharing/Collection": 0.75,
-      "User Choice/Control": 0.95,
-      "User Access, Edit and Deletion": 0.95,
-      "Data Retention": 0.3,
-      "Data Security": 0.95,
-      "Policy Change": 0.95,
+      "First Party Collection/Use": 0.9241418199787566,
+      "Third Party Sharing/Collection": 0.7772998611746911,
+      "User Choice/Control": 0.9890130573694068,
+      "User Access, Edit and Deletion": 0.9241418199787566,
+      "Data Retention": 0.320821300824607,
+      "Data Security": 0.991422514586288,
+      "Policy Change": 0.9046505351008906,
       "Do Not Track": 0.5,
-      "International and Specific Audiences": 0.15,
-      "Other": 0.1
+      "International and Specific Audiences": 0.14804719803168948,
+      "Other": 0.11920292202211755
     },
     "polarity": {
-      "Does Not": 0.8
+      "Does Not": 0.8175744761936437
     },
     "purpose": {
-      "advertising": 0.25,
-      "analytics": 0.35,
-      "service": 0.05,
-      "legal": 0.05,
-      "other": 0.8
+      "advertising": 0.2689414213699951,
+      "analytics": 0.3775406687981454,
+      "service": 0.01798620996209156,
+      "legal": 0.01798620996209156,
+      "other": 0.7772998611746911
     }
   },
   "questions": {
