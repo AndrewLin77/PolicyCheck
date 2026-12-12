@@ -1,0 +1,4864 @@
+{
+  "site": "espn.com",
+  "url": "https://www.espn.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:48:12+00:00",
+  "policy_url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/",
+  "crawl": {
+    "started_at": "2026-12-12T03:01:38+00:00",
+    "final_url": "https://www.espn.com/",
+    "pages_visited": [
+      "https://www.espn.com/",
+      "https://www.espn.com/where-to-watch",
+      "https://www.espn.com/nfl/",
+      "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+    ],
+    "n_requests_total": 1192,
+    "n_third_party_requests": 1088,
+    "n_cookies": 209,
+    "errors": []
+  },
+  "trackers": {
+    "site": "espn.com",
+    "site_owner": "The Walt Disney Company",
+    "trackers": [
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 79,
+        "hosts": [
+          "fundingchoicesmessages.google.com",
+          "www.google.com",
+          "adservice.google.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://fundingchoicesmessages.google.com/i/21783347309",
+          "https://fundingchoicesmessages.google.com/el/AGSKWxV3W1GjJzMJO3Veg0pO8wIxu72dIsolu-QKX21M68IP6e-z5lQDpFJsyYzuHFE7elGtJRFa2p3mGOqtU65LiK952lyHDlRjJldrv1j5IMnXo_IEBswsdXtkkJpeHqqG3V2giX-gRg==",
+          "https://fundingchoicesmessages.google.com/f/AGSKWxUm4S5dUjFzECDbeFmnLepbh7YeRks1Jvq0K2Bb9d_mkGmN-H50OnD-_5ox0kHEma3I509uBIVF7lBekyAAEjq71Z2cxJO7JkyrhmFdQHXdrcn2HF7v8X8PHjXkhYxidcoQkT_mXA=="
+        ],
+        "cookies": [
+          "_GRECAPTCHA"
+        ]
+      },
+      {
+        "domain": "taboola.com",
+        "owner": "Taboola",
+        "owner_id": "Taboola, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0275,
+        "fingerprinting": 2,
+        "n_requests": 62,
+        "hosts": [
+          "display.bidder.taboola.com",
+          "cdn.taboola.com",
+          "trc.taboola.com",
+          "pm-widget.taboola.com",
+          "us-trc-events.taboola.com",
+          "images.taboola.com",
+          "sync.taboola.com",
+          "cds.taboola.com",
+          "beacon.taboola.com",
+          "sync-t1.taboola.com",
+          "match.taboola.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "script",
+          "image",
+          "ping",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://display.bidder.taboola.com/OpenRTB/TaboolaHB/auction",
+          "https://cdn.taboola.com/scripts/prebid_iframe_sync.html",
+          "https://trc.taboola.com/sg/prebidJS/1/cm"
+        ],
+        "cookies": [
+          "t_gid",
+          "t_pt_gid",
+          "taboola_session_id"
+        ]
+      },
+      {
+        "domain": "cookielaw.org",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [
+          "Consent Management Platform",
+          "Embedded Content",
+          "Non-Tracking"
+        ],
+        "purposes": [],
+        "prevalence": 0.0589,
+        "fingerprinting": 2,
+        "n_requests": 44,
+        "hosts": [
+          "cdn.cookielaw.org"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.cookielaw.org/consent/e962d8c8-d4a3-459a-a6f4-d9c01dbac777/otSDKStub.js",
+          "https://cdn.cookielaw.org/consent/e962d8c8-d4a3-459a-a6f4-d9c01dbac777/e962d8c8-d4a3-459a-a6f4-d9c01dbac777.json",
+          "https://cdn.cookielaw.org/scripttemplates/202601.2.0/otBannerSdk.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 44,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "ad.doubleclick.net",
+          "googleads4.g.doubleclick.net",
+          "8397396.fls.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "other",
+          "fetch",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt",
+          "https://securepubads.g.doubleclick.net/gampad/ads"
+        ],
+        "cookies": [
+          "IDE"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 28,
+        "hosts": [
+          "9b77b12e9087d88eb870b893fa5e12c2.safeframe.googlesyndication.com",
+          "pagead2.googlesyndication.com",
+          "6c9dc8575b51d9b6db0804de7f673900.safeframe.googlesyndication.com",
+          "e9b8ed36691a011184b832c138b5aca9.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "document",
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://9b77b12e9087d88eb870b893fa5e12c2.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/pagead/js/google_top_exp.js",
+          "https://pagead2.googlesyndication.com/pagead/js/r20261210/r20110914/elements/html/omrhp_fy2021.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 24,
+        "hosts": [
+          "cdn-gl.imrworldwide.com",
+          "secure-sdk.imrworldwide.com",
+          "xhkmrod9vedzbitsp9h7zmaf1ver71797044505.nuid.imrworldwide.com",
+          "aat8eyigs682yxtxjkin6iwdcbdsm1797044508.nuid.imrworldwide.com",
+          "global.imrworldwide.com",
+          "gyg8n7cvxbw8dmf27dgemfmorc6xy1797044516.nuid.imrworldwide.com",
+          "lvuwah0ce2cnonlsfavqndnndyggv1797044518.nuid.imrworldwide.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn-gl.imrworldwide.com/conf/P07264C85-15CD-4A80-8E56-B5BFA6D93296.js",
+          "https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js",
+          "https://cdn-gl.imrworldwide.com/novms/html/ls.html"
+        ],
+        "cookies": [
+          "IMRID"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 23,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/VFc2VJAc.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 16,
+        "hosts": [
+          "www.gstatic.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "other"
+        ],
+        "example_urls": [
+          "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+          "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 14,
+        "hosts": [
+          "rtb.openx.net",
+          "google-bidout-d.openx.net",
+          "us-u.openx.net",
+          "u.openx.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.openx.net/esp",
+          "https://google-bidout-d.openx.net/w/1.0/pd",
+          "https://us-u.openx.net/w/1.0/sd"
+        ],
+        "cookies": [
+          "i",
+          "pd"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "ib.adnxs.com",
+          "acdn.adnxs.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/openrtb2/prebidjs",
+          "https://ib.adnxs.com/ut/v3/prebid",
+          "https://acdn.adnxs.com/dmp/async_usersync.html"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "anj"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/3000005/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 12,
+        "hosts": [
+          "htlb.casalemedia.com",
+          "ssum-sec.casalemedia.com",
+          "dsum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://htlb.casalemedia.com/openrtb/pbjs",
+          "https://ssum-sec.casalemedia.com/usermatch",
+          "https://dsum-sec.casalemedia.com/rrum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "parsely.com",
+        "owner": "Parsely",
+        "owner_id": "Parsely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00856,
+        "fingerprinting": 2,
+        "n_requests": 12,
+        "hosts": [
+          "experiments.parsely.com",
+          "cdn.parsely.com",
+          "p1.parsely.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://experiments.parsely.com/vip-experiments.js",
+          "https://cdn.parsely.com/keys/espn.com/p.js",
+          "https://p1.parsely.com/px/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "espnmedia-cdn.akamaized.net",
+        "owner": "Akamai",
+        "owner_id": "Akamai Technologies",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 6.18e-05,
+        "fingerprinting": 0,
+        "n_requests": 11,
+        "hosts": [
+          "espnmedia-cdn.akamaized.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/50feaa3cd8544c3592597b13c50bf9d41397/50feaa3cd8544c3592597b13c50bf9d41397.jpg",
+          "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/9d4193f6-c2b1-4312-9088-192262d761cb/9d4193f6-c2b1-4312-9088-192262d761cb.jpg",
+          "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/3926a76f-6a83-4c60-ba0e-97a8986b131b/3926a76f-6a83-4c60-ba0e-97a8986b131b.jpg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "exelator.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0117,
+        "fingerprinting": 1,
+        "n_requests": 11,
+        "hosts": [
+          "loadus.exelator.com",
+          "load77.exelator.com",
+          "loadm.exelator.com"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://loadus.exelator.com/getid",
+          "https://load77.exelator.com/pixel.gif",
+          "https://loadm.exelator.com/load/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "c2shb.pubgw.yahoo.com",
+          "connectid.analytics.yahoo.com",
+          "ups.analytics.yahoo.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://c2shb.pubgw.yahoo.com/bidRequest",
+          "https://connectid.analytics.yahoo.com/connectId-gpt.js",
+          "https://ups.analytics.yahoo.com/ups/58813/fed"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "gum.criteo.com",
+          "ssp-sync.criteo.com",
+          "dis.criteo.com",
+          "dis.eu.criteo.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "document",
+          "fetch",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/syncframe",
+          "https://gum.criteo.com/sid/json",
+          "https://gum.criteo.com/sync"
+        ],
+        "cookies": [
+          "uid",
+          "cto_bundle"
+        ]
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "micro.rubiconproject.com",
+          "ads.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "prebid-a.rubiconproject.com",
+          "pixel.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://micro.rubiconproject.com/prebid/dynamic/18138.js",
+          "https://ads.rubiconproject.com/floors/18138-pbjs-floors.json",
+          "https://fastlane.rubiconproject.com/a/api/prebid-exchange.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "match.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/cmf/openx",
+          "https://match.adsrvr.org/track/cmb/openx",
+          "https://match.adsrvr.org/track/cmf/casale"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "prebid.a-mo.net",
+          "use3-sync.a-mo.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid.a-mo.net/cchain/0",
+          "https://use3-sync.a-mo.net/cchain/0/21792",
+          "https://use3-sync.a-mo.net/cchain/1/21792"
+        ],
+        "cookies": [
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2",
+          "_sv3_6",
+          "p_sv3_6",
+          "_sv3_0",
+          "p_sv3_0",
+          "_sv3_3",
+          "p_sv3_3",
+          "_sv3_17",
+          "p_sv3_17",
+          "_sv3_13",
+          "p_sv3_13",
+          "_sv3_4",
+          "p_sv3_4"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "x.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "custom_data"
+        ]
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "ads.pubmatic.com",
+          "image8.pubmatic.com",
+          "image2.pubmatic.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.pubmatic.com/AdServer/js/google-esp.js",
+          "https://image8.pubmatic.com/AdServer/ImgSync",
+          "https://image2.pubmatic.com/AdServer/Pug"
+        ],
+        "cookies": [
+          "KTPCACOOKIE",
+          "SyncRTB4",
+          "pi",
+          "KADUSERCOOKIE",
+          "chkChromeAb67Sec",
+          "KRTBCOOKIE_80",
+          "PugT"
+        ]
+      },
+      {
+        "domain": "trustx.org",
+        "owner": "DCN",
+        "owner_id": "DCN",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.000906,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "ads.trustx.org",
+          "static.cdn.trustx.org",
+          "sync.trustx.org"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.trustx.org/pbhb",
+          "https://static.cdn.trustx.org/x/user_sync.html",
+          "https://sync.trustx.org/get-uuid"
+        ],
+        "cookies": [
+          "txuid",
+          "__cf_bm",
+          "trustx_us"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "invstatic101.creativecdn.com",
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js",
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 5,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch",
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/gh/prebid/currency-file@1/latest.json",
+          "https://cdn.jsdelivr.net/gh/prebid/shared-id/pubcid.js/docs/pubcid.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "idsync.rlcdn.com",
+          "id.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://idsync.rlcdn.com/382399.gif",
+          "https://id.rlcdn.com/713472.gif",
+          "https://idsync.rlcdn.com/395886.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "d.agkn.com",
+          "aa.agkn.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://d.agkn.com/pixel/2387/",
+          "https://aa.agkn.com/adscores/g.pixel",
+          "https://d.agkn.com/pixel/10751/"
+        ],
+        "cookies": [
+          "ab",
+          "u"
+        ]
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "s.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.amazon-adsystem.com/dcm"
+        ],
+        "cookies": [
+          "ad-id",
+          "ad-privacy"
+        ]
+      },
+      {
+        "domain": "appboycdn.com",
+        "owner": "Braze",
+        "owner_id": "Braze, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00338,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "js.appboycdn.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://js.appboycdn.com/web-sdk/5.6/braze.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "tags.crwdcntrl.net",
+          "bcp.crwdcntrl.net",
+          "sync.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://tags.crwdcntrl.net/lt/c/16589/sync.min.js",
+          "https://bcp.crwdcntrl.net/6/map",
+          "https://sync.crwdcntrl.net/qmap"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id"
+        ]
+      },
+      {
+        "domain": "googletagservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0216,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "www.googletagservices.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagservices.com/tag/js/gpt.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "id5-sync.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/esp/increment",
+          "https://id5-sync.com/s/464/9.gif",
+          "https://id5-sync.com/c/464/464/7/1.gif"
+        ],
+        "cookies": [
+          "id5",
+          "3pi"
+        ]
+      },
+      {
+        "domain": "im-apps.net",
+        "owner": "Intimate Merger",
+        "owner_id": "Intimate Merger, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0122,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "dmp.im-apps.net",
+          "ups.im-apps.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://dmp.im-apps.net/secure-signal/provider.js",
+          "https://ups.im-apps.net/9001/pid"
+        ],
+        "cookies": [
+          "imid_secure",
+          "imid_created_secure"
+        ]
+      },
+      {
+        "domain": "impactradius-event.com",
+        "owner": "Impact",
+        "owner_id": "Impact",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00261,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "d.impactradius-event.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://d.impactradius-event.com/A1323623-ff1f-47da-bf87-01a65620c9c91.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "launchdarkly.com",
+        "owner": "Catamorphic",
+        "owner_id": "Catamorphic Co.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00304,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "events.launchdarkly.com",
+          "clientsdk.launchdarkly.com"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://events.launchdarkly.com/events/diagnostic/694083277d1bed098dab5ed2",
+          "https://clientsdk.launchdarkly.com/sdk/goals/694083277d1bed098dab5ed2",
+          "https://clientsdk.launchdarkly.com/sdk/evalx/694083277d1bed098dab5ed2/contexts/eyJraW5kIjoidXNlciIsImtleSI6ImR3cC1lc3BuIiwidXNlcklkIjoiMzZhOTgyNDUtNDZjMy00YWIzLWI2YzUtNTU5NGUyNGIwYWZjIiwiYnJhbmQiOiJlc3BuIn0"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "trustarc.com",
+        "owner": "TrustArc",
+        "owner_id": "TrustArc Inc.",
+        "categories": [
+          "Badge"
+        ],
+        "purposes": [],
+        "prevalence": 0.00957,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "choices.trustarc.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://choices.trustarc.com/jsi/st1",
+          "https://choices.trustarc.com/get"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "webcontentassessor.com",
+        "owner": "The Media Trust",
+        "owner_id": "TMT Digital Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00789,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "scripts.webcontentassessor.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://scripts.webcontentassessor.com/scripts/a9a1cb5df4050499c2afc338399f0708d6c68d7e2a17750d6eca9313f63844cd"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adobe.com",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000288,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "sp.auth.adobe.com"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://sp.auth.adobe.com/o/client/register",
+          "https://sp.auth.adobe.com/o/client/token",
+          "https://sp.auth.adobe.com/api/v2/ESPN/profiles"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/bidSwitch.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "googleadservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0607,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "www.googleadservices.com"
+        ],
+        "pages": [
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.googleadservices.com/pagead/conversion/11291359059/",
+          "https://www.googleadservices.com/ccm/conversion/11291359059/",
+          "https://www.googleadservices.com/pagead/conversion/817714641/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "inmobi.com",
+        "owner": "InMobi",
+        "owner_id": "InMobi Pte Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0364,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.inmobi.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.inmobi.com/oRTB",
+          "https://sync.inmobi.com/sync"
+        ],
+        "cookies": [
+          "TEST-COOKIE",
+          "iid"
+        ]
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "s0.2mdn.net"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s0.2mdn.net/simgad/3718519801998562231",
+          "https://s0.2mdn.net/simgad/14555316910868339542"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adform.net",
+        "owner": "Adform",
+        "owner_id": "Adform A/S",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "c1.adform.net"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c1.adform.net/serving/cookie/match"
+        ],
+        "cookies": [
+          "C",
+          "uid"
+        ]
+      },
+      {
+        "domain": "avads.net",
+        "owner": "AntVoice",
+        "owner_id": "AntVoice",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000604,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ads.avads.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.avads.net/sync/bsw"
+        ],
+        "cookies": [
+          "av-mid",
+          "av-tp-bsw"
+        ]
+      },
+      {
+        "domain": "bfmio.com",
+        "owner": "Beachfront Media",
+        "owner_id": "Beachfront Media LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00555,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.bfmio.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.bfmio.com/syncb",
+          "https://sync.bfmio.com/sync"
+        ],
+        "cookies": [
+          "__106_cid",
+          "__io_cid"
+        ]
+      },
+      {
+        "domain": "braze.com",
+        "owner": "Braze",
+        "owner_id": "Braze, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00332,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sdk.iad-06.braze.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://sdk.iad-06.braze.com/api/v3/data/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "browser-intake-datadoghq.com",
+        "owner": "Datadog",
+        "owner_id": "Datadog, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00353,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "browser-intake-datadoghq.com"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://browser-intake-datadoghq.com/api/v2/rum"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cadent.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0101,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pcs.ssp.cadent.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pcs.ssp.cadent.com/um",
+          "https://pcs.ssp.cadent.com/umcheck"
+        ],
+        "cookies": [
+          "uid",
+          "new_app"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "gpp",
+          "ccpa",
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "criteo.net",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0412,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "static.criteo.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.criteo.net/js/ld/publishertag.ids.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/esp.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "disney.demdex.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://disney.demdex.net/id"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "casale-match.dotomi.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://casale-match.dotomi.com/match/bounce/current"
+        ],
+        "cookies": [
+          "DotomiTest"
+        ]
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "rtd-tm.everesttech.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtd-tm.everesttech.net/upi/pid/1491",
+          "https://rtd-tm.everesttech.net/ct/upi/pid/1491"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "indexww.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0253,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "js-sec.indexww.com",
+          "cdn.indexww.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://js-sec.indexww.com/um/ixmatch.html",
+          "https://cdn.indexww.com/ht/htw-pixel.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "insightexpressai.com",
+        "owner": "Kantar Operations",
+        "owner_id": "Kantar Operations",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00413,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "secure.insightexpressai.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure.insightexpressai.com/adServer/adServerESI.aspx"
+        ],
+        "cookies": [
+          "IXAI94303",
+          "DW_Time",
+          "DW",
+          "TID"
+        ]
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ap.lijit.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ap.lijit.com/pixel"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/db_sync"
+        ],
+        "cookies": [
+          "li_sugr",
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "rtb.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync",
+          "https://rtb.mfadsrvr.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "mgaru.dev",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0083,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cdn.mgaru.dev"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.mgaru.dev/static/myGaruStandalone.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ml314.com",
+        "owner": "Bombora",
+        "owner_id": "Bombora Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Session Replay"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ml314.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ml314.com/utsync.ashx",
+          "https://ml314.com/csync.ashx"
+        ],
+        "cookies": [
+          "pi"
+        ]
+      },
+      {
+        "domain": "mygaru.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00808,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ident.mygaru.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ident.mygaru.com/v2/id"
+        ],
+        "cookies": [
+          "iuid"
+        ]
+      },
+      {
+        "domain": "openxcdn.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0319,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "oa.openxcdn.net"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://oa.openxcdn.net/esp.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "ruds",
+          "rud",
+          "eud"
+        ]
+      },
+      {
+        "domain": "rtbhouse.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0138,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "esp.rtbhouse.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://esp.rtbhouse.com/encrypt"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sitescout.com",
+        "owner": "Centro",
+        "owner_id": "Centro, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pixel-sync.sitescout.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel-sync.sitescout.com/dmp/pixelSync"
+        ],
+        "cookies": [
+          "ssi",
+          "_ssuma"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ssbsync.smartadserver.com",
+          "ssbsync-global.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssbsync.smartadserver.com/api/sync",
+          "https://ssbsync-global.smartadserver.com/api/sync"
+        ],
+        "cookies": [
+          "pid"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "thrtle.com",
+        "owner": "Throtle",
+        "owner_id": "Throtle",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0172,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "thrtle.com"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtle.com/insync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tremorhub.com",
+        "owner": "Telaria",
+        "owner_id": "Telaria",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00951,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "i79zj.publishers.tremorhub.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://i79zj.publishers.tremorhub.com/pubsync",
+          "https://i79zj.publishers.tremorhub.com/pubsync/verify"
+        ],
+        "cookies": [
+          "tvid",
+          "tvssa"
+        ]
+      },
+      {
+        "domain": "truste.com",
+        "owner": "TrustArc",
+        "owner_id": "TrustArc Inc.",
+        "categories": [
+          "Badge"
+        ],
+        "purposes": [],
+        "prevalence": 0.00719,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "choices.truste.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://choices.truste.com/ca"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://targeting.unrulymedia.com/unruly_prebid"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "ads.yieldmo.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.yieldmo.com/pbsync"
+        ],
+        "cookies": [
+          "yieldmo_id"
+        ]
+      },
+      {
+        "domain": "zeotap.com",
+        "owner": "Zeotap",
+        "owner_id": "Zeotap GmbH",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00129,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "mwzeom.zeotap.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mwzeom.zeotap.com/mw"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmpssp"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://eb2.3lift.com/getuid"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "advolve.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00348,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cm-mx.advolve.io"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm-mx.advolve.io/pixel"
+        ],
+        "cookies": [
+          "x"
+        ]
+      },
+      {
+        "domain": "aniview.com",
+        "owner": "ANIVIEW",
+        "owner_id": "ANIVIEW LTD",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00264,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "sync.aniview.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.aniview.com/ssync"
+        ],
+        "cookies": [
+          "aniC"
+        ]
+      },
+      {
+        "domain": "appier.net",
+        "owner": "Appier",
+        "owner_id": "Appier Group, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00741,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "s.c.appier.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.c.appier.net/taboola"
+        ],
+        "cookies": [
+          "_auid"
+        ]
+      },
+      {
+        "domain": "ck-ie.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0114,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "as.ck-ie.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://as.ck-ie.com/tbl17623376071063.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "connexity.net",
+        "owner": "Connexity",
+        "owner_id": "Connexity, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 9.61e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pxl.connexity.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pxl.connexity.net/c/cse"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "copper6.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0128,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "csync.copper6.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.copper6.com/dbe5d93d4c5f8e66ef46604235306046.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "datadoghq-browser-agent.com",
+        "owner": "Datadog",
+        "owner_id": "Datadog, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0105,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "www.datadoghq-browser-agent.com"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.deepintent.com/usersync/152"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "exchbid.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000103,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "tracenep.exchbid.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tracenep.exchbid.com/cs/taboolaoppo"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "user-sync.fwmrm.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://user-sync.fwmrm.net/ad/u"
+        ],
+        "cookies": [
+          "_uid"
+        ]
+      },
+      {
+        "domain": "gnetwork.me",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 8.92e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gixel.gnetwork.me"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gixel.gnetwork.me/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ingage.tech",
+        "owner": "Insticator",
+        "owner_id": "Insticator",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0269,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.ingage.tech"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ingage.tech/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "krk2.kargo.com"
+        ],
+        "pages": [
+          "https://www.espn.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://krk2.kargo.com/api/v1/prebid"
+        ],
+        "cookies": [
+          "ktcid"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cs.media.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.media.net/cksync"
+        ],
+        "cookies": [
+          "visitor-id"
+        ]
+      },
+      {
+        "domain": "mediago.io",
+        "owner": "Baidu",
+        "owner_id": "Baidu, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00547,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "trace.mediago.io"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trace.mediago.io/ju/cs/taboola"
+        ],
+        "cookies": [
+          "__mguid_"
+        ]
+      },
+      {
+        "domain": "mookie1.com",
+        "owner": "WPP",
+        "owner_id": "WPP plc",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00342,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "odr.mookie1.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://odr.mookie1.com/t/v2/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "onaudience.com",
+        "owner": "OnAudience",
+        "owner_id": "OnAudience Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0109,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pixel.onaudience.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.onaudience.com/"
+        ],
+        "cookies": [
+          "cookie",
+          "done_redirects200"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "t.adx.opera.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "jadserve.postrelease.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://jadserve.postrelease.com/dmp/101956"
+        ],
+        "cookies": [
+          "visitor",
+          "status"
+        ]
+      },
+      {
+        "domain": "pro-market.net",
+        "owner": "Almondnet Group",
+        "owner_id": "Almondnet Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0015,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "fei.pro-market.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://fei.pro-market.net/engine"
+        ],
+        "cookies": [
+          "anProfile"
+        ]
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/pixel/p-FyWrHAMskJyru.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rtbwise.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0102,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "trace.us.rtbwise.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trace.us.rtbwise.com/api/v1/cookie/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/ox_match"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "smaato.net",
+        "owner": "Smaato",
+        "owner_id": "Smaato Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0265,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "s.ad.smaato.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.ad.smaato.net/c/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "storygize.net",
+        "owner": "Storygize",
+        "owner_id": "Storygize",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00131,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sid.storygize.net"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sid.storygize.net/ccm/8a5f7a0b-b1ad-46dc-a085-63906ab7b98c"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tingot.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000103,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "api-sg.tingot.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://api-sg.tingot.com/v1/cm/taboola"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "treasuredata.com",
+        "owner": "Treasure Data",
+        "owner_id": "Treasure Data, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00191,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "in.treasuredata.com"
+        ],
+        "pages": [
+          "https://www.espn.com/nfl/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://in.treasuredata.com/postback/v3/event/media/taboola_td_cookiesync"
+        ],
+        "cookies": []
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "espncdn.com",
+        "owner": "The Walt Disney Company",
+        "owner_id": "The Walt Disney Company",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000446,
+        "fingerprinting": 1,
+        "n_requests": 337,
+        "hosts": [
+          "a.espncdn.com",
+          "a1.espncdn.com",
+          "a3.espncdn.com",
+          "a4.espncdn.com",
+          "a2.espncdn.com",
+          "artwork.espncdn.com",
+          "s.secure.espncdn.com",
+          "secure.espncdn.com",
+          "fcast.espncdn.com",
+          "g.espncdn.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "font",
+          "stylesheet",
+          "script",
+          "image",
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://a.espncdn.com/immutable/fonts/espn-icons/espn-icons.4623e598.woff2",
+          "https://a.espncdn.com/redesign/0.809.3/css/shell-desktop.css",
+          "https://a.espncdn.com/redesign/0.809.3/css/page.css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "espn.net",
+        "owner": "The Walt Disney Company",
+        "owner_id": "The Walt Disney Company",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 1.37e-05,
+        "fingerprinting": 0,
+        "n_requests": 27,
+        "hosts": [
+          "cdn1.espn.net"
+        ],
+        "pages": [
+          "https://www.espn.com/where-to-watch",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "stylesheet",
+          "script",
+          "other"
+        ],
+        "example_urls": [
+          "https://cdn1.espn.net/fitt/4b1fa6143883-release-12-10-2026.2.0.6327/client/espnfitt/css/fusion-0c5cbcfb.css",
+          "https://cdn1.espn.net/fitt/4b1fa6143883-release-12-10-2026.2.0.6327/client/espnfitt/6447-d285ae1c.css",
+          "https://cdn1.espn.net/fitt/4b1fa6143883-release-12-10-2026.2.0.6327/client/espnfitt/7632-a014774b.css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "go.com",
+        "owner": "The Walt Disney Company",
+        "owner_id": "The Walt Disney Company",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000137,
+        "fingerprinting": 2,
+        "n_requests": 19,
+        "hosts": [
+          "cdn.registerdisney.go.com",
+          "log.go.com",
+          "fastcast.semfs.engsvc.go.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image",
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.registerdisney.go.com/v4/OneID.js",
+          "https://cdn.registerdisney.go.com/v4/bundle/web/ESPN-ONESITE.WEB/en-US",
+          "https://cdn.registerdisney.go.com/v4/responder.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bamgrid.com",
+        "owner": "The Walt Disney Company",
+        "owner_id": "The Walt Disney Company",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 12,
+        "hosts": [
+          "client-sdk-configs.bamgrid.com",
+          "espn.api.edge.bamgrid.com",
+          "pcs.bamgrid.com",
+          "hiveplayer-static.bamgrid.com",
+          "bam-sdk-configs.bamgrid.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch",
+          "xhr",
+          "script"
+        ],
+        "example_urls": [
+          "https://client-sdk-configs.bamgrid.com/bam-sdk/v7.0/espn-a9b93989/browser/v37.0/windows/chrome/prod.json",
+          "https://espn.api.edge.bamgrid.com/graph/v1/device/graphql",
+          "https://espn.api.edge.bamgrid.com/dictionary/v1/dictionaries"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fn-pz.com",
+        "owner": "The Walt Disney Company",
+        "owner_id": "The Walt Disney Company",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 2.06e-05,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "vision.fn-pz.com"
+        ],
+        "pages": [
+          "https://www.espn.com/",
+          "https://www.espn.com/where-to-watch",
+          "https://www.espn.com/nfl/",
+          "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+        ],
+        "resource_types": [
+          "fetch",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://vision.fn-pz.com/v3/config/espn-web",
+          "https://vision.fn-pz.com/v3/event"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {
+      "cloudfront.net": 42
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "google.com",
+        "taboola.com",
+        "doubleclick.net",
+        "googlesyndication.com",
+        "imrworldwide.com",
+        "openx.net",
+        "adnxs.com",
+        "casalemedia.com",
+        "parsely.com",
+        "exelator.com",
+        "yahoo.com",
+        "criteo.com",
+        "rubiconproject.com",
+        "adsrvr.org",
+        "bidswitch.net",
+        "googletagmanager.com",
+        "pubmatic.com",
+        "trustx.org",
+        "creativecdn.com",
+        "rlcdn.com",
+        "agkn.com",
+        "amazon-adsystem.com",
+        "crwdcntrl.net",
+        "googletagservices.com",
+        "id5-sync.com",
+        "impactradius-event.com",
+        "tapad.com",
+        "googleadservices.com",
+        "2mdn.net",
+        "adform.net",
+        "bfmio.com",
+        "contextweb.com",
+        "criteo.net",
+        "demdex.net",
+        "dotomi.com",
+        "everesttech.net",
+        "indexww.com",
+        "insightexpressai.com",
+        "lijit.com",
+        "linkedin.com",
+        "mfadsrvr.com",
+        "ml314.com",
+        "rfihub.com",
+        "sitescout.com",
+        "smartadserver.com",
+        "stackadapt.com",
+        "thrtle.com",
+        "tremorhub.com",
+        "unrulymedia.com",
+        "yieldmo.com",
+        "1rx.io",
+        "3lift.com",
+        "appier.net",
+        "connexity.net",
+        "deepintent.com",
+        "fwmrm.net",
+        "ipredictive.com",
+        "kargo.com",
+        "loopme.me",
+        "media.net",
+        "mookie1.com",
+        "pippio.com",
+        "postrelease.com",
+        "pro-market.net",
+        "quantserve.com",
+        "simpli.fi",
+        "smaato.net",
+        "storygize.net",
+        "treasuredata.com"
+      ],
+      "analytics": [
+        "taboola.com",
+        "imrworldwide.com",
+        "openx.net",
+        "scorecardresearch.com",
+        "casalemedia.com",
+        "parsely.com",
+        "exelator.com",
+        "yahoo.com",
+        "criteo.com",
+        "googletagmanager.com",
+        "pubmatic.com",
+        "rlcdn.com",
+        "crwdcntrl.net",
+        "googletagservices.com",
+        "impactradius-event.com",
+        "tapad.com",
+        "adform.net",
+        "bfmio.com",
+        "contextweb.com",
+        "criteo.net",
+        "demdex.net",
+        "everesttech.net",
+        "indexww.com",
+        "insightexpressai.com",
+        "lijit.com",
+        "linkedin.com",
+        "ml314.com",
+        "rfihub.com",
+        "sitescout.com",
+        "stackadapt.com",
+        "thrtle.com",
+        "unrulymedia.com",
+        "1rx.io",
+        "appier.net",
+        "connexity.net",
+        "deepintent.com",
+        "fwmrm.net",
+        "loopme.me",
+        "mookie1.com",
+        "postrelease.com",
+        "pro-market.net",
+        "quantserve.com",
+        "simpli.fi",
+        "smaato.net",
+        "storygize.net",
+        "treasuredata.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\espn.com.html",
+    "n_paragraphs": 48,
+    "sharing_paragraphs": [
+      {
+        "idx": 7,
+        "text": "Accordion Toggle USE OF YOUR INFORMATION BY THE WALT DISNEY FAMILY OF COMPANIES\nThe member of The Walt Disney Family of Companies that is the data controller for your information is responsible for and may use your information for the purposes described in this policy. Other members of The Walt Disney Family of Companies may access your information where they perform services on behalf of the data controllers (as data processors) and, unless prohibited under applicable law, for use on their own behalf (as data controllers) for the purposes described in this policy. Consistent with applicable law and choices and controls that may be available to you, we may use information collected from you, or from devices associated with you, to:\nProvide you with the experiences, products, and services you request, view, engage with, or purchase;\nCommunicate with you about your account or transactions with us and send you information or request feedback about features on our sites and applications or changes to our policies;\nSend you offers and promotions for our products and services or third-party products and services;\nPersonalize content and experiences;\nProvide you with targeted advertising based on your activity on our sites and applications and on third-party sites and applications;\nto learn more about how we use your information for personalization and tracking, please visit Online Tracking Technologies and Advertising.\nOperate, understand, optimize, develop, or improve our sites, applications, products, services and operations, including by using guest survey research and analytics tools; and"
+      },
+      {
+        "idx": 9,
+        "text": "Accordion Toggle SHARING YOUR INFORMATION WITH OTHER ENTITIES\nWe will not share your personal information with a third party outside The Walt Disney Family of Companies except in limited circumstances, including:\nWhen you allow us to share your personal information with another company, by electing to share your personal information with carefully selected companies so that they can send you offers and promotions about their products and services;\nWhen you direct us to share your personal information with another company to fulfill your request, such as:\nWhen you book travel packages with us that include goods or services provided by third-party partners, such as airlines, ground transportation providers, third-party hotels, and travel insurance providers; and\nWhen you book dining reservations through us for restaurants operated by third parties.\nWhen you direct us to share your personal information with third-party sites or platforms, such as social networking sites.\nWhen we work with service providers performing services on our behalf; however, these companies are prohibited from using your personal information for purposes other than those requested by us or required by law;\nWhen we provide you with relevant advertising on third-party sites and applications, we may share limited personal information about you, such as certain identifiers or hashed email address, with third parties. We may also share such information to provide you with and to measure relevant third-party advertising on our sites and applications. To learn more about how we use your information for personalization and tracking, please visit Online Tracking Technologies and Advertising."
+      },
+      {
+        "idx": 10,
+        "text": "When we cooperate with financial institutions to offer co-branded products or services to you, such as our co-branded Disney Rewards Visa Card; however, we will do so only if permitted by applicable law and, in these cases, the financial institutions are prohibited from using your personal information for purposes other than those related to the co-branded products or services;\nWhen you provide personal information to National Geographic Partners, a joint venture between The Walt Disney Company and the National Geographic Society, National Geographic Partners may share that information with the National Geographic Society, and once shared, the information will be controlled by and subject to the privacy policy of the National Geographic Society;\nWhen you use the Hulu service, Hulu may share information with its business partners that help offer the Hulu service, including for example, its content programmers, distributors and device partners, and corporate owners; with your consent, Hulu may also share your viewing information together with certain personal information with these and other third parties;\nWhen we share your personal information with third parties in connection with the sale of a business, to enforce our Terms of Use or rules, to ensure the safety and security of our guests and third parties, to protect our rights and property and the rights and property of our guests and third parties, to comply with legal process, or in other cases if we believe in good faith that disclosure is required by law."
+      },
+      {
+        "idx": 23,
+        "text": "We do not share guests’ personal information with third parties for their direct marketing use unless a guest elects that we do so, for example, by agreeing to have your email address shared with a partner."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Accordion Toggle USE OF YOUR INFORMATION BY THE WALT DISNEY FAMILY OF COMPANIES",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0316,
+        "analytics": 0.023,
+        "service": 0.0792,
+        "legal": 0.0174,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "The member of The Walt Disney Family of Companies that is the data controller for your information is responsible for and may use your information for the purposes described in this policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0154,
+        "service": 0.133,
+        "legal": 0.0276,
+        "other": 0.0542
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Other members of The Walt Disney Family of Companies may access your information where they perform services on behalf of the data controllers (as data processors) and, unless prohibited under applicable law, for use on their own behalf (as data controllers) for the purposes described in this policy.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 7,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0174,
+        "analytics": 0.0268,
+        "service": 0.7082,
+        "legal": 0.0454,
+        "other": 0.0656
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Consistent with applicable law and choices and controls that may be available to you, we may use information collected from you, or from devices associated with you, to:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0183,
+        "service": 0.0174,
+        "legal": 0.1225,
+        "other": 0.0408
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Provide you with the experiences, products, and services you request, view, engage with, or purchase;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0927,
+        "analytics": 0.0675,
+        "service": 0.9649,
+        "legal": 0.0666,
+        "other": 0.0792
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Communicate with you about your account or transactions with us and send you information or request feedback about features on our sites and applications or changes to our policies;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1592,
+        "analytics": 0.1312,
+        "service": 0.972,
+        "legal": 0.0839,
+        "other": 0.0967
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Send you offers and promotions for our products and services or third-party products and services;",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9353,
+        "analytics": 0.0592,
+        "service": 0.2309,
+        "legal": 0.0336,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Personalize content and experiences;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0914,
+        "analytics": 0.0592,
+        "service": 0.9185,
+        "legal": 0.026,
+        "other": 0.0695
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Provide you with targeted advertising based on your activity on our sites and applications and on third-party sites and applications;",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8856,
+        "analytics": 0.0307,
+        "service": 0.0575,
+        "legal": 0.0396,
+        "other": 0.044
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "to learn more about how we use your information for personalization and tracking, please visit Online Tracking Technologies and Advertising.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.3504,
+        "analytics": 0.0373,
+        "service": 0.0272,
+        "legal": 0.0174,
+        "other": 0.0326
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Operate, understand, optimize, develop, or improve our sites, applications, products, services and operations, including by using guest survey research and analytics tools; and",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 10,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1082,
+        "analytics": 0.884,
+        "service": 0.378,
+        "legal": 0.1582,
+        "other": 0.1112
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We will not share your personal information with a third party outside The Walt Disney Family of Companies except in limited circumstances, including:",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 9,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9954,
+      "purpose_probs": {
+        "advertising": 0.0427,
+        "analytics": 0.0164,
+        "service": 0.0336,
+        "legal": 0.0311,
+        "other": 0.0402
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "except"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you allow us to share your personal information with another company, by electing to share your personal information with carefully selected companies so that they can send you offers and promotions about their products and services;",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8977,
+        "analytics": 0.0481,
+        "service": 0.3835,
+        "legal": 0.0213,
+        "other": 0.0706
+      },
+      "cues": {
+        "vague": [
+          "carefully selected"
+        ],
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you direct us to share your personal information with another company to fulfill your request, such as:",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0357,
+        "service": 0.9305,
+        "legal": 0.0481,
+        "other": 0.1082
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you book travel packages with us that include goods or services provided by third-party partners, such as airlines, ground transportation providers, third-party hotels, and travel insurance providers; and",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.077,
+        "analytics": 0.0362,
+        "service": 0.9149,
+        "legal": 0.0402,
+        "other": 0.0827
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you book dining reservations through us for restaurants operated by third parties.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0567,
+        "analytics": 0.0216,
+        "service": 0.7326,
+        "legal": 0.0169,
+        "other": 0.0628
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you direct us to share your personal information with third-party sites or platforms, such as social networking sites.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.0154,
+        "service": 0.1413,
+        "legal": 0.0289,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we work with service providers performing services on our behalf; however, these companies are prohibited from using your personal information for purposes other than those requested by us or required by law;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 9,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0309,
+      "purpose_probs": {
+        "advertising": 0.0174,
+        "analytics": 0.026,
+        "service": 0.852,
+        "legal": 0.1451,
+        "other": 0.077
+      },
+      "cues": {
+        "exception": [
+          "other than"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we provide you with relevant advertising on third-party sites and applications, we may share limited personal information about you, such as certain identifiers or hashed email address, with third parties.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8129,
+        "analytics": 0.0284,
+        "service": 0.0368,
+        "legal": 0.0241,
+        "other": 0.0373
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also share such information to provide you with and to measure relevant third-party advertising on our sites and applications.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9466,
+        "analytics": 0.1234,
+        "service": 0.0601,
+        "legal": 0.0341,
+        "other": 0.0454
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To learn more about how we use your information for personalization and tracking, please visit Online Tracking Technologies and Advertising.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.3621,
+        "analytics": 0.0351,
+        "service": 0.0276,
+        "legal": 0.018,
+        "other": 0.0326
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we cooperate with financial institutions to offer co-branded products or services to you, such as our co-branded Disney Rewards Visa Card; however, we will do so only if permitted by applicable law and, in these cases, the financial institutions are prohibited from using your personal information for purposes other than those related to the co-branded products or services;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 10,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.1285,
+        "analytics": 0.01,
+        "service": 0.3872,
+        "legal": 0.0289,
+        "other": 0.0447
+      },
+      "cues": {
+        "exception": [
+          "other than"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When you provide personal information to National Geographic Partners, a joint venture between The Walt Disney Company and the National Geographic Society, National Geographic Partners may share that information with the National Geographic Society, and once shared, the information will be controlled by and subject to the privacy policy of the National Geographic Society;",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 10,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0183,
+        "analytics": 0.018,
+        "service": 0.0601,
+        "legal": 0.0503,
+        "other": 0.0454
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you use the Hulu service, Hulu may share information with its business partners that help offer the Hulu service, including for example, its content programmers, distributors and device partners, and corporate owners; with your consent, Hulu may also share your viewing information together with certain personal information with these and other third parties;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": true,
+      "paragraph_idx": 10,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.026,
+        "service": 0.4944,
+        "legal": 0.0121,
+        "other": 0.0474
+      },
+      "cues": {
+        "vague": [
+          "business partners",
+          "certain personal information"
+        ],
+        "hedge": [
+          "may",
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we share your personal information with third parties in connection with the sale of a business, to enforce our Terms of Use or rules, to ensure the safety and security of our guests and third parties, to protect our rights and property and the rights and property of our guests and third parties, to comply with legal process, or in other cases if we believe in good faith that disclosure is required by law.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0827,
+        "analytics": 0.0716,
+        "service": 0.85,
+        "legal": 0.9433,
+        "other": 0.0804
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not share guests’ personal information with third parties for their direct marketing use unless a guest elects that we do so, for example, by agreeing to have your email address shared with a partner.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 23,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9959,
+      "purpose_probs": {
+        "advertising": 0.9019,
+        "analytics": 0.0331,
+        "service": 0.0759,
+        "legal": 0.0272,
+        "other": 0.0474
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (4 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Send you offers and promotions for our products and services or third-party products and services;",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 7,
+          "cues": {}
+        },
+        {
+          "sentence": "Provide you with targeted advertising based on your activity on our sites and applications and on third-party sites and applications;",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 7,
+          "cues": {}
+        },
+        {
+          "sentence": "When we provide you with relevant advertising on third-party sites and applications, we may share limited personal information about you, such as certain identifiers or hashed email address, with third parties.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 9,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may also share such information to provide you with and to measure relevant third-party advertising on our sites and applications.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 9,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 4,
+      "other_claims": [
+        {
+          "sentence": "We will not share your personal information with a third party outside The Walt Disney Family of Companies except in limited circumstances, including:",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 9,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "except"
+            ]
+          }
+        },
+        {
+          "sentence": "We do not share guests’ personal information with third parties for their direct marketing use unless a guest elects that we do so, for example, by agreeing to have your email address shared with a partner.",
+          "polarity": "Does Not",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 23,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "unless"
+            ]
+          }
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 79,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/where-to-watch",
+            "https://www.espn.com/nfl/"
+          ],
+          "example_urls": [
+            "https://fundingchoicesmessages.google.com/i/21783347309",
+            "https://fundingchoicesmessages.google.com/el/AGSKWxV3W1GjJzMJO3Veg0pO8wIxu72dIsolu-QKX21M68IP6e-z5lQDpFJsyYzuHFE7elGtJRFa2p3mGOqtU65LiK952lyHDlRjJldrv1j5IMnXo_IEBswsdXtkkJpeHqqG3V2giX-gRg==",
+            "https://fundingchoicesmessages.google.com/f/AGSKWxUm4S5dUjFzECDbeFmnLepbh7YeRks1Jvq0K2Bb9d_mkGmN-H50OnD-_5ox0kHEma3I509uBIVF7lBekyAAEjq71Z2cxJO7JkyrhmFdQHXdrcn2HF7v8X8PHjXkhYxidcoQkT_mXA=="
+          ],
+          "cookies": [
+            "_GRECAPTCHA"
+          ],
+          "prevalence": 0.419
+        },
+        {
+          "domain": "taboola.com",
+          "owner": "Taboola",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 62,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/nfl/",
+            "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+          ],
+          "example_urls": [
+            "https://display.bidder.taboola.com/OpenRTB/TaboolaHB/auction",
+            "https://cdn.taboola.com/scripts/prebid_iframe_sync.html",
+            "https://trc.taboola.com/sg/prebidJS/1/cm"
+          ],
+          "cookies": [
+            "t_gid",
+            "t_pt_gid",
+            "taboola_session_id"
+          ],
+          "prevalence": 0.0275
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 44,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/where-to-watch",
+            "https://www.espn.com/nfl/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt",
+            "https://securepubads.g.doubleclick.net/gampad/ads"
+          ],
+          "cookies": [
+            "IDE"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 28,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/where-to-watch",
+            "https://www.espn.com/nfl/"
+          ],
+          "example_urls": [
+            "https://9b77b12e9087d88eb870b893fa5e12c2.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/pagead/js/google_top_exp.js",
+            "https://pagead2.googlesyndication.com/pagead/js/r20261210/r20110914/elements/html/omrhp_fy2021.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "imrworldwide.com",
+          "owner": "The Nielsen Company",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 24,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/where-to-watch",
+            "https://www.espn.com/nfl/"
+          ],
+          "example_urls": [
+            "https://cdn-gl.imrworldwide.com/conf/P07264C85-15CD-4A80-8E56-B5BFA6D93296.js",
+            "https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js",
+            "https://cdn-gl.imrworldwide.com/novms/html/ls.html"
+          ],
+          "cookies": [
+            "IMRID"
+          ],
+          "prevalence": 0.0237
+        }
+      ],
+      "n_trackers": 69,
+      "n_requests": 462
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Operate, understand, optimize, develop, or improve our sites, applications, products, services and operations, including by using guest survey research and analytics tools; and",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 7,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [
+        {
+          "sentence": "We will not share your personal information with a third party outside The Walt Disney Family of Companies except in limited circumstances, including:",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 9,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "except"
+            ]
+          }
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "taboola.com",
+          "owner": "Taboola",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 62,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/nfl/",
+            "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+          ],
+          "example_urls": [
+            "https://display.bidder.taboola.com/OpenRTB/TaboolaHB/auction",
+            "https://cdn.taboola.com/scripts/prebid_iframe_sync.html",
+            "https://trc.taboola.com/sg/prebidJS/1/cm"
+          ],
+          "cookies": [
+            "t_gid",
+            "t_pt_gid",
+            "taboola_session_id"
+          ],
+          "prevalence": 0.0275
+        },
+        {
+          "domain": "imrworldwide.com",
+          "owner": "The Nielsen Company",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 24,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/where-to-watch",
+            "https://www.espn.com/nfl/"
+          ],
+          "example_urls": [
+            "https://cdn-gl.imrworldwide.com/conf/P07264C85-15CD-4A80-8E56-B5BFA6D93296.js",
+            "https://cdn-gl.imrworldwide.com/novms/js/2/nlsSDK600.bundle.min.js",
+            "https://cdn-gl.imrworldwide.com/novms/html/ls.html"
+          ],
+          "cookies": [
+            "IMRID"
+          ],
+          "prevalence": 0.0237
+        },
+        {
+          "domain": "openx.net",
+          "owner": "OpenX",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement"
+          ],
+          "n_requests": 14,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/nfl/",
+            "https://fantasy.espn.com/football/welcome?addata=fantasy_home_nav_ffl2026"
+          ],
+          "example_urls": [
+            "https://rtb.openx.net/esp",
+            "https://google-bidout-d.openx.net/w/1.0/pd",
+            "https://us-u.openx.net/w/1.0/sd"
+          ],
+          "cookies": [
+            "i",
+            "pd"
+          ],
+          "prevalence": 0.0883
+        },
+        {
+          "domain": "scorecardresearch.com",
+          "owner": "comScore",
+          "categories": [
+            "Analytics",
+            "Audience Measurement"
+          ],
+          "n_requests": 13,
+          "pages": [
+            "https://www.espn.com/",
+            "https://www.espn.com/where-to-watch",
+            "https://www.espn.com/nfl/"
+          ],
+          "example_urls": [
+            "https://sb.scorecardresearch.com/cs/3000005/beacon.js",
+            "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+            "https://sb.scorecardresearch.com/b"
+          ],
+          "cookies": [
+            "UID",
+            "XID"
+          ],
+          "prevalence": 0.0539
+        },
+        {
+          "domain": "casalemedia.com",
+          "owner": "Index Exchange",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 12,
+          "pages": [
+            "https://www.espn.com/"
+          ],
+          "example_urls": [
+            "https://htlb.casalemedia.com/openrtb/pbjs",
+            "https://ssum-sec.casalemedia.com/usermatch",
+            "https://dsum-sec.casalemedia.com/rrum"
+          ],
+          "cookies": [
+            "CMID",
+            "CMPS",
+            "CMPRO"
+          ],
+          "prevalence": 0.0976
+        }
+      ],
+      "n_trackers": 46,
+      "n_requests": 246
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.4
+}

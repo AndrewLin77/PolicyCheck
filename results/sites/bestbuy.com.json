@@ -1,0 +1,40 @@
+{
+  "site": "bestbuy.com",
+  "url": "https://www.bestbuy.com",
+  "status": "no_policy",
+  "warnings": [
+    "no privacy policy saved for this site; give one with --policy-url"
+  ],
+  "generated_at": "2026-12-12T04:49:47+00:00",
+  "policy_url": null,
+  "crawl": {
+    "started_at": "2026-12-12T02:58:19+00:00",
+    "final_url": "",
+    "pages_visited": [
+      "https://www.bestbuy.com"
+    ],
+    "n_requests_total": 1,
+    "n_third_party_requests": 0,
+    "n_cookies": 0,
+    "errors": [
+      "https://www.bestbuy.com: Page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://www.bestbuy.com/",
+      "no privacy policy link found"
+    ]
+  },
+  "trackers": {
+    "site": "bestbuy.com",
+    "site_owner": "Best Buy",
+    "trackers": [],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {}
+  },
+  "seconds": 0.0
+}

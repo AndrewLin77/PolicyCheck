@@ -1,4 +1,4 @@
-"""Run the pipeline on every site in data/labels/sites.csv; write results/reports/.
+"""Run the pipeline on every site in data/labels/sites.csv (reports: scripts/write_reports.py).
 
     python scripts/run_all_sites.py                  # reuses saved crawls, crawls the rest
     python scripts/run_all_sites.py --recrawl        # visit every site again
@@ -59,6 +59,7 @@ def append_flags(path: Path, rows: list[dict]) -> int:
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows consoles default to cp1252
     ap = argparse.ArgumentParser()
     ap.add_argument("--sites", default="data/labels/sites.csv")
     ap.add_argument("--recrawl", action="store_true")

@@ -96,6 +96,16 @@ def test_missing_policy_is_reported(pipe):
     assert r["status"] == "no_policy" and "verdicts" not in r
 
 
+def test_blocked_or_empty_policy_page_is_no_policy(pipe):
+    pages = {"challenge": "<html><head><title>Just a moment...</title></head><body>Performing security "
+                          "verification. This website uses a security service.</body></html>",
+             "empty": "<html><body><main><p>skip to main content</p></main></body></html>"}
+    for kind, html in pages.items():
+        (pipe.policies / "example.com.html").write_text(html, encoding="utf-8")
+        r = pipe.run_site("example.com")
+        assert r["status"] == "no_policy" and "verdicts" not in r, kind
+
+
 def test_errors_are_caught(pipe):
     pipe.builder = None  # analyze() on None raises
     r = pipe.run_site("example.com")

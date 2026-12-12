@@ -1,0 +1,5755 @@
+{
+  "site": "recipetineats.com",
+  "url": "https://www.recipetineats.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:35+00:00",
+  "policy_url": "https://www.recipetineats.com/nagi-recipetin-eats/privacy-disclosure/",
+  "crawl": {
+    "started_at": "2026-12-12T04:40:46+00:00",
+    "final_url": "https://www.recipetineats.com/",
+    "pages_visited": [
+      "https://www.recipetineats.com/",
+      "https://www.recipetineats.com/cookbooks/",
+      "https://www.recipetineats.com/recipes/",
+      "https://www.recipetineats.com/category/iconic-dishes/"
+    ],
+    "n_requests_total": 1901,
+    "n_third_party_requests": 1593,
+    "n_cookies": 333,
+    "errors": []
+  },
+  "trackers": {
+    "site": "recipetineats.com",
+    "site_owner": "NAGI MAEHASHI",
+    "trackers": [
+      {
+        "domain": "adsafeprotected.com",
+        "owner": "Integral Ad Science",
+        "owner_id": "Integral Ad Science, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0194,
+        "fingerprinting": 3,
+        "n_requests": 135,
+        "hosts": [
+          "unified.adsafeprotected.com",
+          "fw.adsafeprotected.com",
+          "static.adsafeprotected.com",
+          "pixel.adsafeprotected.com",
+          "staticjs.adsafeprotected.com",
+          "jsconfig.adsafeprotected.com",
+          "dt.adsafeprotected.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://unified.adsafeprotected.com/v2/2752737/93888651",
+          "https://unified.adsafeprotected.com/v2/2752737/93888745",
+          "https://fw.adsafeprotected.com/rjss/st/2752737/93888652/skeleton.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 132,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "bid.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "googleads4.g.doubleclick.net",
+          "adx.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "other",
+          "image",
+          "document",
+          "fetch",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+        ],
+        "cookies": [
+          "IDE",
+          "APC"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 105,
+        "hosts": [
+          "pagead2.googlesyndication.com",
+          "c8a8d88a2f3d33f020b5579a191fbe0a.safeframe.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "ade.googlesyndication.com",
+          "021f64790f8301d313ef51eb2b8d738f.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+          "https://pagead2.googlesyndication.com/pagead/js/rum.js",
+          "https://pagead2.googlesyndication.com/pagead/gen_204"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 84,
+        "hosts": [
+          "raptive.solutions.cdn.optable.co",
+          "na.edge.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://raptive.solutions.cdn.optable.co/public-assets/raptive-sdk-qa-pr-91.js",
+          "https://na.edge.optable.co/config",
+          "https://us.edge.optable.co/config"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adthrive.com",
+        "owner": "AdThrive",
+        "owner_id": "AdThrive, LLC",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0202,
+        "fingerprinting": 2,
+        "n_requests": 83,
+        "hosts": [
+          "ads.adthrive.com",
+          "logger.adthrive.com",
+          "prebid-o.production.adthrive.com",
+          "prebid.production.adthrive.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.adthrive.com/sites/55cb7e3b4bc841bd0c4ea577/ads.min.js",
+          "https://ads.adthrive.com/http-api/cv2",
+          "https://ads.adthrive.com/api/v1/marmalade"
+        ],
+        "cookies": [
+          "adthrive_rnf",
+          "adt_i",
+          "uids"
+        ]
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 68,
+        "hosts": [
+          "image6.pubmatic.com",
+          "image2.pubmatic.com",
+          "hbopenbid.pubmatic.com",
+          "image8.pubmatic.com",
+          "ads.pubmatic.com",
+          "simage2.pubmatic.com",
+          "ut.pubmatic.com",
+          "image4.pubmatic.com",
+          "simage4.pubmatic.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image",
+          "xhr",
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+          "https://image2.pubmatic.com/AdServer/UCookieSetPug",
+          "https://hbopenbid.pubmatic.com/translator"
+        ],
+        "cookies": [
+          "KTPCACOOKIE",
+          "KADUSERCOOKIE",
+          "receive-cookie-deprecation",
+          "pi",
+          "KRTBCOOKIE_80",
+          "PugT",
+          "SyncRTB4",
+          "chkChromeAb67Sec",
+          "KRTBCOOKIE_1481",
+          "KRTBCOOKIE_377",
+          "DPSync4",
+          "KRTBCOOKIE_1251",
+          "KRTBCOOKIE_452",
+          "KRTBCOOKIE_860",
+          "KRTBCOOKIE_218",
+          "KRTBCOOKIE_279",
+          "KRTBCOOKIE_1278",
+          "KRTBCOOKIE_964",
+          "KRTBCOOKIE_153",
+          "KRTBCOOKIE_188",
+          "KRTBCOOKIE_27",
+          "KRTBCOOKIE_22",
+          "KRTBCOOKIE_57",
+          "KRTBCOOKIE_18",
+          "KRTBCOOKIE_391",
+          "KRTBCOOKIE_740",
+          "KRTBCOOKIE_148",
+          "KRTBCOOKIE_32",
+          "KRTBCOOKIE_632",
+          "KRTBCOOKIE_52",
+          "KRTBCOOKIE_945",
+          "KRTBCOOKIE_466",
+          "KRTBCOOKIE_1323",
+          "SPugT"
+        ]
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 60,
+        "hosts": [
+          "ads.yieldmo.com",
+          "static.yieldmo.com",
+          "matchadsrvr.yieldmo.com",
+          "sync-openx.ads.yieldmo.com",
+          "sync-selectmedia.ads.yieldmo.com",
+          "sync-trusted-stack.ads.yieldmo.com",
+          "sync-eq.ads.yieldmo.com",
+          "sync-iqzone.ads.yieldmo.com",
+          "sync-adform.ads.yieldmo.com",
+          "sync-beeswax.ads.yieldmo.com",
+          "sync-km.ads.yieldmo.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "script",
+          "xhr",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ads.yieldmo.com/v000/t_tkr/ev",
+          "https://static.yieldmo.com/ym.2.js",
+          "https://matchadsrvr.yieldmo.com/track/rid"
+        ],
+        "cookies": [
+          "yieldmo_id",
+          "re_sync"
+        ]
+      },
+      {
+        "domain": "presage.io",
+        "owner": "Ogury",
+        "owner_id": "Ogury Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0253,
+        "fingerprinting": 1,
+        "n_requests": 51,
+        "hosts": [
+          "resources.presage.io",
+          "ms-ads.presage.io",
+          "ms-ads-monitoring-events.presage.io",
+          "ms-ads-events-us-east-1.presage.io",
+          "ms-ads-monitoring-events-us-east-1.presage.io",
+          "upp-use1.presage.io",
+          "tr-v1-us-east-1.presage.io",
+          "ms-cookie-sync.presage.io",
+          "dsp-2.presage.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "xhr",
+          "fetch",
+          "document"
+        ],
+        "example_urls": [
+          "https://resources.presage.io/v5.5.1-71dab32b/assets/omsdk-js/omwebsdk.js",
+          "https://ms-ads.presage.io/mraid",
+          "https://resources.presage.io/ad-runtime/mraid-runtime/runtime.8e68eb727ef0.es2015.js"
+        ],
+        "cookies": [
+          "presage-ssp"
+        ]
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 49,
+        "hosts": [
+          "pixel.rubiconproject.com",
+          "token.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "pixel-us-east.rubiconproject.com",
+          "eus.rubiconproject.com",
+          "secure-assets.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr",
+          "document",
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/token",
+          "https://token.rubiconproject.com/token",
+          "https://fastlane.rubiconproject.com/a/api/fastlane.json"
+        ],
+        "cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit",
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 35,
+        "hosts": [
+          "prebid.a-mo.net",
+          "sync.a-mo.net",
+          "use3-sync.a-mo.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid.a-mo.net/isyn",
+          "https://sync.a-mo.net/getuid",
+          "https://use3-sync.a-mo.net/setuid"
+        ],
+        "cookies": [
+          "_sv3_isyn",
+          "p_sv3_isyn",
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2",
+          "_sv3_7",
+          "p_sv3_7",
+          "_sv3_17",
+          "p_sv3_17",
+          "_sv3_0",
+          "p_sv3_0",
+          "_sv3_3",
+          "p_sv3_3",
+          "_sv3_6",
+          "p_sv3_6",
+          "_sv3_11",
+          "p_sv3_11",
+          "_sv3_13",
+          "p_sv3_13",
+          "_sv3_4",
+          "p_sv3_4",
+          "_sv3_14",
+          "p_sv3_14",
+          "_sv3_8",
+          "p_sv3_8"
+        ]
+      },
+      {
+        "domain": "krushmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0059,
+        "fingerprinting": 0,
+        "n_requests": 34,
+        "hosts": [
+          "cs.krushmedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://cs.krushmedia.com/13581a69eba3a511485c32022ce4e48a.gif",
+          "https://cs.krushmedia.com/iframe/6307ddc2d7019ef262eac42d7cbd82f0",
+          "https://cs.krushmedia.com/c3515c2596ad8b03259d549072aec932.gif"
+        ],
+        "cookies": [
+          "krm_usr",
+          "krm_r"
+        ]
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 30,
+        "hosts": [
+          "match.adsrvr.org",
+          "direct.adsrvr.org",
+          "insight.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid",
+          "https://match.adsrvr.org/track/cmf/openx",
+          "https://match.adsrvr.org/track/cmf/generic"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 24,
+        "hosts": [
+          "gcdn.2mdn.net",
+          "rr2---sn-ab5l6nrd.c.2mdn.net",
+          "rr4---sn-ab5l6nrl.c.2mdn.net",
+          "s0.2mdn.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "media",
+          "image"
+        ],
+        "example_urls": [
+          "https://gcdn.2mdn.net/videoplayback/id/953797f8aa6d9c84/itag/342/source/web_video_ads/xpc/EgVovf3BOg%3D%3D/ctier/L/acao/yes/ip/0.0.0.0/ipbits/0/expire/3911534678/sparams/id,itag,source,xpc,ctier,acao,ip,ipbits,expire/signature/95EC8685C0C581A2373B8581C1B175480F6A9387.A0BC4F0291A42D602E28EAC9F5E9C611799DAD90/key/ck2/file/file.mp4",
+          "https://rr2---sn-ab5l6nrd.c.2mdn.net/videoplayback/id/953797f8aa6d9c84/itag/342/source/web_video_ads/xpc/EgVovf3BOg%3D%3D/ctier/L/acao/yes/ip/0.0.0.0/ipbits/0/expire/3911534678/sparams/acao,ctier,expire,id,ip,ipbits,itag,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms,source,xpc/signature/3D01B48A7B209F864544120ECA63FC43B38F5B1D.804478CA4917C0A23C0DCFDF1916A00999C81442/key/cms1/cms_redirect/yes/met/1797050400,/mh/ky/mip/130.245.192.7/mm/42/mn/sn-ab5l6nrd/ms/onc/mt/1797050196/mv/m/mvi/2/pl/17/rms/onc,onc/file/file.mp4",
+          "https://rr2---sn-ab5l6nrd.c.2mdn.net/videoplayback/id/953797f8aa6d9c84/itag/342/source/web_video_ads/xpc/EgVovf3BOg%3D%3D/ctier/L/acao/yes/ip/0.0.0.0/ipbits/0/expire/3911534678/sparams/acao,ctier,expire,id,ip,ipbits,itag,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms,source,xpc/signature/2B244EB5571DF88474A1FDB9B79F2D107F41C5B5.5A6F064EA4E8DCAAE2C7ACC9A0F69EE825F7D655/key/cms1/cms_redirect/yes/met/1797050401,/mh/ky/mip/130.245.192.7/mm/42/mn/sn-ab5l6nrd/ms/onc/mt/1797049951/mv/m/mvi/2/pl/17/rms/onc,onc/file/file.mp4"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "kinesis.us-east-1.amazonaws.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.000329,
+        "fingerprinting": 0,
+        "n_requests": 24,
+        "hosts": [
+          "kinesis.us-east-1.amazonaws.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://kinesis.us-east-1.amazonaws.com/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 22,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5",
+          "3pi"
+        ]
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 21,
+        "hosts": [
+          "s.amazon-adsystem.com",
+          "web.ads.aps.amazon-adsystem.com",
+          "client.aps.amazon-adsystem.com",
+          "web-cf-event-cell8001.ads.aps.amazon-adsystem.com",
+          "aax-eu.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr",
+          "script",
+          "fetch",
+          "document"
+        ],
+        "example_urls": [
+          "https://s.amazon-adsystem.com/dcm",
+          "https://web.ads.aps.amazon-adsystem.com/e/pb/bid",
+          "https://client.aps.amazon-adsystem.com/prebid-creative.js"
+        ],
+        "cookies": [
+          "ad-id",
+          "ad-privacy"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 19,
+        "hosts": [
+          "x.bidswitch.net",
+          "r.bidswitch.net",
+          "ghent-gce-sc.bidswitch.net",
+          "us-east-sync.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch",
+          "document"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync",
+          "https://r.bidswitch.net/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 18,
+        "hosts": [
+          "us-u.openx.net",
+          "u.openx.net",
+          "rtb.openx.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://us-u.openx.net/w/1.0/cm",
+          "https://us-u.openx.net/w/1.0/sd",
+          "https://u.openx.net/w/1.0/cm"
+        ],
+        "cookies": [
+          "i",
+          "pd"
+        ]
+      },
+      {
+        "domain": "ad.gt",
+        "owner": "Audigent",
+        "owner_id": "Audigent",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0229,
+        "fingerprinting": 1,
+        "n_requests": 17,
+        "hosts": [
+          "a.ad.gt",
+          "p.ad.gt",
+          "ids.ad.gt",
+          "ids4.ad.gt",
+          "pixels.ad.gt"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "ping",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://a.ad.gt/api/v1/u/matches/788",
+          "https://p.ad.gt/api/v1/p/788",
+          "https://ids.ad.gt/api/v1/halo_match"
+        ],
+        "cookies": [
+          "au_id",
+          "au_3p_check"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 17,
+        "hosts": [
+          "ib.adnxs.com",
+          "secure.adnxs.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr",
+          "document"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/bounce",
+          "https://secure.adnxs.com/getuid"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "icu",
+          "anj",
+          "uids"
+        ]
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "idx.liadm.com",
+          "rp.liadm.com",
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://idx.liadm.com/idex/unknown/any",
+          "https://rp.liadm.com/j",
+          "https://i.liadm.com/s/60909"
+        ],
+        "cookies": [
+          "lidid",
+          "_li_ss"
+        ]
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "lexicon.33across.com",
+          "ssc-cms.33across.com",
+          "et-c-ash.33across.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://lexicon.33across.com/v1/envelope",
+          "https://ssc-cms.33across.com/ps/",
+          "https://et-c-ash.33across.com/match"
+        ],
+        "cookies": [
+          "33x_ps"
+        ]
+      },
+      {
+        "domain": "slickstream.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00704,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "c.slickstream.com",
+          "c01f.app.slickstream.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script"
+        ],
+        "example_urls": [
+          "https://c.slickstream.com/app/3.1.26/boot-loader.js",
+          "https://c01f.app.slickstream.com/d/consent",
+          "https://c.slickstream.com/app/3.1.26/app.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 15,
+        "hosts": [
+          "pixel.tapad.com",
+          "pandg.tapad.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check",
+          "https://pandg.tapad.com/tag"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "ssb-global.smartadserver.com",
+          "ssbsync.smartadserver.com",
+          "ssbsync-global.smartadserver.com",
+          "sync.smartadserver.com",
+          "rtb-csync.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ssb-global.smartadserver.com/api/bid",
+          "https://ssbsync.smartadserver.com/api/sync",
+          "https://ssbsync-global.smartadserver.com/api/sync"
+        ],
+        "cookies": [
+          "pid",
+          "TestIfCookieP",
+          "pbw",
+          "csync"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "parsely.com",
+        "owner": "Parsely",
+        "owner_id": "Parsely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00856,
+        "fingerprinting": 2,
+        "n_requests": 12,
+        "hosts": [
+          "cdn.parsely.com",
+          "api.parsely.com",
+          "p1.parsely.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.parsely.com/keys/recipetineats.com/p.js",
+          "https://api.parsely.com/v2/profile",
+          "https://p1.parsely.com/px/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sonobi.com",
+        "owner": "Sonobi",
+        "owner_id": "Sonobi, Inc",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0371,
+        "fingerprinting": 0,
+        "n_requests": 12,
+        "hosts": [
+          "sync.go.sonobi.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.go.sonobi.com/us",
+          "https://sync.go.sonobi.com/us.gif",
+          "https://sync.go.sonobi.com/uc.html"
+        ],
+        "cookies": [
+          "__uis",
+          "HAPLB8G",
+          "__uin_cx",
+          "__uir_cx",
+          "__uin_i5",
+          "__uir_i5",
+          "__uin_tp",
+          "__uir_tp",
+          "__uir_kr",
+          "__uin_kr",
+          "__uir_td",
+          "__uin_td",
+          "__uir_if",
+          "__uin_if",
+          "__uir_st",
+          "__uin_st",
+          "__uir_zt",
+          "__uin_zt",
+          "__uir_rh",
+          "__uin_rh",
+          "__uir_bw",
+          "__uin_bw",
+          "__uir_bs",
+          "__uin_bs"
+        ]
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "ups.analytics.yahoo.com",
+          "pbs.yahoo.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58404/fed",
+          "https://ups.analytics.yahoo.com/ups/58934/cms",
+          "https://ups.analytics.yahoo.com/ups/58830/sync"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC",
+          "uids"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 11,
+        "hosts": [
+          "htlb.casalemedia.com",
+          "dsum-sec.casalemedia.com",
+          "ssum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://htlb.casalemedia.com/openrtb/pbjs",
+          "https://dsum-sec.casalemedia.com/rum",
+          "https://dsum-sec.casalemedia.com/rrum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "tlx.3lift.com",
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://tlx.3lift.com/header/auction",
+          "https://eb2.3lift.com/getuid",
+          "https://eb2.3lift.com/ebda"
+        ],
+        "cookies": [
+          "tluid"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ay.delivery",
+        "owner": "Assertive Yield",
+        "owner_id": "Assertive Yield B.V.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0212,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "pbs-raptive-us.ay.delivery"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://pbs-raptive-us.ay.delivery/cookie_sync",
+          "https://pbs-raptive-us.ay.delivery/openrtb2/auction",
+          "https://pbs-raptive-us.ay.delivery/setuid"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "raptive.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0193,
+        "fingerprinting": 0,
+        "n_requests": 10,
+        "hosts": [
+          "stormgate.production.raptive.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://stormgate.production.raptive.com/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 9,
+        "hosts": [
+          "prebid.id5-tech.io",
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.id5-tech.io/v1/config",
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/367"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "inmobi.com",
+        "owner": "InMobi",
+        "owner_id": "InMobi Pte Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0364,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "mweb.ck.inmobi.com",
+          "sync.inmobi.com",
+          "et-eus.w.inmobi.com",
+          "s.iff.inmobi.com",
+          "et-l.w.inmobi.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mweb.ck.inmobi.com/sync/3",
+          "https://sync.inmobi.com/gob",
+          "https://sync.inmobi.com/sync"
+        ],
+        "cookies": [
+          "TEST-COOKIE",
+          "iid",
+          "gob_cookie",
+          "idsp_c"
+        ]
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io",
+          "ats-wrapper.privacymanager.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/69e75073-3763-483e-a64c-0d281bfd9225/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "a.teads.tv",
+          "sync.teads.tv"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://a.teads.tv/hb/bid-request",
+          "https://sync.teads.tv/um",
+          "https://sync.teads.tv/um/report"
+        ],
+        "cookies": [
+          "tt_viewer"
+        ]
+      },
+      {
+        "domain": "unpkg.com",
+        "owner": "unpkg",
+        "owner_id": "unpkg",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "unpkg.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://unpkg.com/web-vitals/dist/web-vitals.iife.js",
+          "https://unpkg.com/web-vitals@6.2.3/dist/web-vitals.iife.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "wp.com",
+        "owner": "Automattic",
+        "owner_id": "Automattic, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0219,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "stats.wp.com",
+          "pixel.wp.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://stats.wp.com/e-202650.js",
+          "https://pixel.wp.com/g.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmpssp",
+          "https://sync.1rx.io/usersync/turn/2971411895730242131"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "adform.net",
+        "owner": "Adform",
+        "owner_id": "Adform A/S",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "c1.adform.net",
+          "cm.adform.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://c1.adform.net/serving/cookie/match",
+          "https://cm.adform.net/cookie",
+          "https://c1.adform.net/serving/cookie/match/"
+        ],
+        "cookies": [
+          "C",
+          "uid"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/mo",
+          "https://match.prod.bidr.io/cookie-sync/adx",
+          "https://match.prod.bidr.io/cookie-sync/id5"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "chase.com",
+        "owner": "JPMorgan Chase",
+        "owner_id": "JPMorgan Chase and Co.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 2.06e-05,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "measure.chase.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://measure.chase.com/1/d/c.gif",
+          "https://measure.chase.com/d/a.gif"
+        ],
+        "cookies": [
+          "_rtagid"
+        ]
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "cs.media.net",
+          "hbx.media.net",
+          "contextual.media.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cs.media.net/cksync",
+          "https://hbx.media.net/checksync.php",
+          "https://cs.media.net/cst"
+        ],
+        "cookies": [
+          "visitor-id",
+          "data-gc",
+          "data-ttd",
+          "data-yl",
+          "data-pbs"
+        ]
+      },
+      {
+        "domain": "plusoneads.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00793,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "sync.plusoneads.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.plusoneads.com/sync/out/adaptmx",
+          "https://sync.plusoneads.com/sync/in",
+          "https://sync.plusoneads.com/sync/out/krushmedia"
+        ],
+        "cookies": [
+          "rxs_p_adaptmx",
+          "rxs_p_krushmedia",
+          "rxs_b_krushmedia",
+          "rxs_b_mediaforce",
+          "rxs_b_adaptmx",
+          "rxid"
+        ]
+      },
+      {
+        "domain": "ccgateway.net",
+        "owner": "Clicksco FZ",
+        "owner_id": "Clicksco FZ",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0236,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "pb-ing.ccgateway.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pb-ing.ccgateway.net/v1.0/parent/8fea659f19/engagement/trigger/page_load",
+          "https://pb-ing.ccgateway.net/v1.0/parent/8fea659f19/engagement/trigger/auction_end"
+        ],
+        "cookies": [
+          "ccuid"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "yieldmo-match.dotomi.com",
+          "krush-match.dotomi.com",
+          "match.sync.ad.cpe.dotomi.com",
+          "pubmatic-match.dotomi.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://yieldmo-match.dotomi.com/match/bounce/current",
+          "https://krush-match.dotomi.com/match/bounce/current",
+          "https://match.sync.ad.cpe.dotomi.com/w/user.sync"
+        ],
+        "cookies": [
+          "DotomiTest",
+          "DotomiUser",
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "gcprivacy.id",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00473,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "ids.api.gcprivacy.id"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ids.api.gcprivacy.id/v4/sync",
+          "https://ids.api.gcprivacy.id/js/sync/pubmatic",
+          "https://ids.api.gcprivacy.id/v4/id/xandr"
+        ],
+        "cookies": [
+          "gcid"
+        ]
+      },
+      {
+        "domain": "gumgum.com",
+        "owner": "GumGum",
+        "owner_id": "GumGum",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0478,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "g2.gumgum.com",
+          "usersync.gumgum.com",
+          "rtb.gumgum.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://g2.gumgum.com/hbid/imp",
+          "https://usersync.gumgum.com/usersync",
+          "https://rtb.gumgum.com/getuid/id5"
+        ],
+        "cookies": [
+          "vst"
+        ]
+      },
+      {
+        "domain": "imasdk.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0427,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "imasdk.googleapis.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "stylesheet",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://imasdk.googleapis.com/formats/outstream/versioned/prod2/outstream_web_client_20261209_RC00/outstream.min.css",
+          "https://imasdk.googleapis.com/formats/outstream/versioned/prod2/outstream_web_client_20261209_RC00/outstream.min.js",
+          "https://imasdk.googleapis.com/formats/wta/help_outline_white_24dp_with_3px_trbl_padding.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "krk2.kargo.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://krk2.kargo.com/api/v1/prebid"
+        ],
+        "cookies": [
+          "ktcid"
+        ]
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "bb.lijit.com",
+          "ap.lijit.com",
+          "ce.lijit.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bb.lijit.com/dsp/google/pixelmatch",
+          "https://ap.lijit.com/pixel",
+          "https://ce.lijit.com/merge"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "api.rlcdn.com",
+          "idsync.rlcdn.com",
+          "id.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope",
+          "https://idsync.rlcdn.com/397286.gif",
+          "https://idsync.rlcdn.com/1000.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/adx.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume",
+          "https://beacon.lynx.cognitivlabs.com/pbmtc.gif"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "gum.criteo.com",
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json",
+          "https://dis.criteo.com/dis/usersync.aspx"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "googletagservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0216,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "www.googletagservices.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagservices.com/activeview/js/current/rx_omid_video.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "rtb.mfadsrvr.com",
+          "rtb-use.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync",
+          "https://rtb.mfadsrvr.com/ul_cb/sync",
+          "https://rtb-use.mfadsrvr.com/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "exchange.postrelease.com",
+          "jadserve.postrelease.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://exchange.postrelease.com/prebid",
+          "https://jadserve.postrelease.com/suid/101787"
+        ],
+        "cookies": [
+          "status",
+          "visitor",
+          "ver"
+        ]
+      },
+      {
+        "domain": "360yield.com",
+        "owner": "Improve Digital",
+        "owner_id": "Improve Digital BV",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0428,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ad.360yield.com",
+          "match.360yield.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ad.360yield.com/ux",
+          "https://ad.360yield.com/ul_cb/ux",
+          "https://match.360yield.com/match/ebda"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "a-mx.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "id.a-mx.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://id.a-mx.com/u",
+          "https://id.a-mx.com/sync"
+        ],
+        "cookies": [
+          "_amuts",
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "cafemedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00254,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "pandaproxy.production.cafemedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://pandaproxy.production.cafemedia.com/topics/clickstream-event"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "connatix.com",
+        "owner": "Connatix",
+        "owner_id": "Connatix",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0129,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "capi.connatix.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://capi.connatix.com/us/pixel"
+        ],
+        "cookies": [
+          "cnx_userId"
+        ]
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/id5PrebidModule.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css",
+          "https://fonts.googleapis.com/css2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "www.google.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.google.com/recaptcha/api2/aframe",
+          "https://www.google.com/ads/measurement/l"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+          "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/@id5io/id5-api.js@1/build/dist/id5-prebid-enabler.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.jwplayer.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.jwplayer.com/v2/playlists/S0R4RUdh"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/db_sync",
+          "https://px.ads.linkedin.com/setuid"
+        ],
+        "cookies": [
+          "li_sugr",
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "pghub.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0203,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "pghub.io",
+          "feed.pghub.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://pghub.io/js/pandg-sdk.js",
+          "https://feed.pghub.io/tag"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-c-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-c-1.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-1.net/abd/abd.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-i-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-i-i-1.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-i-1.net/builds/core/da5ffd1/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/d767ad2/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/742dc13/html/i.html"
+        ],
+        "cookies": [
+          "adt_i"
+        ]
+      },
+      {
+        "domain": "rapt-i-rnf-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-i-rnf-1.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-rnf-1.net/rnf/da5ffd1/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/d767ad2/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/742dc13/rnf.html"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "raptivecdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.02,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "bd.raptivecdn.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bd.raptivecdn.com/cf/bd.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "prebid.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/"
+        ],
+        "cookies": [
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "turn.com",
+        "owner": "Amobee",
+        "owner_id": "Amobee, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0513,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "d.turn.com",
+          "ad.turn.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797050456-7JSS8XYB-W897",
+          "https://ad.turn.com/r/cs"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "tynt.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Social - Share",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00886,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "de.tynt.com",
+          "hde.tynt.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://de.tynt.com/deb/",
+          "https://hde.tynt.com/deb/"
+        ],
+        "cookies": [
+          "uid",
+          "pids"
+        ]
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-82f9545e-a1ae-46d0-89cf-ccad566ebdb5-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "wppresolve.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "api.raptive.wppresolve.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/",
+          "https://www.recipetineats.com/cookbooks/",
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.raptive.wppresolve.com/get_cohorts"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/AdxPixel",
+          "https://tr.blismedia.com/v1/api/sync/pubmatic"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "gpp",
+          "ccpa",
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=540&dpuuid=0d2562e7-dcb1-442d-87a1-9318abc56605&redir=https%3A%2F%2Fpixel.tapad.com%2Fidsync%2Fex%2Freceive%3Fpartner_id%3DADB%26partner_device_id%3D%24%7BDD_UUID%7D%26pt%3D0d2562e7-dcb1-442d-87a1-9318abc56605%252Chttps%25253A%25252F%25252Fx.bidswitch.net%25252Fsync%25253Fdsp_id%25253D393%252526user_id%25253D0%252526ssp%25253Dyieldmo%252526bsw_param%25253D397773af-1054-4b52-92a2-4aab479880ea%252C",
+          "https://dpm.demdex.net/demconf.jpg",
+          "https://dpm.demdex.net/ibs:dpid=19566&dpuuid=3CB42AE4-2A6D-4D60-BCBF-E77442B7E587"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "sync-tm.everesttech.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync-tm.everesttech.net/upi/pid/5w3jqr4k",
+          "https://sync-tm.everesttech.net/ct/upi/pid/5w3jqr4k",
+          "https://sync-tm.everesttech.net/upi/pid/b9pj45k4"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.mathtag.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/match/",
+          "https://onetag-sys.com/usync/"
+        ],
+        "cookies": [
+          "OTP"
+        ]
+      },
+      {
+        "domain": "outbrain.com",
+        "owner": "Outbrain",
+        "owner_id": "Outbrain",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0361,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "b1sync.outbrain.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://b1sync.outbrain.com/usersync/pubmatic/",
+          "https://b1sync.outbrain.com/usersync/googleadx/"
+        ],
+        "cookies": [
+          "obuid"
+        ]
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/pixel/p-zLwwakwy-hZw3.gif",
+          "https://cms.quantserve.com/pixel/p-5aWVS_roA1dVM.gif"
+        ],
+        "cookies": [
+          "mc",
+          "sp"
+        ]
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "a.rfihub.com",
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://a.rfihub.com/cm",
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "rud",
+          "ruds",
+          "eud"
+        ]
+      },
+      {
+        "domain": "sitescout.com",
+        "owner": "Centro",
+        "owner_id": "Centro, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pixel-sync.sitescout.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel-sync.sitescout.com/dmp/pixelSync"
+        ],
+        "cookies": [
+          "ssi",
+          "_ssuma"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel",
+          "https://www.temu.com/api/adx/cm/pixel-pubmatic"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tribalfusion.com",
+        "owner": "Exponential Interactive",
+        "owner_id": "Exponential Interactive Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00972,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "a.tribalfusion.com",
+          "s.tribalfusion.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://a.tribalfusion.com/i.match",
+          "https://s.tribalfusion.com/z/i.match"
+        ],
+        "cookies": [
+          "ANON_ID"
+        ]
+      },
+      {
+        "domain": "adentifi.com",
+        "owner": "AdTheorent",
+        "owner_id": "AdTheorent Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "rtb.adentifi.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.adentifi.com/CookieSyncYieldMo",
+          "https://rtb.adentifi.com/CookieSyncPubMatic&gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid="
+        ],
+        "cookies": [
+          "adtheorent[cuid]"
+        ]
+      },
+      {
+        "domain": "adkernel.com",
+        "owner": "Adkernel",
+        "owner_id": "Adkernel, LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0111,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.adkernel.com",
+          "dsp.adkernel.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.adkernel.com/user-sync",
+          "https://dsp.adkernel.com/adkuid"
+        ],
+        "cookies": [
+          "ADKUID"
+        ]
+      },
+      {
+        "domain": "amxrtb.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.016,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "a.amxrtb.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://a.amxrtb.com/js/cframe.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "aniview.com",
+        "owner": "ANIVIEW",
+        "owner_id": "ANIVIEW LTD",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00264,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "sync.aniview.com",
+          "player.aniview.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.aniview.com/cookiesyncendpoint",
+          "https://player.aniview.com/ssync/624e25402d2a7c268c34f1d8/ssync.html"
+        ],
+        "cookies": [
+          "1_C_61"
+        ]
+      },
+      {
+        "domain": "bfmio.com",
+        "owner": "Beachfront Media",
+        "owner_id": "Beachfront Media LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00555,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.bfmio.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.bfmio.com/syncb",
+          "https://sync.bfmio.com/sync"
+        ],
+        "cookies": [
+          "__106_cid",
+          "__io_cid"
+        ]
+      },
+      {
+        "domain": "ck-ie.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0114,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "us.ck-ie.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us.ck-ie.com/krsh1.gif",
+          "https://us.ck-ie.com/krshme82.gif"
+        ],
+        "cookies": [
+          "CID"
+        ]
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.deepintent.com/usersync/109",
+          "https://match.deepintent.com/usersync/141"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "flashtalking.com",
+        "owner": "Mediaocean",
+        "owner_id": "Mediaocean LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00893,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "d9.flashtalking.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://d9.flashtalking.com/d9core",
+          "https://d9.flashtalking.com/lgc"
+        ],
+        "cookies": [
+          "_D9J"
+        ]
+      },
+      {
+        "domain": "hadronid.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0216,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cdn.hadronid.net",
+          "id.hadronid.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://cdn.hadronid.net/hadron.js",
+          "https://id.hadronid.net/v1/hadron.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "secure-gl.imrworldwide.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure-gl.imrworldwide.com/cgi-bin/m"
+        ],
+        "cookies": [
+          "IMRID"
+        ]
+      },
+      {
+        "domain": "mxptint.net",
+        "owner": "Valassis Digital",
+        "owner_id": "Valassis Digital",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00326,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pmp.mxptint.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pmp.mxptint.net/sn.ashx"
+        ],
+        "cookies": [
+          "mxpim"
+        ]
+      },
+      {
+        "domain": "richaudience.com",
+        "owner": "Rich Audience",
+        "owner_id": "Rich Audience Technologies",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0259,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.richaudience.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.richaudience.com/f7872c90c5d3791e2b51f7edce1a0a5d/"
+        ],
+        "cookies": [
+          "pdid"
+        ]
+      },
+      {
+        "domain": "rtb.mx",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00282,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "id.rtb.mx"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://id.rtb.mx/rum"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "seedtag.com",
+        "owner": "SEEDTAG ADVERTISING",
+        "owner_id": "SEEDTAG ADVERTISING S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0346,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "s.seedtag.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/",
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.seedtag.com/cs/cookiesync/google",
+          "https://s.seedtag.com/cs/cookiesync/id5"
+        ],
+        "cookies": [
+          "st_uid",
+          "st_usi"
+        ]
+      },
+      {
+        "domain": "smaato.net",
+        "owner": "Smaato",
+        "owner_id": "Smaato Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0265,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "s.ad.smaato.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.ad.smaato.net/c/"
+        ],
+        "cookies": [
+          "SCM",
+          "SCM1132",
+          "SCMkuz",
+          "SCMkrush"
+        ]
+      },
+      {
+        "domain": "smilewanted.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0219,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "csync.smilewanted.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.smilewanted.com/getuid"
+        ],
+        "cookies": [
+          "sw_marker",
+          "sw_user_params_infos"
+        ]
+      },
+      {
+        "domain": "sportradarserving.com",
+        "owner": "Sportradar",
+        "owner_id": "Sportradar AG",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00474,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "a.sportradarserving.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.sportradarserving.com/sync",
+          "https://a.sportradarserving.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "zuuid",
+          "c",
+          "zuuid_lu",
+          "zuuid_k",
+          "zuuid_k_lu"
+        ]
+      },
+      {
+        "domain": "voisetech.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "rtb2-useast.voisetech.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb2-useast.voisetech.com/sync"
+        ],
+        "cookies": [
+          "ADK_EX_1215",
+          "ADKUID"
+        ]
+      },
+      {
+        "domain": "4dex.io",
+        "owner": "Adagio",
+        "owner_id": "Adagio",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00987,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "u.4dex.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://u.4dex.io/ob/usync"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "admanmedia.com",
+        "owner": "ADman Media",
+        "owner_id": "ADman Media",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.admanmedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.admanmedia.com/sync/yieldmo"
+        ],
+        "cookies": [
+          "admtr",
+          "ac_r"
+        ]
+      },
+      {
+        "domain": "admixer.net",
+        "owner": "Admixer",
+        "owner_id": "Admixer Technologies",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.000851,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "eu-rtbstack-cm.admixer.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://eu-rtbstack-cm.admixer.net/cm"
+        ],
+        "cookies": [
+          "am-uid"
+        ]
+      },
+      {
+        "domain": "adserv-us.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00123,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "us.adserv-us.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us.adserv-us.com/google/cookie-match"
+        ],
+        "cookies": [
+          "__Host-ob-bb4e9c959996bf88e2d4cb0cf9815283"
+        ]
+      },
+      {
+        "domain": "advolve.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00348,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cm-mx.advolve.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm-mx.advolve.io/pixel"
+        ],
+        "cookies": [
+          "x"
+        ]
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "aa.agkn.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://aa.agkn.com/adscores/s.pixel"
+        ],
+        "cookies": [
+          "ab"
+        ]
+      },
+      {
+        "domain": "appier.net",
+        "owner": "Appier",
+        "owner_id": "Appier Group, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00741,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "a.c.appier.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.c.appier.net/gcm"
+        ],
+        "cookies": [
+          "_auid"
+        ]
+      },
+      {
+        "domain": "applovin.com",
+        "owner": "AppLovin",
+        "owner_id": "AppLovin Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0123,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "b.applovin.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b.applovin.com/v1/gcm/push"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "axis-marketplace.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 8.24e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cookiesync.axis-marketplace.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cookiesync.axis-marketplace.com/krshm"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bttrack.com",
+        "owner": "Bidtellect",
+        "owner_id": "Bidtellect, Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00689,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "bttrack.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bttrack.com/pixel/cookiesync"
+        ],
+        "cookies": [
+          "GLOBALID"
+        ]
+      },
+      {
+        "domain": "cootlogix.com",
+        "owner": "Vidazoo",
+        "owner_id": "Vidazoo Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.cootlogix.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.cootlogix.com/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "id.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "drift-pixel.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000721,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.drift-pixel.ai"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.drift-pixel.ai/edeb57271063f7d23a2a7221ed924b28.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "example.com",
+        "owner": "Internet Corporation for Assigned Names and Numbers",
+        "owner_id": "Internet Corporation for Assigned Names and Numbers",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000151,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "example.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://example.com/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "user-sync.fwmrm.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://user-sync.fwmrm.net/ad/u"
+        ],
+        "cookies": [
+          "_uid"
+        ]
+      },
+      {
+        "domain": "gcprivacy.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0049,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "s.cdn.gcprivacy.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/cookbooks/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.cdn.gcprivacy.net/gcid_lite_s.min.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "ingage.tech",
+        "owner": "Insticator",
+        "owner_id": "Insticator",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0269,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.ingage.tech"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ingage.tech/"
+        ],
+        "cookies": [
+          "instUid"
+        ]
+      },
+      {
+        "domain": "iqzone.com",
+        "owner": "IQzone",
+        "owner_id": "IQzone Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000563,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.iqzone.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "iqzonertb.live",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00103,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.iqzonertb.live"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.iqzonertb.live/psync"
+        ],
+        "cookies": [
+          "xeiqid"
+        ]
+      },
+      {
+        "domain": "kueezrtb.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "sync.kueezrtb.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.kueezrtb.com/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "lkqd.net",
+        "owner": "Nexstar Media Group",
+        "owner_id": "Nexstar Media Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00957,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.lkqd.net"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cs.lkqd.net/cs"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/setuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "moloco.com",
+        "owner": "Moloco",
+        "owner_id": "Moloco Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00545,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "pixelfnt-us.dsp-api.moloco.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/adxpm"
+        ],
+        "cookies": [
+          "mlcwc"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "t.adx.opera.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "programmaticx.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00223,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.programmaticx.ai"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.programmaticx.ai/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "rtb-oveeo.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00268,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "tracker.rtb-oveeo.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tracker.rtb-oveeo.com/sync"
+        ],
+        "cookies": [
+          "lluid"
+        ]
+      },
+      {
+        "domain": "rtbscale.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "t.rtbscale.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.rtbscale.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "servicesadmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000508,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gpm.servicesadmedia.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gpm.servicesadmedia.com/google-pixel-match"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/pubmatic"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "smartytech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00153,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "server.smartytech.io"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://server.smartytech.io/gm"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "stickyadstv.com",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.000295,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.stickyadstv.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.stickyadstv.com/user-matching"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tappx.com",
+        "owner": "Tappx",
+        "owner_id": "Tappcelator Media S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00495,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ssp.api.tappx.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssp.api.tappx.com/cs/usersync.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "theagenticx.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.theagenticx.ai"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.theagenticx.ai/sync"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "travelaudience.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00498,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.travelaudience.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.travelaudience.com/google_pixel"
+        ],
+        "cookies": [
+          "_tracker"
+        ]
+      },
+      {
+        "domain": "trustedstack.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0243,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "hb.trustedstack.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://hb.trustedstack.com/cksync.php"
+        ],
+        "cookies": [
+          "visitor-id"
+        ]
+      },
+      {
+        "domain": "vistarsagency.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00347,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cpm.vistarsagency.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cpm.vistarsagency.com/user-sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ymmobi.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0149,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gw-iad-bid.ymmobi.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/category/iconic-dishes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gw-iad-bid.ymmobi.com/dsp/user/sync"
+        ],
+        "cookies": [
+          "ym_user_cookie"
+        ]
+      },
+      {
+        "domain": "zxyvrtd.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000364,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.zxyvrtd.com"
+        ],
+        "pages": [
+          "https://www.recipetineats.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.zxyvrtd.com/5ad626a69e81fb2531ed64931f4722e2.gif"
+        ],
+        "cookies": [
+          "seme_key",
+          "seme_red"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {
+      "amx1.net": 1
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "adsafeprotected.com",
+        "doubleclick.net",
+        "googlesyndication.com",
+        "adthrive.com",
+        "pubmatic.com",
+        "yieldmo.com",
+        "rubiconproject.com",
+        "adsrvr.org",
+        "2mdn.net",
+        "id5-sync.com",
+        "amazon-adsystem.com",
+        "bidswitch.net",
+        "openx.net",
+        "adnxs.com",
+        "liadm.com",
+        "33across.com",
+        "tapad.com",
+        "smartadserver.com",
+        "parsely.com",
+        "sonobi.com",
+        "yahoo.com",
+        "casalemedia.com",
+        "3lift.com",
+        "googletagmanager.com",
+        "teads.tv",
+        "1rx.io",
+        "adform.net",
+        "bidr.io",
+        "media.net",
+        "dotomi.com",
+        "gumgum.com",
+        "kargo.com",
+        "lijit.com",
+        "rlcdn.com",
+        "creativecdn.com",
+        "criteo.com",
+        "googletagservices.com",
+        "mfadsrvr.com",
+        "postrelease.com",
+        "360yield.com",
+        "google-analytics.com",
+        "google.com",
+        "jwplayer.com",
+        "linkedin.com",
+        "loopme.me",
+        "rkdms.com",
+        "turn.com",
+        "tynt.com",
+        "unrulymedia.com",
+        "blismedia.com",
+        "contextweb.com",
+        "demdex.net",
+        "everesttech.net",
+        "ipredictive.com",
+        "mathtag.com",
+        "outbrain.com",
+        "quantserve.com",
+        "rfihub.com",
+        "sitescout.com",
+        "stackadapt.com",
+        "tribalfusion.com",
+        "adentifi.com",
+        "adkernel.com",
+        "bfmio.com",
+        "deepintent.com",
+        "flashtalking.com",
+        "imrworldwide.com",
+        "mxptint.net",
+        "smaato.net",
+        "admixer.net",
+        "agkn.com",
+        "appier.net",
+        "bttrack.com",
+        "crwdcntrl.net",
+        "fwmrm.net",
+        "lkqd.net",
+        "pippio.com",
+        "simpli.fi",
+        "stickyadstv.com"
+      ],
+      "analytics": [
+        "pubmatic.com",
+        "openx.net",
+        "liadm.com",
+        "33across.com",
+        "tapad.com",
+        "scorecardresearch.com",
+        "parsely.com",
+        "yahoo.com",
+        "casalemedia.com",
+        "googletagmanager.com",
+        "teads.tv",
+        "wp.com",
+        "1rx.io",
+        "adform.net",
+        "lijit.com",
+        "rlcdn.com",
+        "criteo.com",
+        "googletagservices.com",
+        "postrelease.com",
+        "360yield.com",
+        "google-analytics.com",
+        "jwplayer.com",
+        "linkedin.com",
+        "loopme.me",
+        "rkdms.com",
+        "tynt.com",
+        "unrulymedia.com",
+        "blismedia.com",
+        "contextweb.com",
+        "demdex.net",
+        "everesttech.net",
+        "mathtag.com",
+        "outbrain.com",
+        "quantserve.com",
+        "rfihub.com",
+        "sitescout.com",
+        "stackadapt.com",
+        "adkernel.com",
+        "bfmio.com",
+        "deepintent.com",
+        "flashtalking.com",
+        "imrworldwide.com",
+        "mxptint.net",
+        "smaato.net",
+        "appier.net",
+        "bttrack.com",
+        "crwdcntrl.net",
+        "fwmrm.net",
+        "lkqd.net",
+        "simpli.fi",
+        "stickyadstv.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\recipetineats.com.html",
+    "n_paragraphs": 13,
+    "sharing_paragraphs": [
+      {
+        "idx": 8,
+        "text": "I allow third-party companies (Third Party Companies) to serve ads and in doing so, they may collect certain anonymous information when you visit this web site or mobile application."
+      },
+      {
+        "idx": 9,
+        "text": "This Site is affiliated with CMI Marketing, Inc., d/b/a CafeMedia (“CafeMedia”) for the purposes of placing advertising on the Site, and CafeMedia will collect and use certain data for advertising purposes. To learn more about CafeMedia’s data usage, click here: www.cafemedia.com/publisher-advertising-privacy-policy"
+      },
+      {
+        "idx": 12,
+        "text": "I will not sell, distribute or lease your personal information to third parties unless we have your permission or are required by law to do so. I value your privacy as much as I do my own!"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "I allow third-party companies (Third Party Companies) to serve ads and in doing so, they may collect certain anonymous information when you visit this web site or mobile application.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 8,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.906,
+        "analytics": 0.0408,
+        "service": 0.0496,
+        "legal": 0.0302,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This Site is affiliated with CMI Marketing, Inc., d/b/a CafeMedia (“CafeMedia”) for the purposes of placing advertising on the Site, and CafeMedia will collect and use certain data for advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.945,
+        "analytics": 0.0489,
+        "service": 0.0863,
+        "legal": 0.039,
+        "other": 0.0575
+      },
+      "cues": {
+        "vague": [
+          "certain data"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "I will not sell, distribute or lease your personal information to third parties unless we have your permission or are required by law to do so.",
+      "polarity": "Does Not",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 12,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9944,
+      "purpose_probs": {
+        "advertising": 0.0362,
+        "analytics": 0.0268,
+        "service": 0.0357,
+        "legal": 0.7106,
+        "other": 0.0489
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "I value your privacy as much as I do my own!",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 12,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0032,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0191,
+        "service": 0.0481,
+        "legal": 0.0379,
+        "other": 0.0311
+      },
+      "cues": {},
+      "mentions_sharing": false
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "analytics",
+      "verdict": "undisclosed",
+      "reason": "51 analytics trackers were observed, but no sentence in the policy's sharing sections mentions analytics.",
+      "claims": [],
+      "n_claims": 0,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 68,
+          "pages": [
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/",
+            "https://www.recipetineats.com/category/iconic-dishes/"
+          ],
+          "example_urls": [
+            "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+            "https://image2.pubmatic.com/AdServer/UCookieSetPug",
+            "https://hbopenbid.pubmatic.com/translator"
+          ],
+          "cookies": [
+            "KTPCACOOKIE",
+            "KADUSERCOOKIE",
+            "receive-cookie-deprecation"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "openx.net",
+          "owner": "OpenX",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement"
+          ],
+          "n_requests": 18,
+          "pages": [
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/",
+            "https://www.recipetineats.com/category/iconic-dishes/"
+          ],
+          "example_urls": [
+            "https://us-u.openx.net/w/1.0/cm",
+            "https://us-u.openx.net/w/1.0/sd",
+            "https://u.openx.net/w/1.0/cm"
+          ],
+          "cookies": [
+            "i",
+            "pd"
+          ],
+          "prevalence": 0.0883
+        },
+        {
+          "domain": "liadm.com",
+          "owner": "LiveIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 16,
+          "pages": [
+            "https://www.recipetineats.com/",
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/"
+          ],
+          "example_urls": [
+            "https://idx.liadm.com/idex/unknown/any",
+            "https://rp.liadm.com/j",
+            "https://i.liadm.com/s/60909"
+          ],
+          "cookies": [
+            "lidid",
+            "_li_ss"
+          ],
+          "prevalence": 0.0762
+        },
+        {
+          "domain": "33across.com",
+          "owner": "33Across",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://www.recipetineats.com/recipes/",
+            "https://www.recipetineats.com/category/iconic-dishes/"
+          ],
+          "example_urls": [
+            "https://lexicon.33across.com/v1/envelope",
+            "https://ssc-cms.33across.com/ps/",
+            "https://et-c-ash.33across.com/match"
+          ],
+          "cookies": [
+            "33x_ps"
+          ],
+          "prevalence": 0.0573
+        },
+        {
+          "domain": "tapad.com",
+          "owner": "Tapad",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/",
+            "https://www.recipetineats.com/category/iconic-dishes/"
+          ],
+          "example_urls": [
+            "https://pixel.tapad.com/idsync/ex/receive",
+            "https://pixel.tapad.com/idsync/ex/receive/check",
+            "https://pandg.tapad.com/tag"
+          ],
+          "cookies": [
+            "TapAd_TS",
+            "TapAd_DID",
+            "TapAd_3WAY_SYNCS"
+          ],
+          "prevalence": 0.0854
+        }
+      ],
+      "n_trackers": 51,
+      "n_requests": 328
+    },
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "I allow third-party companies (Third Party Companies) to serve ads and in doing so, they may collect certain anonymous information when you visit this web site or mobile application.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 8,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "adsafeprotected.com",
+          "owner": "Integral Ad Science",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 135,
+          "pages": [
+            "https://www.recipetineats.com/recipes/",
+            "https://www.recipetineats.com/category/iconic-dishes/"
+          ],
+          "example_urls": [
+            "https://unified.adsafeprotected.com/v2/2752737/93888651",
+            "https://unified.adsafeprotected.com/v2/2752737/93888745",
+            "https://fw.adsafeprotected.com/rjss/st/2752737/93888652/skeleton.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.0194
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 132,
+          "pages": [
+            "https://www.recipetineats.com/",
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+          ],
+          "cookies": [
+            "IDE",
+            "APC"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 105,
+          "pages": [
+            "https://www.recipetineats.com/",
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/"
+          ],
+          "example_urls": [
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://pagead2.googlesyndication.com/pagead/js/rum.js",
+            "https://pagead2.googlesyndication.com/pagead/gen_204"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "adthrive.com",
+          "owner": "AdThrive",
+          "categories": [
+            "Advertising"
+          ],
+          "n_requests": 83,
+          "pages": [
+            "https://www.recipetineats.com/",
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/"
+          ],
+          "example_urls": [
+            "https://ads.adthrive.com/sites/55cb7e3b4bc841bd0c4ea577/ads.min.js",
+            "https://ads.adthrive.com/http-api/cv2",
+            "https://ads.adthrive.com/api/v1/marmalade"
+          ],
+          "cookies": [
+            "adthrive_rnf",
+            "adt_i",
+            "uids"
+          ],
+          "prevalence": 0.0202
+        },
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 68,
+          "pages": [
+            "https://www.recipetineats.com/cookbooks/",
+            "https://www.recipetineats.com/recipes/",
+            "https://www.recipetineats.com/category/iconic-dishes/"
+          ],
+          "example_urls": [
+            "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+            "https://image2.pubmatic.com/AdServer/UCookieSetPug",
+            "https://hbopenbid.pubmatic.com/translator"
+          ],
+          "cookies": [
+            "KTPCACOOKIE",
+            "KADUSERCOOKIE",
+            "receive-cookie-deprecation"
+          ],
+          "prevalence": 0.0953
+        }
+      ],
+      "n_trackers": 79,
+      "n_requests": 1101
+    }
+  ],
+  "counts": {
+    "undisclosed": 1,
+    "consistent": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.2
+}

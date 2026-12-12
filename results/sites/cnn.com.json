@@ -1,0 +1,1790 @@
+{
+  "site": "cnn.com",
+  "url": "https://www.cnn.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:48:07+00:00",
+  "policy_url": "https://www.wbdprivacy.com/policycenter/b2c/en-us",
+  "crawl": {
+    "started_at": "2026-12-12T02:44:09+00:00",
+    "final_url": "https://www.cnn.com/",
+    "pages_visited": [
+      "https://www.cnn.com/",
+      "https://www.cnn.com/us",
+      "https://www.cnn.com/world",
+      "https://www.cnn.com/politics"
+    ],
+    "n_requests_total": 373,
+    "n_third_party_requests": 136,
+    "n_cookies": 22,
+    "errors": []
+  },
+  "trackers": {
+    "site": "cnn.com",
+    "site_owner": "Warner Bros. Discovery",
+    "trackers": [
+      {
+        "domain": "stripe.com",
+        "owner": "Stripe",
+        "owner_id": "Stripe, Inc",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Online Payment"
+        ],
+        "purposes": [],
+        "prevalence": 0.00863,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "js.stripe.com",
+          "m.stripe.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://js.stripe.com/dahlia/stripe.js",
+          "https://js.stripe.com/v3/m-outer-0edadf75b42c6ef7240c043f3272f3f9.html",
+          "https://js.stripe.com/v3/fingerprinted/js/m-outer-df5ee3b49f88025f22168cdfc5823764.js"
+        ],
+        "cookies": [
+          "m"
+        ]
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 15,
+        "hosts": [
+          "accounts.google.com",
+          "google.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "xhr",
+          "other"
+        ],
+        "example_urls": [
+          "https://accounts.google.com/gsi/client",
+          "https://accounts.google.com/gsi/style",
+          "https://accounts.google.com/gsi/status"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "stripe.network",
+        "owner": "Stripe",
+        "owner_id": "Stripe, Inc",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Online Payment"
+        ],
+        "purposes": [],
+        "prevalence": 0.000117,
+        "fingerprinting": 3,
+        "n_requests": 8,
+        "hosts": [
+          "m.stripe.network"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://m.stripe.network/inner.html",
+          "https://m.stripe.network/out-4.5.45.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 5,
+        "hosts": [
+          "pagead2.googlesyndication.com",
+          "tpc.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/getconfig/sodar",
+          "https://tpc.googlesyndication.com/sodar/xdEizrWJ.js",
+          "https://tpc.googlesyndication.com/sodar/LVEN46HQ.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imasdk.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0427,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "imasdk.googleapis.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "optimizely.com",
+        "owner": "Optimizely",
+        "owner_id": "Optimizely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00673,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.optimizely.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.optimizely.com/public/125375509/s/landingprod.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "brightline.tv",
+        "owner": "BrightLine",
+        "owner_id": "BrightLine Partners LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 8.92e-05,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "cdn-media.brightline.tv",
+          "events.brightline.tv"
+        ],
+        "pages": [
+          "https://www.cnn.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://cdn-media.brightline.tv/config/v3/1018.json",
+          "https://events.brightline.tv/track"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "pubads.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.cnn.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://pubads.g.doubleclick.net/adsid/integrator.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "www.gstatic.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.gstatic.com/generate_204"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "onetrust.io",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00167,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cookies-data.onetrust.io"
+        ],
+        "pages": [
+          "https://www.cnn.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cookies-data.onetrust.io/cfw/cmp/v1/session"
+        ],
+        "cookies": []
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "cnn.io",
+        "owner": "Warner Bros. Discovery",
+        "owner_id": "Warner Bros. Discovery, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 7.55e-05,
+        "fingerprinting": 1,
+        "n_requests": 62,
+        "hosts": [
+          "registry.api.cnn.io",
+          "compute-weather.api.cnn.io",
+          "ix.cnn.io",
+          "fave.api.cnn.io"
+        ],
+        "pages": [
+          "https://www.cnn.com/",
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "xhr",
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://registry.api.cnn.io/bundles/fave/latest-4.x/js",
+          "https://compute-weather.api.cnn.io/api/v3/weather/aggregate",
+          "https://ix.cnn.io/data/consumer-price-index/cpi.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "turner.com",
+        "owner": "Warner Bros. Discovery",
+        "owner_id": "Warner Bros. Discovery, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 9.61e-05,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "turnip.cdn.turner.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/us",
+          "https://www.cnn.com/world",
+          "https://www.cnn.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://turnip.cdn.turner.com/top/auth/2.22.3-0/auth.min.js",
+          "https://turnip.cdn.turner.com/top/freeview/2.19.0-3/freeview.min.js"
+        ],
+        "cookies": [
+          "akacd_cvp_prod_ion"
+        ]
+      },
+      {
+        "domain": "max.com",
+        "owner": "Warner Bros. Discovery",
+        "owner_id": "Warner Bros. Discovery, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "fly.live.cnn.us.prd.media.max.com"
+        ],
+        "pages": [
+          "https://www.cnn.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://fly.live.cnn.us.prd.media.max.com/live/use1/644_Ciw1YmZiZjY0ZS04OTBmLTUyNDctYTFhMy03MzYwNGQzYjFmMmUtdXMtZWFzdBINYm9sdC1nbG8tcHJvZBoTEhFwYWNrYWdlci1tcDQtY2VuYw/token=Expires=1797129789&KeyName=e10c734a-961e-44fc-9de7-719c7a9f7be0&Info=eyJ1c2VySWQiOiI5NWRlNTZlYi0zOWFmLTQ0ZDUtOTAwYi02MWQxNWQyYzRmMWQiLCJkZXZpY2UiOiI5NWRlNTZlYi0zOWFmLTQ0ZDUtOTAwYi02MWQxNWQyYzRmMWQiLCJzZXNzaW9uSWQiOiI5NzMzNjBlYy1hMjQyLTQ1M2UtYWRjZi0yN2JlNjIzYTU3YzkiLCJlZGl0SWQiOiI1YmZiZjY0ZS04OTBmLTUyNDctYTFhMy03MzYwNGQzYjFmMmUiLCJnZW8iOiJVUyIsInRpbWVzdGFtcCI6IjIwMjYtMTItMTJUMDI6NDM6MDlaIiwidGVuYW50IjoiY25uIn0=&Signature=44bd52ce4d92d029f4511c28f1e9d577fb5227e6590bada82d40a323b9434e48/main.mpd",
+          "https://fly.live.cnn.us.prd.media.max.com/live/use1/644_Ciw1YmZiZjY0ZS04OTBmLTUyNDctYTFhMy03MzYwNGQzYjFmMmUtdXMtZWFzdBINYm9sdC1nbG8tcHJvZBoTEhFwYWNrYWdlci1tcDQtY2VuYw/token=Expires=1797129789&KeyName=e10c734a-961e-44fc-9de7-719c7a9f7be0&Info=eyJ1c2VySWQiOiI5NWRlNTZlYi0zOWFmLTQ0ZDUtOTAwYi02MWQxNWQyYzRmMWQiLCJkZXZpY2UiOiI5NWRlNTZlYi0zOWFmLTQ0ZDUtOTAwYi02MWQxNWQyYzRmMWQiLCJzZXNzaW9uSWQiOiI5NzMzNjBlYy1hMjQyLTQ1M2UtYWRjZi0yN2JlNjIzYTU3YzkiLCJlZGl0SWQiOiI1YmZiZjY0ZS04OTBmLTUyNDctYTFhMy03MzYwNGQzYjFmMmUiLCJnZW8iOiJVUyIsInRpbWVzdGFtcCI6IjIwMjYtMTItMTJUMDI6NDM6MDlaIiwidGVuYW50IjoiY25uIn0=&Signature=44bd52ce4d92d029f4511c28f1e9d577fb5227e6590bada82d40a323b9434e48/fallback.mpd"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {
+      "mediamelon.com": 4
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "google.com",
+        "googlesyndication.com",
+        "optimizely.com",
+        "doubleclick.net"
+      ],
+      "analytics": [
+        "optimizely.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\cnn.com.html",
+    "n_paragraphs": 33,
+    "sharing_paragraphs": [
+      {
+        "idx": 7,
+        "text": "WBD Technology and Service Providers. We may receive Information from our service providers and other technology partners we work with, such as companies that assist us with account validation, analytics, fraud prevention, or otherwise help us run our Services, including attractions, events, and exhibits such as a film premier or influencer event.\nWBD Advertising and Marketing Partners. We work with advertising and marketing partners, such as advertisers, app developers, publishers, and data providers that enable us to purchase or deliver ads as well as personalize, target, and measure the performance of those ads or campaigns. These partners may provide Information about your preferences or interests or may provide Information that is inferred or derived based on your information, activity, or interactions from different businesses not associated with WBD.\nJoint Venture, Promotional, or Strategic Partners. When we partner with other companies, we may receive Information from them."
+      },
+      {
+        "idx": 14,
+        "text": "Who Do We Disclose Your Information To?\nWBD may disclose Information to:\nService Providers. WBD hires vendors and other companies to perform services for us such as creation, maintenance, hosting, delivery, and marketing of our Services. This may include processing payments, email and order fulfillment, administration of contests, customer service, or conducting research and analytics, including recording of mouse movements or clicks, keyboard strokes/touches, page scrolls, typed text or other interactions during a user session. We may also use service providers to enable our chat, comments, or survey features, to moderate comments and chat among our users or to verify disclosures from influencers we work with. These chat, comment, survey, or moderation service providers may obtain recordings of your comments, text, or voice communications for purposes of making the feature available, improving our services, or addressing potential abuses of our Terms of Use or other concerns on behalf of our users.\nAffiliates. We may disclose Information to our Affiliates in connection with any of the uses of your Information set out in this Privacy Policy. Also, where we are permitted to do so under applicable law, we may disclose Information to other Controllers in our family of companies so that they can contact you about other Services we provide."
+      },
+      {
+        "idx": 15,
+        "text": "Business Partners and Third Parties. We may disclose Information to business partners and third parties (e.g., other companies, retailers, distributors, social media networks, research organizations, publishers, and non-profit organizations) for their own purposes, including marketing products or services to you, showing you relevant advertising, or providing an enhanced experience that integrates with one of our Services. When required, we will ask for your consent or provide opportunities to opt-out. To learn more about your choices, please see How Can You Control Your Information? below.\nSponsors, Co-promotions, and Branded Programs. We may offer content or programs (e.g., competitions, sweepstakes, promotions, games, applications, branded community or panel programs or social media integrations) that are sponsored by or co-branded with third parties that may collect or obtain Information from participants. When you participate in branded community or panel programs your name and contact information may also be disclosed to other participants or made public.\nAdvertising and Marketing Companies. WBD may disclose Information with advertisers, ad agencies, ad networks and platforms and other companies to provide advertising to you based on your interests. For more information, please see How Can You Control Your Information? and Ad Choices."
+      },
+      {
+        "idx": 16,
+        "text": "Legal and Law enforcement Purposes. WBD may disclose Information in response to legal process, for example in response to a court order or a subpoena, or in response to a law enforcement agency's request. We may disclose Information to third parties for fraud prevention, to investigate or prevent illegal activities or violations of the terms of use of our Services, to protect the rights and safety of others, or as otherwise required by law.\nChange of Control. WBD may transfer Information in the event of an actual or potential business transaction, such as if one or more of our business units or assets are acquired by, sold to, or merged with another company or as part of a bankruptcy proceeding or a business reorganization.\nOthers. We may disclose Information at your direction or when you provide us with your consent to do so, for example, when we disclose information to a third party to link an account you have with us to the third party’s account."
+      },
+      {
+        "idx": 17,
+        "text": "What Do You Need to Know About Cookies and Other Identifiers?\nA cookie or other tracking technology is a small piece of script or code that is stored on your browser or device to help websites and apps remember you and collect information about your use of the Service. WBD uses cookies, web beacons, SDKs, pixels and other tracking technologies (collectively referred to as “cookies”) to make your experience on our Services better. These technologies help recognize your browser or device, maintain your preferences, and provide certain features (like storing a high score on a game or saving your location). WBD (including our affiliates) and third parties may use these technologies to collect information over time from apps, websites, and other digital products. We and third-party advertising companies may use this Information to help serve advertising tailored to your interests, both on and off the WBD Services. These technologies also help measure advertisements across our Services, marketing emails and other third-party websites, apps, devices, and services."
+      },
+      {
+        "idx": 18,
+        "text": "We may also work with third parties that collect data about your use of the Services and other sites or apps over time for non-advertising purposes. For example, WBD uses Google Analytics and other third-party services to improve the performance of the Services and for other analytics purposes. These third parties are responsible for their cookies and identifiers, and may use them for their own purposes with your consent. For more information, see Google’s Privacy & Terms . To opt out of Google Analytics, visit https://tools.google.com/dlpage/gaoptout. On some Services, WBD also uses Nielsen to allow users to contribute to market research. For more information, visit the Nielsen Digital Measurement Privacy Policy."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "WBD Technology and Service Providers.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.0276,
+        "service": 0.0434,
+        "legal": 0.0276,
+        "other": 0.0302
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may receive Information from our service providers and other technology partners we work with, such as companies that assist us with account validation, analytics, fraud prevention, or otherwise help us run our Services, including attractions, events, and exhibits such as a film premier or influencer event.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1968,
+        "analytics": 0.537,
+        "service": 0.974,
+        "legal": 0.0876,
+        "other": 0.1192
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD Advertising and Marketing Partners.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.4632,
+        "analytics": 0.0298,
+        "service": 0.021,
+        "legal": 0.0206,
+        "other": 0.0316
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We work with advertising and marketing partners, such as advertisers, app developers, publishers, and data providers that enable us to purchase or deliver ads as well as personalize, target, and measure the performance of those ads or campaigns.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9643,
+        "analytics": 0.4393,
+        "service": 0.413,
+        "legal": 0.0402,
+        "other": 0.077
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These partners may provide Information about your preferences or interests or may provide Information that is inferred or derived based on your information, activity, or interactions from different businesses not associated with WBD.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0534,
+        "analytics": 0.0402,
+        "service": 0.0248,
+        "legal": 0.0256,
+        "other": 0.0402
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Joint Venture, Promotional, or Strategic Partners.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.1144,
+        "analytics": 0.015,
+        "service": 0.0264,
+        "legal": 0.0336,
+        "other": 0.0302
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we partner with other companies, we may receive Information from them.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0518,
+        "analytics": 0.0252,
+        "service": 0.0346,
+        "legal": 0.021,
+        "other": 0.039
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Who Do We Disclose Your Information To?",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0029,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0216,
+        "service": 0.0396,
+        "legal": 0.0248,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD may disclose Information to:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0307,
+        "analytics": 0.0237,
+        "service": 0.0379,
+        "legal": 0.026,
+        "other": 0.0415
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD hires vendors and other companies to perform services for us such as creation, maintenance, hosting, delivery, and marketing of our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.7162,
+        "analytics": 0.3711,
+        "service": 0.9399,
+        "legal": 0.0336,
+        "other": 0.1242
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This may include processing payments, email and order fulfillment, administration of contests, customer service, or conducting research and analytics, including recording of mouse movements or clicks, keyboard strokes/touches, page scrolls, typed text or other interactions during a user session.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.3363,
+        "analytics": 0.8634,
+        "service": 0.8634,
+        "legal": 0.094,
+        "other": 0.116
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also use service providers to enable our chat, comments, or survey features, to moderate comments and chat among our users or to verify disclosures from influencers we work with.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.15,
+        "analytics": 0.2659,
+        "service": 0.9724,
+        "legal": 0.0379,
+        "other": 0.12
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These chat, comment, survey, or moderation service providers may obtain recordings of your comments, text, or voice communications for purposes of making the feature available, improving our services, or addressing potential abuses of our Terms of Use or other concerns on behalf of our users.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.283,
+        "service": 0.9698,
+        "legal": 0.0706,
+        "other": 0.1461
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose Information to our Affiliates in connection with any of the uses of your Information set out in this Privacy Policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0128,
+        "service": 0.0685,
+        "legal": 0.1582,
+        "other": 0.0427
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Also, where we are permitted to do so under applicable law, we may disclose Information to other Controllers in our family of companies so that they can contact you about other Services we provide.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1394,
+        "analytics": 0.0194,
+        "service": 0.6077,
+        "legal": 0.0154,
+        "other": 0.0695
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Business Partners and Third Parties.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.046,
+        "analytics": 0.0203,
+        "service": 0.0293,
+        "legal": 0.0321,
+        "other": 0.0321
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose Information to business partners and third parties (e.g., other companies, retailers, distributors, social media networks, research organizations, publishers, and non-profit organizations) for their own purposes, including marketing products or services to you, showing you relevant advertising, or providing an enhanced experience that integrates with one of our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.974,
+        "analytics": 0.2494,
+        "service": 0.5194,
+        "legal": 0.0685,
+        "other": 0.1023
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When required, we will ask for your consent or provide opportunities to opt-out.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0628,
+        "analytics": 0.0219,
+        "service": 0.0226,
+        "legal": 0.039,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To learn more about your choices, please see How Can You Control Your Information? below.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0619,
+        "analytics": 0.0213,
+        "service": 0.0321,
+        "legal": 0.0289,
+        "other": 0.0379
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Sponsors, Co-promotions, and Branded Programs.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.5603,
+        "analytics": 0.021,
+        "service": 0.061,
+        "legal": 0.015,
+        "other": 0.0316
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may offer content or programs (e.g., competitions, sweepstakes, promotions, games, applications, branded community or panel programs or social media integrations) that are sponsored by or co-branded with third parties that may collect or obtain Information from participants.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2744,
+        "analytics": 0.0454,
+        "service": 0.9219,
+        "legal": 0.0316,
+        "other": 0.0675
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you participate in branded community or panel programs your name and contact information may also be disclosed to other participants or made public.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.0447,
+        "service": 0.9149,
+        "legal": 0.021,
+        "other": 0.1082
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Advertising and Marketing Companies.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.7827,
+        "analytics": 0.0351,
+        "service": 0.0336,
+        "legal": 0.0213,
+        "other": 0.0341
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD may disclose Information with advertisers, ad agencies, ad networks and platforms and other companies to provide advertising to you based on your interests.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9353,
+        "analytics": 0.0427,
+        "service": 0.0675,
+        "legal": 0.0421,
+        "other": 0.0481
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information, please see How Can You Control Your Information? and Ad Choices.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 9,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.3486,
+        "analytics": 0.0233,
+        "service": 0.0368,
+        "legal": 0.0188,
+        "other": 0.0302
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Legal and Law enforcement Purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0219,
+        "service": 0.0675,
+        "legal": 0.7264,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "WBD may disclose Information in response to legal process, for example in response to a court order or a subpoena, or in response to a law enforcement agency's request.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0518,
+        "analytics": 0.0316,
+        "service": 0.0592,
+        "legal": 0.847,
+        "other": 0.039
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose Information to third parties for fraud prevention, to investigate or prevent illegal activities or violations of the terms of use of our Services, to protect the rights and safety of others, or as otherwise required by law.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 16,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0637,
+        "analytics": 0.0737,
+        "service": 0.9363,
+        "legal": 0.847,
+        "other": 0.0953
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "as otherwise"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD may transfer Information in the event of an actual or potential business transaction, such as if one or more of our business units or assets are acquired by, sold to, or merged with another company or as part of a bankruptcy proceeding or a business reorganization.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0619,
+        "analytics": 0.0628,
+        "service": 0.0685,
+        "legal": 0.9425,
+        "other": 0.0716
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose Information at your direction or when you provide us with your consent to do so, for example, when we disclose information to a third party to link an account you have with us to the third party’s account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 16,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0216,
+        "service": 0.7356,
+        "legal": 0.0213,
+        "other": 0.0619
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "What Do You Need to Know About Cookies and Other Identifiers?",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0018,
+      "purpose_probs": {
+        "advertising": 0.0447,
+        "analytics": 0.0302,
+        "service": 0.0293,
+        "legal": 0.0302,
+        "other": 0.0326
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "A cookie or other tracking technology is a small piece of script or code that is stored on your browser or device to help websites and apps remember you and collect information about your use of the Service.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0839,
+        "service": 0.2509,
+        "legal": 0.0128,
+        "other": 0.0534
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD uses cookies, web beacons, SDKs, pixels and other tracking technologies (collectively referred to as “cookies”) to make your experience on our Services better.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0481,
+        "analytics": 0.3558,
+        "service": 0.5917,
+        "legal": 0.0121,
+        "other": 0.0675
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These technologies help recognize your browser or device, maintain your preferences, and provide certain features (like storing a high score on a game or saving your location).",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.149,
+        "analytics": 0.1678,
+        "service": 0.9724,
+        "legal": 0.0408,
+        "other": 0.1009
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "WBD (including our affiliates) and third parties may use these technologies to collect information over time from apps, websites, and other digital products.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.046,
+        "analytics": 0.0666,
+        "service": 0.0241,
+        "legal": 0.0307,
+        "other": 0.0373
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We and third-party advertising companies may use this Information to help serve advertising tailored to your interests, both on and off the WBD Services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8948,
+        "analytics": 0.0302,
+        "service": 0.0511,
+        "legal": 0.039,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These technologies also help measure advertisements across our Services, marketing emails and other third-party websites, apps, devices, and services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.847,
+        "analytics": 0.0706,
+        "service": 0.0293,
+        "legal": 0.0248,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also work with third parties that collect data about your use of the Services and other sites or apps over time for non-advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9284,
+        "analytics": 0.0637,
+        "service": 0.0489,
+        "legal": 0.0331,
+        "other": 0.055
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, WBD uses Google Analytics and other third-party services to improve the performance of the Services and for other analytics purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0792,
+        "analytics": 0.8963,
+        "service": 0.2108,
+        "legal": 0.1432,
+        "other": 0.1541
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These third parties are responsible for their cookies and identifiers, and may use them for their own purposes with your consent.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 18,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0307,
+        "service": 0.0851,
+        "legal": 0.0132,
+        "other": 0.0489
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information, see Google’s Privacy & Terms .",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 3,
+      "polarity_prob": 0.002,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0237,
+        "service": 0.0293,
+        "legal": 0.0675,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To opt out of Google Analytics, visit https://tools.google.com/dlpage/gaoptout.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0035,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0373,
+        "service": 0.0302,
+        "legal": 0.0385,
+        "other": 0.0293
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "On some Services, WBD also uses Nielsen to allow users to contribute to market research.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.153,
+        "analytics": 0.7356,
+        "service": 0.0981,
+        "legal": 0.0284,
+        "other": 0.0914
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information, visit the Nielsen Digital Measurement Privacy Policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0014,
+      "purpose_probs": {
+        "advertising": 0.0567,
+        "analytics": 0.0839,
+        "service": 0.0248,
+        "legal": 0.0316,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (9 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "WBD Advertising and Marketing Partners.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 7,
+          "cues": {}
+        },
+        {
+          "sentence": "We work with advertising and marketing partners, such as advertisers, app developers, publishers, and data providers that enable us to purchase or deliver ads as well as personalize, target, and measure the performance of those ads or campaigns.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 7,
+          "cues": {}
+        },
+        {
+          "sentence": "WBD hires vendors and other companies to perform services for us such as creation, maintenance, hosting, delivery, and marketing of our Services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 14,
+          "cues": {}
+        },
+        {
+          "sentence": "Sponsors, Co-promotions, and Branded Programs.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 15,
+          "cues": {}
+        },
+        {
+          "sentence": "Advertising and Marketing Companies.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 15,
+          "cues": {}
+        }
+      ],
+      "n_claims": 9,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://www.cnn.com/",
+            "https://www.cnn.com/us",
+            "https://www.cnn.com/world"
+          ],
+          "example_urls": [
+            "https://accounts.google.com/gsi/client",
+            "https://accounts.google.com/gsi/style",
+            "https://accounts.google.com/gsi/status"
+          ],
+          "cookies": [],
+          "prevalence": 0.419
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 5,
+          "pages": [
+            "https://www.cnn.com/"
+          ],
+          "example_urls": [
+            "https://pagead2.googlesyndication.com/getconfig/sodar",
+            "https://tpc.googlesyndication.com/sodar/xdEizrWJ.js",
+            "https://tpc.googlesyndication.com/sodar/LVEN46HQ.html"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "optimizely.com",
+          "owner": "Optimizely",
+          "categories": [
+            "Action Pixels",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://www.cnn.com/",
+            "https://www.cnn.com/us",
+            "https://www.cnn.com/world"
+          ],
+          "example_urls": [
+            "https://cdn.optimizely.com/public/125375509/s/landingprod.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.00673
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://www.cnn.com/"
+          ],
+          "example_urls": [
+            "https://pubads.g.doubleclick.net/adsid/integrator.json"
+          ],
+          "cookies": [],
+          "prevalence": 0.415
+        }
+      ],
+      "n_trackers": 4,
+      "n_requests": 25
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (3 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "This may include processing payments, email and order fulfillment, administration of contests, customer service, or conducting research and analytics, including recording of mouse movements or clicks, keyboard strokes/touches, page scrolls, typed text or other interactions during a user session.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 14,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "For example, WBD uses Google Analytics and other third-party services to improve the performance of the Services and for other analytics purposes.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 18,
+          "cues": {}
+        },
+        {
+          "sentence": "On some Services, WBD also uses Nielsen to allow users to contribute to market research.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 18,
+          "cues": {}
+        }
+      ],
+      "n_claims": 3,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "optimizely.com",
+          "owner": "Optimizely",
+          "categories": [
+            "Action Pixels",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://www.cnn.com/",
+            "https://www.cnn.com/us",
+            "https://www.cnn.com/world"
+          ],
+          "example_urls": [
+            "https://cdn.optimizely.com/public/125375509/s/landingprod.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.00673
+        }
+      ],
+      "n_trackers": 1,
+      "n_requests": 4
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.5
+}

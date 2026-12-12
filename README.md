@@ -187,3 +187,46 @@ column) and writes `results/summary.csv`. It appends every contradiction or like
 contradiction to `data/labels/flag_verification.csv`. Each annotator fills in their own column
 (`annotator_a` / `annotator_b`: correct, incorrect or unsure) without looking at the other's.
 Rerunning only adds new flags and never changes annotations already there.
+
+## Site list and reports
+
+`data/labels/sites.csv` lists the 68 evaluation sites. Columns: `url`, an optional `policy_url`,
+`group` (ad_supported / commerce / privacy_focused), `sector` and `round`. The privacy-focused sites are
+a control group: they should produce few trackers and no contradictions. `policy_url` is set
+where the footer link leads to a landing page rather than the full policy: cnn, theguardian,
+apple, weather.com and reddit.
+
+Round 1 (36 sites) is a broad mix. Round 2 (32 sites) adds news, media and recipe sites
+chosen to make flags likely, especially independent recipe blogs: they run heavy ad networks
+but often use template policies with flat denials. Round 2 is therefore not a sample for
+estimating how common contradictions are. Use it for flag precision, and report the rounds
+separately. Round 2 crawl: 31 of 32 ok (thehill.com blocked; gamespot's policy page renders empty).
+
+Results of the round 1 crawl: 25 sites ok, 6 blocked by bot protection (nytimes, quora,
+stackoverflow, zillow, etsy, accuweather), and 5 with no usable policy (imdb, bestbuy, ebay,
+ikea, which loaded nothing, and target, whose policy page is unavailable). Shopping sites
+block automated browsers most. The failed sites stay in the list so the block rate is reported.
+
+```bash
+python scripts/crawl.py --sites data/labels/sites.csv   # ~1 min per site; skips sites already crawled
+python scripts/crawl.py --sites data/labels/sites.csv --policy-only   # refetch policies only
+python scripts/run_all_sites.py                         # verdicts, summary.csv, flag_verification.csv
+python scripts/write_reports.py                         # results/reports/<site>.md
+python scripts/write_reports.py --no-llm                # same, without any LLM
+```
+
+The reports are free by default: they use a local model through Ollama (`report.provider: ollama`,
+`llm_model: qwen2.5:7b`). Run `ollama pull qwen2.5:7b` once, and keep the Ollama app running.
+To use Claude instead, set `provider: anthropic` and `llm_model: claude-sonnet-5-5`, then run
+`ant auth login` or set `ANTHROPIC_API_KEY`. This is paid.
+The LLM only writes the explanation paragraphs and the summary. The code writes the verdict
+labels, quoted policy sentences and tracker tables from the result JSON. An explanation that
+names a different verdict, covers a purpose with no verdict, or accuses the site ("violating",
+"illegal", "deliberately", ...) is discarded and the rule's own
+reason is used instead. If the LLM is unavailable, every report falls back to that wording and says so.
+
+Policy pages are rendered with the crawl's desktop browser identity. Playwright's default
+"HeadlessChrome" user agent got policy pages blocked on sites whose homepage loaded fine. The
+renderer also scrolls to the bottom and opens collapsed sections in the main content before
+saving. A saved policy page that is a bot-protection page, or has under 100 words of text, gives
+status `no_policy` instead of verdicts.

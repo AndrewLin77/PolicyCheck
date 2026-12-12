@@ -1,0 +1,71 @@
+{
+  "site": "imdb.com",
+  "url": "https://www.imdb.com",
+  "status": "no_policy",
+  "warnings": [
+    "no privacy policy saved for this site; give one with --policy-url"
+  ],
+  "generated_at": "2026-12-12T04:48:15+00:00",
+  "policy_url": null,
+  "crawl": {
+    "started_at": "2026-12-12T02:52:24+00:00",
+    "final_url": "https://www.imdb.com/",
+    "pages_visited": [
+      "https://www.imdb.com/"
+    ],
+    "n_requests_total": 11,
+    "n_third_party_requests": 9,
+    "n_cookies": 1,
+    "errors": [
+      "only 0 internal links found",
+      "no privacy policy link found"
+    ]
+  },
+  "trackers": {
+    "site": "imdb.com",
+    "site_owner": "Amazon.com",
+    "trackers": [],
+    "same_owner": [
+      {
+        "domain": "awswaf.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00852,
+        "fingerprinting": 3,
+        "n_requests": 9,
+        "hosts": [
+          "fb423e1ef94f.6277d64d.us-east-1.token.awswaf.com",
+          "fb423e1ef94f.6277d64d.us-east-1.captcha.awswaf.com",
+          "static.captcha.awswaf.com"
+        ],
+        "pages": [
+          "https://www.imdb.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "stylesheet",
+          "font"
+        ],
+        "example_urls": [
+          "https://fb423e1ef94f.6277d64d.us-east-1.token.awswaf.com/fb423e1ef94f/c3382d439950/916d943f6a58/challenge.js",
+          "https://fb423e1ef94f.6277d64d.us-east-1.token.awswaf.com/fb423e1ef94f/c3382d439950/916d943f6a58/inputs",
+          "https://fb423e1ef94f.6277d64d.us-east-1.token.awswaf.com/fb423e1ef94f/c3382d439950/916d943f6a58/verify"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {}
+  },
+  "seconds": 0.0
+}

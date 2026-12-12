@@ -1,0 +1,1838 @@
+{
+  "site": "reddit.com",
+  "url": "https://www.reddit.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:48:17+00:00",
+  "policy_url": "https://www.redditinc.com/policies/privacy-policy",
+  "crawl": {
+    "started_at": "2026-12-12T02:55:30+00:00",
+    "final_url": "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+    "pages_visited": [
+      "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+      "https://www.reddit.com/r/popular/best/",
+      "https://www.reddit.com/user/nfl/",
+      "https://www.reddit.com/news"
+    ],
+    "n_requests_total": 733,
+    "n_third_party_requests": 605,
+    "n_cookies": 18,
+    "errors": []
+  },
+  "trackers": {
+    "site": "reddit.com",
+    "site_owner": "Reddit",
+    "trackers": [
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 38,
+        "hosts": [
+          "www.google.com",
+          "accounts.google.com",
+          "analytics.google.com",
+          "google.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "xhr",
+          "document",
+          "fetch",
+          "image",
+          "other"
+        ],
+        "example_urls": [
+          "https://www.google.com/recaptcha/enterprise.js",
+          "https://accounts.google.com/gsi/client",
+          "https://accounts.google.com/gsi/style"
+        ],
+        "cookies": [
+          "_GRECAPTCHA"
+        ]
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 28,
+        "hosts": [
+          "www.gstatic.com",
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "font",
+          "image",
+          "other"
+        ],
+        "example_urls": [
+          "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+          "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
+          "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCI.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://www.googletagmanager.com/a"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "id.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://id.rlcdn.com/472486.gif",
+          "https://id.rlcdn.com/1000.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "cdn-apple.com",
+        "owner": "Apple",
+        "owner_id": "Apple Inc.",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.00489,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "appleid.cdn-apple.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "stats.g.doubleclick.net",
+          "googleads.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://stats.g.doubleclick.net/g/collect",
+          "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/788729857/"
+        ],
+        "cookies": [
+          "test_cookie",
+          "IDE"
+        ]
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "redd.it",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000275,
+        "fingerprinting": 0,
+        "n_requests": 359,
+        "hosts": [
+          "i.redd.it",
+          "preview.redd.it",
+          "external-preview.redd.it",
+          "v.redd.it"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://i.redd.it/cms/b306fd8870bfee4b_snoo_map.png",
+          "https://preview.redd.it/yo-millennials-come-get-your-people-v0-clkbhlr1s07i1.jpeg",
+          "https://external-preview.redd.it/MTB3ODZxZ2dzNTZpMfXc1qnGKgNIMsPdQcPEIbh_bQir_ujQpMu6M4XSUYxF.jpeg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "redditmedia.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00011,
+        "fingerprinting": 0,
+        "n_requests": 97,
+        "hosts": [
+          "styles.redditmedia.com",
+          "emoji.redditmedia.com",
+          "b.thumbs.redditmedia.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://styles.redditmedia.com/t5_2s30g/styles/communityIcon_wpxjh8fuvcw51.png",
+          "https://styles.redditmedia.com/t5_2rxrw/styles/communityIcon_yhvvesso2f7b1.jpg",
+          "https://styles.redditmedia.com/t5_2rrlp/styles/communityIcon_06pablpo0le21.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "redditstatic.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.031,
+        "fingerprinting": 2,
+        "n_requests": 63,
+        "hosts": [
+          "www.redditstatic.com"
+        ],
+        "pages": [
+          "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+          "https://www.reddit.com/r/popular/best/",
+          "https://www.reddit.com/user/nfl/",
+          "https://www.reddit.com/news"
+        ],
+        "resource_types": [
+          "stylesheet",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.redditstatic.com/shreddit/styles-css-DK77t16G.css",
+          "https://www.redditstatic.com/js/concat",
+          "https://www.redditstatic.com/shreddit/assets/pix/ads/1.png"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "google.com",
+        "googletagmanager.com",
+        "rlcdn.com",
+        "doubleclick.net"
+      ],
+      "analytics": [
+        "googletagmanager.com",
+        "rlcdn.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\reddit.com.html",
+    "n_paragraphs": 133,
+    "sharing_paragraphs": [
+      {
+        "idx": 8,
+        "text": "Any data we collect is used primarily to provide our Services, which are focused on allowing people to come together and form communities. We don’t sell your personal data to third parties, including data brokers."
+      },
+      {
+        "idx": 14,
+        "text": "When you submit content (for example, a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see and reshare that content, the username associated with that content, and the date and time you originally submitted that content. That content and information may also be available in search results on internet search engines like Google or in responses provided by an AI chatbot like OpenAI’s ChatGPT as well as reshared by others without permission or where Reddit has no control. You should take the public nature of the Services into consideration before posting. By using the Services, you are directing us to share this information publicly and freely."
+      },
+      {
+        "idx": 17,
+        "text": "Reddit allows moderators to access Reddit content and information using moderator bots and tools. Reddit also allows other third parties to access Reddit public content and information using Reddit’s developer services, including Reddit Embeds, our APIs, Developer Platform, and similar technologies. We limit third-party access to this content and aggregate information (for example, voting ratios) before sharing. We also require third parties to pay licensing fees for access to larger quantities of content and information. Reddit’s Developer Terms are our standard terms governing how these services are used by third parties. Please review our Public Content Policy for more information about how your public content is publicly available and accessible to anyone with access to the internet."
+      },
+      {
+        "idx": 22,
+        "text": "Public Content You Submit\nPublic content you submit includes your public posts, comments, and chat messages, usernames, and some of your profile information, as well as related metadata. Public content you submit may also include text, links, images, gifs, audio, videos, software, and tools. Our Public Content Policy applies to this content."
+      },
+      {
+        "idx": 33,
+        "text": "Public Information Related to You\nInformation that we collect about you based on your interactions on our Services will appear on your public profile. This includes your karma scores, trophies and achievement badges, moderator, contributor, and Reddit Premium status, communities you are active in, and how long you have been a member of the Services (your cake day), as well as related metadata. Our Public Content Policy applies to this content."
+      },
+      {
+        "idx": 36,
+        "text": "Linked Services\nIf you authorize or link a third-party service, such as an unofficial mobile app client, to access your Reddit account, Reddit receives information about your use of that service when it uses that authorization. Linking services may also cause the other service to send us information about your account with that service. For example, if you sign in to Reddit with a third-party identity provider, that provider may share an email address with us. To learn how information is shared with linked services, see “How We Share Your Information” below."
+      },
+      {
+        "idx": 40,
+        "text": "Reddit Program Participants and Potential Participants\nIf you sign up to participate in a Reddit Program (for example, our Contributor Program), we collect, directly or indirectly through our providers, some additional information from you (such as your name, date of birth, address, email, tax, government ID, and payment information). This additional information is used and shared with our third-party payment and compliance providers to determine your eligibility to participate in the applicable Reddit Program, facilitate payments, and comply with law. Those providers and their services are subject to separate terms and conditions and privacy policies."
+      },
+      {
+        "idx": 41,
+        "text": "Information Collected by Third Parties\nEmbedded Content\nReddit displays some linked content in-line on the Services via embeds. For example, Reddit posts that link to YouTube or X may load the linked video or tweet within Reddit directly from those services to your device so you don’t have to leave Reddit to see it. In general, Reddit does not control how third-party services collect personal data when they serve you their content directly via these embeds. As a result, embedded content is not covered by this privacy policy but by the policies of the service from which the content is embedded."
+      },
+      {
+        "idx": 42,
+        "text": "Audience Measurement\nWe partner with service providers that perform audience measurement to learn demographic information about the population that uses Reddit. To provide this demographic information, these companies collect cookie information to recognize your device."
+      },
+      {
+        "idx": 44,
+        "text": "How We Share Your Information\nIn addition to the ways that public content is shared as described above in “Reddit Is a Public Platform,” we may share information in the following ways:\nWith your consent. We may share information about you with your consent or at your direction. For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X.\nWith linked services. If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service. You can control this sharing as described in \"Your Rights and Choices\" below."
+      },
+      {
+        "idx": 45,
+        "text": "With our service providers. We may share information with vendors, consultants, and other service providers who need access to such information to carry out work for us. Their use of personal data will be subject to appropriate confidentiality and security measures. A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, (v) compliance providers who help us determine your eligibility to participate in Reddit Programs, and (vi) LLM providers who help us compile and summarize public content for relevant search results on Reddit.\nTo comply with the law. We may share information if we believe disclosure is in accordance with, or required by, any applicable law, regulation, legal process, or governmental request, including, but not limited to, meeting national security or law enforcement requirements. To the extent the law allows it, we will attempt to provide you with prior notice before disclosing your information in response to such a request. Our Transparency Report has additional information about how we respond to government requests."
+      },
+      {
+        "idx": 46,
+        "text": "In an emergency. We may share information if we believe it's necessary to prevent imminent and serious bodily harm to a person.\nTo enforce our rights and promote safety and security. We may share information if we believe your actions are inconsistent with our User Agreement, rules, or other Reddit terms and policies, or to protect the rights, property, and safety of the Services, ourselves, and others.\nWith our affiliates. We may share information between and among Reddit, and any of our parents, affiliates, subsidiaries, and other companies under common control and ownership to provide, maintain, and improve the Services.\nAggregated or de-identified information. We may share information about you that has been aggregated or anonymized such that it cannot reasonably be used to identify you. For example, we may show the total number of times a post has been upvoted without identifying who the visitors were, or we may tell an advertiser how many people saw their ad."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Any data we collect is used primarily to provide our Services, which are focused on allowing people to come together and form communities.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 8,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0863,
+        "service": 0.9381,
+        "legal": 0.028,
+        "other": 0.1242
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We don’t sell your personal data to third parties, including data brokers.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 8,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9944,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0284,
+        "service": 0.0248,
+        "legal": 0.0302,
+        "other": 0.0408
+      },
+      "cues": {
+        "negation": [
+          "n't"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you submit content (for example, a post, comment, or chat message) to a public part of the Services, any visitors to and users of our Services will be able to see and reshare that content, the username associated with that content, and the date and time you originally submitted that content.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.0408,
+        "service": 0.9073,
+        "legal": 0.0336,
+        "other": 0.0781
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "That content and information may also be available in search results on internet search engines like Google or in responses provided by an AI chatbot like OpenAI’s ChatGPT as well as reshared by others without permission or where Reddit has no control.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.0293,
+        "service": 0.0647,
+        "legal": 0.026,
+        "other": 0.0481
+      },
+      "cues": {
+        "negation": [
+          "no"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You should take the public nature of the Services into consideration before posting.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0169,
+        "service": 0.1128,
+        "legal": 0.0326,
+        "other": 0.0647
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "By using the Services, you are directing us to share this information publicly and freely.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0216,
+        "service": 0.0666,
+        "legal": 0.026,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Reddit allows moderators to access Reddit content and information using moderator bots and tools.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.0567,
+        "service": 0.8222,
+        "legal": 0.0197,
+        "other": 0.0927
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Reddit also allows other third parties to access Reddit public content and information using Reddit’s developer services, including Reddit Embeds, our APIs, Developer Platform, and similar technologies.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0136,
+        "analytics": 0.0241,
+        "service": 0.3495,
+        "legal": 0.0307,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We limit third-party access to this content and aggregate information (for example, voting ratios) before sharing.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.0792,
+        "service": 0.0534,
+        "legal": 0.0154,
+        "other": 0.0534
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also require third parties to pay licensing fees for access to larger quantities of content and information.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0284,
+        "service": 0.5993,
+        "legal": 0.0124,
+        "other": 0.0575
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Reddit’s Developer Terms are our standard terms governing how these services are used by third parties.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0298,
+        "analytics": 0.0194,
+        "service": 0.0357,
+        "legal": 0.0467,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Please review our Public Content Policy for more information about how your public content is publicly available and accessible to anyone with access to the internet.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.015,
+        "service": 0.1067,
+        "legal": 0.0276,
+        "other": 0.0534
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Public content you submit includes your public posts, comments, and chat messages, usernames, and some of your profile information, as well as related metadata.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0293,
+        "analytics": 0.0191,
+        "service": 0.566,
+        "legal": 0.0268,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Public content you submit may also include text, links, images, gifs, audio, videos, software, and tools.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0298,
+        "analytics": 0.0289,
+        "service": 0.4216,
+        "legal": 0.0145,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Our Public Content Policy applies to this content.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0191,
+        "service": 0.0346,
+        "legal": 0.0336,
+        "other": 0.0427
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Information that we collect about you based on your interactions on our Services will appear on your public profile.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0268,
+        "analytics": 0.0183,
+        "service": 0.0647,
+        "legal": 0.0226,
+        "other": 0.0534
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This includes your karma scores, trophies and achievement badges, moderator, contributor, and Reddit Premium status, communities you are active in, and how long you have been a member of the Services (your cake day), as well as related metadata.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0489,
+        "analytics": 0.0815,
+        "service": 0.7217,
+        "legal": 0.0128,
+        "other": 0.0628
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Our Public Content Policy applies to this content.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0191,
+        "service": 0.0346,
+        "legal": 0.0336,
+        "other": 0.0427
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you authorize or link a third-party service, such as an unofficial mobile app client, to access your Reddit account, Reddit receives information about your use of that service when it uses that authorization.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 36,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0159,
+        "analytics": 0.0194,
+        "service": 0.372,
+        "legal": 0.0244,
+        "other": 0.0567
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Linking services may also cause the other service to send us information about your account with that service.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 36,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0191,
+        "service": 0.3451,
+        "legal": 0.02,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For example, if you sign in to Reddit with a third-party identity provider, that provider may share an email address with us.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 36,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.0219,
+        "service": 0.6741,
+        "legal": 0.0264,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To learn how information is shared with linked services, see “How We Share Your Information” below.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 36,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0213,
+        "service": 0.0346,
+        "legal": 0.0248,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you sign up to participate in a Reddit Program (for example, our Contributor Program), we collect, directly or indirectly through our providers, some additional information from you (such as your name, date of birth, address, email, tax, government ID, and payment information).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 40,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.046,
+        "service": 0.9161,
+        "legal": 0.0272,
+        "other": 0.0647
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This additional information is used and shared with our third-party payment and compliance providers to determine your eligibility to participate in the applicable Reddit Program, facilitate payments, and comply with law.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 40,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.044,
+        "analytics": 0.0601,
+        "service": 0.8918,
+        "legal": 0.7957,
+        "other": 0.0876
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Those providers and their services are subject to separate terms and conditions and privacy policies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 40,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.02,
+        "service": 0.039,
+        "legal": 0.0737,
+        "other": 0.0346
+      },
+      "cues": {
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Reddit displays some linked content in-line on the Services via embeds.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 41,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0174,
+        "service": 0.1023,
+        "legal": 0.0219,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For example, Reddit posts that link to YouTube or X may load the linked video or tweet within Reddit directly from those services to your device so you don’t have to leave Reddit to see it.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 41,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0272,
+        "analytics": 0.0373,
+        "service": 0.884,
+        "legal": 0.0307,
+        "other": 0.0726
+      },
+      "cues": {
+        "negation": [
+          "n't"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "In general, Reddit does not control how third-party services collect personal data when they serve you their content directly via these embeds.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 41,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9936,
+      "purpose_probs": {
+        "advertising": 0.0628,
+        "analytics": 0.0276,
+        "service": 0.061,
+        "legal": 0.0124,
+        "other": 0.044
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "As a result, embedded content is not covered by this privacy policy but by the policies of the service from which the content is embedded.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 41,
+      "sentence_idx": 3,
+      "polarity_prob": 0.7154,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0154,
+        "service": 0.0298,
+        "legal": 0.0592,
+        "other": 0.0415
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We partner with service providers that perform audience measurement to learn demographic information about the population that uses Reddit.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 42,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2351,
+        "analytics": 0.7506,
+        "service": 0.044,
+        "legal": 0.0575,
+        "other": 0.0716
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To provide this demographic information, these companies collect cookie information to recognize your device.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 42,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0396,
+        "service": 0.0542,
+        "legal": 0.0159,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In addition to the ways that public content is shared as described above in “Reddit Is a Public Platform,” we may share information in the following ways:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 44,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0183,
+        "service": 0.1441,
+        "legal": 0.0219,
+        "other": 0.0628
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "as described above"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share information about you with your consent or at your direction.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 44,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.021,
+        "service": 0.0268,
+        "legal": 0.0331,
+        "other": 0.0496
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, at your direction through social sharing features that allow you to share content with third party sites like Tumblr and X.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 44,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0346,
+        "service": 0.9149,
+        "legal": 0.044,
+        "other": 0.0666
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you link your Reddit account with a third-party service, Reddit will share the information you authorize with that third-party service.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 44,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0169,
+        "analytics": 0.018,
+        "service": 0.1592,
+        "legal": 0.0276,
+        "other": 0.0467
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can control this sharing as described in \"Your Rights and Choices\" below.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 44,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0716,
+        "analytics": 0.0164,
+        "service": 0.026,
+        "legal": 0.0385,
+        "other": 0.0357
+      },
+      "cues": {
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With our service providers.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0233,
+        "service": 0.0534,
+        "legal": 0.0326,
+        "other": 0.0357
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share information with vendors, consultants, and other service providers who need access to such information to carry out work for us.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0272,
+        "analytics": 0.0415,
+        "service": 0.8963,
+        "legal": 0.0362,
+        "other": 0.077
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Their use of personal data will be subject to appropriate confidentiality and security measures.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 45,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.023,
+        "analytics": 0.018,
+        "service": 0.0379,
+        "legal": 0.0748,
+        "other": 0.0503
+      },
+      "cues": {
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, (v) compliance providers who help us determine your eligibility to participate in Reddit Programs, and (vi) LLM providers who help us compile and summarize public content for relevant search results on Reddit.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.7677,
+        "analytics": 0.7154,
+        "service": 0.8568,
+        "legal": 0.0427,
+        "other": 0.0851
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To comply with the law.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0015,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.0402,
+        "service": 0.1645,
+        "legal": 0.9019,
+        "other": 0.0454
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share information if we believe disclosure is in accordance with, or required by, any applicable law, regulation, legal process, or governmental request, including, but not limited to, meeting national security or law enforcement requirements.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0637,
+        "analytics": 0.0628,
+        "service": 0.2783,
+        "legal": 0.9566,
+        "other": 0.0628
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To the extent the law allows it, we will attempt to provide you with prior notice before disclosing your information in response to such a request.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0454,
+        "analytics": 0.0233,
+        "service": 0.0185,
+        "legal": 0.4419,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Our Transparency Report has additional information about how we respond to government requests.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0223,
+        "service": 0.0191,
+        "legal": 0.15,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share information if we believe it's necessary to prevent imminent and serious bodily harm to a person.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0357,
+        "service": 0.8749,
+        "legal": 0.1277,
+        "other": 0.2674
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To enforce our rights and promote safety and security.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0362,
+        "service": 0.9161,
+        "legal": 0.2628,
+        "other": 0.0967
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share information if we believe your actions are inconsistent with our User Agreement, rules, or other Reddit terms and policies, or to protect the rights, property, and safety of the Services, ourselves, and others.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0534,
+        "analytics": 0.0518,
+        "service": 0.9573,
+        "legal": 0.6637,
+        "other": 0.1176
+      },
+      "cues": {
+        "vague": [
+          "and others"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share information between and among Reddit, and any of our parents, affiliates, subsidiaries, and other companies under common control and ownership to provide, maintain, and improve the Services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0592,
+        "service": 0.9325,
+        "legal": 0.039,
+        "other": 0.0851
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Aggregated or de-identified information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0016,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.0336,
+        "service": 0.0226,
+        "legal": 0.0496,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share information about you that has been aggregated or anonymized such that it cannot reasonably be used to identify you.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 46,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0396,
+        "analytics": 0.0474,
+        "service": 0.0293,
+        "legal": 0.0252,
+        "other": 0.0489
+      },
+      "cues": {
+        "negation": [
+          "cannot"
+        ],
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "identify you"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, we may show the total number of times a post has been upvoted without identifying who the visitors were, or we may tell an advertiser how many people saw their ad.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.7607,
+        "analytics": 0.0851,
+        "service": 0.0675,
+        "legal": 0.0103,
+        "other": 0.0415
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (2 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, (v) compliance providers who help us determine your eligibility to participate in Reddit Programs, and (vi) LLM providers who help us compile and summarize public content for relevant search results on Reddit.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 45,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "For example, we may show the total number of times a post has been upvoted without identifying who the visitors were, or we may tell an advertiser how many people saw their ad.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 46,
+          "cues": {
+            "hedge": [
+              "may",
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 2,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 38,
+          "pages": [
+            "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+            "https://www.reddit.com/r/popular/best/",
+            "https://www.reddit.com/user/nfl/"
+          ],
+          "example_urls": [
+            "https://www.google.com/recaptcha/enterprise.js",
+            "https://accounts.google.com/gsi/client",
+            "https://accounts.google.com/gsi/style"
+          ],
+          "cookies": [
+            "_GRECAPTCHA"
+          ],
+          "prevalence": 0.419
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 8,
+          "pages": [
+            "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+            "https://www.reddit.com/r/popular/best/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/a"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "rlcdn.com",
+          "owner": "LiveRamp",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 5,
+          "pages": [
+            "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+            "https://www.reddit.com/r/popular/best/",
+            "https://www.reddit.com/user/nfl/"
+          ],
+          "example_urls": [
+            "https://id.rlcdn.com/472486.gif",
+            "https://id.rlcdn.com/1000.gif"
+          ],
+          "cookies": [
+            "rlas3",
+            "pxrc"
+          ],
+          "prevalence": 0.0979
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+            "https://www.reddit.com/r/popular/best/"
+          ],
+          "example_urls": [
+            "https://stats.g.doubleclick.net/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/788729857/"
+          ],
+          "cookies": [
+            "test_cookie",
+            "IDE"
+          ],
+          "prevalence": 0.415
+        }
+      ],
+      "n_trackers": 4,
+      "n_requests": 54
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (2 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "We partner with service providers that perform audience measurement to learn demographic information about the population that uses Reddit.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 42,
+          "cues": {}
+        },
+        {
+          "sentence": "A few examples: (i) payment processors who process transactions on our behalf, (ii) cloud providers who host our data and our services, (iii) third-party ad serving and measurement providers who help us and advertisers serve relevant ads and measure the performance of ads (by disclosing information such as cookie IDs, your IP address, and/or a hashed version of your email; these third parties may combine that information with other information they already have about you to provide services to Reddit), (iv) age verification providers who help us confirm your age, (v) compliance providers who help us determine your eligibility to participate in Reddit Programs, and (vi) LLM providers who help us compile and summarize public content for relevant search results on Reddit.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 45,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 2,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 8,
+          "pages": [
+            "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+            "https://www.reddit.com/r/popular/best/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/a"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "rlcdn.com",
+          "owner": "LiveRamp",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 5,
+          "pages": [
+            "https://www.reddit.com/?solution=f2499ff5b86c9653f2499ff5b86c9653&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331d885e701df7fc3ff3157ad454d3a7a5d&jsc_orig_r=",
+            "https://www.reddit.com/r/popular/best/",
+            "https://www.reddit.com/user/nfl/"
+          ],
+          "example_urls": [
+            "https://id.rlcdn.com/472486.gif",
+            "https://id.rlcdn.com/1000.gif"
+          ],
+          "cookies": [
+            "rlas3",
+            "pxrc"
+          ],
+          "prevalence": 0.0979
+        }
+      ],
+      "n_trackers": 2,
+      "n_requests": 13
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.9
+}

@@ -1,0 +1,6600 @@
+{
+  "site": "nbcnews.com",
+  "url": "https://www.nbcnews.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:49:59+00:00",
+  "policy_url": "https://www.nbcuniversalprivacy.com/privacy#accordionheader5",
+  "crawl": {
+    "started_at": "2026-12-12T04:09:49+00:00",
+    "final_url": "https://www.nbcnews.com/",
+    "pages_visited": [
+      "https://www.nbcnews.com/",
+      "https://www.nbcnews.com/politics",
+      "https://www.nbcnews.com/us-news",
+      "https://www.nbcnews.com/world"
+    ],
+    "n_requests_total": 2115,
+    "n_third_party_requests": 1679,
+    "n_cookies": 253,
+    "errors": []
+  },
+  "trackers": {
+    "site": "nbcnews.com",
+    "site_owner": "Comcast",
+    "trackers": [
+      {
+        "domain": "adobedtm.com",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0238,
+        "fingerprinting": 3,
+        "n_requests": 176,
+        "hosts": [
+          "assets.adobedtm.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js",
+          "https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/6f621bcf1a7f/RC852bad559c7347888bafb150624adc65-source.min.js",
+          "https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/6f621bcf1a7f/RCb45d1a9374fb4c80a77f51fd31005b07-source.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "taboola.com",
+        "owner": "Taboola",
+        "owner_id": "Taboola, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0275,
+        "fingerprinting": 2,
+        "n_requests": 126,
+        "hosts": [
+          "cdn.taboola.com",
+          "pm-widget.taboola.com",
+          "trc.taboola.com",
+          "us-trc-events.taboola.com",
+          "vidstat.taboola.com",
+          "cds.taboola.com",
+          "imprnjmp.taboola.com",
+          "us-match.taboola.com",
+          "us-vid-events.taboola.com",
+          "display.bidder.taboola.com",
+          "sync.taboola.com",
+          "images.taboola.com",
+          "wf.taboola.com",
+          "la-trc-events.taboola.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "fetch",
+          "document",
+          "ping",
+          "xhr",
+          "other"
+        ],
+        "example_urls": [
+          "https://cdn.taboola.com/libtrc/nbcnews/loader.js",
+          "https://cdn.taboola.com/libtrc/tr5",
+          "https://pm-widget.taboola.com/nbcnews/load.js"
+        ],
+        "cookies": [
+          "taboola_session_id",
+          "abLdr",
+          "t_gid",
+          "t_pt_gid",
+          "datadome"
+        ]
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 85,
+        "hosts": [
+          "cm.g.doubleclick.net",
+          "securepubads.g.doubleclick.net",
+          "ad.doubleclick.net",
+          "8168974.fls.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image",
+          "script",
+          "document",
+          "fetch",
+          "other"
+        ],
+        "example_urls": [
+          "https://cm.g.doubleclick.net/pixel",
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js"
+        ],
+        "cookies": [
+          "IDE",
+          "APC"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 77,
+        "hosts": [
+          "3d66a7cfbcc4c81beac9cdb24983dc2c.safeframe.googlesyndication.com",
+          "pagead2.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "4f1b5d9cc8313a96ca03b07fbaa9fed0.safeframe.googlesyndication.com",
+          "74c1baf62f9f3229cca200def8fff982.safeframe.googlesyndication.com",
+          "de5e3ea5fcf0dead4a8b3386d4290f46.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "document",
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://3d66a7cfbcc4c81beac9cdb24983dc2c.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+          "https://pagead2.googlesyndication.com/pagead/gen_204"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 67,
+        "hosts": [
+          "pixel.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "prebid-server.rubiconproject.com",
+          "eus.rubiconproject.com",
+          "token.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image",
+          "fetch",
+          "document",
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/exchange/sync.php",
+          "https://fastlane.rubiconproject.com/a/api/fastlane.json",
+          "https://prebid-server.rubiconproject.com/openrtb2/auction"
+        ],
+        "cookies": [
+          "khaos",
+          "khaos_p",
+          "receive-cookie-deprecation",
+          "audit_p",
+          "audit"
+        ]
+      },
+      {
+        "domain": "cookielaw.org",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [
+          "Consent Management Platform",
+          "Embedded Content",
+          "Non-Tracking"
+        ],
+        "purposes": [],
+        "prevalence": 0.0589,
+        "fingerprinting": 2,
+        "n_requests": 48,
+        "hosts": [
+          "cdn.cookielaw.org"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.cookielaw.org/consent/bf1dbc48-bdff-47f8-8677-c0917978a891/otSDKStub.js",
+          "https://cdn.cookielaw.org/opt-out/otCCPAiab.js",
+          "https://cdn.cookielaw.org/consent/bf1dbc48-bdff-47f8-8677-c0917978a891/bf1dbc48-bdff-47f8-8677-c0917978a891.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 45,
+        "hosts": [
+          "ssum-sec.casalemedia.com",
+          "dsum-sec.casalemedia.com",
+          "htlb.casalemedia.com",
+          "ssum.casalemedia.com",
+          "dsum.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ssum-sec.casalemedia.com/usermatch",
+          "https://dsum-sec.casalemedia.com/rrum",
+          "https://dsum-sec.casalemedia.com/crum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 43,
+        "hosts": [
+          "eb2.3lift.com",
+          "tlx.3lift.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://eb2.3lift.com/sync",
+          "https://eb2.3lift.com/sync/google/demand",
+          "https://eb2.3lift.com/ebda"
+        ],
+        "cookies": [
+          "sync",
+          "tluid"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 42,
+        "hosts": [
+          "gum.criteo.com",
+          "ssp-sync.criteo.com",
+          "grid-bidder.criteo.com",
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json",
+          "https://gum.criteo.com/sync",
+          "https://ssp-sync.criteo.com/user-sync/iframe"
+        ],
+        "cookies": [
+          "uid",
+          "cto_bundle"
+        ]
+      },
+      {
+        "domain": "optidigital.com",
+        "owner": "Opti Digital",
+        "owner_id": "Opti Digital",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00329,
+        "fingerprinting": 0,
+        "n_requests": 41,
+        "hosts": [
+          "pbs.optidigital.com",
+          "analytics.optidigital.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://pbs.optidigital.com/status",
+          "https://pbs.optidigital.com/cookie_sync",
+          "https://pbs.optidigital.com/setuid"
+        ],
+        "cookies": [
+          "uidod",
+          "uidrubicon",
+          "uidtaboola",
+          "uidcriteo",
+          "uidtriplelift",
+          "uidix",
+          "uidopenx"
+        ]
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 39,
+        "hosts": [
+          "pub.doubleverify.com",
+          "cdn.doubleverify.com",
+          "tps.doubleverify.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pub.doubleverify.com/dvtag/24187061/DV1473088/pub.js",
+          "https://pub.doubleverify.com/dvtag/signals/ids/pub.json",
+          "https://pub.doubleverify.com/dvtag/signals/bsc/pub.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 32,
+        "hosts": [
+          "u.openx.net",
+          "us-u.openx.net",
+          "rtb.openx.net",
+          "taboola-d.openx.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "fetch",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://u.openx.net/w/1.0/cm",
+          "https://us-u.openx.net/w/1.0/sd",
+          "https://rtb.openx.net/openrtbb/prebidjs"
+        ],
+        "cookies": [
+          "i",
+          "pd"
+        ]
+      },
+      {
+        "domain": "wingify.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000384,
+        "fingerprinting": 2,
+        "n_requests": 32,
+        "hosts": [
+          "edge.wingify.net",
+          "collect.wingify.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "ping",
+          "image"
+        ],
+        "example_urls": [
+          "https://edge.wingify.net/tag/1242978.js",
+          "https://edge.wingify.net/v2/dyn",
+          "https://edge.wingify.net/info"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "lightboxcdn.com",
+        "owner": "Digioh",
+        "owner_id": "Digioh, LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "CDN",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00404,
+        "fingerprinting": 2,
+        "n_requests": 25,
+        "hosts": [
+          "www.lightboxcdn.com",
+          "api.lightboxcdn.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://www.lightboxcdn.com/vendor/02235bf8-0bf7-4a84-a64d-6fe4704e9579/lightbox_speed.js",
+          "https://api.lightboxcdn.com/z9gd/02235bf8-0bf7-4a84-a64d-6fe4704e9579/www.nbcnews.com/jsonp/z",
+          "https://www.lightboxcdn.com/vendor/02235bf8-0bf7-4a84-a64d-6fe4704e9579/user.js"
+        ],
+        "cookies": [
+          "__cf_bm",
+          "TiPMix",
+          "x-ms-routing-name"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 20,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "opti-digital.com",
+        "owner": "Opti Digital",
+        "owner_id": "Opti Digital",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0022,
+        "fingerprinting": 2,
+        "n_requests": 20,
+        "hosts": [
+          "scripts.opti-digital.com",
+          "optiyield-data.opti-digital.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://scripts.opti-digital.com/modules/",
+          "https://optiyield-data.opti-digital.com/pfc/web/config",
+          "https://scripts.opti-digital.com/lib/"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 19,
+        "hosts": [
+          "config.aps.amazon-adsystem.com",
+          "client.aps.amazon-adsystem.com",
+          "c.amazon-adsystem.com",
+          "s.amazon-adsystem.com",
+          "aax-eu.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://config.aps.amazon-adsystem.com/configs/3219",
+          "https://client.aps.amazon-adsystem.com/publisher.js",
+          "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js"
+        ],
+        "cookies": [
+          "ad-id",
+          "ad-privacy"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 19,
+        "hosts": [
+          "dpm.demdex.net",
+          "nbcuni.demdex.net",
+          "nbcu.demdex.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "xhr",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/id",
+          "https://nbcuni.demdex.net/dest5.html",
+          "https://nbcu.demdex.net/event"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm",
+          "dextp"
+        ]
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 19,
+        "hosts": [
+          "www.google.com",
+          "adservice.google.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "fetch",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.google.com/ccm/collect",
+          "https://adservice.google.com/ddm/fls/z/dc_pre=CLjah7v_zJgDFRBGRwEdCtImEw;src=8168974;type=nbcvi0;cat=nbcne0;rcb=10;ord=6880649045595;npa=0;auiddc=*;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c91v9190897070za200zd9190897070xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~120213116~120385423~123322203~124325908~124706729~124706737;epver=2;dc_random=1797048594_Wo_L1PeNRIL34lnLQekcqAFs2JcKaviIBg;_dc_test=1;~oref=https%3A%2F%2Fwww.nbcnews.com%2F",
+          "https://www.google.com/gmp/conversion/_dc_unique_id=3079688251106911007;_dc_ptd=ChEIgNvu2AYQj7bm2KfPiYrzARIfABqPeQX1Yw9f8X_LvOkf5C0evwMpZk_JIosdq4nuuA;_dc_time=1797048531;cid=CAQS4gEAogo4dYPQKTEWE0E2WuGi8UtNHTgSlGXB8NVXXee_cJ2XWnqF32gDFNJ3qYMT11MGJi2CwZlpIRMTJVgopsZsS9WGIDdmaE00puttJuphk919eLL_d5-T4q9xJxR1js2ARG0DMGvptpvc-w0WlD_8a_XfW7ZFGQutvowK54hEEJhrqGQi612Spk5UGeoMAhWbo8x-1d27_t-DXxAG2qaY-_wxylqRlUMulpnBqT-K3oAygTUBhCuG1SfZv3VX4TxMR8CDNyWgD3DUcQp9hN2UCeRHCnm6iYYYt7jQgqgS8dlp;eps=AHas8cBZAOiGSMvYB-gskhJBPbNKOBvqTceyUwtqlmIYRlDcsldrL8tqiEmpC8NJOeYzqBXfIRpdSAiTiBozXeICTnLd5_HoRdpLJmCX18n3qzSZ7w;src=8168974;type=nbcvi0;cat=nbcne0;rcb=10;ord=6880649045595;npa=0;auiddc=1307635603.1797048595;uaa=x86;uab=64;uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6c91v9190897070za200zd9190897070xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=3;tag_exp=115938466~115938468~120213116~120385423~123322203~124325908~124706729~124706737;epver=2;dc_random=1797048594_Wo_L1PeNRIL34lnLQekcqAFs2JcKaviIBg;~oref=https%3A%2F%2Fwww.nbcnews.com%2F"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "conviva.com",
+        "owner": "Conviva",
+        "owner_id": "Conviva, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000364,
+        "fingerprinting": 0,
+        "n_requests": 17,
+        "hosts": [
+          "ipv4.cws.conviva.com",
+          "efcad85fded269f462c434c4c5f84654a17d4a77.cws.conviva.com",
+          "ipv4.ipv4.cws.conviva.com",
+          "efcad85fded269f462c434c4c5f84654a17d4a77.ipv4.cws.conviva.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ipv4.cws.conviva.com/0/wsg",
+          "https://efcad85fded269f462c434c4c5f84654a17d4a77.cws.conviva.com/0/wsg",
+          "https://ipv4.ipv4.cws.conviva.com/0/wsg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "dwcdn.net",
+        "owner": "Datawrapper",
+        "owner_id": "Datawrapper GmbH",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00022,
+        "fingerprinting": 2,
+        "n_requests": 15,
+        "hosts": [
+          "datawrapper.dwcdn.net",
+          "static.dwcdn.net",
+          "pt.dwcdn.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "document",
+          "stylesheet",
+          "script",
+          "font",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://datawrapper.dwcdn.net/d2HXf/1/",
+          "https://datawrapper.dwcdn.net/d2HXf/2/",
+          "https://datawrapper.dwcdn.net/lib/vis/d3-area.nbc-news.ef3a9f78.css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "a.teads.tv",
+          "static.teads.tv",
+          "sync.teads.tv",
+          "t.teads.tv"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://a.teads.tv/page/206542/tag",
+          "https://static.teads.tv/static/adex-sticky-banner/media/format/v3/teads-format.min.js",
+          "https://sync.teads.tv/wigo-no-slot"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cxense.com",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00369,
+        "fingerprinting": 2,
+        "n_requests": 13,
+        "hosts": [
+          "cdn.cxense.com",
+          "id.cxense.com",
+          "comcluster.cxense.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.cxense.com/cx.cce.js",
+          "https://cdn.cxense.com/cx.js",
+          "https://id.cxense.com/public/user/id"
+        ],
+        "cookies": [
+          "gckp"
+        ]
+      },
+      {
+        "domain": "iteratehq.com",
+        "owner": "Iterate",
+        "owner_id": "Pickaxe LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000158,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "platform.iteratehq.com",
+          "iteratehq.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://platform.iteratehq.com/loader.js",
+          "https://platform.iteratehq.com/match-prod-e8ad4c867542299007b2.js",
+          "https://iteratehq.com/api/v1/surveys/embed"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "thrtle.com",
+        "owner": "Throtle",
+        "owner_id": "Throtle",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0172,
+        "fingerprinting": 0,
+        "n_requests": 12,
+        "hosts": [
+          "thrtle.com",
+          "nlsn.thrtle.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtle.com/sync",
+          "https://nlsn.thrtle.com/sync"
+        ],
+        "cookies": [
+          "mc",
+          "sc"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 11,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/ie",
+          "https://match.prod.bidr.io/cookie-sync/throtle",
+          "https://match.prod.bidr.io/cookie-sync/trl"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 11,
+        "hosts": [
+          "x.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync",
+          "https://x.bidswitch.net/syncd"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 11,
+        "hosts": [
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://i.liadm.com/s/88342",
+          "https://i.liadm.com/s/31327",
+          "https://i.liadm.com/s/35759"
+        ],
+        "cookies": [
+          "_li_ss",
+          "lidid"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 11,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/beacon.js",
+          "https://sb.scorecardresearch.com/b",
+          "https://sb.scorecardresearch.com/b2"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 11,
+        "hosts": [
+          "cms.analytics.yahoo.com",
+          "ups.analytics.yahoo.com",
+          "pbs.yahoo.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cms.analytics.yahoo.com/cms",
+          "https://ups.analytics.yahoo.com/ups/58782/cms",
+          "https://pbs.yahoo.com/setuid"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC",
+          "uids"
+        ]
+      },
+      {
+        "domain": "mparticle.com",
+        "owner": "mParticle",
+        "owner_id": "mParticle, Inc",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00179,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "jssdkcdns.mparticle.com",
+          "identity.mparticle.com",
+          "cookiesync.mparticle.com",
+          "jssdks.mparticle.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "image",
+          "ping"
+        ],
+        "example_urls": [
+          "https://jssdkcdns.mparticle.com/js/v2/65ea0b28a73c4c4abd08599774d30799/mparticle.js",
+          "https://identity.mparticle.com/v1/identify",
+          "https://cookiesync.mparticle.com/v1/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "match.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/cmf/generic",
+          "https://match.adsrvr.org/track/cmf/casale",
+          "https://match.adsrvr.org/track/cmb/casale"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "onetrust.com",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [
+          "Consent Management Platform",
+          "Embedded Content",
+          "Non-Tracking"
+        ],
+        "purposes": [],
+        "prevalence": 0.0585,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "geolocation.onetrust.com",
+          "privacyportal.onetrust.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "ping"
+        ],
+        "example_urls": [
+          "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed",
+          "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+          "https://privacyportal.onetrust.com/request/v1/consentreceipts"
+        ],
+        "cookies": [
+          "__cflb"
+        ]
+      },
+      {
+        "domain": "tinypass.com",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "SSO",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00283,
+        "fingerprinting": 3,
+        "n_requests": 9,
+        "hosts": [
+          "experience.tinypass.com",
+          "cdn.tinypass.com",
+          "buy.tinypass.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://experience.tinypass.com/xbuilder/experience/load",
+          "https://cdn.tinypass.com/api/tinypass.min.js",
+          "https://buy.tinypass.com/api/v3/anon/assets/sdk-runtime-config.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "casale-match.dotomi.com",
+          "triplelift-match.dotomi.com",
+          "openx2-match.dotomi.com",
+          "rubicon-match.dotomi.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://casale-match.dotomi.com/match/bounce/current",
+          "https://triplelift-match.dotomi.com/match/bounce/current",
+          "https://openx2-match.dotomi.com/match/bounce/current"
+        ],
+        "cookies": [
+          "DotomiTest"
+        ]
+      },
+      {
+        "domain": "go-mpulse.net",
+        "owner": "Akamai",
+        "owner_id": "Akamai Technologies",
+        "categories": [
+          "Analytics"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0187,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "s.go-mpulse.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.go-mpulse.net/boomerang/QZZX4-MBWDA-VA3FP-ZCW7N-BZ29K"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "piano.io",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00447,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "c2.piano.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://c2.piano.io/xbuilder/experience/execute"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "ssbsync.smartadserver.com",
+          "rtb-csync.smartadserver.com",
+          "prg.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ssbsync.smartadserver.com/api/sync",
+          "https://rtb-csync.smartadserver.com/redir/",
+          "https://prg.smartadserver.com/prebid/v1"
+        ],
+        "cookies": [
+          "pid",
+          "csync",
+          "receive-cookie-deprecation",
+          "sasd2",
+          "sasd"
+        ]
+      },
+      {
+        "domain": "tru.am",
+        "owner": "trueAnthem",
+        "owner_id": "trueAnthem Corp",
+        "categories": [
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00184,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "tru.am"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://tru.am/scripts/custom/nbcuniversal.js",
+          "https://tru.am/scripts/ta-pagesocial-sdk.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tvpixel.com",
+        "owner": "Data Plus Math",
+        "owner_id": "Data Plus Math",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00101,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "c.tvpixel.com",
+          "p.tvpixel.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://c.tvpixel.com/js/current/dpm_pixel_min.js",
+          "https://p.tvpixel.com/com.snowplowanalytics.snowplow/tp2"
+        ],
+        "cookies": [
+          "sp"
+        ]
+      },
+      {
+        "domain": "tvsquared.com",
+        "owner": "TVSquared",
+        "owner_id": "TVSquared",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00557,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "collector-56153.tvsquared.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://collector-56153.tvsquared.com/tv2track.js",
+          "https://collector-56153.tvsquared.com/tv2track.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "invstatic101.creativecdn.com",
+          "us.creativecdn.com",
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js",
+          "https://us.creativecdn.com/cm-notify",
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5"
+        ]
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "hbopenbid.pubmatic.com",
+          "image8.pubmatic.com",
+          "image2.pubmatic.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://hbopenbid.pubmatic.com/translator",
+          "https://image8.pubmatic.com/AdServer/ImgSync",
+          "https://image2.pubmatic.com/AdServer/Pug"
+        ],
+        "cookies": [
+          "KTPCACOOKIE",
+          "SyncRTB4",
+          "KADUSERCOOKIE",
+          "KRTBCOOKIE_80",
+          "PugT",
+          "pi",
+          "chkChromeAb67Sec",
+          "KRTBCOOKIE_699"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "secure.adnxs.com",
+          "ib.adnxs.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure.adnxs.com/getuid",
+          "https://secure.adnxs.com/bounce",
+          "https://ib.adnxs.com/setuid"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "anj",
+          "uids"
+        ]
+      },
+      {
+        "domain": "api-taboola.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 6.18e-05,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "api-taboola.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://api-taboola.com/2.0/json/nbcnews-com-channel/recommendations.notify-billing-burl",
+          "https://api-taboola.com/2.0/json/nbcuniversal-display-nbcnews/recommendations.notify-win-nurl"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "indexww.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0253,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "js-sec.indexww.com",
+          "cdn.indexww.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://js-sec.indexww.com/um/ixmatch.html",
+          "https://cdn.indexww.com/ht/htw-pixel.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "fetch",
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/gh/prebid/currency-file@1/latest.json",
+          "https://cdn.jsdelivr.net/npm/prebid-universal-creative@latest/dist/creative.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwpcdn.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Advertising",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00268,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "ssl.p.jwpcdn.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ssl.p.jwpcdn.com/player/v/8.30.1/jwpsrv.js",
+          "https://ssl.p.jwpcdn.com/player/v/8.30.1/jwplayer.core.controls.js",
+          "https://ssl.p.jwpcdn.com/player/v/8.30.1/provider.hlsjs.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "parsely.com",
+        "owner": "Parsely",
+        "owner_id": "Parsely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00856,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "experiments.parsely.com",
+          "p1.parsely.com",
+          "cdn.parsely.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://experiments.parsely.com/vip-experiments.js",
+          "https://p1.parsely.com/plogger/",
+          "https://cdn.parsely.com/keys/nbcnews.com/p.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "turn.com",
+        "owner": "Amobee",
+        "owner_id": "Amobee, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0513,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "ad.turn.com",
+          "d.turn.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ad.turn.com/r/cs",
+          "https://d.turn.com/r/dd/id/L21rdC8xOTcxL2NpZC8xNzQ5ODczMjc1L3QvMg/url/https://i.liadm.com/s/53233"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/commercegrid",
+          "https://tr.blismedia.com/v1/api/sync/indexexchange",
+          "https://tr.blismedia.com/v1/api/sync/rubicon"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 5,
+        "hosts": [
+          "vtrk.dv.tech",
+          "maestro-ue1.tps.dv.tech"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://vtrk.dv.tech/",
+          "https://maestro-ue1.tps.dv.tech/event.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "sync-tm.everesttech.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync-tm.everesttech.net/upi/pid/ZMAwryCI",
+          "https://sync-tm.everesttech.net/ct/upi/pid/ZMAwryCI",
+          "https://sync-tm.everesttech.net/upi/pid/RVF22VSl"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "mediagotechnology.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.014,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "go.mediagotechnology.com",
+          "go-eu.mediagotechnology.com",
+          "go-as.mediagotechnology.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://go.mediagotechnology.com/cs/criteo",
+          "https://go.mediagotechnology.com/cs/triplelift",
+          "https://go-eu.mediagotechnology.com/cs/triplelift"
+        ],
+        "cookies": [
+          "__mguid_"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "t.adx.opera.com",
+          "t.oa.opera.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync",
+          "https://t.oa.opera.com/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "sitescout.com",
+        "owner": "Centro",
+        "owner_id": "Centro, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "pixel-sync.sitescout.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel-sync.sitescout.com/dmp/pixelSync"
+        ],
+        "cookies": [
+          "ssi",
+          "_ssuma"
+        ]
+      },
+      {
+        "domain": "adform.net",
+        "owner": "Adform",
+        "owner_id": "Adform A/S",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "c1.adform.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c1.adform.net/serving/cookie/match"
+        ],
+        "cookies": [
+          "C",
+          "uid"
+        ]
+      },
+      {
+        "domain": "admantx.com",
+        "owner": "SSL",
+        "owner_id": "SSL Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 6.18e-05,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "usasync01.admantx.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://usasync01.admantx.com/admantx/service"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/sync/3lift",
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.deepintent.com/usersync/113",
+          "https://match.deepintent.com/usersync/108/",
+          "https://match.deepintent.com/usersync/140"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cs.media.net",
+          "prebid.media.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cs.media.net/cksync",
+          "https://prebid.media.net/rtb/prebid",
+          "https://cs.media.net/cksync.php"
+        ],
+        "cookies": [
+          "visitor-id",
+          "data-thr",
+          "receive-cookie-deprecation",
+          "data-bs"
+        ]
+      },
+      {
+        "domain": "polarcdn-engine.com",
+        "owner": "Polar",
+        "owner_id": "Polar",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000158,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "polarcdn-engine.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://polarcdn-engine.com/wt"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/pixel/p-Z8PuJEk6U7Hyq.gif",
+          "https://cms.quantserve.com/pixel/p-VtN-a_yLd-GB-.gif",
+          "https://cms.quantserve.com/pixel/p-25CIknq_eSg16.gif"
+        ],
+        "cookies": [
+          "mc",
+          "sp"
+        ]
+      },
+      {
+        "domain": "researchnow.com",
+        "owner": "Research Now",
+        "owner_id": "Research Now Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00224,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "tag.researchnow.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tag.researchnow.com/t/beacon"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "ruds",
+          "rud",
+          "eud",
+          "euds"
+        ]
+      },
+      {
+        "domain": "sail-horizon.com",
+        "owner": "CM Group",
+        "owner_id": "CM Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00414,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ak.sail-horizon.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ak.sail-horizon.com/spm/spm.v1.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sail-personalize.com",
+        "owner": "CM Group",
+        "owner_id": "CM Group",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00352,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "api.sail-personalize.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://api.sail-personalize.com/v1/personalize/simple"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/ox_match",
+          "https://um.simpli.fi/bidswitch",
+          "https://um.simpli.fi/pm_match"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "wywrd.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 8.24e-05,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "analytics.wywrd.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://analytics.wywrd.com/wayward-boost-v1.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "ssc-cms.33across.com",
+          "et-c-ash.33across.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssc-cms.33across.com/ps/",
+          "https://et-c-ash.33across.com/match"
+        ],
+        "cookies": [
+          "33x_ps"
+        ]
+      },
+      {
+        "domain": "adentifi.com",
+        "owner": "AdTheorent",
+        "owner_id": "AdTheorent Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "rtb.adentifi.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.adentifi.com/CookieSyncTripleLift",
+          "https://rtb.adentifi.com/CookieSyncOpenX",
+          "https://rtb.adentifi.com/CookieIndex"
+        ],
+        "cookies": [
+          "adtheorent[cuid]"
+        ]
+      },
+      {
+        "domain": "adgrx.com",
+        "owner": "AdGear",
+        "owner_id": "AdGear Technologies Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00246,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "cm.adgrx.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm.adgrx.com/bridge",
+          "https://cm.adgrx.com/bridge.gif"
+        ],
+        "cookies": [
+          "ADGRX_UID",
+          "ADGRX_CM_CASALE_BRIDGED",
+          "ADGRX_CM_RUBICON_BRIDGED"
+        ]
+      },
+      {
+        "domain": "bttrack.com",
+        "owner": "Bidtellect",
+        "owner_id": "Bidtellect, Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00689,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "bttrack.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bttrack.com/pixel/cookiesync",
+          "https://bttrack.com/pixel/cookiesyncredir"
+        ],
+        "cookies": [
+          "GLOBALID"
+        ]
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/ix.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "connatix.com",
+        "owner": "Connatix",
+        "owner_id": "Connatix",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0129,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "capi.connatix.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://capi.connatix.com/us/pixel"
+        ],
+        "cookies": [
+          "cnx_userId"
+        ]
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "jwpltx.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0018,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "prd.jwpltx.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://prd.jwpltx.com/v1/jwplayer6/ping.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "outbrain.com",
+        "owner": "Outbrain",
+        "owner_id": "Outbrain",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0361,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "b1sync.outbrain.com",
+          "sync.outbrain.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b1sync.outbrain.com/usersync/triplelift/",
+          "https://sync.outbrain.com/cookie-sync"
+        ],
+        "cookies": [
+          "obuid"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "id.rlcdn.com",
+          "idsync.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://id.rlcdn.com/709414.gif",
+          "https://id.rlcdn.com/711587.gif",
+          "https://idsync.rlcdn.com/713844.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/push",
+          "https://pixel.tapad.com/idsync/ex/push/check",
+          "https://pixel.tapad.com/idsync/ex/receive"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel-index",
+          "https://www.temu.com/api/adx/cm/pixel-opera"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tribalfusion.com",
+        "owner": "Exponential Interactive",
+        "owner_id": "Exponential Interactive Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00972,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "a.tribalfusion.com",
+          "s.tribalfusion.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.tribalfusion.com/i.match",
+          "https://s.tribalfusion.com/z/i.match"
+        ],
+        "cookies": [
+          "ANON_ID"
+        ]
+      },
+      {
+        "domain": "tsdtocl.com",
+        "owner": "Taboola",
+        "owner_id": "Taboola, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000515,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "tsdtocl.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://tsdtocl.com/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync/rubicon/MXJWAPR5-6-AABW"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "admanmedia.com",
+        "owner": "ADman Media",
+        "owner_id": "ADman Media",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cs.admanmedia.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.admanmedia.com/e805be652c9053b8f771665f0ac3c361.gif"
+        ],
+        "cookies": [
+          "admtr",
+          "ac_r"
+        ]
+      },
+      {
+        "domain": "adsafeprotected.com",
+        "owner": "Integral Ad Science",
+        "owner_id": "Integral Ad Science, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0194,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "pixel.adsafeprotected.com",
+          "static.adsafeprotected.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/politics"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.adsafeprotected.com/rfw/st/3171696/97668352/skeleton.gif",
+          "https://static.adsafeprotected.com/skeleton.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "company-target.com",
+        "owner": "Demandbase",
+        "owner_id": "Demandbase, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Obscure Ownership",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00764,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "s.company-target.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.company-target.com/s/tlx",
+          "https://s.company-target.com/s/ix"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.crwdcntrl.net/qmap"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id"
+        ]
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2",
+          "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "thrtl.redinuid.imrworldwide.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtl.redinuid.imrworldwide.com/thrtl"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "intentiq.com",
+        "owner": "Almondnet Group",
+        "owner_id": "Almondnet Group",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.intentiq.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet"
+        ],
+        "cookies": [
+          "intentIQCDate",
+          "IQver",
+          "intentIQ",
+          "IQPData"
+        ]
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ce.lijit.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ce.lijit.com/merge"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid"
+        ],
+        "cookies": [
+          "li_sugr",
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "mediago.io",
+        "owner": "Baidu",
+        "owner_id": "Baidu, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00547,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "trace.mediago.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trace.mediago.io/ju/cs/indexexchange"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "rtb.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync",
+          "https://rtb.mfadsrvr.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "polarcdn-terrax.com",
+        "owner": "Polar",
+        "owner_id": "Polar",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000172,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "polarcdn-terrax.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://polarcdn-terrax.com/nativeads/v1.4.0/json/hostname/www.nbcnews.com/creative/22a44a3831d74202941399ce7dbf9451",
+          "https://polarcdn-terrax.com/image/v1.0.0/bin/6a60d5d89df682641e430e94"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "presage.io",
+        "owner": "Ogury",
+        "owner_id": "Ogury Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0253,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "dsp-2.presage.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dsp-2.presage.io/sync",
+          "https://dsp-2.presage.io/ul_cb/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rezync.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0201,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "live.rezync.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.rezync.com/sync",
+          "https://live.rezync.com/pixel"
+        ],
+        "cookies": [
+          "zync-uuid",
+          "sd-session-id"
+        ]
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "mid.rkdms.com",
+          "nbcu.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mid.rkdms.com/bct",
+          "https://nbcu.sv.rkdms.com/"
+        ],
+        "cookies": [
+          "sc",
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "securedvisit.com",
+        "owner": "4Cite Marketing",
+        "owner_id": "4Cite Marketing",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00515,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "nbcu.track.securedvisit.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://nbcu.track.securedvisit.com/js/sv.js",
+          "https://nbcu.track.securedvisit.com/citecapture/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "storygize.net",
+        "owner": "Storygize",
+        "owner_id": "Storygize",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00131,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sid.storygize.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sid.storygize.net/ccm/9779a491-75d6-4ad2-92bd-2f159c9892ab",
+          "https://sid.storygize.net/csr"
+        ],
+        "cookies": [
+          "U"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.a-mo.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.a-mo.net/setuid/magnite"
+        ],
+        "cookies": [
+          "_sv3_7",
+          "p_sv3_7",
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2"
+        ]
+      },
+      {
+        "domain": "activemetering.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "track.activemetering.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/politics"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://track.activemetering.com/pixel/v1/all/pixel.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adition.com",
+        "owner": "Virtual Minds",
+        "owner_id": "Virtual Minds AG",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00432,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "dsp-cookie.adfarm1.adition.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dsp-cookie.adfarm1.adition.com/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adroll.com",
+        "owner": "AdRoll",
+        "owner_id": "AdRoll, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.013,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "d.adroll.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://d.adroll.com/cm/index/tp_out"
+        ],
+        "cookies": [
+          "__adroll",
+          "receive-cookie-deprecation",
+          "__adroll_shared"
+        ]
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "c.bing.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c.bing.com/c.gif"
+        ],
+        "cookies": [
+          "MUID",
+          "MR"
+        ]
+      },
+      {
+        "domain": "clickagy.com",
+        "owner": "Clickagy",
+        "owner_id": "Clickagy",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0047,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "aorta.clickagy.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://aorta.clickagy.com/pixel.gif"
+        ],
+        "cookies": [
+          "cb",
+          "chs"
+        ]
+      },
+      {
+        "domain": "cootlogix.com",
+        "owner": "Vidazoo",
+        "owner_id": "Vidazoo Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.cootlogix.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.cootlogix.com/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "criteo.net",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0412,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "static.criteo.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.criteo.net/js/ld/publishertag.ids.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ctnsnet.com",
+        "owner": "Crimtan Holdings",
+        "owner_id": "Crimtan Holdings Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00883,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cm.ctnsnet.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm.ctnsnet.com/int/cm"
+        ],
+        "cookies": [
+          "cid_7c6c381d1564472489fb0d1d11bb61a8"
+        ]
+      },
+      {
+        "domain": "disqus.com",
+        "owner": "Disqus",
+        "owner_id": "Disqus, Inc.",
+        "categories": [
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment"
+        ],
+        "purposes": [],
+        "prevalence": 0.0211,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "ssp.disqus.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssp.disqus.com/redirectuser"
+        ],
+        "cookies": [
+          "zeta-ssp-user-id"
+        ]
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mssl.fwmrm.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://mssl.fwmrm.net/libs/adm/7.2.1/AdManager.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "getpublica.com",
+        "owner": "Integral Ad Science",
+        "owner_id": "Integral Ad Science, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000432,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "usersync.getpublica.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://usersync.getpublica.com/usermatch"
+        ],
+        "cookies": [
+          "p_uid"
+        ]
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/1019"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "entitlements.jwplayer.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://entitlements.jwplayer.com/Ex1syh3xEeeGbwY3v_uBow.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.mathtag.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "mediavine.com",
+        "owner": "Mediavine",
+        "owner_id": "Mediavine, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0203,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "exchange.mediavine.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://exchange.mediavine.com/usersync/redirect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "minutemedia-prebid.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0138,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cs.minutemedia-prebid.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.minutemedia-prebid.com/cs"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/setuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "mxptint.net",
+        "owner": "Valassis Digital",
+        "owner_id": "Valassis Digital",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00326,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "oxp.mxptint.net"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://oxp.mxptint.net/OpenX.ashx"
+        ],
+        "cookies": [
+          "mxpim"
+        ]
+      },
+      {
+        "domain": "nextmillmedia.com",
+        "owner": "Next Millennium",
+        "owner_id": "Next Millennium Media, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00244,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cookies.nextmillmedia.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cookies.nextmillmedia.com/setuid"
+        ],
+        "cookies": [
+          "nm_syncedBidders",
+          "nm_lastSync",
+          "nm_rubicon"
+        ]
+      },
+      {
+        "domain": "omnitagjs.com",
+        "owner": "Adyoulike",
+        "owner_id": "Adyoulike",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00948,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "visitor.omnitagjs.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://visitor.omnitagjs.com/visitor/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pinterest.com",
+        "owner": "Pinterest",
+        "owner_id": "Pinterest, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Social - Share"
+        ],
+        "purposes": [],
+        "prevalence": 0.0529,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ct.pinterest.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ct.pinterest.com/cookiesync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "plrsrvcs.com",
+        "owner": "Polar",
+        "owner_id": "Polar",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 6.86e-06,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "bw-prod.plrsrvcs.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bw-prod.plrsrvcs.com/req"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "polarcdn.com",
+        "owner": "Polar",
+        "owner_id": "Polar",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000137,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "static.polarcdn.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.polarcdn.com/creative/creative.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "jadserve.postrelease.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://jadserve.postrelease.com/suid/102045"
+        ],
+        "cookies": [
+          "visitor",
+          "status"
+        ]
+      },
+      {
+        "domain": "primis.tech",
+        "owner": "McCann",
+        "owner_id": "McCann Disciplines Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0112,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "live.primis.tech"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.primis.tech/live/liveCS.php"
+        ],
+        "cookies": [
+          "csuuid"
+        ]
+      },
+      {
+        "domain": "reson8.com",
+        "owner": "Resonate Networks",
+        "owner_id": "Resonate Networks",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00236,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ds.reson8.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ds.reson8.com/adb-ext.gif"
+        ],
+        "cookies": [
+          "RCID2"
+        ]
+      },
+      {
+        "domain": "rtbwise.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0102,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "trace.us.rtbwise.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trace.us.rtbwise.com/api/v1/cookie/sync"
+        ],
+        "cookies": [
+          "novauid",
+          "novasig",
+          "novaexp",
+          "novasyncts"
+        ]
+      },
+      {
+        "domain": "seedtag.com",
+        "owner": "SEEDTAG ADVERTISING",
+        "owner_id": "SEEDTAG ADVERTISING S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0346,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "s.seedtag.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.seedtag.com/cs/cookiesync/Rubicon"
+        ],
+        "cookies": [
+          "st_cs",
+          "st_csd",
+          "st_uid"
+        ]
+      },
+      {
+        "domain": "sharethrough.com",
+        "owner": "Sharethrough",
+        "owner_id": "Sharethrough, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0278,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "match.sharethrough.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.sharethrough.com/sync/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "t13.io",
+        "owner": "Freestar",
+        "owner_id": "Publisher First, Inc. dba Freestar",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00351,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "s2s.t13.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s2s.t13.io/setuid"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "taptapnetworks.com",
+        "owner": "TAPTAP",
+        "owner_id": "TAPTAP DIGITAL, S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00229,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sonata-notifications.taptapnetworks.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sonata-notifications.taptapnetworks.com/web/cookie/bidswitch/sync"
+        ],
+        "cookies": [
+          "SONATA_ID"
+        ]
+      },
+      {
+        "domain": "undertone.com",
+        "owner": "Undertone Networks",
+        "owner_id": "Undertone Networks",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0168,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "usr.undertone.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://usr.undertone.com/userPixel/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/us-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-ca0f850f-ac06-4adc-9cf9-6bc7f6cc4354-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "yellowblue.io",
+        "owner": "Unity (ironSource)",
+        "owner_id": "Unity Software Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0243,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.yellowblue.io"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.yellowblue.io/cs"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "ads.yieldmo.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.yieldmo.com/sync"
+        ],
+        "cookies": [
+          "yieldmo_id"
+        ]
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "s-nbcnews.com",
+        "owner": "Comcast",
+        "owner_id": "Comcast Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 162,
+        "hosts": [
+          "media-cldnry.s-nbcnews.com",
+          "media4.s-nbcnews.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://media-cldnry.s-nbcnews.com/image/upload/t_focal-860x484,f_avif,q_auto:best/rockcms/2026-12/261211-milwaukee-mosque-shooting-16x9-vsb-1759-c6c883.jpg",
+          "https://media-cldnry.s-nbcnews.com/image/upload/rockcms/2026-01/asterisk-43f04b.svg",
+          "https://media-cldnry.s-nbcnews.com/image/upload/t_focal-860x484,f_avif,q_auto:best/rockcms/2026-12/2612090us-capitol-16x9-vsb-2257-dc3288.jpg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "nbcuni.com",
+        "owner": "Comcast",
+        "owner_id": "Comcast Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000103,
+        "fingerprinting": 2,
+        "n_requests": 14,
+        "hosts": [
+          "mps.nbcuni.com",
+          "video-ads-module.ad-tech.nbcuni.com",
+          "mt.ssai-oneapp.nbcuni.com"
+        ],
+        "pages": [
+          "https://www.nbcnews.com/",
+          "https://www.nbcnews.com/politics",
+          "https://www.nbcnews.com/us-news",
+          "https://www.nbcnews.com/world"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://mps.nbcuni.com/fetch/ext/load-nbcnews-bento.js",
+          "https://mps.nbcuni.com/request/page/json/params/",
+          "https://video-ads-module.ad-tech.nbcuni.com/v1/freewheel-params"
+        ],
+        "cookies": [
+          "adEdition",
+          "geoEdition"
+        ]
+      }
+    ],
+    "unclassified": {
+      "akamaized.net": 14,
+      "amazonaws.com": 6
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "adobedtm.com",
+        "taboola.com",
+        "doubleclick.net",
+        "googlesyndication.com",
+        "rubiconproject.com",
+        "casalemedia.com",
+        "3lift.com",
+        "criteo.com",
+        "doubleverify.com",
+        "openx.net",
+        "lightboxcdn.com",
+        "amazon-adsystem.com",
+        "demdex.net",
+        "google.com",
+        "teads.tv",
+        "cxense.com",
+        "thrtle.com",
+        "bidr.io",
+        "bidswitch.net",
+        "liadm.com",
+        "yahoo.com",
+        "adsrvr.org",
+        "tinypass.com",
+        "dotomi.com",
+        "smartadserver.com",
+        "tvpixel.com",
+        "tvsquared.com",
+        "creativecdn.com",
+        "id5-sync.com",
+        "pubmatic.com",
+        "adnxs.com",
+        "indexww.com",
+        "jwpcdn.com",
+        "parsely.com",
+        "stackadapt.com",
+        "turn.com",
+        "blismedia.com",
+        "everesttech.net",
+        "sitescout.com",
+        "adform.net",
+        "contextweb.com",
+        "deepintent.com",
+        "googletagmanager.com",
+        "media.net",
+        "quantserve.com",
+        "rfihub.com",
+        "sail-horizon.com",
+        "simpli.fi",
+        "33across.com",
+        "adentifi.com",
+        "adgrx.com",
+        "bttrack.com",
+        "ipredictive.com",
+        "outbrain.com",
+        "rlcdn.com",
+        "tapad.com",
+        "tribalfusion.com",
+        "1rx.io",
+        "adsafeprotected.com",
+        "company-target.com",
+        "crwdcntrl.net",
+        "imrworldwide.com",
+        "intentiq.com",
+        "lijit.com",
+        "linkedin.com",
+        "loopme.me",
+        "mfadsrvr.com",
+        "rezync.com",
+        "rkdms.com",
+        "securedvisit.com",
+        "storygize.net",
+        "adition.com",
+        "adroll.com",
+        "bing.com",
+        "clickagy.com",
+        "criteo.net",
+        "ctnsnet.com",
+        "fwmrm.net",
+        "jwplayer.com",
+        "mathtag.com",
+        "mediavine.com",
+        "mxptint.net",
+        "omnitagjs.com",
+        "pippio.com",
+        "postrelease.com",
+        "reson8.com",
+        "sharethrough.com",
+        "undertone.com",
+        "unrulymedia.com",
+        "yieldmo.com"
+      ],
+      "analytics": [
+        "adobedtm.com",
+        "taboola.com",
+        "casalemedia.com",
+        "criteo.com",
+        "openx.net",
+        "lightboxcdn.com",
+        "demdex.net",
+        "teads.tv",
+        "cxense.com",
+        "thrtle.com",
+        "liadm.com",
+        "scorecardresearch.com",
+        "yahoo.com",
+        "tinypass.com",
+        "go-mpulse.net",
+        "tru.am",
+        "tvpixel.com",
+        "tvsquared.com",
+        "pubmatic.com",
+        "indexww.com",
+        "parsely.com",
+        "stackadapt.com",
+        "blismedia.com",
+        "everesttech.net",
+        "sitescout.com",
+        "adform.net",
+        "contextweb.com",
+        "deepintent.com",
+        "googletagmanager.com",
+        "quantserve.com",
+        "rfihub.com",
+        "sail-horizon.com",
+        "simpli.fi",
+        "33across.com",
+        "adgrx.com",
+        "bttrack.com",
+        "outbrain.com",
+        "rlcdn.com",
+        "tapad.com",
+        "1rx.io",
+        "company-target.com",
+        "crwdcntrl.net",
+        "imrworldwide.com",
+        "intentiq.com",
+        "lijit.com",
+        "linkedin.com",
+        "loopme.me",
+        "rkdms.com",
+        "storygize.net",
+        "clickagy.com",
+        "criteo.net",
+        "fwmrm.net",
+        "jwplayer.com",
+        "mathtag.com",
+        "mediavine.com",
+        "mxptint.net",
+        "postrelease.com",
+        "reson8.com",
+        "unrulymedia.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\nbcnews.com.html",
+    "n_paragraphs": 76,
+    "sharing_paragraphs": [
+      {
+        "idx": 23,
+        "text": "Our Related Businesses: We may disclose your personal information, including information that personally identifies you, to Our Related Businesses for purposes consistent with those described in our Privacy Policy, including to provide you better services, to personalize your experience, and marketing and advertising. Click here to see the choices you have about how your information is used and disclosed.\nService Providers: We engage vendors to perform business purposes on our behalf and provide information to them to enable them to provide us with such business purposes, including research and analytics, hosting, transaction and payment processing, promotion administration, fraud prevention, identity management, acquisition and other services. Service providers may use such information for their operational purposes in order to provide their services to us.\nAudience Measurement and Analytics Companies: We provide information about content you view on the NBCUniversal Services with video measurement services such as Nielsen TV Ratings, as well as other analytics providers. See Your Rights and Your Choices sections for more information."
+      },
+      {
+        "idx": 24,
+        "text": "Advertising Partners: We may disclose information to better tailor marketing and advertising on our Services and on third-party platforms. We may make available certain demographics and interest information, hashed contact information, user-generated content, device information and identifiers, connection and usage data, general geolocation data (e.g., IP address and zip code), public and commercial information, and social media information. We may also use cookies or other technologies—including tracking technologies offered by third parties—to process this information and deliver personalized advertising to you when you visit other services, including advertising based on certain of your activities on our Services. For more information about the use of cookies and other technologies on our please see our Cookie Notice for details.\nThird Party Partners: We may disclose your information to certain third-party partners such as former affiliates, like Versant and its brands; businesses whose products and services we think may interest you; businesses that provide part of the services you are using or have requested; and co-branded and loyalty program partners. Depending on the partnership, we may disclose certain information including contact information, identification and demographic and interest information, transactional information, user-generated content that you provide, research and feedback, device information and identifiers, connection and usage information, public and commercial information, and social media information. In some instances, such disclosure is at your direction. Partners may use your information pursuant to their own policies. Some examples of these disclosures include:"
+      },
+      {
+        "idx": 25,
+        "text": "If you enter a contest or sweepstakes, we may disclose your entry information to the sponsor.\nWhen you book travel packages with us that include goods or services provided by third-party partners, such as airlines, ground transportation providers, third-party hotels, and travel insurance providers, we disclose information necessary for those goods or services\nIf you participate in a Loyalty Program, we may disclose information to certain Loyalty Program partners.\nIf you use a co-branded service, the co-branded partner may receive certain of your information.\nWe disclose information to partners for service authentication.\nIf you make a purchase for a third-party product in one of our online shops, we may disclose the information you provide to allow for the fulfillment of that order.\nIf we believe you may be interested in a partner’s products or services, we may disclose information for them to market to you."
+      },
+      {
+        "idx": 26,
+        "text": "Social Media Platforms: We may disclose your information to social media platforms. For example, if you click on a social media “like” button on an NBCUniversal Service, the “like” may appear on your social media account. Or, you may choose to provide information directly on these platforms using sharing plug-ins. To control this sharing of information, please review and adjust your privacy settings for the relevant social media platform. Depending on your privacy settings and actions on such platform, we may disclose contact information, identification and demographic and interest information, user-generated content, device information and identifiers, connection and usage data, and social media information. Please be aware that certain social media platforms, such as Facebook Ireland, are Joint Controllers (see e.g., Facebook’s Terms here). Further information (including about the lawful basis relied upon by Facebook Ireland and how you may exercise your data subject rights) can be found in Facebook Ireland's Data Policy here. We have contracted with Facebook Ireland to determine our respective responsibilities for compliance with GDPR with regard to the Joint Processing.\nOther Users: Depending on the NBCUniversal Service, you may be able to engage with other members of the Service or the public. This may make the name and photo associated with your profile and any comments or user-generated content you provide visible to other members of that Service or the general public. If the information is available to the general public, it may also be searchable by search engines."
+      },
+      {
+        "idx": 27,
+        "text": "Government and Other Entities When Required by Law or to Protect NBCUniversal and Others: We disclose any of the categories of information we collect, as appropriate, with these third parties, which include anti-fraud coalitions and other groups, in order to: protect and enforce the legal rights, privacy, and safety of ourselves and our visitors; protect against possible fraud or other illegal activity; respond to requests from government and other authorities; and otherwise comply with legal process.\nOther Sharing With your appropriate consent when required, and consistent with applicable law, we may disclose your video viewing behavior with other parties including Our Related Businesses, service providers, advertising companies, analytic partners, and social media sites.\nSale or transfer of all or part of our business or assets In the event that NBCUniversal or any of its brands is involved in a merger, acquisition, transfer of control, bankruptcy, reorganization or sale of assets, we may sell or transfer the information described in this Privacy Policy as part of that transaction or diligence associated with or in contemplation of such matters."
+      },
+      {
+        "idx": 43,
+        "text": "Alabama*, California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma*, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia residents may opt out of the “sale” of their personal information. Such residents may also opt out of the sharing or processing of their personal information for targeted advertising.\nWe provide third parties such as advertising partners, certain third party partners, and social media platforms, information including identification and demographics; device information and identifiers, such as IP address, and unique advertising identifiers and cookies; connection and usage information, such as browsing history or app usage; certain contact information; geolocation information, such as city; and inference data in order to recognize you across devices and enable marketing to you and delivery of targeted advertising on the NBCUniversal Services or on other sites. The disclosure of such personal information listed above to these third parties to assist us in providing these services may be considered a “sale” of personal information under applicable law and is sharing of personal information and the processing of personal information for targeted advertising purposes.\nWe also disclose personal information to Our Related Businesses as described above. In certain locations, such as California, certain of these disclosures may be considered a sale or sharing."
+      },
+      {
+        "idx": 57,
+        "text": "Cookies and Similar Technologies\nWe and our service providers, advertisers, and other third parties use cookies and similar technologies (e.g., HTTP cookies, HTML 5, web beacons, GIFs, embedded scripts, ETags/cache browsers, hashed identifiers and software development kits) to recognize you on, off, and across NBCUniversal Services and your devices. For more information about the use of cookies and similar technologies on the NBCUniversal Services (including your opt-out choices) please see our Cookie Notice."
+      },
+      {
+        "idx": 67,
+        "text": "NBCUniversal is a global company and has its headquarters in the United States. We may transfer your information to Related Companies, service providers, and other third parties located outside of your country of residence, including in the United States. This is necessary to provide our Services and for the purposes outlined in this Privacy Policy. Data privacy laws vary from country to country and may not be equivalent to, or as protective as, the laws in your home country. We take steps to ensure that reasonable safeguards are in place with aim to ensure an appropriate level of protection for your information, in accordance with applicable law. These measures include data transfer agreements. By providing us with your information, you acknowledge any such transfer, storage or use."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Our Related Businesses: We may disclose your personal information, including information that personally identifies you, to Our Related Businesses for purposes consistent with those described in our Privacy Policy, including to provide you better services, to personalize your experience, and marketing and advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 23,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9716,
+        "analytics": 0.2838,
+        "service": 0.654,
+        "legal": 0.055,
+        "other": 0.1144
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "identifies you"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Click here to see the choices you have about how your information is used and disclosed.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0737,
+        "analytics": 0.0141,
+        "service": 0.0601,
+        "legal": 0.0203,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Service Providers: We engage vendors to perform business purposes on our behalf and provide information to them to enable them to provide us with such business purposes, including research and analytics, hosting, transaction and payment processing, promotion administration, fraud prevention, identity management, acquisition and other services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.505,
+        "analytics": 0.7677,
+        "service": 0.9649,
+        "legal": 0.151,
+        "other": 0.1592
+      },
+      "cues": {
+        "vague": [
+          "business purposes"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Service providers may use such information for their operational purposes in order to provide their services to us.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0454,
+        "analytics": 0.0583,
+        "service": 0.9372,
+        "legal": 0.0379,
+        "other": 0.0827
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Audience Measurement and Analytics Companies: We provide information about content you view on the NBCUniversal Services with video measurement services such as Nielsen TV Ratings, as well as other analytics providers.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1037,
+        "analytics": 0.7476,
+        "service": 0.0748,
+        "legal": 0.0526,
+        "other": 0.0656
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "See Your Rights and Your Choices sections for more information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0016,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.0174,
+        "service": 0.0385,
+        "legal": 0.0357,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Advertising Partners: We may disclose information to better tailor marketing and advertising on our Services and on third-party platforms.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9353,
+        "analytics": 0.0518,
+        "service": 0.0666,
+        "legal": 0.0341,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may make available certain demographics and interest information, hashed contact information, user-generated content, device information and identifiers, connection and usage data, general geolocation data (e.g., IP address and zip code), public and commercial information, and social media information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0675,
+        "analytics": 0.0601,
+        "service": 0.0489,
+        "legal": 0.0276,
+        "other": 0.0298
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also use cookies or other technologies—including tracking technologies offered by third parties—to process this information and deliver personalized advertising to you when you visit other services, including advertising based on certain of your activities on our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9294,
+        "analytics": 0.0408,
+        "service": 0.1082,
+        "legal": 0.0307,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information about the use of cookies and other technologies on our please see our Cookie Notice for details.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0526,
+        "analytics": 0.0415,
+        "service": 0.0302,
+        "legal": 0.021,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Third Party Partners: We may disclose your information to certain third-party partners such as former affiliates, like Versant and its brands; businesses whose products and services we think may interest you; businesses that provide part of the services you are using or have requested; and co-branded and loyalty program partners.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.7564,
+        "analytics": 0.0396,
+        "service": 0.4739,
+        "legal": 0.0132,
+        "other": 0.0396
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Depending on the partnership, we may disclose certain information including contact information, identification and demographic and interest information, transactional information, user-generated content that you provide, research and feedback, device information and identifiers, connection and usage information, public and commercial information, and social media information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.1067,
+        "service": 0.0408,
+        "legal": 0.0264,
+        "other": 0.0326
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In some instances, such disclosure is at your direction.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0154,
+        "service": 0.0336,
+        "legal": 0.0583,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Partners may use your information pursuant to their own policies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0396,
+        "analytics": 0.0197,
+        "service": 0.0341,
+        "legal": 0.0302,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Some examples of these disclosures include:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0434,
+        "analytics": 0.0226,
+        "service": 0.0256,
+        "legal": 0.0454,
+        "other": 0.0316
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you enter a contest or sweepstakes, we may disclose your entry information to the sponsor.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.2408,
+        "analytics": 0.0316,
+        "service": 0.7732,
+        "legal": 0.0216,
+        "other": 0.0827
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you book travel packages with us that include goods or services provided by third-party partners, such as airlines, ground transportation providers, third-party hotels, and travel insurance providers, we disclose information necessary for those goods or services",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0592,
+        "analytics": 0.0289,
+        "service": 0.8977,
+        "legal": 0.0341,
+        "other": 0.0792
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you participate in a Loyalty Program, we may disclose information to certain Loyalty Program partners.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.2568,
+        "analytics": 0.0154,
+        "service": 0.2886,
+        "legal": 0.0121,
+        "other": 0.0481
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you use a co-branded service, the co-branded partner may receive certain of your information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0154,
+        "service": 0.0748,
+        "legal": 0.0197,
+        "other": 0.0385
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We disclose information to partners for service authentication.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0244,
+        "analytics": 0.0307,
+        "service": 0.7082,
+        "legal": 0.0219,
+        "other": 0.0575
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you make a purchase for a third-party product in one of our online shops, we may disclose the information you provide to allow for the fulfillment of that order.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0748,
+        "analytics": 0.0454,
+        "service": 0.9553,
+        "legal": 0.0447,
+        "other": 0.1067
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If we believe you may be interested in a partner’s products or services, we may disclose information for them to market to you.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9149,
+        "analytics": 0.0415,
+        "service": 0.0489,
+        "legal": 0.0379,
+        "other": 0.0503
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Social Media Platforms: We may disclose your information to social media platforms.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0219,
+        "service": 0.077,
+        "legal": 0.0216,
+        "other": 0.0427
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, if you click on a social media “like” button on an NBCUniversal Service, the “like” may appear on your social media account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0183,
+        "service": 0.6968,
+        "legal": 0.0351,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Or, you may choose to provide information directly on these platforms using sharing plug-ins.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0191,
+        "analytics": 0.0169,
+        "service": 0.1422,
+        "legal": 0.0289,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To control this sharing of information, please review and adjust your privacy settings for the relevant social media platform.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0307,
+        "analytics": 0.0124,
+        "service": 0.0981,
+        "legal": 0.0276,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Depending on your privacy settings and actions on such platform, we may disclose contact information, identification and demographic and interest information, user-generated content, device information and identifiers, connection and usage data, and social media information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0268,
+        "service": 0.0792,
+        "legal": 0.02,
+        "other": 0.0341
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Please be aware that certain social media platforms, such as Facebook Ireland, are Joint Controllers (see e.g., Facebook’s Terms here).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0264,
+        "analytics": 0.0191,
+        "service": 0.0408,
+        "legal": 0.0474,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Further information (including about the lawful basis relied upon by Facebook Ireland and how you may exercise your data subject rights) can be found in Facebook Ireland's Data Policy here.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0276,
+        "analytics": 0.0241,
+        "service": 0.026,
+        "legal": 0.116,
+        "other": 0.0489
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We have contracted with Facebook Ireland to determine our respective responsibilities for compliance with GDPR with regard to the Joint Processing.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0164,
+        "analytics": 0.0385,
+        "service": 0.0489,
+        "legal": 0.3398,
+        "other": 0.0575
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Other Users: Depending on the NBCUniversal Service, you may be able to engage with other members of the Service or the public.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0252,
+        "service": 0.8081,
+        "legal": 0.021,
+        "other": 0.0851
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "This may make the name and photo associated with your profile and any comments or user-generated content you provide visible to other members of that Service or the general public.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0252,
+        "analytics": 0.0174,
+        "service": 0.5703,
+        "legal": 0.0252,
+        "other": 0.0666
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If the information is available to the general public, it may also be searchable by search engines.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 10,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0223,
+        "service": 0.0302,
+        "legal": 0.0666,
+        "other": 0.0467
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Government and Other Entities When Required by Law or to Protect NBCUniversal and Others: We disclose any of the categories of information we collect, as appropriate, with these third parties, which include anti-fraud coalitions and other groups, in order to: protect and enforce the legal rights, privacy, and safety of ourselves and our visitors; protect against possible fraud or other illegal activity; respond to requests from government and other authorities; and otherwise comply with legal process.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1082,
+        "analytics": 0.1097,
+        "service": 0.9294,
+        "legal": 0.9149,
+        "other": 0.0953
+      },
+      "cues": {
+        "vague": [
+          "and others"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Other Sharing With your appropriate consent when required, and consistent with applicable law, we may disclose your video viewing behavior with other parties including Our Related Businesses, service providers, advertising companies, analytic partners, and social media sites.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4345,
+        "analytics": 0.0447,
+        "service": 0.0368,
+        "legal": 0.028,
+        "other": 0.0276
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Sale or transfer of all or part of our business or assets In the event that NBCUniversal or any of its brands is involved in a merger, acquisition, transfer of control, bankruptcy, reorganization or sale of assets, we may sell or transfer the information described in this Privacy Policy as part of that transaction or diligence associated with or in contemplation of such matters.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0601,
+        "analytics": 0.0583,
+        "service": 0.0706,
+        "legal": 0.9399,
+        "other": 0.0685
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Alabama*, California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma*, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia residents may opt out of the “sale” of their personal information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 43,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0022,
+      "purpose_probs": {
+        "advertising": 0.0628,
+        "analytics": 0.021,
+        "service": 0.061,
+        "legal": 0.179,
+        "other": 0.0326
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Such residents may also opt out of the sharing or processing of their personal information for targeted advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 43,
+      "sentence_idx": 1,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.8615,
+        "analytics": 0.0331,
+        "service": 0.0447,
+        "legal": 0.0268,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We provide third parties such as advertising partners, certain third party partners, and social media platforms, information including identification and demographics; device information and identifiers, such as IP address, and unique advertising identifiers and cookies; connection and usage information, such as browsing history or app usage; certain contact information; geolocation information, such as city; and inference data in order to recognize you across devices and enable marketing to you and delivery of targeted advertising on the NBCUniversal Services or on other sites.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 43,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.9553,
+        "analytics": 0.2613,
+        "service": 0.1744,
+        "legal": 0.0357,
+        "other": 0.061
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The disclosure of such personal information listed above to these third parties to assist us in providing these services may be considered a “sale” of personal information under applicable law and is sharing of personal information and the processing of personal information for targeted advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 43,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.7879,
+        "analytics": 0.0362,
+        "service": 0.1144,
+        "legal": 0.0154,
+        "other": 0.0489
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also disclose personal information to Our Related Businesses as described above.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 43,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.039,
+        "analytics": 0.0197,
+        "service": 0.0284,
+        "legal": 0.0336,
+        "other": 0.0368
+      },
+      "cues": {
+        "exception": [
+          "as described above"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In certain locations, such as California, certain of these disclosures may be considered a sale or sharing.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 43,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.0351,
+        "service": 0.0316,
+        "legal": 0.7813,
+        "other": 0.0583
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We and our service providers, advertisers, and other third parties use cookies and similar technologies (e.g., HTTP cookies, HTML 5, web beacons, GIFs, embedded scripts, ETags/cache browsers, hashed identifiers and software development kits) to recognize you on, off, and across NBCUniversal Services and your devices.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 57,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1009,
+        "analytics": 0.0628,
+        "service": 0.0542,
+        "legal": 0.0154,
+        "other": 0.0272
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information about the use of cookies and similar technologies on the NBCUniversal Services (including your opt-out choices) please see our Cookie Notice.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 57,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0927,
+        "analytics": 0.0316,
+        "service": 0.026,
+        "legal": 0.0264,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "NBCUniversal is a global company and has its headquarters in the United States.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0188,
+        "service": 0.0311,
+        "legal": 0.094,
+        "other": 0.0346
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may transfer your information to Related Companies, service providers, and other third parties located outside of your country of residence, including in the United States.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0164,
+        "service": 0.0781,
+        "legal": 0.077,
+        "other": 0.0341
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This is necessary to provide our Services and for the purposes outlined in this Privacy Policy.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0213,
+        "service": 0.7649,
+        "legal": 0.0474,
+        "other": 0.0583
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Data privacy laws vary from country to country and may not be equivalent to, or as protective as, the laws in your home country.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0013,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.018,
+        "service": 0.0252,
+        "legal": 0.2187,
+        "other": 0.0373
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We take steps to ensure that reasonable safeguards are in place with aim to ensure an appropriate level of protection for your information, in accordance with applicable law.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.0248,
+        "service": 0.0737,
+        "legal": 0.2422,
+        "other": 0.0656
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "These measures include data transfer agreements.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 5,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0272,
+        "analytics": 0.0183,
+        "service": 0.0346,
+        "legal": 0.116,
+        "other": 0.039
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "By providing us with your information, you acknowledge any such transfer, storage or use.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 67,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.0219,
+        "service": 0.0331,
+        "legal": 0.1883,
+        "other": 0.0467
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (9 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Our Related Businesses: We may disclose your personal information, including information that personally identifies you, to Our Related Businesses for purposes consistent with those described in our Privacy Policy, including to provide you better services, to personalize your experience, and marketing and advertising.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service",
+            "other"
+          ],
+          "certainty": "hedged",
+          "has_exception": true,
+          "paragraph_idx": 23,
+          "cues": {
+            "hedge": [
+              "may"
+            ],
+            "exception": [
+              "identifies you"
+            ]
+          }
+        },
+        {
+          "sentence": "Advertising Partners: We may disclose information to better tailor marketing and advertising on our Services and on third-party platforms.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 24,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may also use cookies or other technologies—including tracking technologies offered by third parties—to process this information and deliver personalized advertising to you when you visit other services, including advertising based on certain of your activities on our Services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 24,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "Third Party Partners: We may disclose your information to certain third-party partners such as former affiliates, like Versant and its brands; businesses whose products and services we think may interest you; businesses that provide part of the services you are using or have requested; and co-branded and loyalty program partners.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 24,
+          "cues": {
+            "hedge": [
+              "may",
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "If we believe you may be interested in a partner’s products or services, we may disclose information for them to market to you.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 25,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 9,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "adobedtm.com",
+          "owner": "Adobe",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 176,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js",
+            "https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/6f621bcf1a7f/RC852bad559c7347888bafb150624adc65-source.min.js",
+            "https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/6f621bcf1a7f/RCb45d1a9374fb4c80a77f51fd31005b07-source.min.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.0238
+        },
+        {
+          "domain": "taboola.com",
+          "owner": "Taboola",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 126,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://cdn.taboola.com/libtrc/nbcnews/loader.js",
+            "https://cdn.taboola.com/libtrc/tr5",
+            "https://pm-widget.taboola.com/nbcnews/load.js"
+          ],
+          "cookies": [
+            "taboola_session_id",
+            "abLdr",
+            "t_gid"
+          ],
+          "prevalence": 0.0275
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 85,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://cm.g.doubleclick.net/pixel",
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js"
+          ],
+          "cookies": [
+            "IDE",
+            "APC"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 77,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://3d66a7cfbcc4c81beac9cdb24983dc2c.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+            "https://pagead2.googlesyndication.com/pagead/gen_204"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "rubiconproject.com",
+          "owner": "Magnite",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 67,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://pixel.rubiconproject.com/exchange/sync.php",
+            "https://fastlane.rubiconproject.com/a/api/fastlane.json",
+            "https://prebid-server.rubiconproject.com/openrtb2/auction"
+          ],
+          "cookies": [
+            "khaos",
+            "khaos_p",
+            "receive-cookie-deprecation"
+          ],
+          "prevalence": 0.108
+        }
+      ],
+      "n_trackers": 90,
+      "n_requests": 1130
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Audience Measurement and Analytics Companies: We provide information about content you view on the NBCUniversal Services with video measurement services such as Nielsen TV Ratings, as well as other analytics providers.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 23,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "adobedtm.com",
+          "owner": "Adobe",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 176,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js",
+            "https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/6f621bcf1a7f/RC852bad559c7347888bafb150624adc65-source.min.js",
+            "https://assets.adobedtm.com/a2ef59fba8e9/0c702136bee3/6f621bcf1a7f/RCb45d1a9374fb4c80a77f51fd31005b07-source.min.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.0238
+        },
+        {
+          "domain": "taboola.com",
+          "owner": "Taboola",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 126,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://cdn.taboola.com/libtrc/nbcnews/loader.js",
+            "https://cdn.taboola.com/libtrc/tr5",
+            "https://pm-widget.taboola.com/nbcnews/load.js"
+          ],
+          "cookies": [
+            "taboola_session_id",
+            "abLdr",
+            "t_gid"
+          ],
+          "prevalence": 0.0275
+        },
+        {
+          "domain": "casalemedia.com",
+          "owner": "Index Exchange",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 45,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://ssum-sec.casalemedia.com/usermatch",
+            "https://dsum-sec.casalemedia.com/rrum",
+            "https://dsum-sec.casalemedia.com/crum"
+          ],
+          "cookies": [
+            "CMID",
+            "CMPS",
+            "CMPRO"
+          ],
+          "prevalence": 0.0976
+        },
+        {
+          "domain": "criteo.com",
+          "owner": "Criteo",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 42,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://gum.criteo.com/sid/json",
+            "https://gum.criteo.com/sync",
+            "https://ssp-sync.criteo.com/user-sync/iframe"
+          ],
+          "cookies": [
+            "uid",
+            "cto_bundle"
+          ],
+          "prevalence": 0.102
+        },
+        {
+          "domain": "openx.net",
+          "owner": "OpenX",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement"
+          ],
+          "n_requests": 32,
+          "pages": [
+            "https://www.nbcnews.com/",
+            "https://www.nbcnews.com/politics",
+            "https://www.nbcnews.com/us-news"
+          ],
+          "example_urls": [
+            "https://u.openx.net/w/1.0/cm",
+            "https://us-u.openx.net/w/1.0/sd",
+            "https://rtb.openx.net/openrtbb/prebidjs"
+          ],
+          "cookies": [
+            "i",
+            "pd"
+          ],
+          "prevalence": 0.0883
+        }
+      ],
+      "n_trackers": 59,
+      "n_requests": 699
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.6
+}

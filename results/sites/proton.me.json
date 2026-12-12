@@ -1,0 +1,1071 @@
+{
+  "site": "proton.me",
+  "url": "https://proton.me",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:49:50+00:00",
+  "policy_url": "https://proton.me/legal/privacy",
+  "crawl": {
+    "started_at": "2026-12-12T02:59:34+00:00",
+    "final_url": "https://proton.me/",
+    "pages_visited": [
+      "https://proton.me/",
+      "https://proton.me/business",
+      "https://proton.me/pricing",
+      "https://proton.me/mail"
+    ],
+    "n_requests_total": 640,
+    "n_third_party_requests": 195,
+    "n_cookies": 5,
+    "errors": []
+  },
+  "trackers": {
+    "site": "proton.me",
+    "site_owner": null,
+    "trackers": [
+      {
+        "domain": "protonweb.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 195,
+        "hosts": [
+          "pmecdn.protonweb.com"
+        ],
+        "pages": [
+          "https://proton.me/",
+          "https://proton.me/business",
+          "https://proton.me/pricing",
+          "https://proton.me/mail"
+        ],
+        "resource_types": [
+          "image",
+          "media"
+        ],
+        "example_urls": [
+          "https://pmecdn.protonweb.com/image-transformation/"
+        ],
+        "cookies": []
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {}
+  },
+  "policy": {
+    "path": "data\\policies\\proton.me.html",
+    "n_paragraphs": 41,
+    "sharing_paragraphs": [
+      {
+        "idx": 7,
+        "text": "2.1 Visiting proton.me or protonvpn.com website: We employ a local installation of self-developed analytics tools. Analytics are anonymized whenever possible and stored locally (and not on the cloud). IP addresses are not retained and stored for such analytics. Third-party services may process your data to deliver images displayed on our website."
+      },
+      {
+        "idx": 12,
+        "text": "2.3 Referral program: Proton has a referral program that is open to Proton users, publications, non-profit organizations, etc. If you are coming to Proton via such a referral program, your subscription may be attributed to the referrer. Some referrals are managed internally by Proton while others may rely upon third-party platforms used by the referrers, and if you are coming to Proton via a referrer, our site may communicate with such referrer platforms for the purposes of crediting referrers."
+      },
+      {
+        "idx": 15,
+        "text": "2.6 Communicating with Proton: Your communications with us, such as support requests, bug reports, or feature requests may be saved by our staff. We may also rely on third parties, such as Zendesk or Calendly (see below). If you use Proton's live chat support, you consent to having the data contained within your live chat interaction processed by Zendesk Inc, the provider of Proton's live chat support platform. The legal basis for processing is our legitimate interest to troubleshoot more efficiently and improve the quality of our Services. The information you provide when you contact our support team is processed for analytics purposes (such as to obtain aggregate statistics), but we do not do any targeted advertising or any profiling."
+      },
+      {
+        "idx": 18,
+        "text": "2.9 Payment information: We rely on Chargebee to process payments. Strictly necessary information is shared with Chargebee for credit card, PayPal, Stripe and Bitcoin transactions in order for the payment to be successful and associated with your account. Chargebee does not have access to your email or your Proton account information. We rely on third parties to process credit card, PayPal, and Bitcoin transactions and must therefore share payment information with them. We do not retain full credit card details, we only save your name and the last 4 digits of the credit card number. Anonymous cash or Bitcoin payments and donations are accepted. We may use your account data for payment-related matters, including but not limited to sending you emails, invoices, receipts, notices of delinquency, and alerts to update payment information. The legal basis of these processing activities is the necessity to the execution of the contract to provide the Services. In order to respect the principle of data minimisation, we reserve our right to remove payment information from our systems that is no longer valid, without notice."
+      },
+      {
+        "idx": 21,
+        "text": "2.12 Dark Web Monitor: Dark Web Monitor is an opt-in feature that scans hidden parts of the internet for breached or stolen personal data in relation with your Account. When you activate this feature, our systems will scan data associated with your Account (such as email addresses, usernames, phone numbers) against our own threat intelligence datasets and inform you of any detection. No user data is ever shared with third parties in that process."
+      },
+      {
+        "idx": 23,
+        "text": "2.14 Links to other websites and embedded content: Our website may contain links to other websites of interest. However, we are not responsible for the content of any website that we link to, and external sites are governed by their own Terms of Service and privacy policies. We may use third parties to provide embedded content (e.g. pictures) on our website which may collect information about you. The legal basis for this processing is our legitimate interest to operate our website economically."
+      },
+      {
+        "idx": 24,
+        "text": "3. Network traffic that may go through third-parties\nProton's alternative routing technology allows Proton Services to bypass many censorship blocks, but in doing so your network traffic may go through third-party networks, which we do not control. This could enable a third party to record your IP address or see that you are using Proton apps (the same information that your internet service provider is able to see). These third parties cannot see your actual data, which remain encrypted. By default, alternative routing is not used for Proton apps unless they detect that censorship measures are active on your network. Alternative routing can also be disabled in the settings panel of our mobile and desktop applications. However, doing so may cause you to be unable to access your Account from a network that is censoring Proton. Learn more"
+      },
+      {
+        "idx": 35,
+        "text": "5. Data disclosure\nWe will only disclose the limited user data we possess if we are legally obligated to do so by a binding request coming from the competent Swiss authorities. We may comply with electronically delivered notices only when they are delivered in full compliance with the requirements of Swiss law. Proton’s general policy is to challenge requests whenever possible and where there are doubts as to the validity of the request or if there is a public interest in doing so. In such situations, we will not comply with the request until all legal or other remedies have been exhausted. Under Swiss law, subjects of judicial procedures have to be notified of such procedures, although such notification has to come from the authorities and not from the Company. Under no circumstances can Proton decrypt end-to-end encrypted content and disclose decrypted copies. Aggregate statistics about data requests from the competent Swiss authorities can be found in the transparency reports listed in our products-specific policies."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "2.1 Visiting proton.me or protonvpn.com website: We employ a local installation of self-developed analytics tools.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.1919,
+        "service": 0.0379,
+        "legal": 0.0396,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Analytics are anonymized whenever possible and stored locally (and not on the cloud).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0018,
+      "purpose_probs": {
+        "advertising": 0.0284,
+        "analytics": 0.0695,
+        "service": 0.0368,
+        "legal": 0.0298,
+        "other": 0.046
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "IP addresses are not retained and stored for such analytics.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 2,
+      "polarity_prob": 0.991,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0914,
+        "service": 0.0284,
+        "legal": 0.0351,
+        "other": 0.039
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Third-party services may process your data to deliver images displayed on our website.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1931,
+        "analytics": 0.0592,
+        "service": 0.4144,
+        "legal": 0.0071,
+        "other": 0.0542
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "2.3 Referral program: Proton has a referral program that is open to Proton users, publications, non-profit organizations, etc. If you are coming to Proton via such a referral program, your subscription may be attributed to the referrer.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 12,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0804,
+        "analytics": 0.0226,
+        "service": 0.3016,
+        "legal": 0.01,
+        "other": 0.0592
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Some referrals are managed internally by Proton while others may rely upon third-party platforms used by the referrers, and if you are coming to Proton via a referrer, our site may communicate with such referrer platforms for the purposes of crediting referrers.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 12,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0726,
+        "analytics": 0.0379,
+        "service": 0.3149,
+        "legal": 0.0088,
+        "other": 0.0647
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "2.6 Communicating with Proton: Your communications with us, such as support requests, bug reports, or feature requests may be saved by our staff.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0567,
+        "service": 0.9284,
+        "legal": 0.0467,
+        "other": 0.0839
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may also rely on third parties, such as Zendesk or Calendly (see below).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0567,
+        "service": 0.0454,
+        "legal": 0.0326,
+        "other": 0.0379
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you use Proton's live chat support, you consent to having the data contained within your live chat interaction processed by Zendesk Inc, the provider of Proton's live chat support platform.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0185,
+        "analytics": 0.0379,
+        "service": 0.7879,
+        "legal": 0.0256,
+        "other": 0.0781
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The legal basis for processing is our legitimate interest to troubleshoot more efficiently and improve the quality of our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.2408,
+        "service": 0.8256,
+        "legal": 0.0362,
+        "other": 0.1394
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "The information you provide when you contact our support team is processed for analytics purposes (such as to obtain aggregate statistics), but we do not do any targeted advertising or any profiling.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 4,
+      "polarity_prob": 0.3868,
+      "purpose_probs": {
+        "advertising": 0.6758,
+        "analytics": 0.5351,
+        "service": 0.0706,
+        "legal": 0.0197,
+        "other": 0.0592
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "2.9 Payment information: We rely on Chargebee to process payments.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.021,
+        "analytics": 0.0272,
+        "service": 0.6388,
+        "legal": 0.0213,
+        "other": 0.0511
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Strictly necessary information is shared with Chargebee for credit card, PayPal, Stripe and Bitcoin transactions in order for the payment to be successful and associated with your account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0316,
+        "analytics": 0.039,
+        "service": 0.9284,
+        "legal": 0.0481,
+        "other": 0.0914
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Chargebee does not have access to your email or your Proton account information.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 2,
+      "polarity_prob": 0.99,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0256,
+        "service": 0.0685,
+        "legal": 0.0219,
+        "other": 0.0489
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We rely on third parties to process credit card, PayPal, and Bitcoin transactions and must therefore share payment information with them.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0191,
+        "analytics": 0.0284,
+        "service": 0.752,
+        "legal": 0.0302,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not retain full credit card details, we only save your name and the last 4 digits of the credit card number.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 4,
+      "polarity_prob": 0.9892,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0219,
+        "service": 0.1394,
+        "legal": 0.021,
+        "other": 0.0402
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Anonymous cash or Bitcoin payments and donations are accepted.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0025,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0268,
+        "service": 0.1023,
+        "legal": 0.0311,
+        "other": 0.0567
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may use your account data for payment-related matters, including but not limited to sending you emails, invoices, receipts, notices of delinquency, and alerts to update payment information.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1836,
+        "analytics": 0.0953,
+        "service": 0.9744,
+        "legal": 0.1023,
+        "other": 0.1403
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "The legal basis of these processing activities is the necessity to the execution of the contract to provide the Services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.0298,
+        "service": 0.83,
+        "legal": 0.0454,
+        "other": 0.0827
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In order to respect the principle of data minimisation, we reserve our right to remove payment information from our systems that is no longer valid, without notice.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0307,
+        "service": 0.0385,
+        "legal": 0.0601,
+        "other": 0.0542
+      },
+      "cues": {
+        "negation": [
+          "no"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "2.12 Dark Web Monitor: Dark Web Monitor is an opt-in feature that scans hidden parts of the internet for breached or stolen personal data in relation with your Account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.01,
+        "analytics": 0.0503,
+        "service": 0.5605,
+        "legal": 0.0534,
+        "other": 0.0748
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When you activate this feature, our systems will scan data associated with your Account (such as email addresses, usernames, phone numbers) against our own threat intelligence datasets and inform you of any detection.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.01,
+        "analytics": 0.0592,
+        "service": 0.547,
+        "legal": 0.0914,
+        "other": 0.1112
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "No user data is ever shared with third parties in that process.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9932,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.026,
+        "service": 0.0534,
+        "legal": 0.0241,
+        "other": 0.0427
+      },
+      "cues": {
+        "negation": [
+          "no"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "2.14 Links to other websites and embedded content: Our website may contain links to other websites of interest.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0447,
+        "analytics": 0.0268,
+        "service": 0.0542,
+        "legal": 0.0164,
+        "other": 0.0341
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "However, we are not responsible for the content of any website that we link to, and external sites are governed by their own Terms of Service and privacy policies.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9872,
+      "purpose_probs": {
+        "advertising": 0.0298,
+        "analytics": 0.0169,
+        "service": 0.0447,
+        "legal": 0.0804,
+        "other": 0.0454
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may use third parties to provide embedded content (e.g. pictures) on our website which may collect information about you.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0467,
+        "analytics": 0.044,
+        "service": 0.1931,
+        "legal": 0.0107,
+        "other": 0.0341
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The legal basis for this processing is our legitimate interest to operate our website economically.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0241,
+        "service": 0.3337,
+        "legal": 0.0851,
+        "other": 0.0518
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Proton's alternative routing technology allows Proton Services to bypass many censorship blocks, but in doing so your network traffic may go through third-party networks, which we do not control.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0203,
+        "analytics": 0.0183,
+        "service": 0.0558,
+        "legal": 0.0474,
+        "other": 0.0415
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This could enable a third party to record your IP address or see that you are using Proton apps (the same information that your internet service provider is able to see).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0121,
+        "analytics": 0.026,
+        "service": 0.1234,
+        "legal": 0.0362,
+        "other": 0.0558
+      },
+      "cues": {
+        "hedge": [
+          "could"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These third parties cannot see your actual data, which remain encrypted.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9705,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0241,
+        "service": 0.0489,
+        "legal": 0.0311,
+        "other": 0.0467
+      },
+      "cues": {
+        "negation": [
+          "cannot"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "By default, alternative routing is not used for Proton apps unless they detect that censorship measures are active on your network.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 24,
+      "sentence_idx": 3,
+      "polarity_prob": 0.9878,
+      "purpose_probs": {
+        "advertising": 0.0268,
+        "analytics": 0.0183,
+        "service": 0.0511,
+        "legal": 0.0434,
+        "other": 0.044
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Alternative routing can also be disabled in the settings panel of our mobile and desktop applications.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0293,
+        "analytics": 0.0169,
+        "service": 0.0592,
+        "legal": 0.0321,
+        "other": 0.0408
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "However, doing so may cause you to be unable to access your Account from a network that is censoring Proton.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.018,
+        "analytics": 0.0136,
+        "service": 0.15,
+        "legal": 0.0474,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We will only disclose the limited user data we possess if we are legally obligated to do so by a binding request coming from the competent Swiss authorities.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0427,
+        "service": 0.0601,
+        "legal": 0.8903,
+        "other": 0.0575
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may comply with electronically delivered notices only when they are delivered in full compliance with the requirements of Swiss law.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0302,
+        "service": 0.0341,
+        "legal": 0.6002,
+        "other": 0.0518
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Proton’s general policy is to challenge requests whenever possible and where there are doubts as to the validity of the request or if there is a public interest in doing so.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0132,
+        "analytics": 0.0248,
+        "service": 0.216,
+        "legal": 0.1541,
+        "other": 0.0781
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "In such situations, we will not comply with the request until all legal or other remedies have been exhausted.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0295,
+      "purpose_probs": {
+        "advertising": 0.021,
+        "analytics": 0.0237,
+        "service": 0.0489,
+        "legal": 0.5737,
+        "other": 0.055
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Under Swiss law, subjects of judicial procedures have to be notified of such procedures, although such notification has to come from the authorities and not from the Company.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0244,
+        "analytics": 0.0362,
+        "service": 0.0489,
+        "legal": 0.7447,
+        "other": 0.0583
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Under no circumstances can Proton decrypt end-to-end encrypted content and disclose decrypted copies.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 5,
+      "polarity_prob": 0.9876,
+      "purpose_probs": {
+        "advertising": 0.0159,
+        "analytics": 0.0293,
+        "service": 0.0526,
+        "legal": 0.0558,
+        "other": 0.0474
+      },
+      "cues": {
+        "negation": [
+          "no"
+        ],
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Aggregate statistics about data requests from the competent Swiss authorities can be found in the transparency reports listed in our products-specific policies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.0321,
+        "service": 0.0284,
+        "legal": 0.2043,
+        "other": 0.0511
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": false
+    }
+  ],
+  "verdicts": [],
+  "counts": {},
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.4
+}

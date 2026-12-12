@@ -1,0 +1,24 @@
+{
+  "site": "etsy.com",
+  "url": "https://www.etsy.com",
+  "status": "blocked",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:49:43+00:00",
+  "policy_url": null,
+  "crawl": {
+    "started_at": "2026-12-12T04:49:43+00:00",
+    "final_url": "https://www.etsy.com/",
+    "pages_visited": [
+      "https://www.etsy.com/"
+    ],
+    "n_requests_total": 7,
+    "n_third_party_requests": 6,
+    "n_cookies": 2,
+    "errors": [
+      "BLOCKED: homepage returned HTTP 403 or a bot-protection challenge; observations are not the real site",
+      "only 0 internal links found",
+      "no privacy policy link found"
+    ]
+  },
+  "seconds": 4.4
+}

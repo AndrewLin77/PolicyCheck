@@ -5,11 +5,14 @@ Usage:
     python scripts/crawl.py --sites data/labels/sites.csv
     python scripts/crawl.py example.com --policy-url https://example.com/legal/privacy
     python scripts/crawl.py example.com --headed     # watch the browser
+    python scripts/crawl.py --sites data/labels/sites.csv --policy-only   # refetch policies only
 
 sites.csv needs a `url` column; an optional `policy_url` column overrides link detection.
 Outputs: data/crawls/<site>.json and data/policies/<site>.html (paths from configs/pipeline.yaml).
 Sites that already have a crawl file are skipped unless --force is given (blocked crawls are retried).
 A site is BLOCKED when bot protection served a challenge page; its observations are unusable.
+--policy-only re-saves the policy of sites already crawled (from the policy_url column or
+--policy-url if given, else the link found during the crawl) and leaves the observations alone.
 """
 import argparse
 import csv
@@ -22,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from policy_practice.crawler.crawl import CrawlResult, crawl_site  # noqa: E402
 from policy_practice.crawler.domains import registrable_domain  # noqa: E402
+from policy_practice.crawler.policy_fetch import looks_blocked, save_policy  # noqa: E402
 
 
 def main():
@@ -32,6 +36,7 @@ def main():
     ap.add_argument("--config", default="configs/pipeline.yaml")
     ap.add_argument("--headed", action="store_true")
     ap.add_argument("--force", action="store_true", help="re-crawl sites that already have output")
+    ap.add_argument("--policy-only", action="store_true", help="only refetch the policy of crawled sites")
     args = ap.parse_args()
 
     cfg = yaml.safe_load(Path(args.config).read_text())
@@ -45,6 +50,9 @@ def main():
         ap.error("give at least one URL or --sites")
     if args.policy_url and len(jobs) > 1:
         ap.error("--policy-url only works with a single site")
+
+    if args.policy_only:
+        sys.exit(refetch_policies(jobs, paths, ccfg))
 
     failed = []
     for i, (url, policy_url) in enumerate(jobs, 1):
@@ -84,6 +92,43 @@ def main():
     if failed:
         print(f"\n{len(failed)} site(s) failed: {', '.join(failed)}")
         sys.exit(1)
+
+
+def refetch_policies(jobs, paths, ccfg) -> int:
+    """Re-save each crawled site's policy; update policy_url / policy_path in its crawl file."""
+    from playwright.sync_api import sync_playwright
+    bad = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=ccfg["headless"])
+        for i, (url, policy_url) in enumerate(jobs, 1):
+            site = registrable_domain(url if "://" in url else "https://" + url)
+            crawl_path = Path(paths["crawls"]) / f"{site}.json"
+            if not crawl_path.exists():
+                print(f"[{i}/{len(jobs)}] {site}: not crawled yet, skipping")
+                continue
+            crawl = CrawlResult.load(crawl_path)
+            policy_url = policy_url or crawl.policy_url
+            if not policy_url:
+                print(f"[{i}/{len(jobs)}] {site}: no policy URL known; add one to the policy_url column")
+                bad.append(site)
+                continue
+            try:
+                crawl.policy_path = save_policy(policy_url, paths["policies"], name=site, browser=browser,
+                                                timeout_ms=ccfg["timeout_ms"])
+            except Exception as e:
+                print(f"[{i}/{len(jobs)}] {site}: FAILED {e}")
+                bad.append(site)
+                continue
+            crawl.policy_url = policy_url
+            crawl.save(paths["crawls"])
+            blocked = looks_blocked(Path(crawl.policy_path).read_text(encoding="utf-8"))
+            print(f"[{i}/{len(jobs)}] {site}: {policy_url}" + ("   BLOCKED (bot-protection page)" if blocked else ""))
+            if blocked:
+                bad.append(site)
+        browser.close()
+    if bad:
+        print(f"\n{len(bad)} policy page(s) still unusable: {', '.join(bad)}")
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":

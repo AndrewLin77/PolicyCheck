@@ -5,7 +5,7 @@ import pytest
 
 from policy_practice.crawler.crawl import CrawlResult, pick_internal_links
 from policy_practice.crawler.domains import is_third_party, registrable_domain
-from policy_practice.crawler.policy_fetch import find_policy_link
+from policy_practice.crawler.policy_fetch import find_policy_link, looks_blocked
 
 
 # --- domains ---------------------------------------------------------------
@@ -34,6 +34,19 @@ def test_find_policy_link_prefers_policy_over_choices():
 def test_find_policy_link_accepts_parent_company_domain():
     html = '<footer><a href="https://policies.google.com/privacy?hl=en">Privacy</a></footer>'
     assert find_policy_link(html, "https://www.youtube.com/") == "https://policies.google.com/privacy?hl=en"
+
+
+def test_find_policy_link_skips_childrens_policy():  # espn.com links both, kids' one last
+    html = """<a href="https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/">Privacy Policy</a>
+      <a href="https://disneyprivacycenter.com/kids-privacy-policy/english/">Children's Online Privacy Policy</a>"""
+    assert find_policy_link(html, "https://www.espn.com/") \
+        == "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+
+
+def test_find_policy_link_prefers_own_site_over_widget_policy():  # dictionary.com embeds a video player
+    html = """<div class="player"><a href="https://anyclip.com/privacy-policy/?source=policy">Privacy Policy</a></div>
+      <footer><a href="/terms-and-privacy">Cookies, terms &amp; privacy</a></footer>"""
+    assert find_policy_link(html, "https://www.dictionary.com/") == "https://www.dictionary.com/terms-and-privacy"
 
 
 def test_find_policy_link_by_href_and_cookie_policy_text():
@@ -154,3 +167,10 @@ def test_crawl_site_end_to_end(tmp_path):
 def crawl_site_fast(url, tmp_path):
     from policy_practice.crawler.crawl import crawl_site
     return crawl_site(url, n_internal=2, timeout_ms=10000, dwell_ms=300, policy_dir=str(tmp_path))
+
+
+def test_looks_blocked():
+    assert looks_blocked("<title>Just a moment...</title><body>Performing security verification</body>")
+    assert looks_blocked("<title>ERROR: The request could not be satisfied</title><body>403 ERROR</body>")
+    long_policy = "<body>" + "We share data with advertisers. " * 100 + "Access denied requests are logged.</body>"
+    assert not looks_blocked(long_policy)

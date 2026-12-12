@@ -1,0 +1,2172 @@
+{
+  "site": "budgetbytes.com",
+  "url": "https://www.budgetbytes.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:33+00:00",
+  "policy_url": "https://www.budgetbytes.com/privacy-policy/",
+  "crawl": {
+    "started_at": "2026-12-12T04:36:02+00:00",
+    "final_url": "https://www.budgetbytes.com/",
+    "pages_visited": [
+      "https://www.budgetbytes.com/",
+      "https://www.budgetbytes.com/join",
+      "https://www.budgetbytes.com/category/recipes",
+      "https://www.budgetbytes.com/index"
+    ],
+    "n_requests_total": 223,
+    "n_third_party_requests": 146,
+    "n_cookies": 53,
+    "errors": []
+  },
+  "trackers": {
+    "site": "budgetbytes.com",
+    "site_owner": "The Endurance International Group",
+    "trackers": [
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 29,
+        "hosts": [
+          "raptive.solutions.cdn.optable.co",
+          "na.edge.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://raptive.solutions.cdn.optable.co/public-assets/raptive-sdk-qa-pr-91.js",
+          "https://na.edge.optable.co/config",
+          "https://us.edge.optable.co/config"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adthrive.com",
+        "owner": "AdThrive",
+        "owner_id": "AdThrive, LLC",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0202,
+        "fingerprinting": 2,
+        "n_requests": 23,
+        "hosts": [
+          "ads.adthrive.com",
+          "logger.adthrive.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/",
+          "https://www.budgetbytes.com/join"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://ads.adthrive.com/sites/55cb7b5d4bc841bd0c4e9b78/ads.min.js",
+          "https://ads.adthrive.com/http-api/cv2",
+          "https://ads.adthrive.com/api/v1/marmalade"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "cloudflare.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.256,
+        "fingerprinting": 2,
+        "n_requests": 21,
+        "hosts": [
+          "challenges.cloudflare.com",
+          "brunhild.challenges.cloudflare.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/join",
+          "https://www.budgetbytes.com/category/recipes",
+          "https://www.budgetbytes.com/index"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+          "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/qxaqv/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal",
+          "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/321775243:1797046509:J0oG6jaj9n2M0vXQMpzraIIt1rP_bDc07F5PHTgPRMc/a68a056e7fd24f77/CnrsAwTD43PWDyaAMZpN7JAJQQeAGtreQ40lF4BwB7PLAlNIma4HnaFcQCWu-acCCuaw5NVBzM9K27oGLfA8n61mamfMGK9gmmfjPfzHY8VVwctPeWUUwKVHQtQx04qTYA"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "clarity.ms",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0977,
+        "fingerprinting": 3,
+        "n_requests": 8,
+        "hosts": [
+          "www.clarity.ms",
+          "scripts.clarity.ms",
+          "c.clarity.ms",
+          "i.clarity.ms"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://www.clarity.ms/tag/xfku43iye1",
+          "https://scripts.clarity.ms/0.8.78/clarity.js",
+          "https://c.clarity.ms/c.gif"
+        ],
+        "cookies": [
+          "CLID",
+          "SM",
+          "MUID",
+          "MR",
+          "ANONCHK"
+        ]
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "stats.g.doubleclick.net",
+          "ad.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script",
+          "ping",
+          "fetch",
+          "other"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10792806586/",
+          "https://stats.g.doubleclick.net/g/collect"
+        ],
+        "cookies": [
+          "test_cookie"
+        ]
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "www.google.com",
+          "analytics.google.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.google.com/rmkt/collect/10792806586/",
+          "https://analytics.google.com/g/collect",
+          "https://www.google.com/ccm/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "slickstream.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00704,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "app.slickstream.com",
+          "c01f.app.slickstream.com",
+          "c.slickstream.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://app.slickstream.com/d/page-boot-data",
+          "https://c01f.app.slickstream.com/d/page-boot-data",
+          "https://c.slickstream.com/app/3.1.26/boot-loader.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/69e75073-3763-483e-a64c-0d281bfd9225/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "trueanthem.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00102,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "static.trueanthem.com",
+          "b.trueanthem.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://static.trueanthem.com/scripts/ta.js",
+          "https://static.trueanthem.com/scripts/ta.c34341.js",
+          "https://b.trueanthem.com/beacon"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "match.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid"
+        ],
+        "cookies": [
+          "TDID"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "prebid.id5-tech.io",
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.id5-tech.io/v1/config",
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/367"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "idx.liadm.com",
+          "rp.liadm.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://idx.liadm.com/idex/unknown/any",
+          "https://rp.liadm.com/j"
+        ],
+        "cookies": [
+          "lidid"
+        ]
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "lexicon.33across.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://lexicon.33across.com/v1/envelope"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "c.bing.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c.bing.com/c.gif"
+        ],
+        "cookies": [
+          "MUID",
+          "MR",
+          "SRM_B"
+        ]
+      },
+      {
+        "domain": "cafemedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00254,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pandaproxy.production.cafemedia.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://pandaproxy.production.cafemedia.com/topics/clickstream-event"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ccgateway.net",
+        "owner": "Clicksco FZ",
+        "owner_id": "Clicksco FZ",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0236,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "pb-ing.ccgateway.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pb-ing.ccgateway.net/v1.0/parent/8fea659f19/engagement/trigger/page_load"
+        ],
+        "cookies": [
+          "ccuid"
+        ]
+      },
+      {
+        "domain": "cloudflareinsights.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.216,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "static.cloudflareinsights.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "gum.criteo.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "id.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/id5PrebidModule.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jscloud.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000185,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "jscloud.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://jscloud.net/fpo/20307/inlinks.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/@id5io/id5-api.js@1/build/dist/id5-prebid-enabler.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.jwplayer.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.jwplayer.com/v2/playlists/T1lUUkDf"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-c-0.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-c-0.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-0.net/sites/55cb7b5d4bc841bd0c4e9b78/ads.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-c-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-c-1.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-1.net/sites/55cb7b5d4bc841bd0c4e9b78/ads.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-i-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-i-i-1.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-i-1.net/builds/core/cff5481/html/i.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-rnf-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-i-rnf-1.net"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-rnf-1.net/rnf/cff5481/rnf.html"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "raptive.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0193,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "stormgate.production.raptive.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://stormgate.production.raptive.com/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "raptivecdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.02,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "bd.raptivecdn.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bd.raptivecdn.com/cf/bd.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "prebid.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/"
+        ],
+        "cookies": [
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "api.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "pixel.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/token"
+        ],
+        "cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit"
+        ]
+      },
+      {
+        "domain": "wppresolve.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "api.raptive.wppresolve.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.raptive.wppresolve.com/get_cohorts"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ups.analytics.yahoo.com"
+        ],
+        "pages": [
+          "https://www.budgetbytes.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58404/fed"
+        ],
+        "cookies": [
+          "A3"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "adthrive.com",
+        "doubleclick.net",
+        "google.com",
+        "id5-sync.com",
+        "googletagmanager.com",
+        "adsrvr.org",
+        "liadm.com",
+        "33across.com",
+        "bing.com",
+        "criteo.com",
+        "crwdcntrl.net",
+        "jwplayer.com",
+        "rkdms.com",
+        "rlcdn.com",
+        "rubiconproject.com",
+        "yahoo.com"
+      ],
+      "analytics": [
+        "cloudflare.com",
+        "scorecardresearch.com",
+        "googletagmanager.com",
+        "liadm.com",
+        "33across.com",
+        "criteo.com",
+        "crwdcntrl.net",
+        "jwplayer.com",
+        "rkdms.com",
+        "rlcdn.com",
+        "yahoo.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\budgetbytes.com.html",
+    "n_paragraphs": 74,
+    "sharing_paragraphs": [
+      {
+        "idx": 10,
+        "text": "First party cookies are created by the website that you are visiting. A third-party cookie is frequently used in behavioral advertising and analytics and is created by a domain other than the website you are visiting. Third-party cookies, tags, pixels, beacons and other similar technologies (collectively, “Tags”) may be placed on the Website to monitor interaction with advertising content and to target and optimize advertising. Each internet browser has functionality so that you can block both first and third-party cookies and clear your browser’s cache. The “help” feature of the menu bar on most browsers will tell you how to stop accepting new cookies, how to receive notification of new cookies, how to disable existing cookies and how to clear your browser’s cache. For more information about cookies and how to disable them, you can consult the information at All About Cookies."
+      },
+      {
+        "idx": 14,
+        "text": "The Website uses Google Analytics, a web analytics service of Google Inc. (“Google”) which uses Cookies to identify the frequency of use of certain areas of our website and to identify preferences. For more information regarding how Google collects, uses, and shares your information please visit http://www.google.com/policies/privacy/partners/. The information regarding your use of this Website that is generated by the Cookie (including your truncated IP address) is transferred to a Google server in the United States and stored there. Google will use this information to analyze your use of the Services, compile reports on activity for us, and perform further services associated with website use and Internet use. Google may also transmit this information to third parties where required by law or to the extent that third parties process these data on behalf of Google. You can deactivate Google Analytics using a browser add-on if you do not wish the analysis to take place. You can download the add-on here: https://tools.google.com/dlpage/gaoptout?hl=en."
+      },
+      {
+        "idx": 16,
+        "text": "We also collect information that you provide to us voluntarily. We collect the information that you provide to us when you sign up to receive newsletters, register to become a user, purchase our goods and services, and contact us by email or via the Website. To register as a user, we will ask for your email address and a username and password. If you purchase our goods and services, we will ask for your payment card information and billing address. You have the option to leave comments on our Website, in which case your username and comments will be shared publicly."
+      },
+      {
+        "idx": 18,
+        "text": "We utilize third party service providers to deliver our advertising, host our mobile content, process payments and host the shop for the sale of our goods. To the extent you are re-directed to those providers’ user interfaces, information may be provided directly to such providers, and accordingly we may receive information about you from those providers in connection with your transactions."
+      },
+      {
+        "idx": 24,
+        "text": "4. With Whom We Share Personal Data\nWe utilize third party service providers (within or outside your country of residence) to perform services on our behalf, including without limitation, our Website host (Shopify), advertising service (Raptive), subscription administration (Memberful), payment processors (Paypal and Stripe), provider of our mobile app content (SideChef), online shopping sites for the sale of our goods (Amazon and Walmart), anti-spam provider (Automatic/Akismet), and professional advisors. To the extent you are re-directed to those providers’ user interfaces, information may be provided directly to such providers via our Website, and accordingly we may receive information about you from those providers in connection with your transactions."
+      },
+      {
+        "idx": 25,
+        "text": "The Website is operated in the United States, and as such may need to share information with internal personnel and our affiliates located in different geographic locations in order to perform our Services."
+      },
+      {
+        "idx": 26,
+        "text": "We may disclose information (within or outside your country of residence) if we have a good faith belief that disclosure is necessary by law or the legal process, to protect and defend our or others’ interests or property, or to enforce agreements you enter into with us."
+      },
+      {
+        "idx": 27,
+        "text": "Your information may be transferred to another company (within or outside your country of residence) in connection with a reorganization, merger, sale, joint venture, assignment, transfer, liquidation or other disposition of all or any portion of our business, assets or stock with such third party."
+      },
+      {
+        "idx": 28,
+        "text": "We may share aggregated and de-identified information with third parties (within or outside your country of residence) for analytical, research or other similar purposes."
+      },
+      {
+        "idx": 68,
+        "text": "Personal data may be provided to our service providers, contractors and, pursuant to Sections 1798.140(ad)(2)(A) and 1798.140(ah)(2)(A) of the CCPA/CPRA, to third parties."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "First party cookies are created by the website that you are visiting.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0206,
+        "service": 0.0272,
+        "legal": 0.0434,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "A third-party cookie is frequently used in behavioral advertising and analytics and is created by a domain other than the website you are visiting.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 10,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.4268,
+        "analytics": 0.0346,
+        "service": 0.0213,
+        "legal": 0.0194,
+        "other": 0.0357
+      },
+      "cues": {
+        "exception": [
+          "other than"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Third-party cookies, tags, pixels, beacons and other similar technologies (collectively, “Tags”) may be placed on the Website to monitor interaction with advertising content and to target and optimize advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9592,
+        "analytics": 0.4627,
+        "service": 0.3775,
+        "legal": 0.0373,
+        "other": 0.0876
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Each internet browser has functionality so that you can block both first and third-party cookies and clear your browser’s cache.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0284,
+        "service": 0.0567,
+        "legal": 0.0396,
+        "other": 0.0408
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The “help” feature of the menu bar on most browsers will tell you how to stop accepting new cookies, how to receive notification of new cookies, how to disable existing cookies and how to clear your browser’s cache.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 4,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0408,
+        "service": 0.1242,
+        "legal": 0.0373,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information about cookies and how to disable them, you can consult the information at All About Cookies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0013,
+      "purpose_probs": {
+        "advertising": 0.0542,
+        "analytics": 0.0567,
+        "service": 0.0351,
+        "legal": 0.021,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The Website uses Google Analytics, a web analytics service of Google Inc. (“Google”) which uses Cookies to identify the frequency of use of certain areas of our website and to identify preferences.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.7326,
+        "service": 0.1209,
+        "legal": 0.0518,
+        "other": 0.0792
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information regarding how Google collects, uses, and shares your information please visit http://www.google.com/policies/privacy/partners/.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0534,
+        "analytics": 0.0237,
+        "service": 0.0357,
+        "legal": 0.0276,
+        "other": 0.0357
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The information regarding your use of this Website that is generated by the Cookie (including your truncated IP address) is transferred to a Google server in the United States and stored there.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0194,
+        "analytics": 0.026,
+        "service": 0.0839,
+        "legal": 0.0276,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Google will use this information to analyze your use of the Services, compile reports on activity for us, and perform further services associated with website use and Internet use.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0781,
+        "analytics": 0.8615,
+        "service": 0.6202,
+        "legal": 0.0967,
+        "other": 0.1413
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Google may also transmit this information to third parties where required by law or to the extent that third parties process these data on behalf of Google.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0159,
+        "analytics": 0.0154,
+        "service": 0.0863,
+        "legal": 0.248,
+        "other": 0.0415
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can deactivate Google Analytics using a browser add-on if you do not wish the analysis to take place.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0014,
+      "purpose_probs": {
+        "advertising": 0.0244,
+        "analytics": 0.0481,
+        "service": 0.0503,
+        "legal": 0.0362,
+        "other": 0.0385
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can download the add-on here: https://tools.google.com/dlpage/gaoptout?hl=en.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0025,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.046,
+        "service": 0.0368,
+        "legal": 0.0675,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We also collect information that you provide to us voluntarily.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0276,
+        "analytics": 0.0402,
+        "service": 0.039,
+        "legal": 0.023,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We collect the information that you provide to us when you sign up to receive newsletters, register to become a user, purchase our goods and services, and contact us by email or via the Website.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0888,
+        "analytics": 0.0503,
+        "service": 0.9497,
+        "legal": 0.0474,
+        "other": 0.0637
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To register as a user, we will ask for your email address and a username and password.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.0276,
+        "service": 0.7957,
+        "legal": 0.0256,
+        "other": 0.0558
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you purchase our goods and services, we will ask for your payment card information and billing address.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.0264,
+        "service": 0.848,
+        "legal": 0.0341,
+        "other": 0.0567
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You have the option to leave comments on our Website, in which case your username and comments will be shared publicly.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0216,
+        "analytics": 0.0526,
+        "service": 0.848,
+        "legal": 0.0264,
+        "other": 0.1009
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We utilize third party service providers to deliver our advertising, host our mobile content, process payments and host the shop for the sale of our goods.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4022,
+        "analytics": 0.2524,
+        "service": 0.9659,
+        "legal": 0.0373,
+        "other": 0.0953
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To the extent you are re-directed to those providers’ user interfaces, information may be provided directly to such providers, and accordingly we may receive information about you from those providers in connection with your transactions.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.018,
+        "service": 0.6188,
+        "legal": 0.0331,
+        "other": 0.0518
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We utilize third party service providers (within or outside your country of residence) to perform services on our behalf, including without limitation, our Website host (Shopify), advertising service (Raptive), subscription administration (Memberful), payment processors (Paypal and Stripe), provider of our mobile app content (SideChef), online shopping sites for the sale of our goods (Amazon and Walmart), anti-spam provider (Automatic/Akismet), and professional advisors.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.354,
+        "analytics": 0.3909,
+        "service": 0.961,
+        "legal": 0.0496,
+        "other": 0.0851
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To the extent you are re-directed to those providers’ user interfaces, information may be provided directly to such providers via our Website, and accordingly we may receive information about you from those providers in connection with your transactions.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 24,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0191,
+        "analytics": 0.0174,
+        "service": 0.586,
+        "legal": 0.0336,
+        "other": 0.0518
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The Website is operated in the United States, and as such may need to share information with internal personnel and our affiliates located in different geographic locations in order to perform our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0316,
+        "service": 0.8775,
+        "legal": 0.0434,
+        "other": 0.0851
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose information (within or outside your country of residence) if we have a good faith belief that disclosure is necessary by law or the legal process, to protect and defend our or others’ interests or property, or to enforce agreements you enter into with us.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0647,
+        "analytics": 0.0592,
+        "service": 0.8549,
+        "legal": 0.9325,
+        "other": 0.0876
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your information may be transferred to another company (within or outside your country of residence) in connection with a reorganization, merger, sale, joint venture, assignment, transfer, liquidation or other disposition of all or any portion of our business, assets or stock with such third party.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0601,
+        "analytics": 0.0542,
+        "service": 0.0575,
+        "legal": 0.9334,
+        "other": 0.0695
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share aggregated and de-identified information with third parties (within or outside your country of residence) for analytical, research or other similar purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0927,
+        "analytics": 0.8963,
+        "service": 0.2031,
+        "legal": 0.1312,
+        "other": 0.1357
+      },
+      "cues": {
+        "vague": [
+          "similar purposes"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Personal data may be provided to our service providers, contractors and, pursuant to Sections 1798.140(ad)(2)(A) and 1798.140(ah)(2)(A) of the CCPA/CPRA, to third parties.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 68,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0216,
+        "analytics": 0.0164,
+        "service": 0.0415,
+        "legal": 0.309,
+        "other": 0.0415
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (3 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "A third-party cookie is frequently used in behavioral advertising and analytics and is created by a domain other than the website you are visiting.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 10,
+          "cues": {
+            "exception": [
+              "other than"
+            ]
+          }
+        },
+        {
+          "sentence": "Third-party cookies, tags, pixels, beacons and other similar technologies (collectively, “Tags”) may be placed on the Website to monitor interaction with advertising content and to target and optimize advertising.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 10,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We utilize third party service providers to deliver our advertising, host our mobile content, process payments and host the shop for the sale of our goods.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 18,
+          "cues": {}
+        }
+      ],
+      "n_claims": 3,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "adthrive.com",
+          "owner": "AdThrive",
+          "categories": [
+            "Advertising"
+          ],
+          "n_requests": 23,
+          "pages": [
+            "https://www.budgetbytes.com/",
+            "https://www.budgetbytes.com/join"
+          ],
+          "example_urls": [
+            "https://ads.adthrive.com/sites/55cb7b5d4bc841bd0c4e9b78/ads.min.js",
+            "https://ads.adthrive.com/http-api/cv2",
+            "https://ads.adthrive.com/api/v1/marmalade"
+          ],
+          "cookies": [
+            "adthrive_rnf"
+          ],
+          "prevalence": 0.0202
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 6,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/10792806586/",
+            "https://stats.g.doubleclick.net/g/collect"
+          ],
+          "cookies": [
+            "test_cookie"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 6,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://www.google.com/rmkt/collect/10792806586/",
+            "https://analytics.google.com/g/collect",
+            "https://www.google.com/ccm/collect"
+          ],
+          "cookies": [],
+          "prevalence": 0.419
+        },
+        {
+          "domain": "id5-sync.com",
+          "owner": "ID5",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://id5-sync.com/api/config/prebid",
+            "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+            "https://id5-sync.com/bounce"
+          ],
+          "cookies": [
+            "id5"
+          ],
+          "prevalence": 0.0865
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        }
+      ],
+      "n_trackers": 16,
+      "n_requests": 55
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "The Website uses Google Analytics, a web analytics service of Google Inc. (“Google”) which uses Cookies to identify the frequency of use of certain areas of our website and to identify preferences.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 14,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "cloudflare.com",
+          "owner": "Cloudflare",
+          "categories": [
+            "Analytics",
+            "CDN",
+            "Embedded Content"
+          ],
+          "n_requests": 21,
+          "pages": [
+            "https://www.budgetbytes.com/join",
+            "https://www.budgetbytes.com/category/recipes",
+            "https://www.budgetbytes.com/index"
+          ],
+          "example_urls": [
+            "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+            "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/qxaqv/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal",
+            "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/321775243:1797046509:J0oG6jaj9n2M0vXQMpzraIIt1rP_bDc07F5PHTgPRMc/a68a056e7fd24f77/CnrsAwTD43PWDyaAMZpN7JAJQQeAGtreQ40lF4BwB7PLAlNIma4HnaFcQCWu-acCCuaw5NVBzM9K27oGLfA8n61mamfMGK9gmmfjPfzHY8VVwctPeWUUwKVHQtQx04qTYA"
+          ],
+          "cookies": [],
+          "prevalence": 0.256
+        },
+        {
+          "domain": "scorecardresearch.com",
+          "owner": "comScore",
+          "categories": [
+            "Analytics",
+            "Audience Measurement"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+            "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+            "https://sb.scorecardresearch.com/b"
+          ],
+          "cookies": [
+            "UID",
+            "XID"
+          ],
+          "prevalence": 0.0539
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "liadm.com",
+          "owner": "LiveIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 2,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://idx.liadm.com/idex/unknown/any",
+            "https://rp.liadm.com/j"
+          ],
+          "cookies": [
+            "lidid"
+          ],
+          "prevalence": 0.0762
+        },
+        {
+          "domain": "33across.com",
+          "owner": "33Across",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://www.budgetbytes.com/"
+          ],
+          "example_urls": [
+            "https://lexicon.33across.com/v1/envelope"
+          ],
+          "cookies": [],
+          "prevalence": 0.0573
+        }
+      ],
+      "n_trackers": 11,
+      "n_requests": 37
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.4
+}

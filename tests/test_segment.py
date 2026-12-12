@@ -48,3 +48,14 @@ def test_html_to_paragraphs_keeps_policy_text_only():
 def test_html_to_paragraphs_falls_back_to_body_without_main():
     html = "<html><body><div>We collect your email address when you register.</div></body></html>"
     assert html_to_paragraphs(html) == ["We collect your email address when you register."]
+
+
+def test_hidden_tooltips_and_escaped_html_are_dropped():
+    html = ("<main><p>We will not share your <a>personal information<span style='display:none'>"
+            "&lt;p&gt;Personal information means your name.&lt;/p&gt;&lt;a href='/d'&gt;Learn More&lt;/a&gt;</span></a>"
+            " with a third party except in limited circumstances.</p>"
+            "<p>Shown &lt;p&gt;definition&lt;/p&gt; text.</p></main>")
+    from policy_practice.claims.segment import html_to_paragraphs
+    assert html_to_paragraphs(html) == [
+        "We will not share your personal information with a third party except in limited circumstances.",
+        "Shown text."]

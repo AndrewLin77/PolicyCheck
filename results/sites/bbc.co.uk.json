@@ -3,7 +3,7 @@
   "url": "https://www.bbc.co.uk",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T02:34:10+00:00",
+  "generated_at": "2026-12-12T04:48:00+00:00",
   "policy_url": "https://www.bbc.com/pages/privacy-policy",
   "crawl": {
     "started_at": "2026-12-12T01:50:58+00:00",
@@ -6548,5 +6548,5 @@
       }
     }
   },
-  "seconds": 1.2
+  "seconds": 2.2
 }

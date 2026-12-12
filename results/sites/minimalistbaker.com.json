@@ -1,0 +1,6054 @@
+{
+  "site": "minimalistbaker.com",
+  "url": "https://minimalistbaker.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:34+00:00",
+  "policy_url": "https://minimalistbaker.com/privacy-policy",
+  "crawl": {
+    "started_at": "2026-12-12T04:37:01+00:00",
+    "final_url": "https://minimalistbaker.com/",
+    "pages_visited": [
+      "https://minimalistbaker.com/",
+      "https://minimalistbaker.com/recipe-index/",
+      "https://minimalistbaker.com/about/",
+      "https://minimalistbaker.com/shop/"
+    ],
+    "n_requests_total": 1990,
+    "n_third_party_requests": 1691,
+    "n_cookies": 306,
+    "errors": []
+  },
+  "trackers": {
+    "site": "minimalistbaker.com",
+    "site_owner": null,
+    "trackers": [
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 121,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "stats.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "pubads.g.doubleclick.net",
+          "googleads4.g.doubleclick.net",
+          "ad.doubleclick.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script",
+          "ping",
+          "document",
+          "other",
+          "image",
+          "fetch",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://stats.g.doubleclick.net/g/collect",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612090101/pubads_impl.js"
+        ],
+        "cookies": [
+          "IDE",
+          "APC"
+        ]
+      },
+      {
+        "domain": "adthrive.com",
+        "owner": "AdThrive",
+        "owner_id": "AdThrive, LLC",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0202,
+        "fingerprinting": 2,
+        "n_requests": 116,
+        "hosts": [
+          "ads.adthrive.com",
+          "logger.adthrive.com",
+          "prebid-o.production.adthrive.com",
+          "prebid.production.adthrive.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.adthrive.com/sites/5316a872208f222c05b9a55c/ads.min.js",
+          "https://ads.adthrive.com/http-api/cv2",
+          "https://ads.adthrive.com/api/v1/marmalade"
+        ],
+        "cookies": [
+          "adthrive_rnf",
+          "adt_i",
+          "uids"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 109,
+        "hosts": [
+          "pagead2.googlesyndication.com",
+          "8045b398edd17f01c287233d3b75a604.safeframe.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "ade.googlesyndication.com",
+          "fc4501a9baa0486117edf945ca3d1465.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "script",
+          "image",
+          "ping"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+          "https://8045b398edd17f01c287233d3b75a604.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 97,
+        "hosts": [
+          "raptive.solutions.cdn.optable.co",
+          "na.edge.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://raptive.solutions.cdn.optable.co/public-assets/raptive-sdk-qa-pr-91.js",
+          "https://na.edge.optable.co/config",
+          "https://us.edge.optable.co/config"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "flashtalking.com",
+        "owner": "Mediaocean",
+        "owner_id": "Mediaocean LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00893,
+        "fingerprinting": 2,
+        "n_requests": 72,
+        "hosts": [
+          "cdn.flashtalking.com",
+          "servedby.flashtalking.com",
+          "fm.flashtalking.com",
+          "img.flashtalking.com",
+          "d9.flashtalking.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image",
+          "xhr",
+          "fetch",
+          "stylesheet",
+          "font"
+        ],
+        "example_urls": [
+          "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.js",
+          "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603066-ftInsert.js",
+          "https://servedby.flashtalking.com/imp/8/308919;10603072;201;jsappend;18330;10603072/"
+        ],
+        "cookies": [
+          "flashtalkingad1",
+          "_D9J"
+        ]
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 69,
+        "hosts": [
+          "pixel.rubiconproject.com",
+          "prebid-server.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "beacon-iad6.rubiconproject.com",
+          "token.rubiconproject.com",
+          "eus.rubiconproject.com",
+          "pixel-us-west.rubiconproject.com",
+          "secure-assets.rubiconproject.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr",
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/token",
+          "https://prebid-server.rubiconproject.com/openrtb2/auction",
+          "https://fastlane.rubiconproject.com/a/api/fastlane.json"
+        ],
+        "cookies": [
+          "khaos",
+          "khaos_p",
+          "receive-cookie-deprecation",
+          "audit_p",
+          "audit"
+        ]
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 58,
+        "hosts": [
+          "hbopenbid.pubmatic.com",
+          "image8.pubmatic.com",
+          "image2.pubmatic.com",
+          "ads.pubmatic.com",
+          "st.pubmatic.com",
+          "ut.pubmatic.com",
+          "image6.pubmatic.com",
+          "simage2.pubmatic.com",
+          "image4.pubmatic.com",
+          "simage4.pubmatic.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document",
+          "fetch",
+          "script"
+        ],
+        "example_urls": [
+          "https://hbopenbid.pubmatic.com/translator",
+          "https://image8.pubmatic.com/AdServer/ImgSync",
+          "https://image2.pubmatic.com/AdServer/Pug"
+        ],
+        "cookies": [
+          "receive-cookie-deprecation",
+          "KADUSERCOOKIE",
+          "KRTBCOOKIE_80",
+          "SyncRTB4",
+          "KRTBCOOKIE_452",
+          "PugT",
+          "KRTBCOOKIE_377",
+          "pi",
+          "chkChromeAb67Sec",
+          "KRTBCOOKIE_148",
+          "SPugT",
+          "KRTBCOOKIE_1030",
+          "DPSync4",
+          "KRTBCOOKIE_860",
+          "KRTBCOOKIE_279",
+          "KRTBCOOKIE_1278",
+          "KRTBCOOKIE_22",
+          "KRTBCOOKIE_188",
+          "KRTBCOOKIE_52",
+          "KRTBCOOKIE_1323",
+          "KRTBCOOKIE_218",
+          "KRTBCOOKIE_466",
+          "KRTBCOOKIE_632",
+          "KRTBCOOKIE_32"
+        ]
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 54,
+        "hosts": [
+          "maestro-ue1.tps.dv.tech",
+          "cdn.dv.tech",
+          "vtrk.dv.tech"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/"
+        ],
+        "resource_types": [
+          "ping",
+          "script",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://maestro-ue1.tps.dv.tech/bsevent.gif",
+          "https://maestro-ue1.tps.dv.tech/event.png",
+          "https://cdn.dv.tech/vpaid/1.3.1/vpaid-transformer-no-csw.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 50,
+        "hosts": [
+          "z-na.amazon-adsystem.com",
+          "web.ads.aps.amazon-adsystem.com",
+          "client.aps.amazon-adsystem.com",
+          "web-cf-event-cell8001.ads.aps.amazon-adsystem.com",
+          "aax-events-cell02-cf.us-east.3px.axp.amazon-adsystem.com",
+          "aax-eu.amazon-adsystem.com",
+          "s.amazon-adsystem.com",
+          "ts.amazon-adsystem.com",
+          "aes.us-east.3px.axp.amazon-adsystem.com",
+          "vfw.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://z-na.amazon-adsystem.com/widgets/onejs",
+          "https://web.ads.aps.amazon-adsystem.com/e/pb/bid",
+          "https://client.aps.amazon-adsystem.com/prebid-creative.js"
+        ],
+        "cookies": [
+          "ad-privacy",
+          "ad-id"
+        ]
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 35,
+        "hosts": [
+          "match.adsrvr.org",
+          "direct.adsrvr.org",
+          "insight.adsrvr.org",
+          "enduser.adsrvr.org",
+          "wa2-bid.adsrvr.org",
+          "s.update.adsrvr.org"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid",
+          "https://direct.adsrvr.org/bid/bidder/cafemedia",
+          "https://match.adsrvr.org/track/cmf/generic"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 34,
+        "hosts": [
+          "rtb.openx.net",
+          "u.openx.net",
+          "ox-rtb-northamerica-northeast1.openx.net",
+          "us-u.openx.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.openx.net/openrtbb/prebidjs",
+          "https://rtb.openx.net/sync/prebid",
+          "https://u.openx.net/w/1.0/cm"
+        ],
+        "cookies": [
+          "i",
+          "pd"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 32,
+        "hosts": [
+          "htlb.casalemedia.com",
+          "dsum-sec.casalemedia.com",
+          "ssum.casalemedia.com",
+          "dsum.casalemedia.com",
+          "ssum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://htlb.casalemedia.com/openrtb/pbjs",
+          "https://dsum-sec.casalemedia.com/rum",
+          "https://ssum.casalemedia.com/usermatch"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 30,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 29,
+        "hosts": [
+          "s0.2mdn.net",
+          "gcdn.2mdn.net",
+          "rr4---sn-ab5l6nrr.c.2mdn.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "media",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://s0.2mdn.net/instream/video/client.js",
+          "https://gcdn.2mdn.net/api/manifest/hls_variant/source/web_video_ads/id/84c53b79c904c9ad/itag/0/playlist_type/LIVE/xpc/Eghovf3BOnoBAQ%3D%3D/ei/_xkXa9u7DY7aut0PnOzx2A8/susc/vsau/acao/yes/ctier/L/vprv/1/rqh/5/pacing/0/ip/0.0.0.0/ipbits/0/expire/3941124095/sparams/ip,ipbits,expire,source,id,itag,playlist_type,xpc,ei,susc,acao,ctier,vprv,rqh/signature/7D88F9A0907EA18807AAFBEF2AA5056BD9B7285DB15CFD105C594055488A4DAC.2889DC51F85BFCDCC937A90935DA5BAB00BAA8E8B5FCC83772EFECDE0FC787E5/key/us0/file/index.m3u8",
+          "https://gcdn.2mdn.net/api/manifest/hls_playlist/id/84c53b79c904c9ad/itag/91/source/web_video_ads/requiressl/yes/ratebypass/yes/pfa/1/goi/160/sgoap/clen%3D82678%3Bdur%3D13.421%3Bgir%3Dyes%3Bitag%3D139%3Blmt%3D1796675935596107/sgovp/clen%3D180097%3Bdur%3D13.304%3Bgir%3Dyes%3Bitag%3D160%3Blmt%3D1796676050218589/rqh/1/hls_chunk_host/rr4---sn-ab5l6nrr.c.2mdn.net/playlist_type/LIVE/xpc/Eghovf3BOnoBAQ%3D%3D/ei/_xkXa9u7DY7aut0PnOzx2A8/susc/vsau/acao/yes/ctier/L/vprv/1/initcwndbps/5564000/met/1797050162,/mh/tO/mip/130.245.192.7/mm/42/mn/sn-ab5l6nrr/ms/onc/mv/m/mvi/4/pl/17/rms/onc,onc/dover/6/txp/0000224/pacing/0/mt/1797049711/ip/0.0.0.0/ipbits/0/expire/3941124095/sparams/ip,ipbits,expire,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,sgovp,rqh,hls_chunk_host,playlist_type,xpc,ei,susc,acao,ctier,vprv,initcwndbps,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms/signature/9035D1EABBBA6B07B319D0C391E7EE2606071E2C.2C10272A570C91DB47D1399E8330BA230B60A5E4/key/dg_yt0/playlist/index.m3u8"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 28,
+        "hosts": [
+          "ads.yieldmo.com",
+          "s.update.tas.yieldmo.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "script",
+          "xhr",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://ads.yieldmo.com/pbsync",
+          "https://ads.yieldmo.com/v000/t_tkr/ev",
+          "https://s.update.tas.yieldmo.com/2/518423/analytics.js"
+        ],
+        "cookies": [
+          "yieldmo_id"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 27,
+        "hosts": [
+          "bh.contextweb.com",
+          "ma2-tr.contextweb.com",
+          "lga-bh.contextweb.com",
+          "sjc-bh.contextweb.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "script",
+          "ping"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset",
+          "https://ma2-tr.contextweb.com/dr",
+          "https://ma2-tr.contextweb.com/bh/it"
+        ],
+        "cookies": [
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part",
+          "ccpa",
+          "gpp"
+        ]
+      },
+      {
+        "domain": "innovid.com",
+        "owner": "Innovid Media",
+        "owner_id": "Innovid Media",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.001,
+        "fingerprinting": 1,
+        "n_requests": 27,
+        "hosts": [
+          "s-static.innovid.com",
+          "rtr.innovid.com",
+          "s.innovid.com",
+          "ag.innovid.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "stylesheet",
+          "image",
+          "media"
+        ],
+        "example_urls": [
+          "https://s-static.innovid.com/mobileapps/s/js/vpaid/25jbh8",
+          "https://rtr.innovid.com/observe-topics.html",
+          "https://s-static.innovid.com/mobileapps/s/js/vpaid/25jbh8.css"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 25,
+        "hosts": [
+          "cdn.doubleverify.com",
+          "rtb0.doubleverify.com",
+          "tps.doubleverify.com",
+          "vast.doubleverify.com",
+          "tpsc-video-ue.doubleverify.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.doubleverify.com/dvbm.js",
+          "https://rtb0.doubleverify.com/verify.js",
+          "https://tps.doubleverify.com/visit.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 25,
+        "hosts": [
+          "idx.liadm.com",
+          "rp.liadm.com",
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://idx.liadm.com/idex/unknown/any",
+          "https://rp.liadm.com/j",
+          "https://i.liadm.com/s/88342"
+        ],
+        "cookies": [
+          "_li_ss",
+          "lidid"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 22,
+        "hosts": [
+          "tlx.3lift.com",
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://tlx.3lift.com/header/auction",
+          "https://eb2.3lift.com/sync",
+          "https://eb2.3lift.com/sync/google/demand"
+        ],
+        "cookies": [
+          "sync",
+          "tluid"
+        ]
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 22,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5",
+          "3pi"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 20,
+        "hosts": [
+          "ssb-global.smartadserver.com",
+          "ssbsync-global.smartadserver.com",
+          "rtb-csync.smartadserver.com",
+          "ssbsync.smartadserver.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ssb-global.smartadserver.com/api/bid",
+          "https://ssbsync-global.smartadserver.com/api/sync",
+          "https://rtb-csync.smartadserver.com/redir"
+        ],
+        "cookies": [
+          "pid",
+          "csync"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 18,
+        "hosts": [
+          "ib.adnxs.com",
+          "secure.adnxs.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/ut/v3/prebid",
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/setuid"
+        ],
+        "cookies": [
+          "icu",
+          "XANDR_PANID",
+          "uuid2",
+          "anj",
+          "uids"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 17,
+        "hosts": [
+          "x.bidswitch.net",
+          "r.bidswitch.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync",
+          "https://r.bidswitch.net/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "ay.delivery",
+        "owner": "Assertive Yield",
+        "owner_id": "Assertive Yield B.V.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0212,
+        "fingerprinting": 2,
+        "n_requests": 16,
+        "hosts": [
+          "pbs-raptive-us.ay.delivery"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pbs-raptive-us.ay.delivery/cookie_sync",
+          "https://pbs-raptive-us.ay.delivery/openrtb2/auction",
+          "https://pbs-raptive-us.ay.delivery/setuid"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "pushengage.com",
+        "owner": "Ravi Trivedi",
+        "owner_id": "Ravi Trivedi",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000576,
+        "fingerprinting": 2,
+        "n_requests": 16,
+        "hosts": [
+          "clientcdn.pushengage.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://clientcdn.pushengage.com/sdks/pushengage-web-sdk.js",
+          "https://clientcdn.pushengage.com/sdks/pushengage-sdk-style.css",
+          "https://clientcdn.pushengage.com/v1/sdk-app-data/6773a9b9-4972-47ce-95ab-30a14f75"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "ups.analytics.yahoo.com",
+          "pbs.yahoo.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58404/fed",
+          "https://pbs.yahoo.com/setuid",
+          "https://ups.analytics.yahoo.com/ups/58932/cms"
+        ],
+        "cookies": [
+          "A3",
+          "uids",
+          "IDSYNC"
+        ]
+      },
+      {
+        "domain": "presage.io",
+        "owner": "Ogury",
+        "owner_id": "Ogury Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0253,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "dsp-2.presage.io",
+          "ms-cookie-sync.presage.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://dsp-2.presage.io/sync",
+          "https://dsp-2.presage.io/ul_cb/sync",
+          "https://ms-cookie-sync.presage.io/user-sync.html"
+        ],
+        "cookies": [
+          "presage-ssp",
+          "presage-freshness"
+        ]
+      },
+      {
+        "domain": "slickstream.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00704,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "app.slickstream.com",
+          "c01f.app.slickstream.com",
+          "c.slickstream.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://app.slickstream.com/d/page-boot-data",
+          "https://c01f.app.slickstream.com/d/page-boot-data",
+          "https://c.slickstream.com/app/3.1.26/boot-loader.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 13,
+        "hosts": [
+          "pandg.tapad.com",
+          "pixel.tapad.com",
+          "tag.tapad.com",
+          "tag-ipv46.tapad.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://pandg.tapad.com/tag",
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/push"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "prebid.a-mo.net",
+          "sync.a-mo.net",
+          "use3-sync.a-mo.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid.a-mo.net/isyn",
+          "https://sync.a-mo.net/getuid",
+          "https://use3-sync.a-mo.net/setuid"
+        ],
+        "cookies": [
+          "_sv3_isyn",
+          "p_sv3_isyn",
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2",
+          "_sv3_7",
+          "p_sv3_7",
+          "_sv3_0",
+          "p_sv3_0",
+          "_sv3_11",
+          "p_sv3_11",
+          "_sv3_17",
+          "p_sv3_17",
+          "_sv3_13",
+          "p_sv3_13",
+          "_sv3_6",
+          "p_sv3_6",
+          "_sv3_3",
+          "p_sv3_3",
+          "_sv3_14",
+          "p_sv3_14",
+          "_sv3_4",
+          "p_sv3_4"
+        ]
+      },
+      {
+        "domain": "typekit.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.0641,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "use.typekit.net",
+          "p.typekit.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "stylesheet",
+          "font"
+        ],
+        "example_urls": [
+          "https://use.typekit.net/gve5orh.css",
+          "https://p.typekit.net/p.css",
+          "https://use.typekit.net/af/59297e/000000000000000000013036/27/l"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gumgum.com",
+        "owner": "GumGum",
+        "owner_id": "GumGum",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0478,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "g2.gumgum.com",
+          "rtb.gumgum.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://g2.gumgum.com/hbid/imp",
+          "https://rtb.gumgum.com/getuid/id5"
+        ],
+        "cookies": [
+          "vst"
+        ]
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "krk2.kargo.com",
+          "crb.kargo.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://krk2.kargo.com/api/v1/prebid",
+          "https://crb.kargo.com/api/v1/dsync/PulsePoint"
+        ],
+        "cookies": [
+          "ktcid"
+        ]
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 9,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmpssp",
+          "https://sync.1rx.io/usersync/rubicon/MXJX9LW0-P-AXUG",
+          "https://sync.1rx.io/usersync2/rmphb"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=96678&dpuuid=NMkdCSoK4zQO",
+          "https://dpm.demdex.net/ibs:dpid=96678&dpuuid=UQcxwBlPtE4E",
+          "https://dpm.demdex.net/ibs:dpid=96678&dpuuid=WNsO8m8n5ir4"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/usync/",
+          "https://onetag-sys.com/match/"
+        ],
+        "cookies": [
+          "OTP"
+        ]
+      },
+      {
+        "domain": "tagsrvcs.com",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000144,
+        "fingerprinting": 0,
+        "n_requests": 9,
+        "hosts": [
+          "tagsrvcs.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://tagsrvcs.com/clk/239521/emg.gif",
+          "https://tagsrvcs.com/clk/239521/gate",
+          "https://tagsrvcs.com/clk/239521/evt.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/ie",
+          "https://match.prod.bidr.io/cookie-sync/rp",
+          "https://match.prod.bidr.io/cookie-sync/pm"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "prebid-match.dotomi.com",
+          "pulsepoint-match.dotomi.com",
+          "pubmatic-match.dotomi.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://prebid-match.dotomi.com/match/bounce/current",
+          "https://pulsepoint-match.dotomi.com/match/bounce/current",
+          "https://pubmatic-match.dotomi.com/match/bounce/current"
+        ],
+        "cookies": [
+          "DotomiTest"
+        ]
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "prebid.id5-tech.io",
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.id5-tech.io/v1/config",
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/367"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io",
+          "ats-wrapper.privacymanager.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/69e75073-3763-483e-a64c-0d281bfd9225/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "gum.criteo.com",
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json",
+          "https://dis.criteo.com/dis/usersync.aspx"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css",
+          "https://fonts.googleapis.com/css2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "exchange.postrelease.com",
+          "jadserve.postrelease.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://exchange.postrelease.com/prebid",
+          "https://jadserve.postrelease.com/suid/101787",
+          "https://jadserve.postrelease.com/suid/102003"
+        ],
+        "cookies": [
+          "visitor",
+          "status",
+          "ver"
+        ]
+      },
+      {
+        "domain": "syncingbridge.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0211,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "syncingbridge.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://syncingbridge.com/user",
+          "https://syncingbridge.com/userBack"
+        ],
+        "cookies": [
+          "uid",
+          "ssplink",
+          "gdpr",
+          "ids",
+          "did",
+          "new"
+        ]
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "a.teads.tv",
+          "sync.teads.tv"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://a.teads.tv/hb/bid-request",
+          "https://sync.teads.tv/um",
+          "https://sync.teads.tv/um/report"
+        ],
+        "cookies": [
+          "tt_viewer"
+        ]
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-123540e0-0ac1-4cf7-b6f3-d152e568d02f-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "googletagservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0216,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "www.googletagservices.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagservices.com/dcm/dcmads.js",
+          "https://www.googletagservices.com/dcm/impl_v107.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/sourcesans3/v20/nwpStKy2OAdR1K-IwhWudF-R3w8aZQ.woff2",
+          "https://fonts.gstatic.com/s/sourcesans3/v20/nwpMtKy2OAdR1K-IwhWudF-R3woqZ-LY.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imasdk.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0427,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "imasdk.googleapis.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+          "https://imasdk.googleapis.com/js/core/bridge3.802.1_en.html",
+          "https://imasdk.googleapis.com/js/sdkloader/loader.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ns1p.net",
+        "owner": "NSONE",
+        "owner_id": "NSONE Inc",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 1.37e-05,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "pp-m.ns1p.net",
+          "c.ns1p.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "script"
+        ],
+        "example_urls": [
+          "https://pp-m.ns1p.net/a/l.gif",
+          "http://c.ns1p.net/p.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "raptive.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0193,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "stormgate.production.raptive.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://stormgate.production.raptive.com/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "api.rlcdn.com",
+          "di.rlcdn.com",
+          "id.rlcdn.com",
+          "idsync.rlcdn.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope",
+          "https://di.rlcdn.com/api/segment",
+          "https://id.rlcdn.com/709414.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/ix.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume",
+          "https://beacon.lynx.cognitivlabs.com/pbmtc.gif"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid",
+          "https://px.ads.linkedin.com/db_sync"
+        ],
+        "cookies": [
+          "li_sugr",
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "rtb-use.mfadsrvr.com",
+          "rtb.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb-use.mfadsrvr.com/sync",
+          "https://rtb-use.mfadsrvr.com/ul_cb/sync",
+          "https://rtb.mfadsrvr.com/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel-index",
+          "https://www.temu.com/api/adx/cm/pixel-pubmatic",
+          "https://www.temu.com/api/adx/cm/pixel"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "thrtle.com",
+        "owner": "Throtle",
+        "owner_id": "Throtle",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0172,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "thrtle.com",
+          "nlsn.thrtle.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtle.com/sync",
+          "https://nlsn.thrtle.com/sync"
+        ],
+        "cookies": [
+          "mc",
+          "sc"
+        ]
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "lexicon.33across.com",
+          "ssc-cms.33across.com",
+          "et-c-ash.33across.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://lexicon.33across.com/v1/envelope",
+          "https://ssc-cms.33across.com/ps/",
+          "https://et-c-ash.33across.com/match"
+        ],
+        "cookies": [
+          "33x_ps"
+        ]
+      },
+      {
+        "domain": "adform.net",
+        "owner": "Adform",
+        "owner_id": "Adform A/S",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "cm.adform.net",
+          "c1.adform.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm.adform.net/cookie",
+          "https://c1.adform.net/serving/cookie/match",
+          "https://c1.adform.net/serving/cookie/match/"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "cafemedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00254,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "pandaproxy.production.cafemedia.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://pandaproxy.production.cafemedia.com/topics/clickstream-event"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "connatix.com",
+        "owner": "Connatix",
+        "owner_id": "Connatix",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0129,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "capi.connatix.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://capi.connatix.com/us/pixel"
+        ],
+        "cookies": [
+          "cnx_userId"
+        ]
+      },
+      {
+        "domain": "convertkit.com",
+        "owner": "Kit",
+        "owner_id": "Kit, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00117,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "f.convertkit.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://f.convertkit.com/ckjs/ck.6.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/id5PrebidModule.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ftstatic.com",
+        "owner": "Mediaocean",
+        "owner_id": "Mediaocean LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00327,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "ajs-assets.ftstatic.com",
+          "agen-assets.ftstatic.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ajs-assets.ftstatic.com/ftUtils.js",
+          "https://agen-assets.ftstatic.com/display/10603072/5883019.json",
+          "https://agen-assets.ftstatic.com/display/10603066/5894417.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "analytics.google.com",
+          "www.google.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document"
+        ],
+        "example_urls": [
+          "https://analytics.google.com/g/collect",
+          "https://www.google.com/recaptcha/api2/aframe"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/@id5io/id5-api.js@1/build/dist/id5-prebid-enabler.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.jwplayer.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.jwplayer.com/v2/playlists/7c0MWARI"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "kit.com",
+        "owner": "Kit",
+        "owner_id": "Kit, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0052,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "minimalistbaker.kit.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://minimalistbaker.kit.com/gwk0aYXDPoFoxlXyr1zW-recommendations.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ap.lijit.com",
+          "ce.lijit.com",
+          "bb.lijit.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ap.lijit.com/pixel",
+          "https://ce.lijit.com/merge",
+          "https://bb.lijit.com/dsp/google/pixelmatch"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cs.media.net",
+          "hbx.media.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.media.net/cksync.php",
+          "https://hbx.media.net/cksync.php",
+          "https://cs.media.net/cksync"
+        ],
+        "cookies": [
+          "visitor-id",
+          "data-p"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "t.adx.opera.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "pghub.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0203,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "pghub.io",
+          "feed.pghub.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://pghub.io/js/pandg-sdk.js",
+          "https://feed.pghub.io/tag"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-i-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-i-i-1.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-i-1.net/builds/core/64fa2fa/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/68090af/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/742dc13/html/i.html"
+        ],
+        "cookies": [
+          "adt_i"
+        ]
+      },
+      {
+        "domain": "rapt-i-rnf-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-i-rnf-1.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-rnf-1.net/rnf/64fa2fa/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/68090af/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/742dc13/rnf.html"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "raptivecdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.02,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "bd.raptivecdn.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bd.raptivecdn.com/cf/bd.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rezync.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0201,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "live.rezync.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.rezync.com/sync",
+          "https://live.rezync.com/pixel"
+        ],
+        "cookies": [
+          "zync-uuid",
+          "sd-session-id"
+        ]
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "prebid.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/"
+        ],
+        "cookies": [
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "script.ac",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00428,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "sonar.script.ac",
+          "cadmus2.script.ac"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://sonar.script.ac/c239521/coo.js",
+          "https://cadmus2.script.ac/s/fs01/main.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sharethrough.com",
+        "owner": "Sharethrough",
+        "owner_id": "Sharethrough, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0278,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "match.sharethrough.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.sharethrough.com/sync/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/pubmatic",
+          "https://um.simpli.fi/pm_match",
+          "https://um.simpli.fi/ox_match"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "sitescout.com",
+        "owner": "Centro",
+        "owner_id": "Centro, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "pixel-sync.sitescout.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel-sync.sitescout.com/dmp/pixelSync"
+        ],
+        "cookies": [
+          "ssi",
+          "_ssuma"
+        ]
+      },
+      {
+        "domain": "tq-tungsten.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000885,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "www.btd-cmh.tq-tungsten.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://www.btd-cmh.tq-tungsten.com/collect/3pEvent",
+          "https://www.btd-cmh.tq-tungsten.com/log/3pCsmEvent"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "turn.com",
+        "owner": "Amobee",
+        "owner_id": "Amobee, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0513,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ad.turn.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ad.turn.com/r/cs"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "wppresolve.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "api.raptive.wppresolve.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/",
+          "https://minimalistbaker.com/shop/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.raptive.wppresolve.com/get_cohorts"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "aa.agkn.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://aa.agkn.com/adscores/g.pixel"
+        ],
+        "cookies": [
+          "ab"
+        ]
+      },
+      {
+        "domain": "b2c.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0017,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "api.b2c.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://api.b2c.com/api/init-31377as4lqmsvjeho7fp.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/prebid",
+          "https://tr.blismedia.com/v1/api/sync/AdxPixel"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "user-sync.fwmrm.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://user-sync.fwmrm.net/ad/u"
+        ],
+        "cookies": [
+          "_uid"
+        ]
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "thrtl.redinuid.imrworldwide.com",
+          "secure-gl.imrworldwide.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtl.redinuid.imrworldwide.com/thrtl",
+          "https://secure-gl.imrworldwide.com/cgi-bin/m"
+        ],
+        "cookies": [
+          "IMRID"
+        ]
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "rapt-c-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "ads.rapt-c-1.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/",
+          "https://minimalistbaker.com/about/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-1.net/abd/abd.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "euds",
+          "rud",
+          "ruds",
+          "eud"
+        ]
+      },
+      {
+        "domain": "seedtag.com",
+        "owner": "SEEDTAG ADVERTISING",
+        "owner_id": "SEEDTAG ADVERTISING S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0346,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "s.seedtag.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.seedtag.com/cs/cookiesync/Rubicon",
+          "https://s.seedtag.com/cs/cookiesync/id5",
+          "https://s.seedtag.com/cs/cookiesync/google"
+        ],
+        "cookies": [
+          "st_cs",
+          "st_csd",
+          "st_uid",
+          "st_usi"
+        ]
+      },
+      {
+        "domain": "servedbyopenx.org",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 1.37e-05,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "s.ads.servedbyopenx.org"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.ads.servedbyopenx.org/2/845163/analytics.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "taboola.com",
+        "owner": "Taboola",
+        "owner_id": "Taboola, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0275,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "trc.taboola.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trc.taboola.com/sg/rtb-pulsepoint-network/1/rtb-h/",
+          "https://trc.taboola.com/sg/google-authorized-buyers/1/cm"
+        ],
+        "cookies": [
+          "t_gid",
+          "t_pt_gid"
+        ]
+      },
+      {
+        "domain": "tremorhub.com",
+        "owner": "Telaria",
+        "owner_id": "Telaria",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00951,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "partners.tremorhub.com",
+          "google.partners.tremorhub.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://partners.tremorhub.com/sync",
+          "https://google.partners.tremorhub.com/sync"
+        ],
+        "cookies": [
+          "tvid",
+          "tv_UIDF",
+          "tvssa"
+        ]
+      },
+      {
+        "domain": "360yield.com",
+        "owner": "Improve Digital",
+        "owner_id": "Improve Digital BV",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0428,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "dsp.360yield.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dsp.360yield.com/dsp_match/275",
+          "https://dsp.360yield.com/ul_cb/dsp_match/275"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "a-mx.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "id.a-mx.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://id.a-mx.com/u",
+          "https://id.a-mx.com/sync"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "admanmedia.com",
+        "owner": "ADman Media",
+        "owner_id": "ADman Media",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cs.admanmedia.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.admanmedia.com/73c1e1bfc3bde354d60b80e601ae3914.gif",
+          "https://cs.admanmedia.com/2e2cd80ed2c36fa49cf9580703081ade.gif"
+        ],
+        "cookies": [
+          "admtr",
+          "ac_r"
+        ]
+      },
+      {
+        "domain": "bluevoox.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00937,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "ogury.cm.bluevoox.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ogury.cm.bluevoox.com/pixel",
+          "https://ogury.cm.bluevoox.com/cm"
+        ],
+        "cookies": [
+          "BSXUID"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "id.crwdcntrl.net",
+          "sync.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id",
+          "https://sync.crwdcntrl.net/qmap"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://match.deepintent.com/usersync/141",
+          "https://match.deepintent.com/usersync/108/"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "eskimi.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.017,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "ittpx.eskimi.com",
+          "ittpx-us-e.eskimi.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ittpx.eskimi.com/sync",
+          "https://ittpx-us-e.eskimi.com/sync"
+        ],
+        "cookies": [
+          "__eDId",
+          "__eDSync"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync-tm.everesttech.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync-tm.everesttech.net/upi/pid/b9pj45k4",
+          "https://sync-tm.everesttech.net/ct/upi/pid/b9pj45k4"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "intentiq.com",
+        "owner": "Almondnet Group",
+        "owner_id": "Almondnet Group",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.intentiq.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet"
+        ],
+        "cookies": [
+          "IQver",
+          "intentIQCDate",
+          "intentIQ",
+          "IQPData"
+        ]
+      },
+      {
+        "domain": "iqzone.com",
+        "owner": "IQzone",
+        "owner_id": "IQzone Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000563,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cs.iqzone.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.iqzone.com/b410eef59a43f3503bea0d01cf0ef564.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "liftdsp.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00416,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "pool.liftdsp.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pool.liftdsp.com/sync",
+          "https://pool.liftdsp.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "lkqd.net",
+        "owner": "Nexstar Media Group",
+        "owner_id": "Nexstar Media Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00957,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cs.lkqd.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.lkqd.net/cs"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mxptint.net",
+        "owner": "Valassis Digital",
+        "owner_id": "Valassis Digital",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00326,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pmp.mxptint.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pmp.mxptint.net/sn.ashx"
+        ],
+        "cookies": [
+          "mxpim"
+        ]
+      },
+      {
+        "domain": "outbrain.com",
+        "owner": "Outbrain",
+        "owner_id": "Outbrain",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0361,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "b1sync.outbrain.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b1sync.outbrain.com/usersync/ogury/"
+        ],
+        "cookies": [
+          "obuid"
+        ]
+      },
+      {
+        "domain": "plusoneads.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00793,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.plusoneads.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.plusoneads.com/sync/out/adaptmx",
+          "https://sync.plusoneads.com/sync/in"
+        ],
+        "cookies": [
+          "rxs_p_adaptmx",
+          "rxs_b_mediaforce",
+          "rxid"
+        ]
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/dpixel"
+        ],
+        "cookies": [
+          "mc",
+          "sp"
+        ]
+      },
+      {
+        "domain": "richaudience.com",
+        "owner": "Rich Audience",
+        "owner_id": "Rich Audience Technologies",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0259,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.richaudience.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.richaudience.com/f7872c90c5d3791e2b51f7edce1a0a5d/"
+        ],
+        "cookies": [
+          "pdid"
+        ]
+      },
+      {
+        "domain": "smaato.net",
+        "owner": "Smaato",
+        "owner_id": "Smaato Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0265,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "s.ad.smaato.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.ad.smaato.net/c/"
+        ],
+        "cookies": [
+          "SCMoverwolf",
+          "SCM",
+          "SCM1172",
+          "SCMkuz"
+        ]
+      },
+      {
+        "domain": "sonobi.com",
+        "owner": "Sonobi",
+        "owner_id": "Sonobi, Inc",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0371,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.go.sonobi.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.go.sonobi.com/us"
+        ],
+        "cookies": [
+          "__uis",
+          "HAPLB8G"
+        ]
+      },
+      {
+        "domain": "tribalfusion.com",
+        "owner": "Exponential Interactive",
+        "owner_id": "Exponential Interactive Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00972,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "a.tribalfusion.com",
+          "s.tribalfusion.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://a.tribalfusion.com/i.match",
+          "https://s.tribalfusion.com/z/i.match"
+        ],
+        "cookies": [
+          "ANON_ID"
+        ]
+      },
+      {
+        "domain": "truste.com",
+        "owner": "TrustArc",
+        "owner_id": "TrustArc Inc.",
+        "categories": [
+          "Badge"
+        ],
+        "purposes": [],
+        "prevalence": 0.00719,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "choices.truste.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://choices.truste.com/ca"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ymmobi.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0149,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "gw-iad-bid.ymmobi.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/",
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gw-iad-bid.ymmobi.com/adx/user/sync"
+        ],
+        "cookies": [
+          "ym_user_cookie"
+        ]
+      },
+      {
+        "domain": "4dex.io",
+        "owner": "Adagio",
+        "owner_id": "Adagio",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00987,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "u.4dex.io"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://u.4dex.io/ob/usync"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "acuityplatform.com",
+        "owner": "AcuityAds",
+        "owner_id": "AcuityAds",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00725,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ums.acuityplatform.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ums.acuityplatform.com/tum"
+        ],
+        "cookies": [
+          "auid"
+        ]
+      },
+      {
+        "domain": "adentifi.com",
+        "owner": "AdTheorent",
+        "owner_id": "AdTheorent Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "rtb.adentifi.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.adentifi.com/CookieSyncPubMatic&gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid="
+        ],
+        "cookies": [
+          "adtheorent[cuid]"
+        ]
+      },
+      {
+        "domain": "adserv-us.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00123,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "us.adserv-us.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us.adserv-us.com/google/cookie-match"
+        ],
+        "cookies": [
+          "__Host-ob-bb4e9c959996bf88e2d4cb0cf9815283"
+        ]
+      },
+      {
+        "domain": "amxrtb.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.016,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "a.amxrtb.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://a.amxrtb.com/js/cframe.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "aniview.com",
+        "owner": "ANIVIEW",
+        "owner_id": "ANIVIEW LTD",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00264,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "sync.aniview.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.aniview.com/cookiesyncendpoint"
+        ],
+        "cookies": [
+          "1_C_48"
+        ]
+      },
+      {
+        "domain": "appier.net",
+        "owner": "Appier",
+        "owner_id": "Appier Group, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00741,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "a.c.appier.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.c.appier.net/gcm"
+        ],
+        "cookies": [
+          "_auid"
+        ]
+      },
+      {
+        "domain": "bttrack.com",
+        "owner": "Bidtellect",
+        "owner_id": "Bidtellect, Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00689,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "bttrack.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bttrack.com/pixel/cookiesync"
+        ],
+        "cookies": [
+          "GLOBALID"
+        ]
+      },
+      {
+        "domain": "chocolateplatform.com",
+        "owner": "Vdopia",
+        "owner_id": "Vdopia Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00933,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cpm.chocolateplatform.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cpm.chocolateplatform.com/user-sync"
+        ],
+        "cookies": [
+          "ADKUID"
+        ]
+      },
+      {
+        "domain": "ingage.tech",
+        "owner": "Insticator",
+        "owner_id": "Insticator",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0269,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.ingage.tech"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ingage.tech/"
+        ],
+        "cookies": [
+          "instUid"
+        ]
+      },
+      {
+        "domain": "inmobi.com",
+        "owner": "InMobi",
+        "owner_id": "InMobi Pte Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0364,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mweb.ck.inmobi.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mweb.ck.inmobi.com/sync/3"
+        ],
+        "cookies": [
+          "idsp_c"
+        ]
+      },
+      {
+        "domain": "insightexpressai.com",
+        "owner": "Kantar Operations",
+        "owner_id": "Kantar Operations",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00413,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "secure.insightexpressai.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure.insightexpressai.com/adServer/adServerESI.aspx"
+        ],
+        "cookies": [
+          "IXAI90034",
+          "DW",
+          "DW_Time",
+          "TID"
+        ]
+      },
+      {
+        "domain": "ispot.tv",
+        "owner": "iSpot.tv",
+        "owner_id": "iSpot.tv",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00257,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pi.ispot.tv"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pi.ispot.tv/v2/TC-3541-1.gif"
+        ],
+        "cookies": [
+          "pt"
+        ]
+      },
+      {
+        "domain": "krushmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0059,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.krushmedia.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://cs.krushmedia.com/iframe/6307ddc2d7019ef262eac42d7cbd82f0"
+        ],
+        "cookies": [
+          "krm_usr",
+          "krm_r"
+        ]
+      },
+      {
+        "domain": "kueezrtb.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "sync.kueezrtb.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.kueezrtb.com/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.mathtag.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/setuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "primis.tech",
+        "owner": "McCann",
+        "owner_id": "McCann Disciplines Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0112,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "live.primis.tech"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.primis.tech/live/liveCS.php"
+        ],
+        "cookies": [
+          "csuuid"
+        ]
+      },
+      {
+        "domain": "raptivecdn.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00109,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.raptivecdn.net"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ads.raptivecdn.net/api/v2/liveramp/envelope"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rtb.mx",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00282,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "id.rtb.mx"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://id.rtb.mx/rum"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "rtbscale.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "t.rtbscale.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.rtbscale.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "tappx.com",
+        "owner": "Tappx",
+        "owner_id": "Tappcelator Media S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00495,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ssp.api.tappx.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssp.api.tappx.com/cs/usersync.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "theagenticx.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.theagenticx.ai"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.theagenticx.ai/sync"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "travelaudience.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00498,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.travelaudience.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.travelaudience.com/google_pixel"
+        ],
+        "cookies": [
+          "_tracker"
+        ]
+      },
+      {
+        "domain": "trustarc.com",
+        "owner": "TrustArc",
+        "owner_id": "TrustArc Inc.",
+        "categories": [
+          "Badge"
+        ],
+        "purposes": [],
+        "prevalence": 0.00957,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "choices.trustarc.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://choices.trustarc.com/get"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "trustedstack.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0243,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "hb.trustedstack.com"
+        ],
+        "pages": [
+          "https://minimalistbaker.com/recipe-index/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://hb.trustedstack.com/cksync.php"
+        ],
+        "cookies": [
+          "visitor-id"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {
+      "amx1.net": 1
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "doubleclick.net",
+        "adthrive.com",
+        "googlesyndication.com",
+        "flashtalking.com",
+        "rubiconproject.com",
+        "pubmatic.com",
+        "amazon-adsystem.com",
+        "adsrvr.org",
+        "openx.net",
+        "casalemedia.com",
+        "2mdn.net",
+        "yieldmo.com",
+        "contextweb.com",
+        "innovid.com",
+        "doubleverify.com",
+        "liadm.com",
+        "3lift.com",
+        "id5-sync.com",
+        "smartadserver.com",
+        "adnxs.com",
+        "bidswitch.net",
+        "yahoo.com",
+        "tapad.com",
+        "gumgum.com",
+        "kargo.com",
+        "1rx.io",
+        "demdex.net",
+        "bidr.io",
+        "dotomi.com",
+        "criteo.com",
+        "postrelease.com",
+        "teads.tv",
+        "unrulymedia.com",
+        "googletagservices.com",
+        "rlcdn.com",
+        "stackadapt.com",
+        "linkedin.com",
+        "mfadsrvr.com",
+        "thrtle.com",
+        "33across.com",
+        "adform.net",
+        "creativecdn.com",
+        "google.com",
+        "googletagmanager.com",
+        "jwplayer.com",
+        "lijit.com",
+        "media.net",
+        "rezync.com",
+        "rkdms.com",
+        "sharethrough.com",
+        "simpli.fi",
+        "sitescout.com",
+        "turn.com",
+        "agkn.com",
+        "blismedia.com",
+        "fwmrm.net",
+        "imrworldwide.com",
+        "ipredictive.com",
+        "pippio.com",
+        "rfihub.com",
+        "taboola.com",
+        "tremorhub.com",
+        "360yield.com",
+        "crwdcntrl.net",
+        "deepintent.com",
+        "everesttech.net",
+        "intentiq.com",
+        "lkqd.net",
+        "mxptint.net",
+        "outbrain.com",
+        "quantserve.com",
+        "smaato.net",
+        "sonobi.com",
+        "tribalfusion.com",
+        "acuityplatform.com",
+        "adentifi.com",
+        "appier.net",
+        "bttrack.com",
+        "insightexpressai.com",
+        "ispot.tv",
+        "loopme.me",
+        "mathtag.com"
+      ],
+      "analytics": [
+        "flashtalking.com",
+        "pubmatic.com",
+        "openx.net",
+        "casalemedia.com",
+        "contextweb.com",
+        "liadm.com",
+        "yahoo.com",
+        "scorecardresearch.com",
+        "tapad.com",
+        "1rx.io",
+        "demdex.net",
+        "criteo.com",
+        "postrelease.com",
+        "teads.tv",
+        "unrulymedia.com",
+        "googletagservices.com",
+        "rlcdn.com",
+        "stackadapt.com",
+        "linkedin.com",
+        "thrtle.com",
+        "33across.com",
+        "adform.net",
+        "googletagmanager.com",
+        "jwplayer.com",
+        "lijit.com",
+        "rkdms.com",
+        "simpli.fi",
+        "sitescout.com",
+        "blismedia.com",
+        "fwmrm.net",
+        "imrworldwide.com",
+        "rfihub.com",
+        "taboola.com",
+        "360yield.com",
+        "crwdcntrl.net",
+        "deepintent.com",
+        "everesttech.net",
+        "intentiq.com",
+        "lkqd.net",
+        "mxptint.net",
+        "outbrain.com",
+        "quantserve.com",
+        "smaato.net",
+        "appier.net",
+        "bttrack.com",
+        "insightexpressai.com",
+        "ispot.tv",
+        "loopme.me",
+        "mathtag.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\minimalistbaker.com.html",
+    "n_paragraphs": 53,
+    "sharing_paragraphs": [
+      {
+        "idx": 20,
+        "text": "Interest-Based Advertising\nAdvertising Privacy Statement\nThis Site is affiliated with CMI Marketing, Inc., d/b/a CafeMedia (“CafeMedia”) for the purposes of placing advertising on the Site, and CafeMedia will collect and use certain data for advertising purposes. To learn more about CafeMedia’s data usage, click here: www.cafemedia.com/publisher-advertising-privacy-policy"
+      },
+      {
+        "idx": 21,
+        "text": "This Site is affiliated with AdThrive, LLC (“AdThrive”) for the purposes of placing advertising on the Site. AdThrive uses standard and widely-available tools for the placement and serving of ads, including those provided by Google, Inc. and its affiliates. We publish interest-based advertisements on the Site; that is, ads that are tailored to reflect your interests. To help understand your interests, AdThrive, Google and our other advertising partners will track your behavior on our website and on other websites across the Internet using cookies."
+      },
+      {
+        "idx": 22,
+        "text": "By using this Site, you consent to the use of such cookies and the sharing of data captured by such cookies with AdThrive, Google, and our other third party partners. You can view, delete or add interest categories associated with your browser by visiting: https://adssettings.google.com. You can also opt out of the network cookie using those settings or using the Network Advertising Initiative’s multi-cookie opt-out mechanism at: http://optout.networkadvertising.org. However, these opt-out mechanisms themselves use cookies, and if you clear the cookies from your browser your opt-out will not be maintained."
+      },
+      {
+        "idx": 26,
+        "text": "Your email address may also be shared with the technology provider we use in connection with the purposes for which you provided it, and that technology provider may also contact you from time to time."
+      },
+      {
+        "idx": 30,
+        "text": "We may use third parties to provide the functionality to allow you to register for the Site or services, in which case the third party will also have access to your information. Otherwise, we will not provide any personally-identifying information about you to third parties, except if required by law."
+      },
+      {
+        "idx": 32,
+        "text": "Transactional Data\nWe may process information relating to transactions, including purchases of goods and services, that you enter into with us and/or through our Site (“Transactional Data“). The Transactional Data may include your contact details, your card details and the transaction details. The transaction data may be processed for the purpose of supplying the purchased goods and services and keeping proper records of those transactions. [Payment processing on our Site is handled by our payment services providers, Stripe, PayPal, and Gumroad. We will share transaction data with our payment services providers only to the extent necessary for the purposes of processing your payments, refunding such payments and dealing with complaints and queries relating to such payments and refunds. You can find information about the payment services providers’ privacy policies and practices at https://stripe.com/, https://www.paypal.com/, https://gumroad.com/."
+      },
+      {
+        "idx": 48,
+        "text": "Sale of Business or Assets\nIn the event that the Site or substantially all of its assets is sold or disposed of as a going concern, whether by merger, sale of assets or otherwise, or in the event of an insolvency, bankruptcy or receivership, the information we have collected about you may be one of the assets sold or merged in connection with that transaction."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "This Site is affiliated with CMI Marketing, Inc., d/b/a CafeMedia (“CafeMedia”) for the purposes of placing advertising on the Site, and CafeMedia will collect and use certain data for advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9442,
+        "analytics": 0.0481,
+        "service": 0.0863,
+        "legal": 0.0396,
+        "other": 0.0575
+      },
+      "cues": {
+        "vague": [
+          "certain data"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This Site is affiliated with AdThrive, LLC (“AdThrive”) for the purposes of placing advertising on the Site.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9019,
+        "analytics": 0.0341,
+        "service": 0.0489,
+        "legal": 0.0357,
+        "other": 0.0474
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "AdThrive uses standard and widely-available tools for the placement and serving of ads, including those provided by Google, Inc. and its affiliates.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8791,
+        "analytics": 0.0368,
+        "service": 0.0489,
+        "legal": 0.0252,
+        "other": 0.0454
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We publish interest-based advertisements on the Site; that is, ads that are tailored to reflect your interests.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8333,
+        "analytics": 0.026,
+        "service": 0.0402,
+        "legal": 0.0298,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To help understand your interests, AdThrive, Google and our other advertising partners will track your behavior on our website and on other websites across the Internet using cookies.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8872,
+        "analytics": 0.0675,
+        "service": 0.0379,
+        "legal": 0.0223,
+        "other": 0.0427
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "By using this Site, you consent to the use of such cookies and the sharing of data captured by such cookies with AdThrive, Google, and our other third party partners.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0981,
+        "analytics": 0.0272,
+        "service": 0.0244,
+        "legal": 0.0226,
+        "other": 0.0341
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can view, delete or add interest categories associated with your browser by visiting: https://adssettings.google.com.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.1733,
+        "analytics": 0.0264,
+        "service": 0.021,
+        "legal": 0.0233,
+        "other": 0.0357
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You can also opt out of the network cookie using those settings or using the Network Advertising Initiative’s multi-cookie opt-out mechanism at: http://optout.networkadvertising.org.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.248,
+        "analytics": 0.0264,
+        "service": 0.0268,
+        "legal": 0.0226,
+        "other": 0.0302
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "However, these opt-out mechanisms themselves use cookies, and if you clear the cookies from your browser your opt-out will not be maintained.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0061,
+      "purpose_probs": {
+        "advertising": 0.0447,
+        "analytics": 0.0233,
+        "service": 0.0244,
+        "legal": 0.0748,
+        "other": 0.0321
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your email address may also be shared with the technology provider we use in connection with the purposes for which you provided it, and that technology provider may also contact you from time to time.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0583,
+        "analytics": 0.028,
+        "service": 0.8991,
+        "legal": 0.0321,
+        "other": 0.1023
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may",
+          "from time to time"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may use third parties to provide the functionality to allow you to register for the Site or services, in which case the third party will also have access to your information.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0481,
+        "analytics": 0.0357,
+        "service": 0.9315,
+        "legal": 0.039,
+        "other": 0.0695
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Otherwise, we will not provide any personally-identifying information about you to third parties, except if required by law.",
+      "polarity": "Does Not",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 30,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9937,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0216,
+        "service": 0.0336,
+        "legal": 0.6478,
+        "other": 0.0447
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "except",
+          "personally identifying"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may process information relating to transactions, including purchases of goods and services, that you enter into with us and/or through our Site (“Transactional Data“).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.0237,
+        "service": 0.5178,
+        "legal": 0.0289,
+        "other": 0.0341
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "The Transactional Data may include your contact details, your card details and the transaction details.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0183,
+        "service": 0.2365,
+        "legal": 0.0321,
+        "other": 0.0311
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "The transaction data may be processed for the purpose of supplying the purchased goods and services and keeping proper records of those transactions.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.0454,
+        "service": 0.9149,
+        "legal": 0.0447,
+        "other": 0.0637
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "[Payment processing on our Site is handled by our payment services providers, Stripe, PayPal, and Gumroad.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0191,
+        "analytics": 0.0203,
+        "service": 0.3372,
+        "legal": 0.0284,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We will share transaction data with our payment services providers only to the extent necessary for the purposes of processing your payments, refunding such payments and dealing with complaints and queries relating to such payments and refunds.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0827,
+        "analytics": 0.0647,
+        "service": 0.9684,
+        "legal": 0.0839,
+        "other": 0.1209
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can find information about the payment services providers’ privacy policies and practices at https://stripe.com/, https://www.paypal.com/, https://gumroad.com/.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0216,
+        "analytics": 0.0233,
+        "service": 0.1082,
+        "legal": 0.0379,
+        "other": 0.0316
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In the event that the Site or substantially all of its assets is sold or disposed of as a going concern, whether by merger, sale of assets or otherwise, or in the event of an insolvency, bankruptcy or receivership, the information we have collected about you may be one of the assets sold or merged in connection with that transaction.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 48,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0567,
+        "analytics": 0.0592,
+        "service": 0.0737,
+        "legal": 0.9417,
+        "other": 0.0737
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "analytics",
+      "verdict": "unverifiable",
+      "reason": "Only vague or generic claims cover analytics (4 claims); they cannot be checked against the 49 observed trackers.",
+      "claims": [
+        {
+          "sentence": "By using this Site, you consent to the use of such cookies and the sharing of data captured by such cookies with AdThrive, Google, and our other third party partners.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 22,
+          "cues": {}
+        },
+        {
+          "sentence": "You can also opt out of the network cookie using those settings or using the Network Advertising Initiative’s multi-cookie opt-out mechanism at: http://optout.networkadvertising.org.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 22,
+          "cues": {}
+        },
+        {
+          "sentence": "However, these opt-out mechanisms themselves use cookies, and if you clear the cookies from your browser your opt-out will not be maintained.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 22,
+          "cues": {
+            "negation": [
+              "not"
+            ]
+          }
+        },
+        {
+          "sentence": "You can find information about the payment services providers’ privacy policies and practices at https://stripe.com/, https://www.paypal.com/, https://gumroad.com/.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 32,
+          "cues": {}
+        }
+      ],
+      "n_claims": 4,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "flashtalking.com",
+          "owner": "Mediaocean",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Embedded Content",
+            "Session Replay",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 72,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/"
+          ],
+          "example_urls": [
+            "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.js",
+            "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603066-ftInsert.js",
+            "https://servedby.flashtalking.com/imp/8/308919;10603072;201;jsappend;18330;10603072/"
+          ],
+          "cookies": [
+            "flashtalkingad1",
+            "_D9J"
+          ],
+          "prevalence": 0.00893
+        },
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 58,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/"
+          ],
+          "example_urls": [
+            "https://hbopenbid.pubmatic.com/translator",
+            "https://image8.pubmatic.com/AdServer/ImgSync",
+            "https://image2.pubmatic.com/AdServer/Pug"
+          ],
+          "cookies": [
+            "receive-cookie-deprecation",
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "openx.net",
+          "owner": "OpenX",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement"
+          ],
+          "n_requests": 34,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/"
+          ],
+          "example_urls": [
+            "https://rtb.openx.net/openrtbb/prebidjs",
+            "https://rtb.openx.net/sync/prebid",
+            "https://u.openx.net/w/1.0/cm"
+          ],
+          "cookies": [
+            "i",
+            "pd"
+          ],
+          "prevalence": 0.0883
+        },
+        {
+          "domain": "casalemedia.com",
+          "owner": "Index Exchange",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 32,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/"
+          ],
+          "example_urls": [
+            "https://htlb.casalemedia.com/openrtb/pbjs",
+            "https://dsum-sec.casalemedia.com/rum",
+            "https://ssum.casalemedia.com/usermatch"
+          ],
+          "cookies": [
+            "CMID",
+            "CMPS",
+            "CMPRO"
+          ],
+          "prevalence": 0.0976
+        },
+        {
+          "domain": "contextweb.com",
+          "owner": "Pulsepoint",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement"
+          ],
+          "n_requests": 27,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/"
+          ],
+          "example_urls": [
+            "https://bh.contextweb.com/bh/rtset",
+            "https://ma2-tr.contextweb.com/dr",
+            "https://ma2-tr.contextweb.com/bh/it"
+          ],
+          "cookies": [
+            "V",
+            "VP",
+            "pb_rtb_ev"
+          ],
+          "prevalence": 0.0389
+        }
+      ],
+      "n_trackers": 49,
+      "n_requests": 437
+    },
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (4 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "This Site is affiliated with AdThrive, LLC (“AdThrive”) for the purposes of placing advertising on the Site.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 21,
+          "cues": {}
+        },
+        {
+          "sentence": "AdThrive uses standard and widely-available tools for the placement and serving of ads, including those provided by Google, Inc. and its affiliates.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 21,
+          "cues": {}
+        },
+        {
+          "sentence": "We publish interest-based advertisements on the Site; that is, ads that are tailored to reflect your interests.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 21,
+          "cues": {}
+        },
+        {
+          "sentence": "To help understand your interests, AdThrive, Google and our other advertising partners will track your behavior on our website and on other websites across the Internet using cookies.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 21,
+          "cues": {}
+        }
+      ],
+      "n_claims": 4,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 121,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/",
+            "https://minimalistbaker.com/about/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://stats.g.doubleclick.net/g/collect",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612090101/pubads_impl.js"
+          ],
+          "cookies": [
+            "IDE",
+            "APC"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "adthrive.com",
+          "owner": "AdThrive",
+          "categories": [
+            "Advertising"
+          ],
+          "n_requests": 116,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/",
+            "https://minimalistbaker.com/about/"
+          ],
+          "example_urls": [
+            "https://ads.adthrive.com/sites/5316a872208f222c05b9a55c/ads.min.js",
+            "https://ads.adthrive.com/http-api/cv2",
+            "https://ads.adthrive.com/api/v1/marmalade"
+          ],
+          "cookies": [
+            "adthrive_rnf",
+            "adt_i",
+            "uids"
+          ],
+          "prevalence": 0.0202
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 109,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/",
+            "https://minimalistbaker.com/about/"
+          ],
+          "example_urls": [
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://8045b398edd17f01c287233d3b75a604.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "flashtalking.com",
+          "owner": "Mediaocean",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Embedded Content",
+            "Session Replay",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 72,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/"
+          ],
+          "example_urls": [
+            "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.js",
+            "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603066-ftInsert.js",
+            "https://servedby.flashtalking.com/imp/8/308919;10603072;201;jsappend;18330;10603072/"
+          ],
+          "cookies": [
+            "flashtalkingad1",
+            "_D9J"
+          ],
+          "prevalence": 0.00893
+        },
+        {
+          "domain": "rubiconproject.com",
+          "owner": "Magnite",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 69,
+          "pages": [
+            "https://minimalistbaker.com/",
+            "https://minimalistbaker.com/recipe-index/",
+            "https://minimalistbaker.com/about/"
+          ],
+          "example_urls": [
+            "https://pixel.rubiconproject.com/token",
+            "https://prebid-server.rubiconproject.com/openrtb2/auction",
+            "https://fastlane.rubiconproject.com/a/api/fastlane.json"
+          ],
+          "cookies": [
+            "khaos",
+            "khaos_p",
+            "receive-cookie-deprecation"
+          ],
+          "prevalence": 0.108
+        }
+      ],
+      "n_trackers": 82,
+      "n_requests": 1215
+    }
+  ],
+  "counts": {
+    "unverifiable": 1,
+    "consistent": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.3
+}

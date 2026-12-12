@@ -1,0 +1,3746 @@
+{
+  "site": "newsweek.com",
+  "url": "https://www.newsweek.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:19+00:00",
+  "policy_url": "https://www.newsweek.com/privacy-policy",
+  "crawl": {
+    "started_at": "2026-12-12T04:15:36+00:00",
+    "final_url": "https://www.newsweek.com/",
+    "pages_visited": [
+      "https://www.newsweek.com/",
+      "https://www.newsweek.com/us",
+      "https://www.newsweek.com/news",
+      "https://www.newsweek.com/politics"
+    ],
+    "n_requests_total": 933,
+    "n_third_party_requests": 560,
+    "n_cookies": 147,
+    "errors": []
+  },
+  "trackers": {
+    "site": "newsweek.com",
+    "site_owner": "Newsweek",
+    "trackers": [
+      {
+        "domain": "viafoura.net",
+        "owner": "Viafoura",
+        "owner_id": "Viafoura Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00156,
+        "fingerprinting": 2,
+        "n_requests": 52,
+        "hosts": [
+          "cdn.viafoura.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "font"
+        ],
+        "example_urls": [
+          "https://cdn.viafoura.net/entry/index.js",
+          "https://cdn.viafoura.net/vf-v2.js",
+          "https://cdn.viafoura.net/chunks/275.6fdd7297d02db5a5d22d.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 48,
+        "hosts": [
+          "b-code.liadm.com",
+          "idx.liadm.com",
+          "rp.liadm.com",
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "xhr",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://b-code.liadm.com/a-08dr.min.js",
+          "https://idx.liadm.com/idex/prebid/74826",
+          "https://rp.liadm.com/j"
+        ],
+        "cookies": [
+          "_li_ss",
+          "lidid"
+        ]
+      },
+      {
+        "domain": "viafoura.co",
+        "owner": "Viafoura",
+        "owner_id": "Viafoura Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00183,
+        "fingerprinting": 0,
+        "n_requests": 31,
+        "hosts": [
+          "tyrion.viafoura.co",
+          "i.viafoura.co",
+          "notifications.viafoura.co"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch",
+          "image",
+          "ping"
+        ],
+        "example_urls": [
+          "https://tyrion.viafoura.co/v3/sections/sites/www.newsweek.com",
+          "https://tyrion.viafoura.co/v3/settings/00000000-0000-4000-8000-ef746473e102/map",
+          "https://tyrion.viafoura.co/v3/sections/00000000-0000-4000-8000-ef746473e102/ancestors"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 24,
+        "hosts": [
+          "analytics.google.com",
+          "accounts.google.com",
+          "www.google.com",
+          "google.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "document",
+          "stylesheet",
+          "xhr",
+          "other"
+        ],
+        "example_urls": [
+          "https://analytics.google.com/g/collect",
+          "https://accounts.google.com/gsi/client",
+          "https://www.google.com/recaptcha/api2/aframe"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 23,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "stats.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "document",
+          "ping",
+          "other"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/purl_config"
+        ],
+        "cookies": [
+          "IDE"
+        ]
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 22,
+        "hosts": [
+          "openads-cdn.adsrvr.org",
+          "match.adsrvr.org",
+          "openads.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://openads-cdn.adsrvr.org/openadsjs/build/v1.9.0/newsweek/openads-20260820T130442Z.js",
+          "https://openads-cdn.adsrvr.org/drawbridge/config/v1/filterpolicy.json",
+          "https://match.adsrvr.org/track/rid"
+        ],
+        "cookies": [
+          "TDID",
+          "uids",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 20,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ml314.com",
+        "owner": "Bombora",
+        "owner_id": "Bombora Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Session Replay"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 1,
+        "n_requests": 20,
+        "hosts": [
+          "ml314.com",
+          "vi.ml314.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://ml314.com/tag.aspx",
+          "https://vi.ml314.com/get",
+          "https://ml314.com/utsync.ashx"
+        ],
+        "cookies": [
+          "u",
+          "pi",
+          "tp"
+        ]
+      },
+      {
+        "domain": "clarity.ms",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0977,
+        "fingerprinting": 3,
+        "n_requests": 18,
+        "hosts": [
+          "www.clarity.ms",
+          "scripts.clarity.ms",
+          "c.clarity.ms",
+          "g.clarity.ms"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://www.clarity.ms/tag/acyj139stv",
+          "https://scripts.clarity.ms/0.8.78/clarity.js",
+          "https://c.clarity.ms/c.gif"
+        ],
+        "cookies": [
+          "CLID",
+          "SM",
+          "MUID",
+          "MR",
+          "ANONCHK"
+        ]
+      },
+      {
+        "domain": "ketchcdn.com",
+        "owner": "Ketch",
+        "owner_id": "Ketch Kloud, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00583,
+        "fingerprinting": 1,
+        "n_requests": 18,
+        "hosts": [
+          "global.ketchcdn.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://global.ketchcdn.com/web/v3/config/newsweek/website_smart_tag/boot.js",
+          "https://global.ketchcdn.com/web/v3/ip",
+          "https://global.ketchcdn.com/web/v3/config/newsweek/website_smart_tag/production/us_general/en/config.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 17,
+        "hosts": [
+          "pub.doubleverify.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pub.doubleverify.com/dvtag/17474756/DV1575293/pub.js",
+          "https://pub.doubleverify.com/dvtag/signals/ids/pub.json",
+          "https://pub.doubleverify.com/dvtag/signals/bsc/pub.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "confiant-integrations.net",
+        "owner": "Confiant",
+        "owner_id": "Confiant, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0104,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "cdn.confiant-integrations.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.confiant-integrations.net/RydG7cN-SfHcdbjt71pR_ee6y-k/gpt_and_prebid/config.js",
+          "https://cdn.confiant-integrations.net/gptprebidnative/202611121858/wrap.js",
+          "https://cdn.confiant-integrations.net/nZtbujHymlqy5lDacODslWTgGwI/video/config.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fastclick.net",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0256,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "secure.cdn.fastclick.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js",
+          "https://secure.cdn.fastclick.net/js/cnvr-launcher/latest/launcher-stub.min.js",
+          "https://secure.cdn.fastclick.net/js/cnvr-launcher/latest/launcher.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "onesignal.com",
+        "owner": "OneSignal",
+        "owner_id": "OneSignal",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00626,
+        "fingerprinting": 2,
+        "n_requests": 16,
+        "hosts": [
+          "cdn.onesignal.com",
+          "api.onesignal.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js",
+          "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js",
+          "https://api.onesignal.com/sync/1f9b651b-fee6-4bca-83ac-7fbb7f8b2eb7/web"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "cxense.com",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00369,
+        "fingerprinting": 2,
+        "n_requests": 13,
+        "hosts": [
+          "cdn.cxense.com",
+          "id.cxense.com",
+          "comcluster.cxense.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.cxense.com/cx.cce.js",
+          "https://cdn.cxense.com/cx.js",
+          "https://id.cxense.com/public/user/id"
+        ],
+        "cookies": [
+          "gckp"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6972086/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 12,
+        "hosts": [
+          "config.aps.amazon-adsystem.com",
+          "client.aps.amazon-adsystem.com",
+          "c.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://config.aps.amazon-adsystem.com/configs/3376",
+          "https://client.aps.amazon-adsystem.com/publisher.js",
+          "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 12,
+        "hosts": [
+          "7ca1cc65ed67de2d94da3655203f52e0.safeframe.googlesyndication.com",
+          "pagead2.googlesyndication.com",
+          "83038e1e1174eef9c39480afde7df82c.safeframe.googlesyndication.com",
+          "8f35172a6c5ef583b7497b6535cce3b7.safeframe.googlesyndication.com",
+          "e032d6b529b6def399f58ac553e97e8c.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "document",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://7ca1cc65ed67de2d94da3655203f52e0.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+          "https://pagead2.googlesyndication.com/pagead/sodar"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ay.delivery",
+        "owner": "Assertive Yield",
+        "owner_id": "Assertive Yield B.V.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0212,
+        "fingerprinting": 2,
+        "n_requests": 11,
+        "hosts": [
+          "vm2mdrlpwgdkfdycf.ay.delivery",
+          "event.ay.delivery"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "ping",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://vm2mdrlpwgdkfdycf.ay.delivery/client-v2.js",
+          "https://event.ay.delivery/pageview",
+          "https://event.ay.delivery/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "id.crwdcntrl.net",
+          "tags.crwdcntrl.net",
+          "sync.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id",
+          "https://tags.crwdcntrl.net/lt/c/16576/sync.min.js",
+          "https://sync.crwdcntrl.net/qmap"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "ebxcdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00321,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "applets.ebxcdn.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://applets.ebxcdn.com/ebx.js",
+          "https://applets.ebxcdn.com/applets/www.newsweek.com/scripts.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "viafoura.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00148,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "beacon.viafoura.io"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://beacon.viafoura.io/v1/pageviews"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "fid.agkn.com",
+          "aa.agkn.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://fid.agkn.com/f",
+          "https://aa.agkn.com/adscores/g.pixel"
+        ],
+        "cookies": [
+          "ab"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "gum.criteo.com",
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json",
+          "https://gum.criteo.com/syncframe",
+          "https://dis.criteo.com/dis/usersync.aspx"
+        ],
+        "cookies": [
+          "uid",
+          "cto_bundle"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "api.rlcdn.com",
+          "idsync.rlcdn.com",
+          "di.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope",
+          "https://idsync.rlcdn.com/395886.gif",
+          "https://idsync.rlcdn.com/1000.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "cnv.event.prod.bidr.io",
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cnv.event.prod.bidr.io/log/cnv",
+          "https://match.prod.bidr.io/cookie-sync/liveintent"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "x.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync",
+          "https://x.bidswitch.net/syncd"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "eyeota.net",
+        "owner": "eyeota",
+        "owner_id": "eyeota Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0265,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "ps.eyeota.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ps.eyeota.net/pixel",
+          "https://ps.eyeota.net/pixel/bounce/",
+          "https://ps.eyeota.net/match"
+        ],
+        "cookies": [
+          "mako_uid",
+          "SERVERID"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/db_sync"
+        ],
+        "cookies": [
+          "li_sugr",
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "ats-wrapper.privacymanager.io",
+          "geo.privacymanager.io"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ats-wrapper.privacymanager.io/ats-modules/6fbf74f5-22f0-45ea-952c-e066909dd9f1/ats.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "thrtle.com",
+        "owner": "Throtle",
+        "owner_id": "Throtle",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0172,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "thrtle.com",
+          "nlsn.thrtle.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtle.com/sync",
+          "https://nlsn.thrtle.com/sync"
+        ],
+        "cookies": [
+          "mc",
+          "sc"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "proc.ad.cpe.dotomi.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://proc.ad.cpe.dotomi.com/cvx/client/direct/launcher"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "vtrk.dv.tech"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://vtrk.dv.tech/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "exelator.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0117,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "loadus.exelator.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://loadus.exelator.com/load/"
+        ],
+        "cookies": [
+          "EE",
+          "ud"
+        ]
+      },
+      {
+        "domain": "ketchjs.com",
+        "owner": "Ketch",
+        "owner_id": "Ketch Kloud, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00579,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.ketchjs.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch-sdk.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "npttech.com",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "SSO",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.npttech.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.npttech.com/advertising.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "speedcurve.com",
+        "owner": "SpeedCurve",
+        "owner_id": "SpeedCurve Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.speedcurve.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.speedcurve.com/js/lux.es2015.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "at.teads.tv"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news",
+          "https://www.newsweek.com/politics"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://at.teads.tv/fpc"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync/liveintent/83e4c7ab-929a-47a3-bfa1-6fb5777cd410"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://eb2.3lift.com/getuid"
+        ],
+        "cookies": [
+          "tluid"
+        ]
+      },
+      {
+        "domain": "a-mx.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "id.a-mx.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://id.a-mx.com/sync/",
+          "https://id.a-mx.com/set"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=22052&dpuuid=3521876286492377105&redir=",
+          "https://dpm.demdex.net/demconf.jpg",
+          "https://dpm.demdex.net/ibs:dpid=127444&dpuuid=83e4c7ab-929a-47a3-bfa1-6fb5777cd410"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "c3.a-mo.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/",
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://c3.a-mo.net/b"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ib.adnxs.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/bounce"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2"
+        ]
+      },
+      {
+        "domain": "liftdsp.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00416,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "pool.liftdsp.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pool.liftdsp.com/sync",
+          "https://pool.liftdsp.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "us-u.openx.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us-u.openx.net/w/1.0/cm"
+        ],
+        "cookies": [
+          "i"
+        ]
+      },
+      {
+        "domain": "reson8.com",
+        "owner": "Resonate Networks",
+        "owner_id": "Resonate Networks",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00236,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "idsync.reson8.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://idsync.reson8.com/sources/pixel/v1/sync"
+        ],
+        "cookies": [
+          "RCID2"
+        ]
+      },
+      {
+        "domain": "rezync.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0201,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "live.rezync.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.rezync.com/sync",
+          "https://live.rezync.com/pixel"
+        ],
+        "cookies": [
+          "zync-uuid",
+          "sd-session-id"
+        ]
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "prebid.sv.rkdms.com",
+          "mid.rkdms.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/",
+          "https://mid.rkdms.com/bct"
+        ],
+        "cookies": [
+          "sessionid",
+          "sc"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us",
+          "https://www.newsweek.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-59ae48ef-018f-401c-99b6-a61f441ec837-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "c.bing.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c.bing.com/c.gif"
+        ],
+        "cookies": [
+          "MUID",
+          "MR",
+          "SRM_B"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "invstatic101.creativecdn.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "criteo.net",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0412,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "static.criteo.net"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.criteo.net/js/ld/publishertag.ids.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "www.gstatic.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.gstatic.com/discoveryengine/v1beta_event.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "thrtl.redinuid.imrworldwide.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtl.redinuid.imrworldwide.com/thrtl"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ingage.tech",
+        "owner": "Insticator",
+        "owner_id": "Insticator",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0269,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "usync.ingage.tech"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://usync.ingage.tech/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "parsely.com",
+        "owner": "Parsely",
+        "owner_id": "Parsely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00856,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "p1.parsely.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://p1.parsely.com/plogger/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "ruds",
+          "eud",
+          "euds",
+          "rud"
+        ]
+      },
+      {
+        "domain": "rqtrk.eu",
+        "owner": "Roq.ad",
+        "owner_id": "Roq.ad",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00933,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ws.rqtrk.eu"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ws.rqtrk.eu/pull"
+        ],
+        "cookies": [
+          "browser_id"
+        ]
+      },
+      {
+        "domain": "rtbhouse.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0138,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "esp.rtbhouse.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://esp.rtbhouse.com/encrypt"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "securedvisit.com",
+        "owner": "4Cite Marketing",
+        "owner_id": "4Cite Marketing",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00515,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "securedvisit.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://securedvisit.com/sync/7242_05487"
+        ],
+        "cookies": [
+          "sv_sid"
+        ]
+      },
+      {
+        "domain": "taboola.com",
+        "owner": "Taboola",
+        "owner_id": "Taboola, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0275,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "trc.taboola.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/us"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trc.taboola.com/sg/bombora/1/cm"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "turn.com",
+        "owner": "Amobee",
+        "owner_id": "Amobee, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0513,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "d.turn.com"
+        ],
+        "pages": [
+          "https://www.newsweek.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://d.turn.com/r/dd/id/L21rdC8xOTcxL2NpZC8xNzQ5ODczMjc1L3QvMg/url/https://i.liadm.com/s/53233"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {
+      "googleapis.com": 1
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "liadm.com",
+        "google.com",
+        "doubleclick.net",
+        "adsrvr.org",
+        "ml314.com",
+        "doubleverify.com",
+        "onesignal.com",
+        "cxense.com",
+        "amazon-adsystem.com",
+        "googlesyndication.com",
+        "crwdcntrl.net",
+        "googletagmanager.com",
+        "agkn.com",
+        "criteo.com",
+        "rlcdn.com",
+        "bidr.io",
+        "bidswitch.net",
+        "eyeota.net",
+        "linkedin.com",
+        "thrtle.com",
+        "dotomi.com",
+        "exelator.com",
+        "npttech.com",
+        "teads.tv",
+        "1rx.io",
+        "3lift.com",
+        "demdex.net",
+        "adnxs.com",
+        "openx.net",
+        "reson8.com",
+        "rezync.com",
+        "rkdms.com",
+        "stackadapt.com",
+        "unrulymedia.com",
+        "bing.com",
+        "creativecdn.com",
+        "criteo.net",
+        "imrworldwide.com",
+        "parsely.com",
+        "pippio.com",
+        "rfihub.com",
+        "rqtrk.eu",
+        "securedvisit.com",
+        "taboola.com",
+        "turn.com"
+      ],
+      "analytics": [
+        "liadm.com",
+        "ml314.com",
+        "onesignal.com",
+        "cxense.com",
+        "scorecardresearch.com",
+        "crwdcntrl.net",
+        "googletagmanager.com",
+        "criteo.com",
+        "rlcdn.com",
+        "eyeota.net",
+        "linkedin.com",
+        "thrtle.com",
+        "exelator.com",
+        "npttech.com",
+        "teads.tv",
+        "1rx.io",
+        "demdex.net",
+        "openx.net",
+        "reson8.com",
+        "rkdms.com",
+        "stackadapt.com",
+        "unrulymedia.com",
+        "criteo.net",
+        "imrworldwide.com",
+        "parsely.com",
+        "rfihub.com",
+        "taboola.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\newsweek.com.html",
+    "n_paragraphs": 89,
+    "sharing_paragraphs": [
+      {
+        "idx": 10,
+        "text": "Personal Information We Collect From Third Parties. We may receive information from third parties, (including, for example, business partners, sub-contractors in technical, payment and delivery services, social media entities, advertising networks, search information providers, credit reference agencies), or from third-party providers for analytic purposes, such as Google Analytics. To opt-out of Google Analytics, visit https://tools.google.com/dlpage/gaoptout.To learn about how Google processes personal information, visit Business Data Responsibility (safety.google)."
+      },
+      {
+        "idx": 13,
+        "text": "By accessing and using our Digital Network, you expressly confirm that you have read, understand, and consent to the practices set forth in the terms and conditions of our Privacy Notice, and that you have given us your consent to use or share your information:\nto contact you, identify/verify who you are, or to address customer service-related aspects, to respond to your inquiries, to provide personalized responses and services, and/or to otherwise share your information as described in this Privacy Notice.\nto improve our Digital Network, products, and services, including to conduct analytics and generate internal reports about its use, and to assist with security and fraud prevention, including to detect, investigate and prevent activities that may violate our Terms of Use, be harmful to others or illegal, and to make suggestions and draw inferences about you.\nfor our own marketing purposes, whether through the use of pixels, web beacons, or other technologies. We may use your information to improve the quality and/or your personal experience with our Digital Network, products, and services. At times, we may collaborate with others to provide products and services, including informational experiences.\nto offer you the opportunity to participate in (and to track your participation in) surveys, contests, and promotions. Some of these surveys, contests, or promotions include additional information about how we will use and disclose your personal data to third parties. Please read this additional information before choosing to participate."
+      },
+      {
+        "idx": 17,
+        "text": "HOW WE MAY SHARE YOUR PERSONAL INFORMATION\nWe may share the personal information we collect about you from our Digital Network through the use of pixels, web beacons, analytics, session replays, or other technologies, or information you provide to us directly by other means, for the purpose of improving our Digital Network and/or providing and advertising our products and services, rendering our business operations, including the sharing of information with third-party service providers, vendors, or other organizations we may collaborate with for targeted advertising."
+      },
+      {
+        "idx": 18,
+        "text": "Third-Party Service Providers. We may share your personal information with our service providers, businesses and third parties who help us operate our Digital Network, offer other products or services, and/or help us with our business operations. Examples can include email delivery and other technology service providers such as cloud-infrastructure companies who provide services and assist us with the operation of our Digital Network and information systems.The information we share includes identifiers like your name, address, online identifier, a unique account number, or IP address, or other information like Internet or other electronic network activity information, inquiry and browsing history, and/or your interaction with us and our Digital Network."
+      },
+      {
+        "idx": 19,
+        "text": "These service providers may have access to personal information needed to perform their functions. They must process that information in accordance with applicable data protection law."
+      },
+      {
+        "idx": 20,
+        "text": "Advertising Partners. We may share personal information with our advertising partners who help us deliver advertising and content on our Digital Properties and third party services. Such personal information may include demographic information, online identifiers, contact information, engagement information, audience segmentation information, inferences drawn to create a profile about a visitor to our Digital Properties, which reflects the visitor's preferences or characteristics. Our advertising partners may also collect information from you automatically using cookies or similar tracking technologies when you use our Digital Properties."
+      },
+      {
+        "idx": 21,
+        "text": "Third-Party Collaborators. Sometimes, we team up and collaborate with other organizations in connection with our products and services. Any such third-party collaborator, to the extent we share your information with them, must process that information we provide in accordance with applicable data protection law."
+      },
+      {
+        "idx": 22,
+        "text": "Social media. If you sign into our Digital Network from a social media account, like Google or Facebook, you give us permission to collect and share pixel information with such a social media provider."
+      },
+      {
+        "idx": 23,
+        "text": "Business Transfers. We might sell or buy businesses or services. In such transactions, personal information generally is one of the transferred business assets but remains subject to the promises made in any pre-existing Privacy Notice (unless, of course, the individual consents otherwise). Also, in the event that Newsweek or substantially all of its assets are acquired, your personal information will, of course, be one of the transferred assets."
+      },
+      {
+        "idx": 25,
+        "text": "Event Partners. If you sign up to attend an event we organize, we may pass your personal information to our partners who help us organize and sponsor the event."
+      },
+      {
+        "idx": 26,
+        "text": "Protection of Us and Others. We may share your information when we believe its release is appropriate to comply with the law, enforce or apply our accompanying Terms of Use, comply with our agreements as a data processor or service provider, or to protect the rights, property, or security of others. This includes exchanging information with other companies and organizations for fraud prevention and detection, and risk reduction."
+      },
+      {
+        "idx": 33,
+        "text": "We use Google Ad Manager and other technology providers to deliver interest-based advertising. We and our technology providers may collect or use your personal information collected through our Digital Properties to deliver interest-based advertising to you."
+      },
+      {
+        "idx": 37,
+        "text": "When you use our website, we share information that we may collect from you, such as your email (in hashed form), IP address or information about your browser or operating system, with our partner/service provider, LiveRamp Inc and its group companies ('LiveRamp'). LiveRamp may use our first party cookie on your browser to match your shared information to their marketing databases in order to provide back a pseudonymous privacy-centric identifier for our use in real time bidding in digital advertising. These third parties may in turn link further demographic or interest-based information to your browser. To opt out of this use, please click here (https://liveramp.com/opt_out/).\"Do Not Track\" Signals"
+      },
+      {
+        "idx": 73,
+        "text": "We do \"share\" (as that term is defined under CCPA) Personal Information for purposes of cross-context behavioral or targeted advertising."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Personal Information We Collect From Third Parties.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0331,
+        "analytics": 0.026,
+        "service": 0.0268,
+        "legal": 0.0379,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may receive information from third parties, (including, for example, business partners, sub-contractors in technical, payment and delivery services, social media entities, advertising networks, search information providers, credit reference agencies), or from third-party providers for analytic purposes, such as Google Analytics.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2568,
+        "analytics": 0.7969,
+        "service": 0.6792,
+        "legal": 0.077,
+        "other": 0.0575
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To opt-out of Google Analytics, visit https://tools.google.com/dlpage/gaoptout.To learn about how Google processes personal information, visit Business Data Responsibility (safety.google).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0019,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0362,
+        "service": 0.0373,
+        "legal": 0.0302,
+        "other": 0.0336
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "By accessing and using our Digital Network, you expressly confirm that you have read, understand, and consent to the practices set forth in the terms and conditions of our Privacy Notice, and that you have given us your consent to use or share your information:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0141,
+        "analytics": 0.02,
+        "service": 0.0781,
+        "legal": 0.1348,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "to contact you, identify/verify who you are, or to address customer service-related aspects, to respond to your inquiries, to provide personalized responses and services, and/or to otherwise share your information as described in this Privacy Notice.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 13,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.3979,
+        "analytics": 0.3024,
+        "service": 0.9763,
+        "legal": 0.0685,
+        "other": 0.1461
+      },
+      "cues": {
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "to improve our Digital Network, products, and services, including to conduct analytics and generate internal reports about its use, and to assist with security and fraud prevention, including to detect, investigate and prevent activities that may violate our Terms of Use, be harmful to others or illegal, and to make suggestions and draw inferences about you.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0927,
+        "analytics": 0.4542,
+        "service": 0.956,
+        "legal": 0.1689,
+        "other": 0.1192
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "for our own marketing purposes, whether through the use of pixels, web beacons, or other technologies.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9124,
+        "analytics": 0.0402,
+        "service": 0.0592,
+        "legal": 0.039,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may use your information to improve the quality and/or your personal experience with our Digital Network, products, and services.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0601,
+        "analytics": 0.4254,
+        "service": 0.906,
+        "legal": 0.0276,
+        "other": 0.1037
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "At times, we may collaborate with others to provide products and services, including informational experiences.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4192,
+        "analytics": 0.0914,
+        "service": 0.8418,
+        "legal": 0.015,
+        "other": 0.1112
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "at times"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "to offer you the opportunity to participate in (and to track your participation in) surveys, contests, and promotions.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.5775,
+        "analytics": 0.1348,
+        "service": 0.9252,
+        "legal": 0.0402,
+        "other": 0.1023
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Some of these surveys, contests, or promotions include additional information about how we will use and disclose your personal data to third parties.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.272,
+        "analytics": 0.028,
+        "service": 0.1895,
+        "legal": 0.0097,
+        "other": 0.0427
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Please read this additional information before choosing to participate.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0018,
+      "purpose_probs": {
+        "advertising": 0.0567,
+        "analytics": 0.0136,
+        "service": 0.15,
+        "legal": 0.02,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share the personal information we collect about you from our Digital Network through the use of pixels, web beacons, analytics, session replays, or other technologies, or information you provide to us directly by other means, for the purpose of improving our Digital Network and/or providing and advertising our products and services, rendering our business operations, including the sharing of information with third-party service providers, vendors, or other organizations we may collaborate with for targeted advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.945,
+        "analytics": 0.6549,
+        "service": 0.691,
+        "legal": 0.0675,
+        "other": 0.094
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share your personal information with our service providers, businesses and third parties who help us operate our Digital Network, offer other products or services, and/or help us with our business operations.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1192,
+        "analytics": 0.0901,
+        "service": 0.9679,
+        "legal": 0.0628,
+        "other": 0.0839
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Examples can include email delivery and other technology service providers such as cloud-infrastructure companies who provide services and assist us with the operation of our Digital Network and information systems.The information we share includes identifiers like your name, address, online identifier, a unique account number, or IP address, or other information like Internet or other electronic network activity information, inquiry and browsing history, and/or your interaction with us and our Digital Network.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0759,
+        "service": 0.8322,
+        "legal": 0.0346,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These service providers may have access to personal information needed to perform their functions.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0316,
+        "service": 0.6451,
+        "legal": 0.0188,
+        "other": 0.0567
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "They must process that information in accordance with applicable data protection law.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 1,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.0206,
+        "service": 0.023,
+        "legal": 0.2783,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share personal information with our advertising partners who help us deliver advertising and content on our Digital Properties and third party services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9274,
+        "analytics": 0.0454,
+        "service": 0.0706,
+        "legal": 0.0321,
+        "other": 0.044
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Such personal information may include demographic information, online identifiers, contact information, engagement information, audience segmentation information, inferences drawn to create a profile about a visitor to our Digital Properties, which reflects the visitor's preferences or characteristics.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1403,
+        "analytics": 0.1009,
+        "service": 0.0592,
+        "legal": 0.0121,
+        "other": 0.0385
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Our advertising partners may also collect information from you automatically using cookies or similar tracking technologies when you use our Digital Properties.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4726,
+        "analytics": 0.0237,
+        "service": 0.0219,
+        "legal": 0.0226,
+        "other": 0.0321
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Sometimes, we team up and collaborate with other organizations in connection with our products and services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1461,
+        "analytics": 0.0326,
+        "service": 0.7287,
+        "legal": 0.0113,
+        "other": 0.0792
+      },
+      "cues": {
+        "hedge": [
+          "sometimes"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Any such third-party collaborator, to the extent we share your information with them, must process that information we provide in accordance with applicable data protection law.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.0174,
+        "service": 0.0293,
+        "legal": 0.2958,
+        "other": 0.0454
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you sign into our Digital Network from a social media account, like Google or Facebook, you give us permission to collect and share pixel information with such a social media provider.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0183,
+        "analytics": 0.0164,
+        "service": 0.2095,
+        "legal": 0.0264,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We might sell or buy businesses or services.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0427,
+        "analytics": 0.0276,
+        "service": 0.0268,
+        "legal": 0.6723,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "might"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In such transactions, personal information generally is one of the transferred business assets but remains subject to the promises made in any pre-existing Privacy Notice (unless, of course, the individual consents otherwise).",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 23,
+      "sentence_idx": 1,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0373,
+        "service": 0.0326,
+        "legal": 0.8311,
+        "other": 0.0592
+      },
+      "cues": {
+        "hedge": [
+          "generally"
+        ],
+        "exception": [
+          "unless",
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Also, in the event that Newsweek or substantially all of its assets are acquired, your personal information will, of course, be one of the transferred assets.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 23,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.046,
+        "service": 0.0447,
+        "legal": 0.8963,
+        "other": 0.0601
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you sign up to attend an event we organize, we may pass your personal information to our partners who help us organize and sponsor the event.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0792,
+        "analytics": 0.0518,
+        "service": 0.9294,
+        "legal": 0.026,
+        "other": 0.1744
+      },
+      "cues": {
+        "vague": [
+          "our partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Protection of Us and Others.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0013,
+      "purpose_probs": {
+        "advertising": 0.0174,
+        "analytics": 0.0132,
+        "service": 0.149,
+        "legal": 0.1052,
+        "other": 0.0402
+      },
+      "cues": {
+        "vague": [
+          "and others"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may share your information when we believe its release is appropriate to comply with the law, enforce or apply our accompanying Terms of Use, comply with our agreements as a data processor or service provider, or to protect the rights, property, or security of others.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0748,
+        "analytics": 0.0675,
+        "service": 0.9274,
+        "legal": 0.8933,
+        "other": 0.1082
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This includes exchanging information with other companies and organizations for fraud prevention and detection, and risk reduction.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0628,
+        "service": 0.852,
+        "legal": 0.721,
+        "other": 0.1067
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use Google Ad Manager and other technology providers to deliver interest-based advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.8903,
+        "analytics": 0.0326,
+        "service": 0.046,
+        "legal": 0.0373,
+        "other": 0.0467
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We and our technology providers may collect or use your personal information collected through our Digital Properties to deliver interest-based advertising to you.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.906,
+        "analytics": 0.0331,
+        "service": 0.0526,
+        "legal": 0.0402,
+        "other": 0.0454
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you use our website, we share information that we may collect from you, such as your email (in hashed form), IP address or information about your browser or operating system, with our partner/service provider, LiveRamp Inc and its group companies ('LiveRamp').",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.039,
+        "service": 0.0927,
+        "legal": 0.0194,
+        "other": 0.0396
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "LiveRamp may use our first party cookie on your browser to match your shared information to their marketing databases in order to provide back a pseudonymous privacy-centric identifier for our use in real time bidding in digital advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9433,
+        "analytics": 0.0706,
+        "service": 0.0953,
+        "legal": 0.0244,
+        "other": 0.061
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These third parties may in turn link further demographic or interest-based information to your browser.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0827,
+        "analytics": 0.0219,
+        "service": 0.0197,
+        "legal": 0.0326,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To opt out of this use, please click here (https://liveramp.com/opt_out/).\"Do Not Track\" Signals",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0037,
+      "purpose_probs": {
+        "advertising": 0.0927,
+        "analytics": 0.0268,
+        "service": 0.021,
+        "legal": 0.0385,
+        "other": 0.0307
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do \"share\" (as that term is defined under CCPA) Personal Information for purposes of cross-context behavioral or targeted advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 73,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9137,
+        "analytics": 0.0385,
+        "service": 0.0656,
+        "legal": 0.0326,
+        "other": 0.0518
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "analytics",
+      "verdict": "unverifiable",
+      "reason": "Only vague or generic claims cover analytics (7 claims); they cannot be checked against the 27 observed trackers.",
+      "claims": [
+        {
+          "sentence": "We may receive information from third parties, (including, for example, business partners, sub-contractors in technical, payment and delivery services, social media entities, advertising networks, search information providers, credit reference agencies), or from third-party providers for analytic purposes, such as Google Analytics.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service"
+          ],
+          "certainty": "vague",
+          "has_exception": false,
+          "paragraph_idx": 10,
+          "cues": {
+            "vague": [
+              "business partners"
+            ],
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "Personal Information We Collect From Third Parties.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 10,
+          "cues": {}
+        },
+        {
+          "sentence": "To opt-out of Google Analytics, visit https://tools.google.com/dlpage/gaoptout.To learn about how Google processes personal information, visit Business Data Responsibility (safety.google).",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 10,
+          "cues": {}
+        },
+        {
+          "sentence": "By accessing and using our Digital Network, you expressly confirm that you have read, understand, and consent to the practices set forth in the terms and conditions of our Privacy Notice, and that you have given us your consent to use or share your information:",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 13,
+          "cues": {}
+        },
+        {
+          "sentence": "When you use our website, we share information that we may collect from you, such as your email (in hashed form), IP address or information about your browser or operating system, with our partner/service provider, LiveRamp Inc and its group companies ('LiveRamp').",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 37,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 7,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "liadm.com",
+          "owner": "LiveIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 48,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://b-code.liadm.com/a-08dr.min.js",
+            "https://idx.liadm.com/idex/prebid/74826",
+            "https://rp.liadm.com/j"
+          ],
+          "cookies": [
+            "_li_ss",
+            "lidid"
+          ],
+          "prevalence": 0.0762
+        },
+        {
+          "domain": "ml314.com",
+          "owner": "Bombora",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Session Replay"
+          ],
+          "n_requests": 20,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://ml314.com/tag.aspx",
+            "https://vi.ml314.com/get",
+            "https://ml314.com/utsync.ashx"
+          ],
+          "cookies": [
+            "u",
+            "pi",
+            "tp"
+          ],
+          "prevalence": 0.0146
+        },
+        {
+          "domain": "onesignal.com",
+          "owner": "OneSignal",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Analytics",
+            "Embedded Content",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 16,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js",
+            "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.es6.js",
+            "https://api.onesignal.com/sync/1f9b651b-fee6-4bca-83ac-7fbb7f8b2eb7/web"
+          ],
+          "cookies": [
+            "__cf_bm"
+          ],
+          "prevalence": 0.00626
+        },
+        {
+          "domain": "cxense.com",
+          "owner": "Piano Software",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 13,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://cdn.cxense.com/cx.cce.js",
+            "https://cdn.cxense.com/cx.js",
+            "https://id.cxense.com/public/user/id"
+          ],
+          "cookies": [
+            "gckp"
+          ],
+          "prevalence": 0.00369
+        },
+        {
+          "domain": "scorecardresearch.com",
+          "owner": "comScore",
+          "categories": [
+            "Analytics",
+            "Audience Measurement"
+          ],
+          "n_requests": 13,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://sb.scorecardresearch.com/cs/6972086/beacon.js",
+            "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+            "https://sb.scorecardresearch.com/b"
+          ],
+          "cookies": [
+            "UID",
+            "XID"
+          ],
+          "prevalence": 0.0539
+        }
+      ],
+      "n_trackers": 27,
+      "n_requests": 189
+    },
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (10 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "for our own marketing purposes, whether through the use of pixels, web beacons, or other technologies.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 13,
+          "cues": {}
+        },
+        {
+          "sentence": "At times, we may collaborate with others to provide products and services, including informational experiences.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service",
+            "other"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 13,
+          "cues": {
+            "hedge": [
+              "may",
+              "at times"
+            ]
+          }
+        },
+        {
+          "sentence": "to offer you the opportunity to participate in (and to track your participation in) surveys, contests, and promotions.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 13,
+          "cues": {}
+        },
+        {
+          "sentence": "We may share the personal information we collect about you from our Digital Network through the use of pixels, web beacons, analytics, session replays, or other technologies, or information you provide to us directly by other means, for the purpose of improving our Digital Network and/or providing and advertising our products and services, rendering our business operations, including the sharing of information with third-party service providers, vendors, or other organizations we may collaborate with for targeted advertising.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {
+            "hedge": [
+              "may",
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may share personal information with our advertising partners who help us deliver advertising and content on our Digital Properties and third party services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 20,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 10,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "liadm.com",
+          "owner": "LiveIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 48,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://b-code.liadm.com/a-08dr.min.js",
+            "https://idx.liadm.com/idex/prebid/74826",
+            "https://rp.liadm.com/j"
+          ],
+          "cookies": [
+            "_li_ss",
+            "lidid"
+          ],
+          "prevalence": 0.0762
+        },
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 24,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://analytics.google.com/g/collect",
+            "https://accounts.google.com/gsi/client",
+            "https://www.google.com/recaptcha/api2/aframe"
+          ],
+          "cookies": [],
+          "prevalence": 0.419
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 23,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/purl_config"
+          ],
+          "cookies": [
+            "IDE"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "adsrvr.org",
+          "owner": "The Trade Desk",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 22,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://openads-cdn.adsrvr.org/openadsjs/build/v1.9.0/newsweek/openads-20260820T130442Z.js",
+            "https://openads-cdn.adsrvr.org/drawbridge/config/v1/filterpolicy.json",
+            "https://match.adsrvr.org/track/rid"
+          ],
+          "cookies": [
+            "TDID",
+            "uids",
+            "TDCPM"
+          ],
+          "prevalence": 0.133
+        },
+        {
+          "domain": "ml314.com",
+          "owner": "Bombora",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Session Replay"
+          ],
+          "n_requests": 20,
+          "pages": [
+            "https://www.newsweek.com/",
+            "https://www.newsweek.com/us",
+            "https://www.newsweek.com/news"
+          ],
+          "example_urls": [
+            "https://ml314.com/tag.aspx",
+            "https://vi.ml314.com/get",
+            "https://ml314.com/utsync.ashx"
+          ],
+          "cookies": [
+            "u",
+            "pi",
+            "tp"
+          ],
+          "prevalence": 0.0146
+        }
+      ],
+      "n_trackers": 45,
+      "n_requests": 321
+    }
+  ],
+  "counts": {
+    "unverifiable": 1,
+    "consistent": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.6
+}

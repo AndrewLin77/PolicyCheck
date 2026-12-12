@@ -3,10 +3,15 @@
 Only a Does Not + definite claim can produce a contradiction; "may share" never does by itself.
 
 One verdict per purpose group observed in the crawl (advertising, analytics: see
-matching/categories.py). Claims "cover" a purpose when their purposes include it; a Does Not
-claim that names no purpose is a blanket denial ("We do not share your information with third
-parties") and covers every purpose. Claims without sharing / collection wording
-(Claim.mentions_sharing == False) are ignored.
+matching/categories.py). Claims "cover" a purpose when their purposes include it. A Does Not
+claim that names no purpose covers every purpose only if it is a real blanket denial: the
+negation governs a sharing verb ("We do not share your information with third parties",
+"... will not be sold or disclosed") and it is about data in general, not a narrow kind
+("personal information of known minors", "text messaging opt-in data", "payment details").
+Other purpose-less Does Not sentences ("we are not responsible for third parties' practices",
+"this policy does not apply to...", "we do not honor Do Not Track") are not denials of sharing.
+A purpose-specific denial limited to narrow data counts as weakened. Claims without sharing /
+collection wording (Claim.mentions_sharing == False) are ignored.
 
 Rules, in order:
 1. CONTRADICTION          a definite Does Not claim covers the purpose, without an exception,
@@ -48,6 +53,24 @@ _SHARING_VERBS = re.compile(r"\b(shar\w*|disclos\w*|transfer\w*|provid\w*|giv\w*
                             r"collect\w*|track\w*|access\w*|exchang\w*|use|uses|used|make available)\b", re.I)
 
 
+_DENY_VERBS = r"(sell|share|disclose|rent|trade|provide|transfer|give|release|make available)"
+_BE_VERBS = r"(sold|shared|disclosed|rented|traded|provided|transferred|given|released|made available)"
+_DENIES_SHARING = re.compile(
+    rf"\b(?:(?:do|does|did|will|shall|would|may|can|could)\s*(?:not|n't)|never|neither|nor)\s+"
+    rf"(?:\w+\s+){{0,2}}?{_DENY_VERBS}\w*\b"
+    rf"|\bnot\s+(?:be\s+|been\s+)?{_BE_VERBS}\b"
+    rf"|\bno\s+(?:personal\s+)?(?:information|data)\s+(?:is|will be)\s+{_BE_VERBS}\b", re.I)
+_NARROW_DATA = re.compile(
+    r"\b(minors?|child(ren)?|kids|under (the age of )?1[3-8]|text messag\w*|sms|mobile (phone )?numbers?|"
+    r"phone numbers?|opt-in data|payment|credit card|financial|health|medical|biometric|precise (geo)?location|"
+    r"sensitive|social security|driver'?s licen[cs]e|passwords?|contacts? list)\b", re.I)
+
+
+def _blanket_denial(sentence: str) -> bool:
+    """A purpose-less denial that really says "we do not share/sell your data", about data in general."""
+    return bool(_DENIES_SHARING.search(sentence)) and not _NARROW_DATA.search(sentence)
+
+
 def match(claims, trackers) -> list[dict]:
     """One verdict per observed purpose, most severe first.
 
@@ -63,13 +86,14 @@ def match(claims, trackers) -> list[dict]:
 
 def _decide(purpose: str, claims: list[dict], observed: list[dict]) -> dict:
     relevant = [c for c in claims if c.get("mentions_sharing", True)]
-    denials = [c for c in relevant if c["polarity"] == "Does Not" and (purpose in c["purposes"] or not c["purposes"])]
+    denials = [c for c in relevant if c["polarity"] == "Does Not"
+               and (purpose in c["purposes"] or (not c["purposes"] and _blanket_denial(c["sentence"])))]
     disclosures = [c for c in relevant if c["polarity"] == "Does" and purpose in c["purposes"]]
     specific = [c for c in disclosures if c["certainty"] != "vague"]
     generic = [c for c in relevant if c["polarity"] == "Does" and not c["purposes"]]
 
     strong = [c for c in denials if c["certainty"] == "definite" and not c["has_exception"]
-              and not _sale_only(c["sentence"])]
+              and not _sale_only(c["sentence"]) and not _NARROW_DATA.search(c["sentence"])]
     weakened = [c for c in denials if c["certainty"] != "vague" and c not in strong]
     vague = [c for c in disclosures + denials if c["certainty"] == "vague"]
 
@@ -121,7 +145,7 @@ _WHY = {"exception": "it has an exception or narrow scope", "hedged": "it is hed
 
 def _weaknesses(c: dict) -> list[str]:
     out = []
-    if c["has_exception"]:
+    if c["has_exception"] or _NARROW_DATA.search(c["sentence"]):
         out.append("exception")
     if c["certainty"] == "hedged":
         out.append("hedged")

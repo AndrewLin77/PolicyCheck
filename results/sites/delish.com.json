@@ -1,0 +1,5476 @@
+{
+  "site": "delish.com",
+  "url": "https://www.delish.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:30+00:00",
+  "policy_url": "https://www.hearst.com/-/us-magazines-privacy-notice",
+  "crawl": {
+    "started_at": "2026-12-12T04:31:33+00:00",
+    "final_url": "https://www.delish.com/",
+    "pages_visited": [
+      "https://www.delish.com/",
+      "https://www.delish.com/my-stuff/",
+      "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+      "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+    ],
+    "n_requests_total": 1569,
+    "n_third_party_requests": 1092,
+    "n_cookies": 139,
+    "errors": []
+  },
+  "trackers": {
+    "site": "delish.com",
+    "site_owner": "Hearst Communications",
+    "trackers": [
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 113,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "ad.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "stats.g.doubleclick.net",
+          "googleads4.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "other",
+          "document",
+          "image",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+        ],
+        "cookies": [
+          "IDE",
+          "APC"
+        ]
+      },
+      {
+        "domain": "adsafeprotected.com",
+        "owner": "Integral Ad Science",
+        "owner_id": "Integral Ad Science, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0194,
+        "fingerprinting": 3,
+        "n_requests": 68,
+        "hosts": [
+          "cdn.adsafeprotected.com",
+          "pixel.adsafeprotected.com",
+          "fw.adsafeprotected.com",
+          "jsconfig.adsafeprotected.com",
+          "static.adsafeprotected.com",
+          "dt.adsafeprotected.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.adsafeprotected.com/iasPET.1.js",
+          "https://pixel.adsafeprotected.com/services/pub",
+          "https://pixel.adsafeprotected.com/jload"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 66,
+        "hosts": [
+          "7f6f32aee33456eb807b784c61fca97a.safeframe.googlesyndication.com",
+          "pagead2.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "ade.googlesyndication.com",
+          "a7023fef76896308915d8bf71b819cee.safeframe.googlesyndication.com",
+          "35ec18e79a641cb1c45b5f93d362d92f.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "document",
+          "script",
+          "image",
+          "fetch",
+          "other"
+        ],
+        "example_urls": [
+          "https://7f6f32aee33456eb807b784c61fca97a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+          "https://pagead2.googlesyndication.com/pagead/sodar"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "celtra.com",
+        "owner": "Celtra",
+        "owner_id": "Celtra Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00294,
+        "fingerprinting": 2,
+        "n_requests": 65,
+        "hosts": [
+          "cdn.celtra.com",
+          "cache-ssl.celtra.com",
+          "track.celtra.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "ping",
+          "image",
+          "media"
+        ],
+        "example_urls": [
+          "https://cdn.celtra.com/ads/0b4d98a9/safeframe.js",
+          "https://cache-ssl.celtra.com/api/creatives/94ff9a15/compiled/safeframe.js",
+          "https://track.celtra.com/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 40,
+        "hosts": [
+          "accounts.google.com",
+          "www.google.com",
+          "analytics.google.com",
+          "google.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "document",
+          "image",
+          "fetch",
+          "xhr",
+          "other"
+        ],
+        "example_urls": [
+          "https://accounts.google.com/gsi/client",
+          "https://accounts.google.com/gsi/style",
+          "https://www.google.com/recaptcha/api2/aframe"
+        ],
+        "cookies": [
+          "_GRECAPTCHA"
+        ]
+      },
+      {
+        "domain": "permutive.app",
+        "owner": "Permutive",
+        "owner_id": "Permutive, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00798,
+        "fingerprinting": 1,
+        "n_requests": 37,
+        "hosts": [
+          "api.permutive.app",
+          "0272ac85-5199-4024-a555-397c3d825d95.edge.permutive.app",
+          "cdn.permutive.app"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "ping"
+        ],
+        "example_urls": [
+          "https://api.permutive.app/ctx/v1/segment",
+          "https://0272ac85-5199-4024-a555-397c3d825d95.edge.permutive.app/eb036676-52ea-47b5-a2f6-fcfb4ece9c00-web.js",
+          "https://api.permutive.app/v2.0/watson"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ad-delivery.net",
+        "owner": "easyAd Deutschland GmbH",
+        "owner_id": "easyAd Deutschland GmbH",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.022,
+        "fingerprinting": 0,
+        "n_requests": 33,
+        "hosts": [
+          "ad-delivery.net"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ad-delivery.net/px.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 33,
+        "hosts": [
+          "hearst.solutions.cdn.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://hearst.solutions.cdn.optable.co/public-assets/hearst-sdk.js",
+          "https://us.edge.optable.co/config",
+          "https://us.edge.optable.co/v1/resolve"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "facebook.com",
+        "owner": "Facebook",
+        "owner_id": "Facebook, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.166,
+        "fingerprinting": 1,
+        "n_requests": 30,
+        "hosts": [
+          "www.facebook.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://www.facebook.com/tr/"
+        ],
+        "cookies": [
+          "fr"
+        ]
+      },
+      {
+        "domain": "on.aws",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0369,
+        "fingerprinting": 1,
+        "n_requests": 30,
+        "hosts": [
+          "ov-1d104299d2a447049cdc73700c9309f7.ecs.us-west-2.on.aws"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ov-1d104299d2a447049cdc73700c9309f7.ecs.us-west-2.on.aws/events"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "skimresources.com",
+        "owner": "Skimbit",
+        "owner_id": "Skimbit LTD",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00397,
+        "fingerprinting": 1,
+        "n_requests": 28,
+        "hosts": [
+          "s.skimresources.com",
+          "t.skimresources.com",
+          "p.skimresources.com",
+          "r.skimresources.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://s.skimresources.com/js/74968X1525073.skimlinks.js",
+          "https://t.skimresources.com/api/v2/robots.txt",
+          "https://p.skimresources.com/px.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cookielaw.org",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [
+          "Consent Management Platform",
+          "Embedded Content",
+          "Non-Tracking"
+        ],
+        "purposes": [],
+        "prevalence": 0.0589,
+        "fingerprinting": 2,
+        "n_requests": 24,
+        "hosts": [
+          "cdn.cookielaw.org"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "https://cdn.cookielaw.org/consent/5dfc3b73-37b1-43ba-9062-3363fcc9f35a/5dfc3b73-37b1-43ba-9062-3363fcc9f35a.json",
+          "https://cdn.cookielaw.org/scripttemplates/202610.1.0/otBannerSdk.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 22,
+        "hosts": [
+          "config.aps.amazon-adsystem.com",
+          "client.aps.amazon-adsystem.com",
+          "c.amazon-adsystem.com",
+          "web-banner.ads.aps.amazon-adsystem.com",
+          "s.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://config.aps.amazon-adsystem.com/configs/3049",
+          "https://client.aps.amazon-adsystem.com/publisher.js",
+          "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js"
+        ],
+        "cookies": [
+          "ad-id",
+          "ad-privacy"
+        ]
+      },
+      {
+        "domain": "ensighten.com",
+        "owner": "Ensighten",
+        "owner_id": "Ensighten, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00231,
+        "fingerprinting": 3,
+        "n_requests": 20,
+        "hosts": [
+          "nexus.ensighten.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://nexus.ensighten.com/hearst/mag/Bootstrap.js",
+          "https://nexus.ensighten.com/hearst/mag/serverComponent.php",
+          "https://nexus.ensighten.com/hearst/mag/code/b8c41cec5d57cefdfc8998824b1bc3c8.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 19,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 18,
+        "hosts": [
+          "tags.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "fetch",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://tags.srv.stackadapt.com/events.js",
+          "https://tags.srv.stackadapt.com/sa.css",
+          "https://tags.srv.stackadapt.com/sa.jpeg"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 17,
+        "hosts": [
+          "match.adsrvr.org",
+          "direct.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid",
+          "https://match.adsrvr.org/track/cmf/generic",
+          "https://direct.adsrvr.org/bid/bidder/hearstmagazines"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "btloader.com",
+        "owner": "Blockthrough",
+        "owner_id": "Blockthrough Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0241,
+        "fingerprinting": 2,
+        "n_requests": 15,
+        "hosts": [
+          "btloader.com",
+          "cdn.btloader.com",
+          "cdn.api.btloader.com",
+          "api.btloader.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://btloader.com/tag",
+          "https://cdn.btloader.com/cchecker.html",
+          "https://btloader.com/trustedIframe.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 13,
+        "hosts": [
+          "maestro-ue1.tps.dv.tech"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://maestro-ue1.tps.dv.tech/event.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 12,
+        "hosts": [
+          "s0.2mdn.net"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://s0.2mdn.net/879366/express_html_inpage_rendering_lib_200_287.js",
+          "https://s0.2mdn.net/sadbundle/16489143605189707276/REI_DIS_Q4_Holiday_SN_300x600_V6_Consideration/index.html",
+          "https://s0.2mdn.net/sadbundle/16489143605189707276/REI_DIS_Q4_Holiday_SN_300x600_V6_Consideration/style.css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "a47b.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000666,
+        "fingerprinting": 2,
+        "n_requests": 12,
+        "hosts": [
+          "aam.a47b.com",
+          "a.a47b.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://aam.a47b.com/aam",
+          "https://a.a47b.com/track/mntrjsAssessed",
+          "https://a.a47b.com/track/aamHrtBt"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "prebid-server.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "pixel.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid-server.rubiconproject.com/openrtb2/auction",
+          "https://fastlane.rubiconproject.com/a/api/prebid-exchange.json",
+          "https://pixel.rubiconproject.com/exchange/sync.php"
+        ],
+        "cookies": [
+          "khaos",
+          "khaos_p",
+          "receive-cookie-deprecation",
+          "audit_p",
+          "audit"
+        ]
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 11,
+        "hosts": [
+          "cdn.doubleverify.com",
+          "tps.doubleverify.com",
+          "tps-dn-ue1.doubleverify.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.doubleverify.com/dvbm.js",
+          "https://tps.doubleverify.com/visit.js",
+          "https://tps-dn-ue1.doubleverify.com/event.jpg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 11,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io",
+          "ats-wrapper.privacymanager.io"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/abc09196-b383-4e8c-992b-91cbfacb0e79/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "tlx.3lift.com",
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://tlx.3lift.com/header/auction",
+          "https://eb2.3lift.com/sync",
+          "https://eb2.3lift.com/xuid"
+        ],
+        "cookies": [
+          "sync",
+          "tluid"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 10,
+        "hosts": [
+          "htlb.casalemedia.com",
+          "dsum.casalemedia.com",
+          "dsum-sec.casalemedia.com",
+          "ssum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://htlb.casalemedia.com/openrtb/pbjs",
+          "https://dsum.casalemedia.com/pbusermatch",
+          "https://dsum-sec.casalemedia.com/crum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://www.googletagmanager.com/gtag/destination",
+          "https://www.googletagmanager.com/td"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "parsely.com",
+        "owner": "Parsely",
+        "owner_id": "Parsely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00856,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "api.parsely.com",
+          "cdn.parsely.com",
+          "p1.parsely.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://api.parsely.com/v2/analytics/posts",
+          "https://cdn.parsely.com/keys/delish.com/p.js",
+          "https://p1.parsely.com/px/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/beacon.js",
+          "https://sb.scorecardresearch.com/b",
+          "https://sb.scorecardresearch.com/b2"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "tru.am",
+        "owner": "trueAnthem",
+        "owner_id": "trueAnthem Corp",
+        "categories": [
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00184,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "tru.am",
+          "beacon.tru.am"
+        ],
+        "pages": [
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://tru.am/scripts/custom/hearst.js",
+          "https://tru.am/scripts/ta-pagesocial-sdk.js",
+          "https://beacon.tru.am/beacon"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "datadome.co",
+        "owner": "DataDome",
+        "owner_id": "DataDome",
+        "categories": [
+          "Fraud Prevention"
+        ],
+        "purposes": [],
+        "prevalence": 0.00139,
+        "fingerprinting": 3,
+        "n_requests": 8,
+        "hosts": [
+          "js.datadome.co",
+          "api-js.datadome.co"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://js.datadome.co/tags.js",
+          "https://api-js.datadome.co/js/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "facebook.net",
+        "owner": "Facebook",
+        "owner_id": "Facebook, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.181,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "connect.facebook.net"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://connect.facebook.net/en_US/fbevents.js",
+          "https://connect.facebook.net/signals/config/690796760981964"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googleadservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0607,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "www.googleadservices.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.googleadservices.com/pagead/conversion/636167833/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tvsquared.com",
+        "owner": "TVSquared",
+        "owner_id": "TVSquared",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00557,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "collector-54838.us.tvsquared.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://collector-54838.us.tvsquared.com/tv2track.js",
+          "https://collector-54838.us.tvsquared.com/tv2track.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bmtrcs.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00104,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "phx.bmtrcs.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://phx.bmtrcs.com/api/v2/ff2a0ad1-6f47-4124-9f1f-247f6256bd51/lib/site.js",
+          "https://phx.bmtrcs.com/api/v2/ff2a0ad1-6f47-4124-9f1f-247f6256bd51/lib/ev/0"
+        ],
+        "cookies": [
+          "bm_lib"
+        ]
+      },
+      {
+        "domain": "dns-finder.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0211,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "ab.dns-finder.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://ab.dns-finder.com/meta/dns"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "www.gstatic.com",
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "image",
+          "font",
+          "other"
+        ],
+        "example_urls": [
+          "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/recaptcha__en.js",
+          "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
+          "https://www.gstatic.com/recaptcha/api2/logo_48.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "p-n.io",
+        "owner": "Pushly",
+        "owner_id": "Pushly",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00371,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "cdn.p-n.io",
+          "k.p-n.io"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.p-n.io/pushly-sdk.min.js",
+          "https://k.p-n.io/event-stream"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "samplicio.us",
+        "owner": "Lucid Holdings",
+        "owner_id": "Lucid Holdings, LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00209,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "tracker.samplicio.us"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tracker.samplicio.us/tracker/659e95e4-9dc6-40fd-b695-f6b28e3ef819/pixel.gif",
+          "https://tracker.samplicio.us/tracker/e4072394-ee7c-4565-ae6d-27b7328dfe96/pixel.gif"
+        ],
+        "cookies": [
+          "_ftv"
+        ]
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "a.teads.tv",
+          "sync.teads.tv"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://a.teads.tv/hb/bid-request",
+          "https://sync.teads.tv/um",
+          "https://sync.teads.tv/um/report"
+        ],
+        "cookies": [
+          "tt_viewer"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "ib.adnxs.com",
+          "secure.adnxs.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/getuidj",
+          "https://secure.adnxs.com/seg",
+          "https://secure.adnxs.com/bounce"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "anj"
+        ]
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/amazon-us",
+          "https://tr.blismedia.com/v1/redirect/amazon-us",
+          "https://tr.blismedia.com/v1/dpusync/6"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "amplitude.com",
+        "owner": "Amplitude",
+        "owner_id": "Amplitude",
+        "categories": [
+          "Analytics"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00885,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "api.lab.amplitude.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://api.lab.amplitude.com/v1/vardata"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "gum.criteo.com",
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json",
+          "https://dis.criteo.com/dis/usersync.aspx"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "tags.crwdcntrl.net",
+          "bcp.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://tags.crwdcntrl.net/lt/c/16576/sync.min.js",
+          "https://bcp.crwdcntrl.net/6/map"
+        ],
+        "cookies": [
+          "_cc_id"
+        ]
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5"
+        ]
+      },
+      {
+        "domain": "motortrend.com",
+        "owner": "TEN A Discovery Communications Company",
+        "owner_id": "TEN  A Discovery Communications Company",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00048,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "st.motortrend.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://st.motortrend.com/nitrous/gpt.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "optimizely.com",
+        "owner": "Optimizely",
+        "owner_id": "Optimizely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00673,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "a21018620252.cdn.optimizely.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://a21018620252.cdn.optimizely.com/client_storage/a21018620252.html"
+        ],
+        "cookies": [
+          "https://www.delish.com_oeu1797049895008r0.10648527403350272$$22921742928$$session_state"
+        ]
+      },
+      {
+        "domain": "permutive.com",
+        "owner": "Permutive",
+        "owner_id": "Permutive, Inc.",
+        "categories": [
+          "Analytics",
+          "Audience Measurement",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00265,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "api.permutive.com",
+          "googlesync.permutive.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://api.permutive.com/v2.0/px/sync",
+          "https://googlesync.permutive.com/v2.0/px/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pinterest.com",
+        "owner": "Pinterest",
+        "owner_id": "Pinterest, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Social - Share"
+        ],
+        "purposes": [],
+        "prevalence": 0.0529,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ct.pinterest.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ct.pinterest.com/v3/"
+        ],
+        "cookies": [
+          "_pinterest_ct_ua"
+        ]
+      },
+      {
+        "domain": "speedcurve.com",
+        "owner": "SpeedCurve",
+        "owner_id": "SpeedCurve Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.speedcurve.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.speedcurve.com/js/lux.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "fid.agkn.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://fid.agkn.com/f"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "brandmetrics.com",
+        "owner": "Brandmetrics",
+        "owner_id": "Brandmetrics",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00346,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "cdn.brandmetrics.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.brandmetrics.com/tag/a6a45799-d06f-4cce-9dd7-4a947f7e7816/delish.com.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=903&dpuuid=50530bed-97c5-4520-ac89-b877f1608115&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
+          "https://dpm.demdex.net/demconf.jpg",
+          "https://dpm.demdex.net/ibs:dpid=903&dpuuid=50530bed-97c5-4520-ac89-b877f1608115"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "inmobi.com",
+        "owner": "InMobi",
+        "owner_id": "InMobi Pte Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0364,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.inmobi.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.inmobi.com/gob",
+          "https://sync.inmobi.com/sync"
+        ],
+        "cookies": [
+          "TEST-COOKIE",
+          "iid",
+          "gob_cookie"
+        ]
+      },
+      {
+        "domain": "sail-horizon.com",
+        "owner": "CM Group",
+        "owner_id": "CM Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00414,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "ak.sail-horizon.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ak.sail-horizon.com/spm/spm.v1.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sail-personalize.com",
+        "owner": "CM Group",
+        "owner_id": "CM Group",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00352,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "api.sail-personalize.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://api.sail-personalize.com/v1/personalize/simple"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "adentifi.com",
+        "owner": "AdTheorent",
+        "owner_id": "AdTheorent Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "rtb.adentifi.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.adentifi.com/CookieIndex"
+        ],
+        "cookies": [
+          "adtheorent[cuid]"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "x.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "google_push"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "dclk-match.dotomi.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dclk-match.dotomi.com/match/bounce/current"
+        ],
+        "cookies": [
+          "DotomiTest"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0216,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "www.googletagservices.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagservices.com/dcm/dcmads.js",
+          "https://www.googletagservices.com/dcm/impl_v107.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "rtb.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync",
+          "https://rtb.mfadsrvr.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "rtb.openx.net"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.openx.net/sync/dds"
+        ],
+        "cookies": [
+          "i"
+        ]
+      },
+      {
+        "domain": "outbrain.com",
+        "owner": "Outbrain",
+        "owner_id": "Outbrain",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0361,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "b1sync.outbrain.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b1sync.outbrain.com/usersync/googleadx/"
+        ],
+        "cookies": [
+          "obuid"
+        ]
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/dpixel"
+        ],
+        "cookies": [
+          "mc",
+          "sp"
+        ]
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ups.analytics.yahoo.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58933/cms"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC"
+        ]
+      },
+      {
+        "domain": "activemetering.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "track.activemetering.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://track.activemetering.com/pixel/v1/all/pixel.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "applovin.com",
+        "owner": "AppLovin",
+        "owner_id": "AppLovin Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0123,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "b.applovin.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b.applovin.com/v1/gcm/push"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cloudflare.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.256,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "cdnjs.cloudflare.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "V",
+          "VP"
+        ]
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/1750"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid"
+        ],
+        "cookies": [
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.mathtag.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cs.media.net"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.media.net/cksync"
+        ],
+        "cookies": [
+          "visitor-id"
+        ]
+      },
+      {
+        "domain": "media6degrees.com",
+        "owner": "Dstillery",
+        "owner_id": "Dstillery Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00612,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "idpix.media6degrees.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://idpix.media6degrees.com/orbserv/hbpix"
+        ],
+        "cookies": [
+          "clid",
+          "acs"
+        ]
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/match/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "prmutv.co",
+        "owner": "Permutive",
+        "owner_id": "Permutive, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0041,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "0272ac85-5199-4024-a555-397c3d825d95.prmutv.co"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://0272ac85-5199-4024-a555-397c3d825d95.prmutv.co/v2.0/pxid"
+        ],
+        "cookies": [
+          "pxid"
+        ]
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "a.rfihub.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.rfihub.com/cm"
+        ],
+        "cookies": [
+          "eud",
+          "rud",
+          "ruds"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "api.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.delish.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rtbscale.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "t.rtbscale.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.rtbscale.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "servicesadmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000508,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gpm.servicesadmedia.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gpm.servicesadmedia.com/google-pixel-match"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/gp_match"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ssbsync.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssbsync.smartadserver.com/api/sync"
+        ],
+        "cookies": [
+          "pid"
+        ]
+      },
+      {
+        "domain": "tappx.com",
+        "owner": "Tappx",
+        "owner_id": "Tappcelator Media S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00495,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ssp.api.tappx.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssp.api.tappx.com/cs/usersync.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "theagenticx.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.theagenticx.ai"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.theagenticx.ai/sync"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "travelaudience.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00498,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.travelaudience.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.travelaudience.com/google_pixel"
+        ],
+        "cookies": [
+          "_tracker"
+        ]
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "ads.yieldmo.com"
+        ],
+        "pages": [
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.yieldmo.com/exptsync"
+        ],
+        "cookies": [
+          "yieldmo_id"
+        ]
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "hearstapps.com",
+        "owner": "Hearst Communications",
+        "owner_id": "Hearst Communications",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000206,
+        "fingerprinting": 1,
+        "n_requests": 100,
+        "hosts": [
+          "hips.hearstapps.com",
+          "heimdall.hearstapps.com",
+          "assets.hearstapps.com",
+          "static-assets.hearstapps.com",
+          "jam.hearstapps.com",
+          "nitrous.hearstapps.com",
+          "oply.hearstapps.com"
+        ],
+        "pages": [
+          "https://www.delish.com/",
+          "https://www.delish.com/my-stuff/",
+          "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav",
+          "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch",
+          "script",
+          "ping",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://hips.hearstapps.com/hmg-prod/images/c7b1585c-b051-4d13-a535-5d8b190bb37b.jpg",
+          "https://hips.hearstapps.com/hmg-prod/images/christmas-tree-charcuterie-board-index-web-452-del089925-6931bac1c016e.jpg",
+          "https://hips.hearstapps.com/hmg-prod/images/c548dfed-181f-4bde-aeaf-b654003acaaa.jpg"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {
+      "hearstdigitalstudios.com": 2
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "doubleclick.net",
+        "adsafeprotected.com",
+        "googlesyndication.com",
+        "google.com",
+        "facebook.com",
+        "skimresources.com",
+        "amazon-adsystem.com",
+        "ensighten.com",
+        "stackadapt.com",
+        "adsrvr.org",
+        "2mdn.net",
+        "rubiconproject.com",
+        "doubleverify.com",
+        "3lift.com",
+        "casalemedia.com",
+        "googletagmanager.com",
+        "parsely.com",
+        "facebook.net",
+        "googleadservices.com",
+        "tvsquared.com",
+        "samplicio.us",
+        "teads.tv",
+        "adnxs.com",
+        "blismedia.com",
+        "criteo.com",
+        "crwdcntrl.net",
+        "google-analytics.com",
+        "id5-sync.com",
+        "optimizely.com",
+        "agkn.com",
+        "demdex.net",
+        "sail-horizon.com",
+        "tapad.com",
+        "adentifi.com",
+        "bidswitch.net",
+        "creativecdn.com",
+        "dotomi.com",
+        "googletagservices.com",
+        "mfadsrvr.com",
+        "openx.net",
+        "outbrain.com",
+        "quantserve.com",
+        "yahoo.com",
+        "contextweb.com",
+        "linkedin.com",
+        "mathtag.com",
+        "media.net",
+        "media6degrees.com",
+        "rfihub.com",
+        "rlcdn.com",
+        "simpli.fi",
+        "smartadserver.com",
+        "yieldmo.com"
+      ],
+      "analytics": [
+        "facebook.com",
+        "skimresources.com",
+        "ensighten.com",
+        "stackadapt.com",
+        "casalemedia.com",
+        "googletagmanager.com",
+        "parsely.com",
+        "scorecardresearch.com",
+        "tru.am",
+        "facebook.net",
+        "tvsquared.com",
+        "samplicio.us",
+        "teads.tv",
+        "blismedia.com",
+        "amplitude.com",
+        "criteo.com",
+        "crwdcntrl.net",
+        "google-analytics.com",
+        "optimizely.com",
+        "permutive.com",
+        "demdex.net",
+        "sail-horizon.com",
+        "tapad.com",
+        "googletagservices.com",
+        "openx.net",
+        "outbrain.com",
+        "quantserve.com",
+        "yahoo.com",
+        "cloudflare.com",
+        "contextweb.com",
+        "linkedin.com",
+        "mathtag.com",
+        "media6degrees.com",
+        "rfihub.com",
+        "rlcdn.com",
+        "simpli.fi"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\delish.com.html",
+    "n_paragraphs": 147,
+    "sharing_paragraphs": [
+      {
+        "idx": 7,
+        "text": "How We Provide Information to Others\nWithin the Hearst family of companies, including with the brands and businesses that make up the Hearst affiliated network of media companies.\nTo service providers that perform services or handle transactions on our behalf.\nTo advertising-, marketing-, and personalization-related partners as well as companies that help us learn how you and others interact with our content. This includes certain partners, some of whom may be considered “data brokers” under applicable state laws, to whom we provide personal information, including for analysis and advertising purposes.\nTo content measurement companies, which help us learn about the performance of content across the internet, including on the Hearst Services.\nTo social media platforms and similar services, including when you interact with the Hearst Services that integrate tools and services provided by social media platforms.\nTo business partners and others, such as when we partner with a third party to offer events, products or services on a co-branded basis, or for their own advertising, marketing, or commercial purposes.\nTo other parties when required by law or as necessary to protect our rights, and in the context of corporate transactions.\nWith your consent or otherwise at your direction."
+      },
+      {
+        "idx": 25,
+        "text": "4. Information we obtain from other sources\nWe receive information about you from other sources and it may be combined with other information about you. For example, we may obtain data from:\nOperators of third-party websites or apps, content distribution channels and platforms (e.g., Roku, Amazon Fire TV), voice-activated assistants (e.g., Amazon Alexa, Google Home) or other devices and technologies when you interact with our content, products, services or ads available on those channels and platforms. The information we receive may include information about the content you view or access as well as your demographic information and information about your interests.\nThird-party data suppliers such as data aggregators, data resellers, identity resolution providers, public databases and business partners. Some of these third-party data suppliers may be considered “data brokers” under applicable laws. They may provide us with demographic information, identifiers, hashed emails, information about your purchases, and other information that helps us learn about you and other users of the Hearst Services.\nAuthentication service partners. Certain Hearst Services allow you to log in through third-party authentication services, such as Facebook, Google, Apple, or Microsoft. When you use one of these partners to log in to the Hearst Services, they share certain information with us including name and email address."
+      },
+      {
+        "idx": 26,
+        "text": "Social Media Platforms and similar services (“Social Media Platforms”). When you engage with our content or ads on Social Media Platforms, or interact with features on the Hearst Services that contain content or features provided by Social Media Platforms (e.g., login or sign in features or tools that allow you to share our content with others on Social Media Platforms), we may obtain information from Social Media Platforms, including your username, user ID, demographic information and other information, subject to the settings and privacy practices of the relevant Social Media Platform. We may obtain this information directly from the Social Media Platform or through plug-ins, integrations or applications. Please keep in mind that the operators of the Social Media Platforms may also gather information about your use of the Hearst Services and their features and tools.\nBusiness partners, including advertisers, joint marketing partners, co-sponsors, event organizers, and others."
+      },
+      {
+        "idx": 33,
+        "text": "On the Hearst Services and on third-party websites, apps or other media, we, our service providers and third parties may use automated means to (a) collect information for targeted advertising purposes or (b) serve you targeted ads. These automated means vary depending on the Hearst Services and include technologies such as cookies, web beacons, tags, scripts, pixels, and SDKs. These technologies may use unique identifiers associated with your browser or device to support targeted advertising."
+      },
+      {
+        "idx": 35,
+        "text": "Cross-device linking. If you access the Hearst Services from multiple browsers or devices, we, our service providers, identity resolution partners, data suppliers, and third parties may try to establish connections among and link the different browsers and devices you use to access the Hearst Services and our content or ads published elsewhere. This helps us provide you with a seamless experience across the browsers and devices you use and serve you with more relevant content and ads on the Hearst Services or elsewhere (e.g., so that we don’t show you the same article twice or to show you personalized or preferred content and ads on the different devices you may use). See section Website (Browser) Opt-Outs for steps you can take to limit browser and mobile app tracking for targeted advertising purposes.\nAnalyzing and measuring the performance, effectiveness and reach of our advertising (including targeted ads) and marketing efforts on the Hearst Services and elsewhere."
+      },
+      {
+        "idx": 37,
+        "text": "D. HOW WE PROVIDE INFORMATION TO OTHERS\nWe may provide the information we obtain to:\nAffiliates and Subsidiaries. We work closely with affiliates and subsidiaries within the Hearst family of companies, including with the brands and businesses that make up the Hearst affiliated network of media companies. We provide your information to affiliates and subsidiaries as necessary or appropriate, including for their own analytics, insights, editorial, personalization, communications, marketing and advertising purposes. You can review the brands and businesses that comprise the Hearst affiliated network of media companies here.\nService Providers. In connection with the operation and provision of the Hearst Services, we engage various vendors to provide services or handle transactions on our behalf. These services include: payment card processing, detecting and preventing fraud and illegal activities, monitoring and maintaining the brand safety and information security, account authentication, email distribution, list processing, postal mailing, cloud computing, analytics, personalization (including for content, ads, and offers), digital content performance measurement and managing sweepstakes, contests, promotions or events. Service providers also facilitate certain advertising and marketing functions, including audience overlap analysis, ad serving, and measurement and auditing of ad performance. These service providers use the information we provide to them as necessary or appropriate for the performance of their services."
+      },
+      {
+        "idx": 38,
+        "text": "Advertising, Marketing and Personalization-Related Partners. We may provide your information to advertisers, advertising agencies, ad networks, ad exchanges, marketing businesses, identity resolution partners, ad tech vendors, data suppliers (some of which may be considered “data brokers” under applicable laws) and other entities that support personalization or create, deliver and assess advertising or marketing campaigns, including targeted ads.\nContent Measurement Companies. We and third parties seek to measure the performance of content across the internet, including on the Hearst Services. We may include third-party measurement software in the Hearst Services to enable market research or to measure digital and video content consumption.\nSocial Media Platforms. If you interact with social media widgets, share content using social media share buttons, or access features of the Hearst Services that contain content or features provided by Social Media Platforms, the relevant Social Media Platforms may collect information. We encourage you to review the privacy policies of the Social Media Platforms that you engage with as we are not responsible for their privacy practices."
+      },
+      {
+        "idx": 39,
+        "text": "Business Partners. We may provide your information to business partners including, without limitation, joint marketing partners and content sponsors, for various purposes. For example, we may partner with a third party to offer events or products on a co-branded, co-sponsored or cross-promotional basis that involves providing your information to others. We may share your contact information and/or email with business partners for their own advertising, marketing, or commercial purposes. These initiatives may be offered on the Hearst Services or on other media.\nOther Parties When Required by Law or As Necessary to Protect Our Rights. We may provide your information as we believe is necessary or appropriate to protect, enforce, or defend our legal rights, the privacy or safety of our employees, users of the Hearst Services or other individuals and entities, or to comply with or enforce applicable industry standards, law or legal process, including responding to court orders, warrants, subpoenas and other requests from public and government authorities.\nCorporate Transactions. We reserve the right to transfer any of the information we have about you to proceed with the consideration, negotiation, or completion of a sale or transfer of all or a portion of our business or assets to a third party, such as in the event of a merger, acquisition or other disposition, or in connection with a bankruptcy reorganization, dissolution, or liquidation.\nWith Your Consent or Otherwise at Your Direction. In addition, we may provide your information to others with your consent or at your request."
+      },
+      {
+        "idx": 48,
+        "text": "Right to Opt Out of Sale/Targeted Advertising: As part of the Hearst Services, we provide your personal information to third parties for “targeted advertising” purposes or in ways that may constitute “sales” under applicable laws. You may request that we not “sell” or provide your personal information to others for “targeted advertising” purposes on a go-forward basis."
+      },
+      {
+        "idx": 87,
+        "text": "Directly from you\nFrom your friends or contacts (for example, if they forward you one of our articles)\nFrom cookies and similar technologies\nFrom third-party websites or apps, content distribution channels and platforms\nFrom third-party data suppliers and business partners\nFrom Social Media Platforms and similar services\nTo provide you with and to improve the Hearst Services\nTo communicate with you\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nTo protect our or others’ rights\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, marketing, and personalization partners\nWith content measurement companies\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our rights"
+      },
+      {
+        "idx": 89,
+        "text": "Directly from you\nFrom cookies and similar technologies\nFrom third-party websites or apps, content distribution channels and platforms\nFrom third-party data suppliers and business partners\nFrom Social Media Platforms and similar services\nTo provide you with and to improve the Hearst Services\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, marketing, and personalization partners\nWith content measurement companies\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our rights"
+      },
+      {
+        "idx": 95,
+        "text": "Directly from you\nFrom cookies and similar technologies\nTo provide you with and to improve the Hearst Services\nTo communicate with you\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nTo protect our or others’ rights\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, and personalization marketing partners\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our rights"
+      },
+      {
+        "idx": 97,
+        "text": "From cookies and similar technologies\nFrom third-party websites and apps, content distribution channels and platforms\nFrom third-party data suppliers and business partners\nFrom Social Media Platforms and similar services\nTo provide you with and to improve the Hearst Services\nTo communicate with you\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nTo protect our or others’ rights\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, marketing, and personalization partners\nWith content measurement companies\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our rights"
+      },
+      {
+        "idx": 100,
+        "text": "Directly from you\nFrom cookies and similar technologies\nTo provide you with and to improve the Hearst Services\nTo communicate with you\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nTo protect our or others’ rights\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, marketing, and personalization partners\nWith content measurement companies\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our rights"
+      },
+      {
+        "idx": 104,
+        "text": "Directly from you\nFrom third-party data suppliers and business partners\nFrom Social Media Platforms and similar services\nTo provide you with and to improve the Hearst Services\nTo communicate with you\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nTo protect our or others’ rights\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, marketing, and personalization partners\nWith content measurement companies\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our rights"
+      },
+      {
+        "idx": 106,
+        "text": "Directly from you\nFrom cookies and similar technologies\nFrom third-party websites and apps, content distribution channels and platforms\nFrom third-party data suppliers and business partners\nFrom Social Media Platforms and similar services\nTo provide you with and to improve the Hearst Services\nTo communicate with you\nFor advertising and marketing purposes for us or third parties, including targeted advertising\nTo protect our or others’ rights\nWith affiliates and subsidiaries\nWith service providers\nWith advertising, marketing, and personalization partners\nWith content measurement companies\nWith Social Media Platforms\nWith business partners\nWith government authorities as required by law or as necessary to protect our"
+      },
+      {
+        "idx": 134,
+        "text": "To pursue our legitimate interests. We process your information to meet our legitimate interests when we use your information to provide you with the Hearst Services and related content, features, products or services, to communicate with you and for our advertising and marketing purposes. For example, our legitimate interests include making improvements to, personalizing and understanding how you interact with the Hearst Services and related content, products or services, and sending you communications about products and services we think may be of interest to you. To accomplish our legitimate interests, we may share your information with our affiliates and subsidiaries, service providers and business partners (including for our advertising and marketing purposes) and in the context of a corporate transaction. We maintain safeguards to protect the information we process to pursue our legitimate interests.\nTo comply with our legal obligations. We process and share your information as necessary to comply with our legal obligations when we use your information to protect our rights or the rights of others and when we share your information with other parties where required by law or as necessary to protect our rights. For example, we are required to collect certain information from you when processing your subscription payment for tax or financial reporting reasons."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Within the Hearst family of companies, including with the brands and businesses that make up the Hearst affiliated network of media companies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0601,
+        "analytics": 0.0159,
+        "service": 0.055,
+        "legal": 0.0272,
+        "other": 0.0321
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To service providers that perform services or handle transactions on our behalf.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0454,
+        "analytics": 0.0351,
+        "service": 0.9086,
+        "legal": 0.0408,
+        "other": 0.0558
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To advertising-, marketing-, and personalization-related partners as well as companies that help us learn how you and others interact with our content.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9219,
+        "analytics": 0.1242,
+        "service": 0.0675,
+        "legal": 0.0252,
+        "other": 0.0362
+      },
+      "cues": {
+        "vague": [
+          "and others"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This includes certain partners, some of whom may be considered “data brokers” under applicable state laws, to whom we provide personal information, including for analysis and advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9363,
+        "analytics": 0.3684,
+        "service": 0.2351,
+        "legal": 0.0302,
+        "other": 0.0716
+      },
+      "cues": {
+        "vague": [
+          "certain partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To content measurement companies, which help us learn about the performance of content across the internet, including on the Hearst Services.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1348,
+        "analytics": 0.852,
+        "service": 0.0914,
+        "legal": 0.0726,
+        "other": 0.0888
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To social media platforms and similar services, including when you interact with the Hearst Services that integrate tools and services provided by social media platforms.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0194,
+        "analytics": 0.0141,
+        "service": 0.3174,
+        "legal": 0.0302,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To business partners and others, such as when we partner with a third party to offer events, products or services on a co-branded basis, or for their own advertising, marketing, or commercial purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9573,
+        "analytics": 0.0647,
+        "service": 0.2918,
+        "legal": 0.0526,
+        "other": 0.0601
+      },
+      "cues": {
+        "vague": [
+          "business partners",
+          "and others"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To other parties when required by law or as necessary to protect our rights, and in the context of corporate transactions.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.0511,
+        "service": 0.3183,
+        "legal": 0.9497,
+        "other": 0.0558
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "With your consent or otherwise at your direction.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 7,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0169,
+        "service": 0.0311,
+        "legal": 0.0737,
+        "other": 0.0408
+      },
+      "cues": {
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We receive information about you from other sources and it may be combined with other information about you.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.0272,
+        "service": 0.0248,
+        "legal": 0.0331,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For example, we may obtain data from:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0307,
+        "service": 0.0307,
+        "legal": 0.0316,
+        "other": 0.0351
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Operators of third-party websites or apps, content distribution channels and platforms (e.g., Roku, Amazon Fire TV), voice-activated assistants (e.g., Amazon Alexa, Google Home) or other devices and technologies when you interact with our content, products, services or ads available on those channels and platforms.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2814,
+        "analytics": 0.0206,
+        "service": 0.1813,
+        "legal": 0.018,
+        "other": 0.0226
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The information we receive may include information about the content you view or access as well as your demographic information and information about your interests.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0815,
+        "analytics": 0.0592,
+        "service": 0.039,
+        "legal": 0.0145,
+        "other": 0.0368
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Third-party data suppliers such as data aggregators, data resellers, identity resolution providers, public databases and business partners.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0362,
+        "analytics": 0.1144,
+        "service": 0.0804,
+        "legal": 0.0558,
+        "other": 0.0248
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Some of these third-party data suppliers may be considered “data brokers” under applicable laws.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0302,
+        "analytics": 0.0197,
+        "service": 0.0248,
+        "legal": 0.1375,
+        "other": 0.0351
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "They may provide us with demographic information, identifiers, hashed emails, information about your purchases, and other information that helps us learn about you and other users of the Hearst Services.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0542,
+        "analytics": 0.2934,
+        "service": 0.046,
+        "legal": 0.023,
+        "other": 0.0467
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Certain Hearst Services allow you to log in through third-party authentication services, such as Facebook, Google, Apple, or Microsoft.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.0213,
+        "service": 0.4287,
+        "legal": 0.0256,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you use one of these partners to log in to the Hearst Services, they share certain information with us including name and email address.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.023,
+        "analytics": 0.0252,
+        "service": 0.3877,
+        "legal": 0.0145,
+        "other": 0.0474
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Social Media Platforms and similar services (“Social Media Platforms”).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0169,
+        "service": 0.0888,
+        "legal": 0.0321,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When you engage with our content or ads on Social Media Platforms, or interact with features on the Hearst Services that contain content or features provided by Social Media Platforms (e.g., login or sign in features or tools that allow you to share our content with others on Social Media Platforms), we may obtain information from Social Media Platforms, including your username, user ID, demographic information and other information, subject to the settings and privacy practices of the relevant Social Media Platform.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 26,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0197,
+        "service": 0.7677,
+        "legal": 0.0307,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may obtain this information directly from the Social Media Platform or through plug-ins, integrations or applications.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0164,
+        "service": 0.0511,
+        "legal": 0.0379,
+        "other": 0.0415
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Please keep in mind that the operators of the Social Media Platforms may also gather information about your use of the Hearst Services and their features and tools.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0141,
+        "analytics": 0.0289,
+        "service": 0.1097,
+        "legal": 0.0293,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Business partners, including advertisers, joint marketing partners, co-sponsors, event organizers, and others.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.56,
+        "analytics": 0.023,
+        "service": 0.0695,
+        "legal": 0.015,
+        "other": 0.0252
+      },
+      "cues": {
+        "vague": [
+          "business partners",
+          "and others"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "On the Hearst Services and on third-party websites, apps or other media, we, our service providers and third parties may use automated means to (a) collect information for targeted advertising purposes or (b) serve you targeted ads.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9664,
+        "analytics": 0.0967,
+        "service": 0.1571,
+        "legal": 0.0496,
+        "other": 0.0666
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These automated means vary depending on the Hearst Services and include technologies such as cookies, web beacons, tags, scripts, pixels, and SDKs.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.0357,
+        "service": 0.0402,
+        "legal": 0.0434,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These technologies may use unique identifiers associated with your browser or device to support targeted advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.8888,
+        "analytics": 0.0336,
+        "service": 0.0542,
+        "legal": 0.0302,
+        "other": 0.0503
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you access the Hearst Services from multiple browsers or devices, we, our service providers, identity resolution partners, data suppliers, and third parties may try to establish connections among and link the different browsers and devices you use to access the Hearst Services and our content or ads published elsewhere.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.0219,
+        "service": 0.0592,
+        "legal": 0.0284,
+        "other": 0.0336
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This helps us provide you with a seamless experience across the browsers and devices you use and serve you with more relevant content and ads on the Hearst Services or elsewhere (e.g., so that we don’t show you the same article twice or to show you personalized or preferred content and ads on the different devices you may use).",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9185,
+        "analytics": 0.1285,
+        "service": 0.7311,
+        "legal": 0.0307,
+        "other": 0.0695
+      },
+      "cues": {
+        "negation": [
+          "n't"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "See section Website (Browser) Opt-Outs for steps you can take to limit browser and mobile app tracking for targeted advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.8105,
+        "analytics": 0.0385,
+        "service": 0.0454,
+        "legal": 0.0226,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Analyzing and measuring the performance, effectiveness and reach of our advertising (including targeted ads) and marketing efforts on the Hearst Services and elsewhere.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8948,
+        "analytics": 0.3398,
+        "service": 0.0637,
+        "legal": 0.0341,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may provide the information we obtain to:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0284,
+        "analytics": 0.0316,
+        "service": 0.0357,
+        "legal": 0.0268,
+        "other": 0.044
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We work closely with affiliates and subsidiaries within the Hearst family of companies, including with the brands and businesses that make up the Hearst affiliated network of media companies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1009,
+        "analytics": 0.0174,
+        "service": 0.0737,
+        "legal": 0.018,
+        "other": 0.0321
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We provide your information to affiliates and subsidiaries as necessary or appropriate, including for their own analytics, insights, editorial, personalization, communications, marketing and advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9638,
+        "analytics": 0.6077,
+        "service": 0.7432,
+        "legal": 0.0953,
+        "other": 0.1312
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can review the brands and businesses that comprise the Hearst affiliated network of media companies here.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.116,
+        "analytics": 0.0216,
+        "service": 0.0346,
+        "legal": 0.02,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In connection with the operation and provision of the Hearst Services, we engage various vendors to provide services or handle transactions on our behalf.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0583,
+        "analytics": 0.044,
+        "service": 0.9458,
+        "legal": 0.0542,
+        "other": 0.0656
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These services include: payment card processing, detecting and preventing fraud and illegal activities, monitoring and maintaining the brand safety and information security, account authentication, email distribution, list processing, postal mailing, cloud computing, analytics, personalization (including for content, ads, and offers), digital content performance measurement and managing sweepstakes, contests, promotions or events.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.7564,
+        "analytics": 0.7009,
+        "service": 0.9698,
+        "legal": 0.133,
+        "other": 0.1956
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Service providers also facilitate certain advertising and marketing functions, including audience overlap analysis, ad serving, and measurement and auditing of ad performance.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9241,
+        "analytics": 0.8105,
+        "service": 0.4542,
+        "legal": 0.0792,
+        "other": 0.0876
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These service providers use the information we provide to them as necessary or appropriate for the performance of their services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.028,
+        "analytics": 0.0331,
+        "service": 0.8597,
+        "legal": 0.0336,
+        "other": 0.0666
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Advertising, Marketing and Personalization-Related Partners.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.7786,
+        "analytics": 0.0326,
+        "service": 0.0396,
+        "legal": 0.021,
+        "other": 0.0341
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may provide your information to advertisers, advertising agencies, ad networks, ad exchanges, marketing businesses, identity resolution partners, ad tech vendors, data suppliers (some of which may be considered “data brokers” under applicable laws) and other entities that support personalization or create, deliver and assess advertising or marketing campaigns, including targeted ads.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.9638,
+        "analytics": 0.2822,
+        "service": 0.4325,
+        "legal": 0.0402,
+        "other": 0.0685
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We and third parties seek to measure the performance of content across the internet, including on the Hearst Services.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0914,
+        "analytics": 0.6307,
+        "service": 0.0434,
+        "legal": 0.046,
+        "other": 0.0815
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may include third-party measurement software in the Hearst Services to enable market research or to measure digital and video content consumption.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1366,
+        "analytics": 0.8903,
+        "service": 0.1242,
+        "legal": 0.1009,
+        "other": 0.12
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you interact with social media widgets, share content using social media share buttons, or access features of the Hearst Services that contain content or features provided by Social Media Platforms, the relevant Social Media Platforms may collect information.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0216,
+        "analytics": 0.023,
+        "service": 0.7491,
+        "legal": 0.0341,
+        "other": 0.0474
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We encourage you to review the privacy policies of the Social Media Platforms that you engage with as we are not responsible for their privacy practices.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0028,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.0185,
+        "service": 0.0542,
+        "legal": 0.0408,
+        "other": 0.0496
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may provide your information to business partners including, without limitation, joint marketing partners and content sponsors, for various purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9353,
+        "analytics": 0.046,
+        "service": 0.0839,
+        "legal": 0.0341,
+        "other": 0.0454
+      },
+      "cues": {
+        "vague": [
+          "business partners",
+          "various purposes"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, we may partner with a third party to offer events or products on a co-branded, co-sponsored or cross-promotional basis that involves providing your information to others.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9033,
+        "analytics": 0.0321,
+        "service": 0.2628,
+        "legal": 0.0276,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share your contact information and/or email with business partners for their own advertising, marketing, or commercial purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9511,
+        "analytics": 0.0542,
+        "service": 0.0995,
+        "legal": 0.0511,
+        "other": 0.0542
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These initiatives may be offered on the Hearst Services or on other media.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0716,
+        "analytics": 0.0154,
+        "service": 0.0284,
+        "legal": 0.0307,
+        "other": 0.0362
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Other Parties When Required by Law or As Necessary to Protect Our Rights.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0276,
+        "analytics": 0.0256,
+        "service": 0.1603,
+        "legal": 0.8245,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may provide your information as we believe is necessary or appropriate to protect, enforce, or defend our legal rights, the privacy or safety of our employees, users of the Hearst Services or other individuals and entities, or to comply with or enforce applicable industry standards, law or legal process, including responding to court orders, warrants, subpoenas and other requests from public and government authorities.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0815,
+        "analytics": 0.0737,
+        "service": 0.8539,
+        "legal": 0.9344,
+        "other": 0.0804
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We reserve the right to transfer any of the information we have about you to proceed with the consideration, negotiation, or completion of a sale or transfer of all or a portion of our business or assets to a third party, such as in the event of a merger, acquisition or other disposition, or in connection with a bankruptcy reorganization, dissolution, or liquidation.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 39,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0647,
+        "analytics": 0.0737,
+        "service": 0.0737,
+        "legal": 0.9489,
+        "other": 0.0815
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With Your Consent or Otherwise at Your Direction.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 39,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0014,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.0154,
+        "service": 0.0311,
+        "legal": 0.0781,
+        "other": 0.0385
+      },
+      "cues": {
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "In addition, we may provide your information to others with your consent or at your request.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 39,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0191,
+        "service": 0.0298,
+        "legal": 0.0321,
+        "other": 0.0496
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Right to Opt Out of Sale/Targeted Advertising: As part of the Hearst Services, we provide your personal information to third parties for “targeted advertising” purposes or in ways that may constitute “sales” under applicable laws.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 48,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.8775,
+        "analytics": 0.0302,
+        "service": 0.0503,
+        "legal": 0.0379,
+        "other": 0.0467
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You may request that we not “sell” or provide your personal information to others for “targeted advertising” purposes on a go-forward basis.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 48,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0141,
+      "purpose_probs": {
+        "advertising": 0.8991,
+        "analytics": 0.0321,
+        "service": 0.0518,
+        "legal": 0.0402,
+        "other": 0.0474
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "From your friends or contacts (for example, if they forward you one of our articles)",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 87,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0685,
+        "analytics": 0.0368,
+        "service": 0.9019,
+        "legal": 0.0233,
+        "other": 0.0804
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 87,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0706,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our rights",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 87,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0402,
+        "service": 0.0967,
+        "legal": 0.906,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0706,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our rights",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0402,
+        "service": 0.0967,
+        "legal": 0.906,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 95,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0706,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our rights",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 95,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0402,
+        "service": 0.0967,
+        "legal": 0.906,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 97,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0706,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our rights",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 97,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0402,
+        "service": 0.0967,
+        "legal": 0.906,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 100,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0695,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our rights",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 100,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0396,
+        "service": 0.0967,
+        "legal": 0.906,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 104,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0695,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our rights",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 104,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0396,
+        "service": 0.0967,
+        "legal": 0.906,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For advertising and marketing purposes for us or third parties, including targeted advertising",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 106,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9344,
+        "analytics": 0.0447,
+        "service": 0.0695,
+        "legal": 0.046,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "With government authorities as required by law or as necessary to protect our",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 106,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0481,
+        "analytics": 0.0385,
+        "service": 0.1009,
+        "legal": 0.9005,
+        "other": 0.0481
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To pursue our legitimate interests.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0362,
+        "analytics": 0.0226,
+        "service": 0.1801,
+        "legal": 0.2644,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We process your information to meet our legitimate interests when we use your information to provide you with the Hearst Services and related content, features, products or services, to communicate with you and for our advertising and marketing purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9689,
+        "analytics": 0.1192,
+        "service": 0.3666,
+        "legal": 0.0567,
+        "other": 0.0748
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, our legitimate interests include making improvements to, personalizing and understanding how you interact with the Hearst Services and related content, products or services, and sending you communications about products and services we think may be of interest to you.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.7106,
+        "analytics": 0.7447,
+        "service": 0.8176,
+        "legal": 0.0489,
+        "other": 0.0827
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To accomplish our legitimate interests, we may share your information with our affiliates and subsidiaries, service providers and business partners (including for our advertising and marketing purposes) and in the context of a corporate transaction.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.7905,
+        "analytics": 0.0241,
+        "service": 0.0737,
+        "legal": 0.1112,
+        "other": 0.039
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We maintain safeguards to protect the information we process to pursue our legitimate interests.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.018,
+        "service": 0.0981,
+        "legal": 0.1592,
+        "other": 0.0592
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To comply with our legal obligations.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 5,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0415,
+        "service": 0.151,
+        "legal": 0.8903,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We process and share your information as necessary to comply with our legal obligations when we use your information to protect our rights or the rights of others and when we share your information with other parties where required by law or as necessary to protect our rights.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0481,
+        "analytics": 0.0503,
+        "service": 0.7256,
+        "legal": 0.9344,
+        "other": 0.0863
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, we are required to collect certain information from you when processing your subscription payment for tax or financial reporting reasons.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 134,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0518,
+        "analytics": 0.0454,
+        "service": 0.9173,
+        "legal": 0.1225,
+        "other": 0.077
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (21 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "On the Hearst Services and on third-party websites, apps or other media, we, our service providers and third parties may use automated means to (a) collect information for targeted advertising purposes or (b) serve you targeted ads.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 33,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "These technologies may use unique identifiers associated with your browser or device to support targeted advertising.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 33,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "This helps us provide you with a seamless experience across the browsers and devices you use and serve you with more relevant content and ads on the Hearst Services or elsewhere (e.g., so that we don’t show you the same article twice or to show you personalized or preferred content and ads on the different devices you may use).",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 35,
+          "cues": {
+            "negation": [
+              "n't"
+            ]
+          }
+        },
+        {
+          "sentence": "See section Website (Browser) Opt-Outs for steps you can take to limit browser and mobile app tracking for targeted advertising purposes.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 35,
+          "cues": {}
+        },
+        {
+          "sentence": "Analyzing and measuring the performance, effectiveness and reach of our advertising (including targeted ads) and marketing efforts on the Hearst Services and elsewhere.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 35,
+          "cues": {}
+        }
+      ],
+      "n_claims": 21,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 113,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+          ],
+          "cookies": [
+            "IDE",
+            "APC"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "adsafeprotected.com",
+          "owner": "Integral Ad Science",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 68,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+          ],
+          "example_urls": [
+            "https://cdn.adsafeprotected.com/iasPET.1.js",
+            "https://pixel.adsafeprotected.com/services/pub",
+            "https://pixel.adsafeprotected.com/jload"
+          ],
+          "cookies": [],
+          "prevalence": 0.0194
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 66,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+          ],
+          "example_urls": [
+            "https://7f6f32aee33456eb807b784c61fca97a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 40,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://accounts.google.com/gsi/client",
+            "https://accounts.google.com/gsi/style",
+            "https://www.google.com/recaptcha/api2/aframe"
+          ],
+          "cookies": [
+            "_GRECAPTCHA"
+          ],
+          "prevalence": 0.419
+        },
+        {
+          "domain": "facebook.com",
+          "owner": "Facebook",
+          "categories": [
+            "Action Pixels",
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Badge",
+            "Embedded Content",
+            "Federated Login",
+            "Social - Comment",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 30,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://www.facebook.com/tr/"
+          ],
+          "cookies": [
+            "fr"
+          ],
+          "prevalence": 0.166
+        }
+      ],
+      "n_trackers": 53,
+      "n_requests": 605
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (4 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "To content measurement companies, which help us learn about the performance of content across the internet, including on the Hearst Services.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 7,
+          "cues": {}
+        },
+        {
+          "sentence": "These services include: payment card processing, detecting and preventing fraud and illegal activities, monitoring and maintaining the brand safety and information security, account authentication, email distribution, list processing, postal mailing, cloud computing, analytics, personalization (including for content, ads, and offers), digital content performance measurement and managing sweepstakes, contests, promotions or events.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 37,
+          "cues": {}
+        },
+        {
+          "sentence": "Service providers also facilitate certain advertising and marketing functions, including audience overlap analysis, ad serving, and measurement and auditing of ad performance.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 37,
+          "cues": {}
+        },
+        {
+          "sentence": "We may include third-party measurement software in the Hearst Services to enable market research or to measure digital and video content consumption.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "other"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 38,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 4,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "facebook.com",
+          "owner": "Facebook",
+          "categories": [
+            "Action Pixels",
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Badge",
+            "Embedded Content",
+            "Federated Login",
+            "Social - Comment",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 30,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://www.facebook.com/tr/"
+          ],
+          "cookies": [
+            "fr"
+          ],
+          "prevalence": 0.166
+        },
+        {
+          "domain": "skimresources.com",
+          "owner": "Skimbit",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 28,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://s.skimresources.com/js/74968X1525073.skimlinks.js",
+            "https://t.skimresources.com/api/v2/robots.txt",
+            "https://p.skimresources.com/px.gif"
+          ],
+          "cookies": [],
+          "prevalence": 0.00397
+        },
+        {
+          "domain": "ensighten.com",
+          "owner": "Ensighten",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 20,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://nexus.ensighten.com/hearst/mag/Bootstrap.js",
+            "https://nexus.ensighten.com/hearst/mag/serverComponent.php",
+            "https://nexus.ensighten.com/hearst/mag/code/b8c41cec5d57cefdfc8998824b1bc3c8.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.00231
+        },
+        {
+          "domain": "stackadapt.com",
+          "owner": "Collective Roll",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement"
+          ],
+          "n_requests": 18,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/my-stuff/",
+            "https://www.delish.com/offers/all-access-membership/?option=DSH_PRTDIG_US_New_2499,DSH_DIG_ALL_Recur_499&cds_tracking_code=del_panelnav"
+          ],
+          "example_urls": [
+            "https://tags.srv.stackadapt.com/events.js",
+            "https://tags.srv.stackadapt.com/sa.css",
+            "https://tags.srv.stackadapt.com/sa.jpeg"
+          ],
+          "cookies": [
+            "sa-user-id",
+            "sa-user-id-v2",
+            "sa-user-id-v4"
+          ],
+          "prevalence": 0.0645
+        },
+        {
+          "domain": "casalemedia.com",
+          "owner": "Index Exchange",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 10,
+          "pages": [
+            "https://www.delish.com/",
+            "https://www.delish.com/food-news/a60778795/delish-unlimited-member-portal/"
+          ],
+          "example_urls": [
+            "https://htlb.casalemedia.com/openrtb/pbjs",
+            "https://dsum.casalemedia.com/pbusermatch",
+            "https://dsum-sec.casalemedia.com/crum"
+          ],
+          "cookies": [
+            "CMID",
+            "CMPS",
+            "CMPRO"
+          ],
+          "prevalence": 0.0976
+        }
+      ],
+      "n_trackers": 36,
+      "n_requests": 228
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.9
+}

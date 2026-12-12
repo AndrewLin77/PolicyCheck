@@ -10,4 +10,5 @@ paths:
   models: models
   results: results
 report:
-  llm_model: claude-sonnet-5-5
+  provider: ollama        # ollama (free, local) or anthropic (Claude API, paid)
+  llm_model: qwen2.5:7b   # for anthropic: claude-sonnet-5-5

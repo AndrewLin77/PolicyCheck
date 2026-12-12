@@ -1,0 +1,886 @@
+{
+  "site": "apple.com",
+  "url": "https://www.apple.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:49:47+00:00",
+  "policy_url": "https://www.apple.com/legal/privacy/en-ww/",
+  "crawl": {
+    "started_at": "2026-12-12T02:58:28+00:00",
+    "final_url": "https://www.apple.com/",
+    "pages_visited": [
+      "https://www.apple.com/",
+      "https://www.apple.com/store",
+      "https://www.apple.com/retail/",
+      "https://www.apple.com/government/"
+    ],
+    "n_requests_total": 404,
+    "n_third_party_requests": 218,
+    "n_cookies": 17,
+    "errors": []
+  },
+  "trackers": {
+    "site": "apple.com",
+    "site_owner": "Apple",
+    "trackers": [],
+    "same_owner": [
+      {
+        "domain": "cdn-apple.com",
+        "owner": "Apple",
+        "owner_id": "Apple Inc.",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.00489,
+        "fingerprinting": 3,
+        "n_requests": 186,
+        "hosts": [
+          "store.storeimages.cdn-apple.com",
+          "digitalassets-retail.cdn-apple.com"
+        ],
+        "pages": [
+          "https://www.apple.com/store",
+          "https://www.apple.com/retail/"
+        ],
+        "resource_types": [
+          "stylesheet",
+          "script",
+          "image",
+          "other"
+        ],
+        "example_urls": [
+          "https://store.storeimages.cdn-apple.com/4982/store.apple.com/static-resources/rs-globalelements-2.27.0-882cb/dist/ac-globalnav.css",
+          "https://store.storeimages.cdn-apple.com/4982/store.apple.com/static-resources/rs-external-1.76.0-d50b4/dist/us/external.css",
+          "https://store.storeimages.cdn-apple.com/4982/store.apple.com/static-resources/rs-vendor-1.38.0-f93b7/dist/common-css@1.3.3/dist/common.css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mzstatic.com",
+        "owner": "Apple",
+        "owner_id": "Apple Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000364,
+        "fingerprinting": 0,
+        "n_requests": 27,
+        "hosts": [
+          "is1-ssl.mzstatic.com"
+        ],
+        "pages": [
+          "https://www.apple.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/inPegS-EARYrcl-2RAyt1g/980x522sr.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/MJaW6UG5AWriA1A224g-bw/220x54.png",
+          "https://is1-ssl.mzstatic.com/image/thumb/eq7iRl26jcc6C4bwg1EFug/980x522sr.jpg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "apple-mapkit.com",
+        "owner": "Apple",
+        "owner_id": "Apple Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000206,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "cdn.apple-mapkit.com",
+          "api.apple-mapkit.com"
+        ],
+        "pages": [
+          "https://www.apple.com/retail/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.apple-mapkit.com/mk/5.x.x/mapkit.js",
+          "https://cdn.apple-mapkit.com/ma/bootstrap",
+          "https://api.apple-mapkit.com/v1/token"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {}
+  },
+  "policy": {
+    "path": "data\\policies\\apple.com.html",
+    "n_paragraphs": 57,
+    "sharing_paragraphs": [
+      {
+        "idx": 16,
+        "text": "Individuals. Apple may collect data about you from other individuals — for example, if that individual has sent you a product or gift card, invited you to participate in an Apple service or forum, or shared content with you.\nAt Your Direction. You may direct other individuals or third parties to share data with Apple. For example, you may direct your mobile carrier to share data about your carrier account with Apple for account activation, or for your loyalty program to share information about your participation so that you can earn rewards for Apple purchases.\nApple Partners. We may also validate the information you provide — for example, when creating an Apple Account, with a third party for security, and for fraud-prevention purposes."
+      },
+      {
+        "idx": 25,
+        "text": "Apple’s Sharing of Personal Data\nApple may share personal data with Apple-affiliated companies, service providers who act on our behalf, our partners, developers, and publishers, or others at your direction. Further, Apple does not share personal data with third parties for their own marketing purposes."
+      },
+      {
+        "idx": 26,
+        "text": "Service Providers. Apple may engage third parties to act as our service providers and perform certain tasks on our behalf, such as processing or storing data, including personal data, in connection with your use of our services and delivering products to customers. Apple service providers are obligated to handle personal data consistent with this Privacy Policy and according to our instructions. They cannot use the personal data we share for their own purposes and must delete or return the personal data once they’ve fulfilled our request.\nPartners. At times, Apple may partner with third parties to provide services or other offerings. For example, Apple financial offerings like Apple Card and Apple Cash are offered by Apple and our partners. Apple requires its partners to protect your personal data.\nDevelopers and Publishers from Whom You Get a Subscription. If you purchase a third-party subscription from the App Store or within Apple News, we create a Subscriber ID that is unique to you and the developer or publisher. The Subscriber ID may be used to provide reports to the developer or publisher, which include information about the subscription you purchased and your country of residence. If you cancel all of your subscriptions from a particular developer or publisher, the Subscriber ID will reset after 180 days if you do not resubscribe. This information is provided to developers or publishers so that they can understand the performance of their subscriptions."
+      },
+      {
+        "idx": 27,
+        "text": "Others. Apple may share personal data with others at your direction or with your consent, such as when we share information with your carrier to activate your account. We may also disclose information about you if we determine that for purposes of national security, law enforcement, or other issues of public importance, disclosure is necessary or appropriate. We may also disclose information about you where there is a lawful basis for doing so, if we determine that disclosure is reasonably necessary to enforce our terms and conditions or to protect our operations or users, or in the event of a reorganization, merger, or sale."
+      },
+      {
+        "idx": 41,
+        "text": "Ads that are delivered by Apple’s advertising platform may appear on the App Store, Apple News, Stocks, and Apple TV app depending on your location. Apple’s advertising platform does not track you, meaning that it does not link user or device data collected from our apps with user or device data collected from third parties for targeted advertising or advertising measurement purposes, and does not share user or device data with data brokers."
+      },
+      {
+        "idx": 44,
+        "text": "Transfer of Personal Data Between Countries\nApple products and offerings connect you to the world. To make that possible, your personal data may be transferred to or accessed by entities around the world, including Apple-affiliated companies, to perform processing activities such as those described in this Privacy Policy in connection with your use of our products and services. Apple complies with laws on the transfer of personal data between countries to help ensure your data is protected, wherever it may be."
+      },
+      {
+        "idx": 49,
+        "text": "Personal data relating to individuals in the People’s Republic of China may be processed by Apple in countries outside of the People’s Republic of China, such as Apple Inc. in the United States or Apple Distribution International Limited in the Republic of Ireland. Where this occurs, it will be done in compliance with local laws, including the Personal Information Protection Law. For the purposes of processing set out in this Privacy Policy, Apple may also transfer such personal data to third-party service providers, who may in turn store or transfer the data outside of the People’s Republic of China. For more information, visit China Mainland Privacy Disclosures."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Apple may collect data about you from other individuals — for example, if that individual has sent you a product or gift card, invited you to participate in an Apple service or forum, or shared content with you.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1321,
+        "analytics": 0.0726,
+        "service": 0.9664,
+        "legal": 0.0336,
+        "other": 0.1128
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You may direct other individuals or third parties to share data with Apple.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0216,
+        "service": 0.044,
+        "legal": 0.0268,
+        "other": 0.0474
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, you may direct your mobile carrier to share data about your carrier account with Apple for account activation, or for your loyalty program to share information about your participation so that you can earn rewards for Apple purchases.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2408,
+        "analytics": 0.0967,
+        "service": 0.9702,
+        "legal": 0.0351,
+        "other": 0.1541
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also validate the information you provide — for example, when creating an Apple Account, with a third party for security, and for fraud-prevention purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.1285,
+        "service": 0.9649,
+        "legal": 0.0967,
+        "other": 0.1128
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple may share personal data with Apple-affiliated companies, service providers who act on our behalf, our partners, developers, and publishers, or others at your direction.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.021,
+        "service": 0.4149,
+        "legal": 0.018,
+        "other": 0.0368
+      },
+      "cues": {
+        "vague": [
+          "our partners"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Further, Apple does not share personal data with third parties for their own marketing purposes.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9927,
+      "purpose_probs": {
+        "advertising": 0.9161,
+        "analytics": 0.0408,
+        "service": 0.0526,
+        "legal": 0.0362,
+        "other": 0.0526
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple may engage third parties to act as our service providers and perform certain tasks on our behalf, such as processing or storing data, including personal data, in connection with your use of our services and delivering products to customers.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1678,
+        "analytics": 0.2043,
+        "service": 0.9763,
+        "legal": 0.0526,
+        "other": 0.1225
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple service providers are obligated to handle personal data consistent with this Privacy Policy and according to our instructions.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0145,
+        "analytics": 0.015,
+        "service": 0.0967,
+        "legal": 0.0967,
+        "other": 0.0427
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "They cannot use the personal data we share for their own purposes and must delete or return the personal data once they’ve fulfilled our request.",
+      "polarity": "Does Not",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9836,
+      "purpose_probs": {
+        "advertising": 0.0164,
+        "analytics": 0.0223,
+        "service": 0.5341,
+        "legal": 0.0302,
+        "other": 0.0647
+      },
+      "cues": {
+        "negation": [
+          "cannot"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "At times, Apple may partner with third parties to provide services or other offerings.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2227,
+        "analytics": 0.0264,
+        "service": 0.7356,
+        "legal": 0.0128,
+        "other": 0.0583
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "at times"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, Apple financial offerings like Apple Card and Apple Cash are offered by Apple and our partners.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0592,
+        "analytics": 0.0141,
+        "service": 0.3693,
+        "legal": 0.0169,
+        "other": 0.0362
+      },
+      "cues": {
+        "vague": [
+          "our partners"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple requires its partners to protect your personal data.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0284,
+        "analytics": 0.0203,
+        "service": 0.0368,
+        "legal": 0.0368,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Developers and Publishers from Whom You Get a Subscription.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0888,
+        "analytics": 0.026,
+        "service": 0.0737,
+        "legal": 0.0132,
+        "other": 0.0362
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you purchase a third-party subscription from the App Store or within Apple News, we create a Subscriber ID that is unique to you and the developer or publisher.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0256,
+        "analytics": 0.018,
+        "service": 0.2451,
+        "legal": 0.018,
+        "other": 0.0427
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The Subscriber ID may be used to provide reports to the developer or publisher, which include information about the subscription you purchased and your country of residence.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.2227,
+        "service": 0.2967,
+        "legal": 0.0145,
+        "other": 0.0675
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you cancel all of your subscriptions from a particular developer or publisher, the Subscriber ID will reset after 180 days if you do not resubscribe.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0542,
+        "analytics": 0.0136,
+        "service": 0.1128,
+        "legal": 0.0203,
+        "other": 0.0402
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "This information is provided to developers or publishers so that they can understand the performance of their subscriptions.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 10,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0628,
+        "analytics": 0.8093,
+        "service": 0.2613,
+        "legal": 0.0489,
+        "other": 0.1209
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple may share personal data with others at your direction or with your consent, such as when we share information with your carrier to activate your account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 27,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.0321,
+        "service": 0.8643,
+        "legal": 0.0223,
+        "other": 0.0927
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also disclose information about you if we determine that for purposes of national security, law enforcement, or other issues of public importance, disclosure is necessary or appropriate.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0656,
+        "analytics": 0.0748,
+        "service": 0.8606,
+        "legal": 0.9408,
+        "other": 0.1251
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also disclose information about you where there is a lawful basis for doing so, if we determine that disclosure is reasonably necessary to enforce our terms and conditions or to protect our operations or users, or in the event of a reorganization, merger, or sale.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.061,
+        "service": 0.7372,
+        "legal": 0.9482,
+        "other": 0.0914
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Ads that are delivered by Apple’s advertising platform may appear on the App Store, Apple News, Stocks, and Apple TV app depending on your location.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 41,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4993,
+        "analytics": 0.0154,
+        "service": 0.0298,
+        "legal": 0.0284,
+        "other": 0.0351
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple’s advertising platform does not track you, meaning that it does not link user or device data collected from our apps with user or device data collected from third parties for targeted advertising or advertising measurement purposes, and does not share user or device data with data brokers.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 41,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9944,
+      "purpose_probs": {
+        "advertising": 0.9497,
+        "analytics": 0.0804,
+        "service": 0.077,
+        "legal": 0.039,
+        "other": 0.0592
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple products and offerings connect you to the world.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 44,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0256,
+        "service": 0.0901,
+        "legal": 0.0141,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To make that possible, your personal data may be transferred to or accessed by entities around the world, including Apple-affiliated companies, to perform processing activities such as those described in this Privacy Policy in connection with your use of our products and services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 44,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0268,
+        "analytics": 0.0357,
+        "service": 0.8872,
+        "legal": 0.0481,
+        "other": 0.0927
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Apple complies with laws on the transfer of personal data between countries to help ensure your data is protected, wherever it may be.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 44,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.021,
+        "analytics": 0.0174,
+        "service": 0.0675,
+        "legal": 0.3007,
+        "other": 0.0396
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Personal data relating to individuals in the People’s Republic of China may be processed by Apple in countries outside of the People’s Republic of China, such as Apple Inc. in the United States or Apple Distribution International Limited in the Republic of Ireland.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0206,
+        "analytics": 0.0244,
+        "service": 0.0601,
+        "legal": 0.0792,
+        "other": 0.0341
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Where this occurs, it will be done in compliance with local laws, including the Personal Information Protection Law.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.0362,
+        "service": 0.0503,
+        "legal": 0.8152,
+        "other": 0.0526
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For the purposes of processing set out in this Privacy Policy, Apple may also transfer such personal data to third-party service providers, who may in turn store or transfer the data outside of the People’s Republic of China.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0121,
+        "analytics": 0.0226,
+        "service": 0.3208,
+        "legal": 0.0496,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information, visit China Mainland Privacy Disclosures.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0023,
+      "purpose_probs": {
+        "advertising": 0.0434,
+        "analytics": 0.0268,
+        "service": 0.0203,
+        "legal": 0.061,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [],
+  "counts": {},
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.4
+}

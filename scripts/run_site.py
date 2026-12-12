@@ -17,6 +17,7 @@ from policy_practice.pipeline import Pipeline, describe  # noqa: E402
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows consoles default to cp1252
     ap = argparse.ArgumentParser()
     ap.add_argument("urls", nargs="+")
     ap.add_argument("--recrawl", action="store_true", help="crawl again even if a saved crawl exists")

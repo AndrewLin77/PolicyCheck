@@ -1,0 +1,244 @@
+{
+  "site": "signal.org",
+  "url": "https://signal.org",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:49:51+00:00",
+  "policy_url": "https://signal.org/legal/",
+  "crawl": {
+    "started_at": "2026-12-12T03:00:17+00:00",
+    "final_url": "https://signal.org/",
+    "pages_visited": [
+      "https://signal.org/",
+      "https://signal.org/download/",
+      "https://signal.org/blog/",
+      "https://signal.org/docs/"
+    ],
+    "n_requests_total": 66,
+    "n_third_party_requests": 6,
+    "n_cookies": 0,
+    "errors": []
+  },
+  "trackers": {
+    "site": "signal.org",
+    "site_owner": "Signal Messenger",
+    "trackers": [
+      {
+        "domain": "avatars.githubusercontent.com",
+        "owner": "GitHub",
+        "owner_id": "GitHub, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000329,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "avatars.githubusercontent.com"
+        ],
+        "pages": [
+          "https://signal.org/blog/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://avatars.githubusercontent.com/meredith-signal",
+          "https://avatars.githubusercontent.com/jimio",
+          "https://avatars.githubusercontent.com/katherine-signal"
+        ],
+        "cookies": []
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {}
+  },
+  "policy": {
+    "path": "data\\policies\\signal.org.html",
+    "n_paragraphs": 38,
+    "sharing_paragraphs": [
+      {
+        "idx": 5,
+        "text": "Privacy of user data. Signal does not sell, rent or monetize your personal data or content in any way – ever."
+      },
+      {
+        "idx": 32,
+        "text": "Information we may share\nThird Parties. We work with third parties to provide some of our Services. For example, our Third-Party Providers send a verification code to your phone number when you register for our Services. These providers are bound by their Privacy Policies to safeguard that information. If you use other Third-Party Services like YouTube, Spotify, Giphy, etc. in connection with our Services, their Terms and Privacy Policies govern your use of those services."
+      },
+      {
+        "idx": 33,
+        "text": "Other instances where Signal may need to share your data"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Privacy of user data.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 5,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0024,
+      "purpose_probs": {
+        "advertising": 0.028,
+        "analytics": 0.0237,
+        "service": 0.0434,
+        "legal": 0.0293,
+        "other": 0.0408
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Signal does not sell, rent or monetize your personal data or content in any way – ever.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 5,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9941,
+      "purpose_probs": {
+        "advertising": 0.0759,
+        "analytics": 0.0307,
+        "service": 0.0346,
+        "legal": 0.0169,
+        "other": 0.0534
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We work with third parties to provide some of our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.0368,
+        "service": 0.8044,
+        "legal": 0.0174,
+        "other": 0.0518
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, our Third-Party Providers send a verification code to your phone number when you register for our Services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0396,
+        "service": 0.867,
+        "legal": 0.0233,
+        "other": 0.0567
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These providers are bound by their Privacy Policies to safeguard that information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 2,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0183,
+        "analytics": 0.0191,
+        "service": 0.0558,
+        "legal": 0.055,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you use other Third-Party Services like YouTube, Spotify, Giphy, etc. in connection with our Services, their Terms and Privacy Policies govern your use of those services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0284,
+        "analytics": 0.015,
+        "service": 0.1824,
+        "legal": 0.0223,
+        "other": 0.0326
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [],
+  "counts": {},
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.3
+}

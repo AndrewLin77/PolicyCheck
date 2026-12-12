@@ -1,0 +1,922 @@
+{
+  "site": "mozilla.org",
+  "url": "https://www.mozilla.org",
+  "status": "ok",
+  "warnings": [
+    "policy text has only 7 paragraphs: check that the saved page is the full policy"
+  ],
+  "generated_at": "2026-12-12T04:49:50+00:00",
+  "policy_url": "https://www.mozilla.org/en-US/privacy/websites/",
+  "crawl": {
+    "started_at": "2026-12-12T02:59:56+00:00",
+    "final_url": "https://www.mozilla.org/en-US/",
+    "pages_visited": [
+      "https://www.mozilla.org/en-US/",
+      "https://www.mozilla.org/en-US/products/",
+      "https://developer.mozilla.org/en-US/plus?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=nav&utm_content=products",
+      "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+    ],
+    "n_requests_total": 235,
+    "n_third_party_requests": 52,
+    "n_cookies": 12,
+    "errors": []
+  },
+  "trackers": {
+    "site": "mozilla.org",
+    "site_owner": "Mozilla Foundation",
+    "trackers": [
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.mozilla.org/en-US/",
+          "https://www.mozilla.org/en-US/products/",
+          "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "stripe.com",
+        "owner": "Stripe",
+        "owner_id": "Stripe, Inc",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Online Payment"
+        ],
+        "purposes": [],
+        "prevalence": 0.00863,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "js.stripe.com",
+          "m.stripe.com"
+        ],
+        "pages": [
+          "https://developer.mozilla.org/en-US/plus?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=nav&utm_content=products"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://js.stripe.com/basil/stripe.js",
+          "https://js.stripe.com/v3/m-outer-0edadf75b42c6ef7240c043f3272f3f9.html",
+          "https://js.stripe.com/v3/fingerprinted/js/m-outer-df5ee3b49f88025f22168cdfc5823764.js"
+        ],
+        "cookies": [
+          "m"
+        ]
+      },
+      {
+        "domain": "stripe.network",
+        "owner": "Stripe",
+        "owner_id": "Stripe, Inc",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Online Payment"
+        ],
+        "purposes": [],
+        "prevalence": 0.000117,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "m.stripe.network"
+        ],
+        "pages": [
+          "https://developer.mozilla.org/en-US/plus?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=nav&utm_content=products"
+        ],
+        "resource_types": [
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://m.stripe.network/inner.html",
+          "https://m.stripe.network/out-4.5.45.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": []
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "firefox.com",
+        "owner": "Mozilla Foundation",
+        "owner_id": "Mozilla Foundation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 40,
+        "hosts": [
+          "accounts.firefox.com",
+          "www.firefox.com",
+          "gtm.firefox.com"
+        ],
+        "pages": [
+          "https://www.mozilla.org/en-US/products/",
+          "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "stylesheet",
+          "script",
+          "image",
+          "font",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://accounts.firefox.com/metrics-flow",
+          "https://www.firefox.com/en-US/blog/come-back-to-firefox/",
+          "https://www.firefox.com/media/css/flare.14d3fb97181b.css"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "googletagmanager.com",
+        "google-analytics.com"
+      ],
+      "analytics": [
+        "googletagmanager.com",
+        "google-analytics.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\mozilla.org.html",
+    "n_paragraphs": 7,
+    "sharing_paragraphs": [
+      {
+        "idx": 1,
+        "text": "Contributors: Volunteering for Mozilla as a community contributor may require Mozilla and others to communicate with you at the email address that you provide in connection to your contribution and to recognize your efforts. If you contribute to Bugzilla, or our code bases, then your email address and possibly your name will be publicly available to all internet users. If you create an account on Mozilla Connect (platform powered by Khoros, which has its own privacy notice), your name, your avatar, your posts and replies and other information you share will be accessible to Mozilla and other community members. If you create a profile at people.mozilla.org, it will be accessible to Mozilla employees and Mozilla contributors; you can edit your profile data at Profile Settings. We sometimes use contributor information from sources (such as Bugzilla) in dashboards to visually share aggregated data on the Mozilla community. An example is https://wiki.mozilla.org/Contribute/Dashboards. Where possible, we try to minimize contact information that is publicly displayed.\nUser Feedback: You can provide feedback to us on our products and services on webpages like connect.mozilla.org, through an in-product experience, or through channels such as email, Bugzilla, Matrix, a social media account, our Get Involved page, or through a group like Student Ambassadors. Please minimize the personal information you choose to share on these forums because your comments may be accessible to the public."
+      },
+      {
+        "idx": 3,
+        "text": "Metrics: We may also use cookies, device information, and IP addresses, along with clear GIFs, cookies and third-party services to help us understand in the aggregate how users engage with our products, services, communications, websites, online campaigns, snippets, devices, and other platforms. We use:\nMozilla Glean, our first-party telemetry and analytics platform. You can learn more about the specific types of data we collect in the Glean Dictionary.\nGoogle Analytics, which places a cookie on your device, to obtain metrics on how users engage with our websites. This helps us to improve site content.\nConvert.com and ShareProgress, which place a cookie on your device, to help us test variations of web content. This helps us offer better web experiences to users.\nHTTP Referral Data, which may be included with Firefox’s installer, to understand the website domain or advertising campaign that referred you to our download page. This information helps us understand the effectiveness of our advertising campaigns and improve them.\nOther metrics tools from time to time, on an experimental basis. For example, we may do this to help evaluate a new metrics tool, or test existing metrics collection.\nFraud Prevention: Mozilla has implemented third-party technology, Google’s Invisible reCAPTCHA, that operates in the background on some of our websites in order to identify fraudulent activity. Use of the Invisible reCAPTCHA is governed by the Google Privacy Policy and Terms of Use."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Contributors: Volunteering for Mozilla as a community contributor may require Mozilla and others to communicate with you at the email address that you provide in connection to your contribution and to recognize your efforts.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0716,
+        "analytics": 0.0454,
+        "service": 0.9124,
+        "legal": 0.0216,
+        "other": 0.1441
+      },
+      "cues": {
+        "vague": [
+          "and others"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you contribute to Bugzilla, or our code bases, then your email address and possibly your name will be publicly available to all internet users.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0206,
+        "analytics": 0.0268,
+        "service": 0.668,
+        "legal": 0.0206,
+        "other": 0.0737
+      },
+      "cues": {
+        "hedge": [
+          "possibly"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you create an account on Mozilla Connect (platform powered by Khoros, which has its own privacy notice), your name, your avatar, your posts and replies and other information you share will be accessible to Mozilla and other community members.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0203,
+        "service": 0.713,
+        "legal": 0.026,
+        "other": 0.0619
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you create a profile at people.mozilla.org, it will be accessible to Mozilla employees and Mozilla contributors; you can edit your profile data at Profile Settings.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0434,
+        "analytics": 0.023,
+        "service": 0.8093,
+        "legal": 0.023,
+        "other": 0.0647
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We sometimes use contributor information from sources (such as Bugzilla) in dashboards to visually share aggregated data on the Mozilla community.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0252,
+        "analytics": 0.1722,
+        "service": 0.4297,
+        "legal": 0.0117,
+        "other": 0.0876
+      },
+      "cues": {
+        "hedge": [
+          "sometimes"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "An example is https://wiki.mozilla.org/Contribute/Dashboards.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0018,
+      "purpose_probs": {
+        "advertising": 0.0188,
+        "analytics": 0.0373,
+        "service": 0.1192,
+        "legal": 0.0223,
+        "other": 0.0454
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Where possible, we try to minimize contact information that is publicly displayed.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0015,
+      "purpose_probs": {
+        "advertising": 0.0592,
+        "analytics": 0.0183,
+        "service": 0.0336,
+        "legal": 0.0248,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "User Feedback: You can provide feedback to us on our products and services on webpages like connect.mozilla.org, through an in-product experience, or through channels such as email, Bugzilla, Matrix, a social media account, our Get Involved page, or through a group like Student Ambassadors.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.0927,
+        "service": 0.8948,
+        "legal": 0.0307,
+        "other": 0.116
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Please minimize the personal information you choose to share on these forums because your comments may be accessible to the public.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0159,
+        "analytics": 0.0191,
+        "service": 0.373,
+        "legal": 0.0289,
+        "other": 0.0737
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Metrics: We may also use cookies, device information, and IP addresses, along with clear GIFs, cookies and third-party services to help us understand in the aggregate how users engage with our products, services, communications, websites, online campaigns, snippets, devices, and other platforms.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1128,
+        "analytics": 0.8791,
+        "service": 0.0995,
+        "legal": 0.1052,
+        "other": 0.0927
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Mozilla Glean, our first-party telemetry and analytics platform.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.4704,
+        "service": 0.2043,
+        "legal": 0.0284,
+        "other": 0.061
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can learn more about the specific types of data we collect in the Glean Dictionary.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.0402,
+        "service": 0.023,
+        "legal": 0.0289,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Google Analytics, which places a cookie on your device, to obtain metrics on how users engage with our websites.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0583,
+        "analytics": 0.8007,
+        "service": 0.0839,
+        "legal": 0.0792,
+        "other": 0.1144
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This helps us to improve site content.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.668,
+        "service": 0.1037,
+        "legal": 0.0518,
+        "other": 0.0914
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Convert.com and ShareProgress, which place a cookie on your device, to help us test variations of web content.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.717,
+        "service": 0.22,
+        "legal": 0.0368,
+        "other": 0.116
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This helps us offer better web experiences to users.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.4797,
+        "service": 0.363,
+        "legal": 0.0185,
+        "other": 0.094
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "HTTP Referral Data, which may be included with Firefox’s installer, to understand the website domain or advertising campaign that referred you to our download page.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.2043,
+        "analytics": 0.1144,
+        "service": 0.0185,
+        "legal": 0.0197,
+        "other": 0.0373
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This information helps us understand the effectiveness of our advertising campaigns and improve them.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.6602,
+        "analytics": 0.6514,
+        "service": 0.0656,
+        "legal": 0.0357,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Other metrics tools from time to time, on an experimental basis.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0272,
+        "analytics": 0.1432,
+        "service": 0.0346,
+        "legal": 0.0421,
+        "other": 0.0526
+      },
+      "cues": {
+        "hedge": [
+          "from time to time"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For example, we may do this to help evaluate a new metrics tool, or test existing metrics collection.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 10,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.6817,
+        "service": 0.6215,
+        "legal": 0.0567,
+        "other": 0.1366
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Fraud Prevention: Mozilla has implemented third-party technology, Google’s Invisible reCAPTCHA, that operates in the background on some of our websites in order to identify fraudulent activity.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 11,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0128,
+        "analytics": 0.1366,
+        "service": 0.3549,
+        "legal": 0.0748,
+        "other": 0.0863
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Use of the Invisible reCAPTCHA is governed by the Google Privacy Policy and Terms of Use.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 12,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0219,
+        "service": 0.0518,
+        "legal": 0.0396,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": false
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "This information helps us understand the effectiveness of our advertising campaigns and improve them.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 3,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 5,
+          "pages": [
+            "https://www.mozilla.org/en-US/",
+            "https://www.mozilla.org/en-US/products/",
+            "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "google-analytics.com",
+          "owner": "Google",
+          "categories": [
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+          ],
+          "example_urls": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [],
+          "prevalence": 0.293
+        }
+      ],
+      "n_trackers": 2,
+      "n_requests": 6
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (3 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Metrics: We may also use cookies, device information, and IP addresses, along with clear GIFs, cookies and third-party services to help us understand in the aggregate how users engage with our products, services, communications, websites, online campaigns, snippets, devices, and other platforms.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 3,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "Google Analytics, which places a cookie on your device, to obtain metrics on how users engage with our websites.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 3,
+          "cues": {}
+        },
+        {
+          "sentence": "Convert.com and ShareProgress, which place a cookie on your device, to help us test variations of web content.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 3,
+          "cues": {}
+        }
+      ],
+      "n_claims": 3,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 5,
+          "pages": [
+            "https://www.mozilla.org/en-US/",
+            "https://www.mozilla.org/en-US/products/",
+            "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "google-analytics.com",
+          "owner": "Google",
+          "categories": [
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://www.firefox.com/en-US/blog/come-back-to-firefox/?utm_source=www.mozilla.org&utm_medium=referral&utm_campaign=home"
+          ],
+          "example_urls": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [],
+          "prevalence": 0.293
+        }
+      ],
+      "n_trackers": 2,
+      "n_requests": 6
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.2
+}

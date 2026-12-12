@@ -1,0 +1,1898 @@
+{
+  "site": "wikipedia.org",
+  "url": "https://www.wikipedia.org",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:49:48+00:00",
+  "policy_url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
+  "crawl": {
+    "started_at": "2026-12-12T02:59:12+00:00",
+    "final_url": "https://www.wikipedia.org/",
+    "pages_visited": [
+      "https://www.wikipedia.org/"
+    ],
+    "n_requests_total": 5,
+    "n_third_party_requests": 0,
+    "n_cookies": 5,
+    "errors": [
+      "only 0 internal links found"
+    ]
+  },
+  "trackers": {
+    "site": "wikipedia.org",
+    "site_owner": "Wikimedia Foundation",
+    "trackers": [],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {}
+  },
+  "policy": {
+    "path": "data\\policies\\wikipedia.org.html",
+    "n_paragraphs": 150,
+    "sharing_paragraphs": [
+      {
+        "idx": 10,
+        "text": "Be aware:\nAny content you add or any change that you make to a Wikimedia Site will be publicly and permanently available.\nIf you add content or make a change to a Wikimedia Site without logging in, that content or change will be publicly attributed to a temporary account.\nOur community of volunteer editors and contributors is a self-policing body. Certain administrators of the Wikimedia Sites, who are chosen by the community, use tools that grant them limited access to nonpublic information about recent contributions so they may protect the Wikimedia Sites and enforce policies.\nThis Privacy Policy does not apply to all sites and services run by the Wikimedia Foundation, such as sites or services that have their own privacy policy (like the Wikimedia Shop) or sites or services run by third parties (like third-party developer projects on Wikimedia Cloud Services).\nAs part of our commitment to education and research around the world, we occasionally release public information and aggregated or non-personal information to the general public through data dumps and data sets.\nFor the protection of the Wikimedia Foundation and other users, if you do not agree with this Privacy Policy, you may not use the Wikimedia Sites."
+      },
+      {
+        "idx": 13,
+        "text": "We collect very little Personal Information about you.\nWe do not rent or sell your Personal Information to third parties."
+      },
+      {
+        "idx": 18,
+        "text": "We do not sell or rent your Personal Information, nor do we give it to others to sell you anything. We use it to figure out how to make the Wikimedia Sites more engaging and accessible, to see which ideas work, and to make learning and contributing more fun. Put simply: we use this information to make the Wikimedia Sites better for you."
+      },
+      {
+        "idx": 45,
+        "text": "Administrative volunteers, such as CheckUsers or Stewards. These are volunteers who enforce Wikimedia Site policies and ensure the safety of the Wikimedia Sites. When these administrators access Personal Information that is nonpublic, they are required to comply with our Access to nonpublic personal data policy, as well as other, tool-specific policies.\nTool providers. We support platforms for third-party developers to experiment and develop new tools and sites, such as wmflabs.org. When you use one of the tools developed by these volunteers, you may transfer information to them. When these volunteers access nonpublic information or Personal Information, they are required to comply with the terms governing the particular platform the tool is available on.\nOther users. We provide several tools that allow users to communicate with each other. The communications may be covered by this Policy while they pass through our systems, but the users who receive these communications, and what they do with the communications once they receive them, are not covered by this Policy. Examples include:\nposting to Foundation-hosted email lists;\nrequesting support from volunteers through our online ticketing system (email sent to infowikimedia.org goes to this system);\nemailing other users through the Wikimedia Sites (for example, by using the \"Email this user\" feature); and\nchatting on IRC (such as on the #wikipedia channel)."
+      },
+      {
+        "idx": 51,
+        "text": "Publicly Visible Information\nUnless this Policy says otherwise, you should assume that information that you actively contribute to the Wikimedia Sites, including Personal Information, is publicly visible and can be found by search engines. Like most things on the Internet, anything you share may be copied and redistributed throughout the Internet by other people. Please do not contribute any information that you are uncomfortable making permanently public, like revealing your real name or location in your contributions."
+      },
+      {
+        "idx": 52,
+        "text": "You should be aware that specific data made public by you or aggregated data that is made public by us can be used by anyone for analysis and to infer further information, such as which country a user is from, political affiliation and gender."
+      },
+      {
+        "idx": 55,
+        "text": "If you do not create an account, your contributions will be publicly attributed to your temporary account."
+      },
+      {
+        "idx": 80,
+        "text": "While the examples above concerning information about you collected through the use of data collection tools are kept confidential in accordance with this Policy, please note that some information about the actions taken by your username is made publicly available through public logs alongside actions taken by other users. For example, a public log may include the date your account was created on a Wikimedia Site along with the dates that other accounts were created on a Wikimedia Site."
+      },
+      {
+        "idx": 99,
+        "text": "IP Addresses\nWhen you visit any Wikimedia Site, we automatically receive the IP address of the device (or your proxy server) you are using to access the Internet, which could be used to infer your geographical location. We keep IP addresses confidential, except as provided in this Policy. If you are visiting Wikimedia Sites with your mobile device, we may use your IP address to provide anonymized or aggregated information to service providers regarding the volume of usage in certain areas."
+      },
+      {
+        "idx": 102,
+        "text": "With Your Permission\nWe share your Personal Information for a particular purpose, if you agree. For example, if you receive a scholarship and we ask permission to share your Personal Information with a local chapter. You can find more information in the list of examples in our FAQ."
+      },
+      {
+        "idx": 103,
+        "text": "For Legal Reasons\nWe will disclose your Personal Information to public authorities or other persons in response to an official legal process only if we believe it to be legally valid. See also our Requests for user information procedures and guidelines. We will notify you of such requests when possible. We do so to further our legitimate interest and/or to comply with our legal obligations."
+      },
+      {
+        "idx": 104,
+        "text": "We will access, use, preserve, and/or disclose your Personal Information if we reasonably believe it necessary to satisfy a valid and legally enforceable warrant, subpoena, court order, law or regulation, or other judicial or administrative order. However, if we believe that a particular request for disclosure of a user's information is legally invalid or an abuse of the legal system and the affected user does not intend to oppose the disclosure themselves, we will try our best to fight it. We are committed to notifying you via email at least ten (10) calendar days, when possible, before we disclose your Personal Information in response to a legal demand. However, we may only provide notice if we are not legally restrained from contacting you, there is no credible threat to life or limb that is created or increased by disclosing the request, and you have provided us with an email address."
+      },
+      {
+        "idx": 107,
+        "text": "If the Organization is Transferred (Really Unlikely!)\nIn the unlikely event that the ownership of the Foundation changes, we will provide you 30 days' notice before any Personal Information is transferred to the new owners or becomes subject to a different privacy policy."
+      },
+      {
+        "idx": 108,
+        "text": "In the extremely unlikely event that ownership of all or substantially all of the Foundation changes, or we go through a reorganization (such as a merger, consolidation, or acquisition), consistent with our legitimate interest, we will continue to keep your Personal Information confidential, except as provided in this Policy, and provide notice to you via the Wikimedia Sites and a notification on WikimediaAnnounce-L or similar mailing list at least thirty (30) calendar days before any Personal Information is transferred or becomes subject to a different privacy policy."
+      },
+      {
+        "idx": 109,
+        "text": "To Protect You, Ourselves & Others\nWe, or users with certain administrative rights, use and disclose Personal Information that is reasonably necessary to:\nenforce or investigate potential violations of the Wikimedia Foundation or community-based policies;\nprotect our organization, infrastructure, employees, contractors, or the public; or\nprevent imminent or serious bodily harm or death to a person."
+      },
+      {
+        "idx": 111,
+        "text": "We, or particular users with certain administrative rights as described below, need to use and share your Personal Information if it is reasonably believed to be necessary to enforce or investigate potential violations of our Terms of Use, this Privacy Policy, or any Wikimedia Foundation or user community-based policies. We may also need to access and share Personal Information to investigate and defend ourselves against legal threats or actions."
+      },
+      {
+        "idx": 113,
+        "text": "We hope that this never comes up, but we may disclose your Personal Information if we believe that it is reasonably necessary to prevent imminent and serious bodily harm or death to a person, or to protect our organization, employees, contractors, users, or the public. We may also disclose your Personal Information if we reasonably believe it necessary to detect, prevent, or otherwise assess and address potential spam, malware, fraud, abuse, unlawful activity, and security or technical concerns. (Check out the list of examples in our FAQ for more information.)"
+      },
+      {
+        "idx": 114,
+        "text": "To Our Service Providers\nWe disclose Personal Information to our third-party service providers or contractors to help run or improve the Wikimedia Sites and provide services in support of our mission."
+      },
+      {
+        "idx": 115,
+        "text": "We use third-party service providers or contractors to help run or improve the Wikimedia Sites for you and other users. The privacy policies of some of these third-party service providers or contractors can be found on our Select Service Providers' Information page. We give access to your Personal Information to these providers or contractors as needed to perform their services for us or to use their tools and services. We put requirements, such as confidentiality agreements, in place to help ensure that these service providers treat your Personal Information consistently with, and no less protective of your privacy than, the principles of this Policy. For further information, please see our FAQ."
+      },
+      {
+        "idx": 116,
+        "text": "If you are visiting Wikimedia Sites with your mobile device, we use your IP address to provide anonymized or aggregated information to service providers regarding the volume of usage in certain areas."
+      },
+      {
+        "idx": 118,
+        "text": "To Understand & Experiment\nWe give volunteer developers and researchers access to systems that contain your Personal Information to allow them to protect, develop, and contribute to the Wikimedia Sites.\nWe also share non-Personal Information or aggregated information with third parties interested in studying the Wikimedia Sites.\nWhen we share Personal Information with third parties for these purposes, we put reasonable technical and contractual protections in place to protect your Personal Information consistent with this Policy and our legitimate interest."
+      },
+      {
+        "idx": 120,
+        "text": "Similarly, we share non-Personal Information or aggregated information with researchers, scholars, academics, and other interested third parties who wish to study the Wikimedia Sites. Sharing this Personal Information helps them understand usage, viewing, and demographics statistics and patterns. They then can share their findings with us and our users so that we can all better understand and improve the Wikimedia Sites."
+      },
+      {
+        "idx": 122,
+        "text": "Because You Made It Public\nInformation that you post is public and can be seen and used by everyone."
+      },
+      {
+        "idx": 123,
+        "text": "Any information you post publicly on the Wikimedia Sites is just that – public. For example, if you put your mailing address on your talk page, that is public, and not specifically protected by this Policy. And if you edit without registering, logging into your account, or using a temporary account, then your IP address will be seen publicly. Please think carefully about your desired level of privacy before you disclose Personal Information on your user page or elsewhere."
+      },
+      {
+        "idx": 135,
+        "text": "Our Response to Do Not Track (DNT) signals\nWe are strongly committed to protecting users' Personal Information. Under this Policy, we may share your information only under particular situations, which you can learn more about in the \"When May We Share Your Information\" section of this Privacy Policy. In particular, we do not share your Personal Information for marketing purposes."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Any content you add or any change that you make to a Wikimedia Site will be publicly and permanently available.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0169,
+        "analytics": 0.0188,
+        "service": 0.1225,
+        "legal": 0.0326,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you add content or make a change to a Wikimedia Site without logging in, that content or change will be publicly attributed to a temporary account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.021,
+        "service": 0.7356,
+        "legal": 0.0293,
+        "other": 0.0695
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Our community of volunteer editors and contributors is a self-policing body.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0013,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0474,
+        "service": 0.0827,
+        "legal": 0.0136,
+        "other": 0.0804
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Certain administrators of the Wikimedia Sites, who are chosen by the community, use tools that grant them limited access to nonpublic information about recent contributions so they may protect the Wikimedia Sites and enforce policies.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0558,
+        "service": 0.9241,
+        "legal": 0.1037,
+        "other": 0.1919
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "This Privacy Policy does not apply to all sites and services run by the Wikimedia Foundation, such as sites or services that have their own privacy policy (like the Wikimedia Shop) or sites or services run by third parties (like third-party developer projects on Wikimedia Cloud Services).",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 4,
+      "polarity_prob": 0.9446,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.0191,
+        "service": 0.0675,
+        "legal": 0.0268,
+        "other": 0.0307
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "As part of our commitment to education and research around the world, we occasionally release public information and aggregated or non-personal information to the general public through data dumps and data sets.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0362,
+        "analytics": 0.3259,
+        "service": 0.0675,
+        "legal": 0.0351,
+        "other": 0.0927
+      },
+      "cues": {
+        "hedge": [
+          "occasionally"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For the protection of the Wikimedia Foundation and other users, if you do not agree with this Privacy Policy, you may not use the Wikimedia Sites.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 10,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0018,
+      "purpose_probs": {
+        "advertising": 0.0169,
+        "analytics": 0.0183,
+        "service": 0.0601,
+        "legal": 0.077,
+        "other": 0.0481
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We collect very little Personal Information about you.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9807,
+      "purpose_probs": {
+        "advertising": 0.0415,
+        "analytics": 0.0276,
+        "service": 0.0256,
+        "legal": 0.0284,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not rent or sell your Personal Information to third parties.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9949,
+      "purpose_probs": {
+        "advertising": 0.0526,
+        "analytics": 0.0252,
+        "service": 0.0241,
+        "legal": 0.026,
+        "other": 0.046
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not sell or rent your Personal Information, nor do we give it to others to sell you anything.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9942,
+      "purpose_probs": {
+        "advertising": 0.4894,
+        "analytics": 0.0307,
+        "service": 0.0434,
+        "legal": 0.0136,
+        "other": 0.0666
+      },
+      "cues": {
+        "negation": [
+          "nor",
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use it to figure out how to make the Wikimedia Sites more engaging and accessible, to see which ideas work, and to make learning and contributing more fun.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.4201,
+        "service": 0.9112,
+        "legal": 0.0341,
+        "other": 0.152
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Put simply: we use this information to make the Wikimedia Sites better for you.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.2337,
+        "service": 0.5978,
+        "legal": 0.0164,
+        "other": 0.1052
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Administrative volunteers, such as CheckUsers or Stewards.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0174,
+        "analytics": 0.0302,
+        "service": 0.3294,
+        "legal": 0.0213,
+        "other": 0.061
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "These are volunteers who enforce Wikimedia Site policies and ensure the safety of the Wikimedia Sites.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0185,
+        "analytics": 0.0454,
+        "service": 0.8634,
+        "legal": 0.0518,
+        "other": 0.12
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When these administrators access Personal Information that is nonpublic, they are required to comply with our Access to nonpublic personal data policy, as well as other, tool-specific policies.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0132,
+        "analytics": 0.0194,
+        "service": 0.077,
+        "legal": 0.2983,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We support platforms for third-party developers to experiment and develop new tools and sites, such as wmflabs.org.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.3675,
+        "service": 0.4438,
+        "legal": 0.0256,
+        "other": 0.0876
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you use one of the tools developed by these volunteers, you may transfer information to them.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0174,
+        "analytics": 0.028,
+        "service": 0.1112,
+        "legal": 0.021,
+        "other": 0.0518
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When these volunteers access nonpublic information or Personal Information, they are required to comply with the terms governing the particular platform the tool is available on.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0145,
+        "analytics": 0.0145,
+        "service": 0.0851,
+        "legal": 0.1348,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We provide several tools that allow users to communicate with each other.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0592,
+        "service": 0.8715,
+        "legal": 0.0226,
+        "other": 0.077
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The communications may be covered by this Policy while they pass through our systems, but the users who receive these communications, and what they do with the communications once they receive them, are not covered by this Policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0284,
+        "analytics": 0.0159,
+        "service": 0.0421,
+        "legal": 0.0474,
+        "other": 0.0496
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "posting to Foundation-hosted email lists;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0503,
+        "analytics": 0.0421,
+        "service": 0.8991,
+        "legal": 0.0276,
+        "other": 0.0583
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "requesting support from volunteers through our online ticketing system (email sent to infowikimedia.org goes to this system);",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0474,
+        "service": 0.8267,
+        "legal": 0.0379,
+        "other": 0.151
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "emailing other users through the Wikimedia Sites (for example, by using the \"Email this user\" feature); and",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 10,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0726,
+        "analytics": 0.0503,
+        "service": 0.9579,
+        "legal": 0.0526,
+        "other": 0.0888
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "chatting on IRC (such as on the #wikipedia channel).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 45,
+      "sentence_idx": 11,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0311,
+        "service": 0.9073,
+        "legal": 0.0421,
+        "other": 0.0685
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Unless this Policy says otherwise, you should assume that information that you actively contribute to the Wikimedia Sites, including Personal Information, is publicly visible and can be found by search engines.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 51,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.0191,
+        "service": 0.0321,
+        "legal": 0.0876,
+        "other": 0.0518
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Like most things on the Internet, anything you share may be copied and redistributed throughout the Internet by other people.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 51,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0206,
+        "analytics": 0.0185,
+        "service": 0.0706,
+        "legal": 0.0402,
+        "other": 0.0434
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Please do not contribute any information that you are uncomfortable making permanently public, like revealing your real name or location in your contributions.",
+      "polarity": "Does Not",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 51,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9798,
+      "purpose_probs": {
+        "advertising": 0.021,
+        "analytics": 0.0183,
+        "service": 0.4177,
+        "legal": 0.0241,
+        "other": 0.0675
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You should be aware that specific data made public by you or aggregated data that is made public by us can be used by anyone for analysis and to infer further information, such as which country a user is from, political affiliation and gender.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 52,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0316,
+        "analytics": 0.3984,
+        "service": 0.1624,
+        "legal": 0.0284,
+        "other": 0.0888
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you do not create an account, your contributions will be publicly attributed to your temporary account.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 55,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0017,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.0159,
+        "service": 0.1128,
+        "legal": 0.0248,
+        "other": 0.0583
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "While the examples above concerning information about you collected through the use of data collection tools are kept confidential in accordance with this Policy, please note that some information about the actions taken by your username is made publicly available through public logs alongside actions taken by other users.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 80,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0136,
+        "analytics": 0.0341,
+        "service": 0.0827,
+        "legal": 0.0321,
+        "other": 0.0558
+      },
+      "cues": {
+        "vague": [
+          "some information"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, a public log may include the date your account was created on a Wikimedia Site along with the dates that other accounts were created on a Wikimedia Site.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 80,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0188,
+        "analytics": 0.0307,
+        "service": 0.4017,
+        "legal": 0.018,
+        "other": 0.0518
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When you visit any Wikimedia Site, we automatically receive the IP address of the device (or your proxy server) you are using to access the Internet, which could be used to infer your geographical location.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 99,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0244,
+        "service": 0.0583,
+        "legal": 0.0368,
+        "other": 0.0503
+      },
+      "cues": {
+        "hedge": [
+          "could"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We keep IP addresses confidential, except as provided in this Policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 99,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0117,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.0206,
+        "service": 0.02,
+        "legal": 0.0592,
+        "other": 0.044
+      },
+      "cues": {
+        "exception": [
+          "except",
+          "as provided"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you are visiting Wikimedia Sites with your mobile device, we may use your IP address to provide anonymized or aggregated information to service providers regarding the volume of usage in certain areas.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 99,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.3416,
+        "service": 0.0901,
+        "legal": 0.0311,
+        "other": 0.0876
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We share your Personal Information for a particular purpose, if you agree.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 102,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0447,
+        "analytics": 0.0154,
+        "service": 0.2926,
+        "legal": 0.015,
+        "other": 0.0675
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, if you receive a scholarship and we ask permission to share your Personal Information with a local chapter.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 102,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1144,
+        "analytics": 0.0311,
+        "service": 0.9019,
+        "legal": 0.026,
+        "other": 0.1603
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can find more information in the list of examples in our FAQ.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 102,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.0373,
+        "service": 0.0341,
+        "legal": 0.0284,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We will disclose your Personal Information to public authorities or other persons in response to an official legal process only if we believe it to be legally valid.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 103,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0385,
+        "analytics": 0.0368,
+        "service": 0.0839,
+        "legal": 0.8933,
+        "other": 0.0526
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "See also our Requests for user information procedures and guidelines.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 103,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0203,
+        "analytics": 0.0223,
+        "service": 0.039,
+        "legal": 0.0953,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We will notify you of such requests when possible.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 103,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.0203,
+        "service": 0.0244,
+        "legal": 0.1023,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We do so to further our legitimate interest and/or to comply with our legal obligations.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 103,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0489,
+        "analytics": 0.0558,
+        "service": 0.4393,
+        "legal": 0.9294,
+        "other": 0.0656
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We will access, use, preserve, and/or disclose your Personal Information if we reasonably believe it necessary to satisfy a valid and legally enforceable warrant, subpoena, court order, law or regulation, or other judicial or administrative order.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 104,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.0534,
+        "service": 0.1836,
+        "legal": 0.9458,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "However, if we believe that a particular request for disclosure of a user's information is legally invalid or an abuse of the legal system and the affected user does not intend to oppose the disclosure themselves, we will try our best to fight it.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 104,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0154,
+        "analytics": 0.0264,
+        "service": 0.3277,
+        "legal": 0.5504,
+        "other": 0.0759
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We are committed to notifying you via email at least ten (10) calendar days, when possible, before we disclose your Personal Information in response to a legal demand.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 104,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0241,
+        "service": 0.0326,
+        "legal": 0.6689,
+        "other": 0.039
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "However, we may only provide notice if we are not legally restrained from contacting you, there is no credible threat to life or limb that is created or increased by disclosing the request, and you have provided us with an email address.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 104,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0063,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0272,
+        "service": 0.5784,
+        "legal": 0.2539,
+        "other": 0.2282
+      },
+      "cues": {
+        "negation": [
+          "no",
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In the unlikely event that the ownership of the Foundation changes, we will provide you 30 days' notice before any Personal Information is transferred to the new owners or becomes subject to a different privacy policy.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 107,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0518,
+        "analytics": 0.0379,
+        "service": 0.0341,
+        "legal": 0.8634,
+        "other": 0.061
+      },
+      "cues": {
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In the extremely unlikely event that ownership of all or substantially all of the Foundation changes, or we go through a reorganization (such as a merger, consolidation, or acquisition), consistent with our legitimate interest, we will continue to keep your Personal Information confidential, except as provided in this Policy, and provide notice to you via the Wikimedia Sites and a notification on WikimediaAnnounce-L or similar mailing list at least thirty (30) calendar days before any Personal Information is transferred or becomes subject to a different privacy policy.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 108,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0526,
+        "analytics": 0.0474,
+        "service": 0.0534,
+        "legal": 0.9149,
+        "other": 0.0637
+      },
+      "cues": {
+        "exception": [
+          "except",
+          "as provided",
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We, or users with certain administrative rights, use and disclose Personal Information that is reasonably necessary to:",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 109,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0124,
+        "analytics": 0.0141,
+        "service": 0.3594,
+        "legal": 0.0981,
+        "other": 0.0685
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "enforce or investigate potential violations of the Wikimedia Foundation or community-based policies;",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 109,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0706,
+        "service": 0.8977,
+        "legal": 0.8081,
+        "other": 0.0901
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "protect our organization, infrastructure, employees, contractors, or the public; or",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 109,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0362,
+        "service": 0.8732,
+        "legal": 0.5165,
+        "other": 0.094
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "prevent imminent or serious bodily harm or death to a person.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 109,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0031,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.0346,
+        "service": 0.8322,
+        "legal": 0.1571,
+        "other": 0.2509
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We, or particular users with certain administrative rights as described below, need to use and share your Personal Information if it is reasonably believed to be necessary to enforce or investigate potential violations of our Terms of Use, this Privacy Policy, or any Wikimedia Foundation or user community-based policies.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 111,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0503,
+        "analytics": 0.061,
+        "service": 0.954,
+        "legal": 0.6935,
+        "other": 0.1375
+      },
+      "cues": {
+        "exception": [
+          "as described below"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also need to access and share Personal Information to investigate and defend ourselves against legal threats or actions.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 111,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0268,
+        "analytics": 0.0256,
+        "service": 0.4832,
+        "legal": 0.8093,
+        "other": 0.0637
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We hope that this never comes up, but we may disclose your Personal Information if we believe that it is reasonably necessary to prevent imminent and serious bodily harm or death to a person, or to protect our organization, employees, contractors, users, or the public.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 113,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0362,
+        "analytics": 0.0567,
+        "service": 0.9504,
+        "legal": 0.2254,
+        "other": 0.3346
+      },
+      "cues": {
+        "negation": [
+          "never"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also disclose your Personal Information if we reasonably believe it necessary to detect, prevent, or otherwise assess and address potential spam, malware, fraud, abuse, unlawful activity, and security or technical concerns.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 113,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0759,
+        "service": 0.9497,
+        "legal": 0.4877,
+        "other": 0.149
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We disclose Personal Information to our third-party service providers or contractors to help run or improve the Wikimedia Sites and provide services in support of our mission.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 114,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.1441,
+        "service": 0.9598,
+        "legal": 0.0467,
+        "other": 0.1037
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use third-party service providers or contractors to help run or improve the Wikimedia Sites for you and other users.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 115,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0385,
+        "analytics": 0.216,
+        "service": 0.8918,
+        "legal": 0.0203,
+        "other": 0.0967
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The privacy policies of some of these third-party service providers or contractors can be found on our Select Service Providers' Information page.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 115,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0454,
+        "analytics": 0.0216,
+        "service": 0.0373,
+        "legal": 0.0293,
+        "other": 0.0316
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We give access to your Personal Information to these providers or contractors as needed to perform their services for us or to use their tools and services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 115,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0481,
+        "service": 0.9263,
+        "legal": 0.0421,
+        "other": 0.0792
+      },
+      "cues": {
+        "hedge": [
+          "as needed"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We put requirements, such as confidentiality agreements, in place to help ensure that these service providers treat your Personal Information consistently with, and no less protective of your privacy than, the principles of this Policy.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 115,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0174,
+        "analytics": 0.0191,
+        "service": 0.0927,
+        "legal": 0.2854,
+        "other": 0.0454
+      },
+      "cues": {
+        "negation": [
+          "no"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For further information, please see our FAQ.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 115,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0026,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.021,
+        "service": 0.0307,
+        "legal": 0.046,
+        "other": 0.0408
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you are visiting Wikimedia Sites with your mobile device, we use your IP address to provide anonymized or aggregated information to service providers regarding the volume of usage in certain areas.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 116,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0219,
+        "analytics": 0.3277,
+        "service": 0.0901,
+        "legal": 0.0307,
+        "other": 0.0863
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We give volunteer developers and researchers access to systems that contain your Personal Information to allow them to protect, develop, and contribute to the Wikimedia Sites.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 118,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.1176,
+        "service": 0.939,
+        "legal": 0.0341,
+        "other": 0.1432
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also share non-Personal Information or aggregated information with third parties interested in studying the Wikimedia Sites.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 118,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.7356,
+        "service": 0.0737,
+        "legal": 0.0901,
+        "other": 0.1225
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we share Personal Information with third parties for these purposes, we put reasonable technical and contractual protections in place to protect your Personal Information consistent with this Policy and our legitimate interest.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 118,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0203,
+        "analytics": 0.0164,
+        "service": 0.0876,
+        "legal": 0.0827,
+        "other": 0.0379
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Similarly, we share non-Personal Information or aggregated information with researchers, scholars, academics, and other interested third parties who wish to study the Wikimedia Sites.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 120,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0647,
+        "analytics": 0.6741,
+        "service": 0.22,
+        "legal": 0.0876,
+        "other": 0.1582
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Sharing this Personal Information helps them understand usage, viewing, and demographics statistics and patterns.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 120,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0656,
+        "analytics": 0.7272,
+        "service": 0.0575,
+        "legal": 0.0695,
+        "other": 0.0851
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "They then can share their findings with us and our users so that we can all better understand and improve the Wikimedia Sites.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 120,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0706,
+        "analytics": 0.85,
+        "service": 0.1981,
+        "legal": 0.0888,
+        "other": 0.151
+      },
+      "cues": {
+        "hedge": [
+          "can",
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Information that you post is public and can be seen and used by everyone.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 122,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0183,
+        "service": 0.1128,
+        "legal": 0.0223,
+        "other": 0.0542
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Any information you post publicly on the Wikimedia Sites is just that – public.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 123,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0185,
+        "analytics": 0.0191,
+        "service": 0.1097,
+        "legal": 0.0264,
+        "other": 0.0601
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "For example, if you put your mailing address on your talk page, that is public, and not specifically protected by this Policy.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 123,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0015,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0154,
+        "service": 0.15,
+        "legal": 0.0216,
+        "other": 0.0489
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "And if you edit without registering, logging into your account, or using a temporary account, then your IP address will be seen publicly.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 123,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0197,
+        "service": 0.5436,
+        "legal": 0.023,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Please think carefully about your desired level of privacy before you disclose Personal Information on your user page or elsewhere.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 123,
+      "sentence_idx": 3,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0128,
+        "service": 0.2309,
+        "legal": 0.0293,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We are strongly committed to protecting users' Personal Information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 135,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0023,
+      "purpose_probs": {
+        "advertising": 0.0206,
+        "analytics": 0.0191,
+        "service": 0.0489,
+        "legal": 0.0503,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Under this Policy, we may share your information only under particular situations, which you can learn more about in the \"When May We Share Your Information\" section of this Privacy Policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 135,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0427,
+        "analytics": 0.0169,
+        "service": 0.0237,
+        "legal": 0.055,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In particular, we do not share your Personal Information for marketing purposes.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 135,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9922,
+      "purpose_probs": {
+        "advertising": 0.8963,
+        "analytics": 0.0331,
+        "service": 0.0534,
+        "legal": 0.0341,
+        "other": 0.0534
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [],
+  "counts": {},
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 1.4
+}

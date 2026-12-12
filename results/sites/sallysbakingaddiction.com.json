@@ -1,0 +1,2183 @@
+{
+  "site": "sallysbakingaddiction.com",
+  "url": "https://sallysbakingaddiction.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:34+00:00",
+  "policy_url": "https://sallysbakingaddiction.com/privacy-policy/",
+  "crawl": {
+    "started_at": "2026-12-12T04:37:49+00:00",
+    "final_url": "https://sallysbakingaddiction.com/",
+    "pages_visited": [
+      "https://sallysbakingaddiction.com/",
+      "https://sallysbakingaddiction.com/=https:/sallysbakingaddiction.com/sallys-baking-101",
+      "https://sallysbakingaddiction.com/sallys-baking-101",
+      "https://sallysbakingaddiction.com/recipe-index"
+    ],
+    "n_requests_total": 199,
+    "n_third_party_requests": 137,
+    "n_cookies": 49,
+    "errors": []
+  },
+  "trackers": {
+    "site": "sallysbakingaddiction.com",
+    "site_owner": null,
+    "trackers": [
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 22,
+        "hosts": [
+          "raptive.solutions.cdn.optable.co",
+          "na.edge.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://raptive.solutions.cdn.optable.co/public-assets/raptive-sdk-qa-pr-91.js",
+          "https://na.edge.optable.co/config",
+          "https://us.edge.optable.co/config"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adthrive.com",
+        "owner": "AdThrive",
+        "owner_id": "AdThrive, LLC",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0202,
+        "fingerprinting": 2,
+        "n_requests": 21,
+        "hosts": [
+          "ads.adthrive.com",
+          "logger.adthrive.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/",
+          "https://sallysbakingaddiction.com/=https:/sallysbakingaddiction.com/sallys-baking-101"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://ads.adthrive.com/sites/566aefa94856897050ee7303/ads.min.js",
+          "https://ads.adthrive.com/http-api/cv2",
+          "https://ads.adthrive.com/api/v1/marmalade"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "cloudflare.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.256,
+        "fingerprinting": 2,
+        "n_requests": 21,
+        "hosts": [
+          "challenges.cloudflare.com",
+          "brunhild.challenges.cloudflare.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/=https:/sallysbakingaddiction.com/sallys-baking-101",
+          "https://sallysbakingaddiction.com/sallys-baking-101",
+          "https://sallysbakingaddiction.com/recipe-index"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+          "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/tx2e6/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal",
+          "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/321775243:1797046509:J0oG6jaj9n2M0vXQMpzraIIt1rP_bDc07F5PHTgPRMc/a68a07e05dca331a/CiKotFTwNnhBI6XRPkohsht5GPxghkDkq8HDapYcbidF-_APUo5T_BcollSgWV-AxOX8zZkm_Ey0Ra5fFRC1pOTGWRJDzytkR6b7bVxOWazCzJfeu8M0MfJFe_hc1i47RA"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "clarity.ms",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0977,
+        "fingerprinting": 3,
+        "n_requests": 7,
+        "hosts": [
+          "www.clarity.ms",
+          "scripts.clarity.ms",
+          "c.clarity.ms",
+          "u.clarity.ms"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://www.clarity.ms/tag/lz2owdy35u",
+          "https://scripts.clarity.ms/0.8.78/clarity.js",
+          "https://c.clarity.ms/c.gif"
+        ],
+        "cookies": [
+          "CLID",
+          "SM",
+          "MUID",
+          "MR",
+          "ANONCHK"
+        ]
+      },
+      {
+        "domain": "slickstream.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00704,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "app.slickstream.com",
+          "c01f.app.slickstream.com",
+          "c.slickstream.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://app.slickstream.com/d/page-boot-data",
+          "https://c01f.app.slickstream.com/d/page-boot-data",
+          "https://c.slickstream.com/app/3.1.26/boot-loader.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io",
+          "ats-wrapper.privacymanager.io"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/69e75073-3763-483e-a64c-0d281bfd9225/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "convertkit.com",
+        "owner": "Kit",
+        "owner_id": "Kit, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00117,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "f.convertkit.com",
+          "app.convertkit.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://f.convertkit.com/ckjs/ck.5.js",
+          "https://app.convertkit.com/forms/2779853/visit",
+          "https://app.convertkit.com/forms/10297776/visit"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "securepubads.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script",
+          "other"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://www.googletagmanager.com/gtm.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "kit.com",
+        "owner": "Kit",
+        "owner_id": "Kit, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0052,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sally-s-baking-addiction.kit.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://sally-s-baking-addiction.kit.com/25b3e33e32/index.js",
+          "https://sally-s-baking-addiction.kit.com/621ad6afc7/index.js",
+          "https://sally-s-baking-addiction.kit.com/9fc08256bb/index.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "match.adsrvr.org"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid"
+        ],
+        "cookies": [
+          "TDID"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "prebid.id5-tech.io",
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.id5-tech.io/v1/config",
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/367"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "idx.liadm.com",
+          "rp.liadm.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://idx.liadm.com/idex/unknown/any",
+          "https://rp.liadm.com/j"
+        ],
+        "cookies": [
+          "lidid"
+        ]
+      },
+      {
+        "domain": "typekit.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.0641,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "use.typekit.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://use.typekit.net/af/5d97ff/00000000000000007735f999/30/l",
+          "https://use.typekit.net/af/4cc789/00000000000000003b9b46ed/27/l"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "c.bing.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c.bing.com/c.gif"
+        ],
+        "cookies": [
+          "MUID",
+          "MR",
+          "SRM_B"
+        ]
+      },
+      {
+        "domain": "cafemedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00254,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pandaproxy.production.cafemedia.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://pandaproxy.production.cafemedia.com/topics/clickstream-event"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cloudflareinsights.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.216,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "static.cloudflareinsights.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "gum.criteo.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "id.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/id5PrebidModule.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "galleryjs.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 7.55e-05,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.galleryjs.io"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.galleryjs.io/webpack/gallery-v2.launcher.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/@id5io/id5-api.js@1/build/dist/id5-prebid-enabler.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.jwplayer.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.jwplayer.com/v2/playlists/wcXriPII"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-c-0.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-c-0.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-0.net/sites/566aefa94856897050ee7303/ads.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-c-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-c-1.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-1.net/sites/566aefa94856897050ee7303/ads.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-i-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-i-i-1.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-i-1.net/builds/core/a09f1b1/html/i.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-rnf-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.rapt-i-rnf-1.net"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-rnf-1.net/rnf/a09f1b1/rnf.html"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "raptive.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0193,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "stormgate.production.raptive.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://stormgate.production.raptive.com/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "raptivecdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.02,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "bd.raptivecdn.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bd.raptivecdn.com/cf/bd.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "prebid.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/"
+        ],
+        "cookies": [
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "api.rlcdn.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "pixel.rubiconproject.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/token"
+        ],
+        "cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit"
+        ]
+      },
+      {
+        "domain": "wppresolve.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "api.raptive.wppresolve.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.raptive.wppresolve.com/get_cohorts"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ups.analytics.yahoo.com"
+        ],
+        "pages": [
+          "https://sallysbakingaddiction.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58404/fed"
+        ],
+        "cookies": [
+          "A3"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {
+      "filekitcdn.com": 3
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "adthrive.com",
+        "id5-sync.com",
+        "doubleclick.net",
+        "googletagmanager.com",
+        "adsrvr.org",
+        "liadm.com",
+        "bing.com",
+        "criteo.com",
+        "crwdcntrl.net",
+        "google-analytics.com",
+        "jwplayer.com",
+        "rkdms.com",
+        "rlcdn.com",
+        "rubiconproject.com",
+        "yahoo.com"
+      ],
+      "analytics": [
+        "cloudflare.com",
+        "scorecardresearch.com",
+        "googletagmanager.com",
+        "liadm.com",
+        "criteo.com",
+        "crwdcntrl.net",
+        "google-analytics.com",
+        "jwplayer.com",
+        "rkdms.com",
+        "rlcdn.com",
+        "yahoo.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\sallysbakingaddiction.com.html",
+    "n_paragraphs": 51,
+    "sharing_paragraphs": [
+      {
+        "idx": 11,
+        "text": "You also may provide information to be published or displayed (hereinafter, “posted“) on public areas of the Website, or transmitted to other users of the Website or third parties (collectively, “User Contributions“). Your User Contributions are posted on and transmitted to others at your own risk. We cannot control the actions of other users of the Website with whom you may choose to share your User Contributions. Therefore, we cannot and do not guarantee that your User Contributions will not be viewed by unauthorized persons."
+      },
+      {
+        "idx": 17,
+        "text": "Third-Party Use of Cookies and Other Tracking Technologies\nSome content or applications, including advertisements, on the Website are served by third-parties, including advertisers, ad networks and servers, content providers, and application providers. These third parties may use cookies alone or in conjunction with web beacons or other tracking technologies to collect information about you when you use our website. The information they collect may be associated with your personal information or they may collect information, including personal information, about your online activities over time and across different websites and other online services. They may use this information to provide you with interest-based (behavioral) advertising or other targeted content."
+      },
+      {
+        "idx": 22,
+        "text": "Sally’s Baking may also participate in other non-specified affiliate programs, which have the capability to track the referrals to their websites and utilize cookies to track visits for the purposes of assigning commission on these sales."
+      },
+      {
+        "idx": 26,
+        "text": "To evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets as described in this policy.\nIn any other way we may describe when you provide the information.\nFor any other purpose with your consent."
+      },
+      {
+        "idx": 28,
+        "text": "Disclosure of Your Information\nWe may disclose aggregated information about our users, and information that does not identify any individual, without restriction."
+      },
+      {
+        "idx": 29,
+        "text": "We may disclose personal information that we collect or you provide as described in this privacy policy:\nTo our subsidiaries and affiliates.\nTo contractors, service providers, and other third parties we use to support our business.\nTo a buyer or other successor in the event of a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Sally’s Baking Addiction LLC’s assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which personal information held by Sally’s Baking Addiction LLC about our Website users is among the assets transferred.\nTo third parties to market their products or services to you.\nTo fulfill the purpose for which you provide it.\nFor any other purpose disclosed by us when you provide the information.\nWith your consent."
+      },
+      {
+        "idx": 31,
+        "text": "We may also disclose your personal information:\nTo comply with any court order, law, or legal process, including to respond to any government or regulatory request.\nTo enforce or apply our terms of use and other agreements.\nIf we believe disclosure is necessary or appropriate to protect the rights, property, or safety of Sally’s Baking Addiction LLC, our customers, or others. This includes exchanging information with other companies and organizations for the purposes of fraud protection and credit risk reduction."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "You also may provide information to be published or displayed (hereinafter, “posted“) on public areas of the Website, or transmitted to other users of the Website or third parties (collectively, “User Contributions“).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0223,
+        "service": 0.462,
+        "legal": 0.0268,
+        "other": 0.0637
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your User Contributions are posted on and transmitted to others at your own risk.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.0213,
+        "service": 0.1052,
+        "legal": 0.0268,
+        "other": 0.0619
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We cannot control the actions of other users of the Website with whom you may choose to share your User Contributions.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 2,
+      "polarity_prob": 0.8611,
+      "purpose_probs": {
+        "advertising": 0.023,
+        "analytics": 0.0159,
+        "service": 0.077,
+        "legal": 0.0289,
+        "other": 0.0518
+      },
+      "cues": {
+        "negation": [
+          "cannot"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Therefore, we cannot and do not guarantee that your User Contributions will not be viewed by unauthorized persons.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 3,
+      "polarity_prob": 0.8123,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.0174,
+        "service": 0.0368,
+        "legal": 0.1394,
+        "other": 0.0408
+      },
+      "cues": {
+        "negation": [
+          "cannot",
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Some content or applications, including advertisements, on the Website are served by third-parties, including advertisers, ad networks and servers, content providers, and application providers.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8355,
+        "analytics": 0.0373,
+        "service": 0.1357,
+        "legal": 0.015,
+        "other": 0.0362
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These third parties may use cookies alone or in conjunction with web beacons or other tracking technologies to collect information about you when you use our website.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.044,
+        "analytics": 0.044,
+        "service": 0.028,
+        "legal": 0.0264,
+        "other": 0.0357
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The information they collect may be associated with your personal information or they may collect information, including personal information, about your online activities over time and across different websites and other online services.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.0248,
+        "service": 0.0302,
+        "legal": 0.0385,
+        "other": 0.0408
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "They may use this information to provide you with interest-based (behavioral) advertising or other targeted content.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9363,
+        "analytics": 0.0518,
+        "service": 0.1097,
+        "legal": 0.0351,
+        "other": 0.0518
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Sally’s Baking may also participate in other non-specified affiliate programs, which have the capability to track the referrals to their websites and utilize cookies to track visits for the purposes of assigning commission on these sales.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8429,
+        "analytics": 0.2598,
+        "service": 0.2509,
+        "legal": 0.0132,
+        "other": 0.0876
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets as described in this policy.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0592,
+        "analytics": 0.0592,
+        "service": 0.0583,
+        "legal": 0.9294,
+        "other": 0.0656
+      },
+      "cues": {
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In any other way we may describe when you provide the information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0154,
+        "service": 0.0316,
+        "legal": 0.0481,
+        "other": 0.0454
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For any other purpose with your consent.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 26,
+      "sentence_idx": 2,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.0244,
+        "service": 0.0379,
+        "legal": 0.0379,
+        "other": 0.0421
+      },
+      "cues": {
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may disclose aggregated information about our users, and information that does not identify any individual, without restriction.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.044,
+        "service": 0.0223,
+        "legal": 0.0368,
+        "other": 0.0415
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose personal information that we collect or you provide as described in this privacy policy:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 29,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0188,
+        "service": 0.0268,
+        "legal": 0.0396,
+        "other": 0.0489
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To our subsidiaries and affiliates.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.0183,
+        "service": 0.0272,
+        "legal": 0.0737,
+        "other": 0.0341
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To contractors, service providers, and other third parties we use to support our business.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.0233,
+        "service": 0.7549,
+        "legal": 0.044,
+        "other": 0.0474
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To a buyer or other successor in the event of a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Sally’s Baking Addiction LLC’s assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which personal information held by Sally’s Baking Addiction LLC about our Website users is among the assets transferred.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.061,
+        "analytics": 0.0637,
+        "service": 0.0656,
+        "legal": 0.939,
+        "other": 0.0695
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To third parties to market their products or services to you.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.9112,
+        "analytics": 0.0489,
+        "service": 0.0685,
+        "legal": 0.028,
+        "other": 0.0467
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To fulfill the purpose for which you provide it.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.0248,
+        "service": 0.8152,
+        "legal": 0.0628,
+        "other": 0.0675
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For any other purpose disclosed by us when you provide the information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0307,
+        "analytics": 0.0145,
+        "service": 0.0656,
+        "legal": 0.039,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also disclose your personal information:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 31,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0233,
+        "service": 0.0489,
+        "legal": 0.021,
+        "other": 0.0467
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To comply with any court order, law, or legal process, including to respond to any government or regulatory request.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 31,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0647,
+        "analytics": 0.0427,
+        "service": 0.0914,
+        "legal": 0.9086,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To enforce or apply our terms of use and other agreements.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 31,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0511,
+        "service": 0.8129,
+        "legal": 0.8808,
+        "other": 0.0726
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If we believe disclosure is necessary or appropriate to protect the rights, property, or safety of Sally’s Baking Addiction LLC, our customers, or others.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 31,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.039,
+        "analytics": 0.0396,
+        "service": 0.9363,
+        "legal": 0.6628,
+        "other": 0.1023
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This includes exchanging information with other companies and organizations for the purposes of fraud protection and credit risk reduction.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 31,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0592,
+        "service": 0.7853,
+        "legal": 0.6758,
+        "other": 0.1067
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "analytics",
+      "verdict": "unverifiable",
+      "reason": "Only vague or generic claims cover analytics (8 claims); they cannot be checked against the 11 observed trackers.",
+      "claims": [
+        {
+          "sentence": "These third parties may use cookies alone or in conjunction with web beacons or other tracking technologies to collect information about you when you use our website.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "The information they collect may be associated with your personal information or they may collect information, including personal information, about your online activities over time and across different websites and other online services.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {
+            "hedge": [
+              "may",
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "In any other way we may describe when you provide the information.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 26,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may disclose aggregated information about our users, and information that does not identify any individual, without restriction.",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 28,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may disclose personal information that we collect or you provide as described in this privacy policy:",
+          "polarity": "Does",
+          "purposes": [],
+          "certainty": "hedged",
+          "has_exception": true,
+          "paragraph_idx": 29,
+          "cues": {
+            "hedge": [
+              "may"
+            ],
+            "exception": [
+              "as described in"
+            ]
+          }
+        }
+      ],
+      "n_claims": 8,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "cloudflare.com",
+          "owner": "Cloudflare",
+          "categories": [
+            "Analytics",
+            "CDN",
+            "Embedded Content"
+          ],
+          "n_requests": 21,
+          "pages": [
+            "https://sallysbakingaddiction.com/=https:/sallysbakingaddiction.com/sallys-baking-101",
+            "https://sallysbakingaddiction.com/sallys-baking-101",
+            "https://sallysbakingaddiction.com/recipe-index"
+          ],
+          "example_urls": [
+            "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+            "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/tx2e6/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal",
+            "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/321775243:1797046509:J0oG6jaj9n2M0vXQMpzraIIt1rP_bDc07F5PHTgPRMc/a68a07e05dca331a/CiKotFTwNnhBI6XRPkohsht5GPxghkDkq8HDapYcbidF-_APUo5T_BcollSgWV-AxOX8zZkm_Ey0Ra5fFRC1pOTGWRJDzytkR6b7bVxOWazCzJfeu8M0MfJFe_hc1i47RA"
+          ],
+          "cookies": [],
+          "prevalence": 0.256
+        },
+        {
+          "domain": "scorecardresearch.com",
+          "owner": "comScore",
+          "categories": [
+            "Analytics",
+            "Audience Measurement"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+            "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+            "https://sb.scorecardresearch.com/b"
+          ],
+          "cookies": [
+            "UID",
+            "XID"
+          ],
+          "prevalence": 0.0539
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/gtm.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "liadm.com",
+          "owner": "LiveIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 2,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://idx.liadm.com/idex/unknown/any",
+            "https://rp.liadm.com/j"
+          ],
+          "cookies": [
+            "lidid"
+          ],
+          "prevalence": 0.0762
+        },
+        {
+          "domain": "criteo.com",
+          "owner": "Criteo",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://gum.criteo.com/sid/json"
+          ],
+          "cookies": [
+            "cto_bundle",
+            "uid"
+          ],
+          "prevalence": 0.102
+        }
+      ],
+      "n_trackers": 11,
+      "n_requests": 37
+    },
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (4 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Some content or applications, including advertisements, on the Website are served by third-parties, including advertisers, ad networks and servers, content providers, and application providers.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {}
+        },
+        {
+          "sentence": "They may use this information to provide you with interest-based (behavioral) advertising or other targeted content.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "Sally’s Baking may also participate in other non-specified affiliate programs, which have the capability to track the referrals to their websites and utilize cookies to track visits for the purposes of assigning commission on these sales.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 22,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "To third parties to market their products or services to you.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 29,
+          "cues": {}
+        }
+      ],
+      "n_claims": 4,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "adthrive.com",
+          "owner": "AdThrive",
+          "categories": [
+            "Advertising"
+          ],
+          "n_requests": 21,
+          "pages": [
+            "https://sallysbakingaddiction.com/",
+            "https://sallysbakingaddiction.com/=https:/sallysbakingaddiction.com/sallys-baking-101"
+          ],
+          "example_urls": [
+            "https://ads.adthrive.com/sites/566aefa94856897050ee7303/ads.min.js",
+            "https://ads.adthrive.com/http-api/cv2",
+            "https://ads.adthrive.com/api/v1/marmalade"
+          ],
+          "cookies": [
+            "adthrive_rnf"
+          ],
+          "prevalence": 0.0202
+        },
+        {
+          "domain": "id5-sync.com",
+          "owner": "ID5",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://id5-sync.com/api/config/prebid",
+            "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+            "https://id5-sync.com/bounce"
+          ],
+          "cookies": [
+            "id5"
+          ],
+          "prevalence": 0.0865
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+          ],
+          "cookies": [],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/gtm.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        },
+        {
+          "domain": "adsrvr.org",
+          "owner": "The Trade Desk",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 2,
+          "pages": [
+            "https://sallysbakingaddiction.com/"
+          ],
+          "example_urls": [
+            "https://match.adsrvr.org/track/rid"
+          ],
+          "cookies": [
+            "TDID"
+          ],
+          "prevalence": 0.133
+        }
+      ],
+      "n_trackers": 15,
+      "n_requests": 44
+    }
+  ],
+  "counts": {
+    "unverifiable": 1,
+    "consistent": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.3
+}

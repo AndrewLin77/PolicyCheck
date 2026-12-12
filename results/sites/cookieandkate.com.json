@@ -1,0 +1,5063 @@
+{
+  "site": "cookieandkate.com",
+  "url": "https://cookieandkate.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:35+00:00",
+  "policy_url": "https://cookieandkate.com/privacy-policy/",
+  "crawl": {
+    "started_at": "2026-12-12T04:39:46+00:00",
+    "final_url": "https://cookieandkate.com/",
+    "pages_visited": [
+      "https://cookieandkate.com/",
+      "https://cookieandkate.com/about/",
+      "https://cookieandkate.com/love-real-food-cookbook",
+      "https://cookieandkate.com/videos"
+    ],
+    "n_requests_total": 977,
+    "n_third_party_requests": 835,
+    "n_cookies": 313,
+    "errors": []
+  },
+  "trackers": {
+    "site": "cookieandkate.com",
+    "site_owner": null,
+    "trackers": [
+      {
+        "domain": "adthrive.com",
+        "owner": "AdThrive",
+        "owner_id": "AdThrive, LLC",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0202,
+        "fingerprinting": 2,
+        "n_requests": 58,
+        "hosts": [
+          "ads.adthrive.com",
+          "logger.adthrive.com",
+          "prebid-o.production.adthrive.com",
+          "prebid.production.adthrive.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/",
+          "https://cookieandkate.com/love-real-food-cookbook"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.adthrive.com/sites/53237591208f222c05b9a652/ads.min.js",
+          "https://ads.adthrive.com/http-api/cv2",
+          "https://ads.adthrive.com/api/v1/marmalade"
+        ],
+        "cookies": [
+          "adthrive_rnf",
+          "uids"
+        ]
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 54,
+        "hosts": [
+          "hbopenbid.pubmatic.com",
+          "image8.pubmatic.com",
+          "image2.pubmatic.com",
+          "simage2.pubmatic.com",
+          "image4.pubmatic.com",
+          "ads.pubmatic.com",
+          "st.pubmatic.com",
+          "ut.pubmatic.com",
+          "image6.pubmatic.com",
+          "simage4.pubmatic.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://hbopenbid.pubmatic.com/translator",
+          "https://image8.pubmatic.com/AdServer/ImgSync",
+          "https://image2.pubmatic.com/AdServer/Pug"
+        ],
+        "cookies": [
+          "receive-cookie-deprecation",
+          "KADUSERCOOKIE",
+          "KRTBCOOKIE_80",
+          "KRTBCOOKIE_377",
+          "DPSync4",
+          "KRTBCOOKIE_279",
+          "KRTBCOOKIE_452",
+          "KRTBCOOKIE_860",
+          "KRTBCOOKIE_188",
+          "KRTBCOOKIE_22",
+          "KRTBCOOKIE_18",
+          "KRTBCOOKIE_57",
+          "KRTBCOOKIE_27",
+          "KRTBCOOKIE_148",
+          "KRTBCOOKIE_1323",
+          "KRTBCOOKIE_52",
+          "KRTBCOOKIE_32",
+          "KRTBCOOKIE_391",
+          "KRTBCOOKIE_218",
+          "KRTBCOOKIE_632",
+          "KRTBCOOKIE_153",
+          "KRTBCOOKIE_1278",
+          "KRTBCOOKIE_466",
+          "chkChromeAb67Sec",
+          "pi",
+          "SyncRTB4",
+          "KRTBCOOKIE_1481",
+          "PugT",
+          "KRTBCOOKIE_1571",
+          "KRTBCOOKIE_1466",
+          "KRTBCOOKIE_945",
+          "KRTBCOOKIE_1003",
+          "KRTBCOOKIE_1253",
+          "SPugT"
+        ]
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 53,
+        "hosts": [
+          "pixel.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "secure-assets.rubiconproject.com",
+          "eus.rubiconproject.com",
+          "token.rubiconproject.com",
+          "pixel-us-west.rubiconproject.com",
+          "pixel-us-east.rubiconproject.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr",
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/token",
+          "https://fastlane.rubiconproject.com/a/api/fastlane.json",
+          "https://pixel.rubiconproject.com/exchange/sync.php"
+        ],
+        "cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit",
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 49,
+        "hosts": [
+          "raptive.solutions.cdn.optable.co",
+          "na.edge.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://raptive.solutions.cdn.optable.co/public-assets/raptive-sdk-qa-pr-91.js",
+          "https://na.edge.optable.co/config",
+          "https://us.edge.optable.co/config"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 32,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "pubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "googleads4.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "other",
+          "document",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+        ],
+        "cookies": [
+          "IDE",
+          "APC"
+        ]
+      },
+      {
+        "domain": "krushmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0059,
+        "fingerprinting": 0,
+        "n_requests": 32,
+        "hosts": [
+          "cs.krushmedia.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.krushmedia.com/iframe/6307ddc2d7019ef262eac42d7cbd82f0",
+          "https://cs.krushmedia.com/c3515c2596ad8b03259d549072aec932.gif",
+          "https://cs.krushmedia.com/iframe/5c89846a8240dbbe0052bf0a2705c0da"
+        ],
+        "cookies": [
+          "krm_usr",
+          "krm_r"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 29,
+        "hosts": [
+          "pagead2.googlesyndication.com",
+          "e76898426a495721dd4780f0fd56f6d9.safeframe.googlesyndication.com",
+          "tpc.googlesyndication.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "document",
+          "image",
+          "ping"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+          "https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js",
+          "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "raptive.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0193,
+        "fingerprinting": 0,
+        "n_requests": 26,
+        "hosts": [
+          "stormgate.production.raptive.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://stormgate.production.raptive.com/v1/",
+          "https://stormgate.production.raptive.com/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 17,
+        "hosts": [
+          "match.adsrvr.org",
+          "direct.adsrvr.org",
+          "insight.adsrvr.org"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid",
+          "https://direct.adsrvr.org/bid/bidder/cafemedia",
+          "https://match.adsrvr.org/track/cmf/generic"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "undertone.com",
+        "owner": "Undertone Networks",
+        "owner_id": "Undertone Networks",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0168,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "cdn.undertone.com",
+          "evt.undertone.com",
+          "usr.undertone.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.undertone.com/js/usersync.html",
+          "https://evt.undertone.com/userPixel/syncr",
+          "https://usr.undertone.com/userPixel/sync"
+        ],
+        "cookies": [
+          "UID_EXT_46",
+          "UTID",
+          "UTID_ENC"
+        ]
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "lexicon.33across.com",
+          "ssc-cms.33across.com",
+          "et-c-ash.33across.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://lexicon.33across.com/v1/envelope",
+          "https://ssc-cms.33across.com/ps/",
+          "https://et-c-ash.33across.com/match"
+        ],
+        "cookies": [
+          "33x_ps"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 15,
+        "hosts": [
+          "prebid.a-mo.net",
+          "sync.a-mo.net",
+          "use3-sync.a-mo.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.a-mo.net/isyn",
+          "https://sync.a-mo.net/setuid/magnite",
+          "https://sync.a-mo.net/getuid"
+        ],
+        "cookies": [
+          "_sv3_isyn",
+          "p_sv3_isyn",
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2",
+          "_sv3_7",
+          "p_sv3_7",
+          "_sv3_0",
+          "p_sv3_0",
+          "_sv3_17",
+          "p_sv3_17",
+          "_sv3_6",
+          "p_sv3_6",
+          "_sv3_13",
+          "p_sv3_13",
+          "_sv3_3",
+          "p_sv3_3",
+          "_sv3_11",
+          "p_sv3_11",
+          "_sv3_4",
+          "p_sv3_4",
+          "_sv3_14",
+          "p_sv3_14"
+        ]
+      },
+      {
+        "domain": "cloudflare.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.256,
+        "fingerprinting": 2,
+        "n_requests": 14,
+        "hosts": [
+          "challenges.cloudflare.com",
+          "brunhild.challenges.cloudflare.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/love-real-food-cookbook",
+          "https://cookieandkate.com/videos"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+          "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/5zuo2/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal",
+          "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/321775243:1797046509:J0oG6jaj9n2M0vXQMpzraIIt1rP_bDc07F5PHTgPRMc/a68a0b09ea284e6f/CgAk-C8Aj7WiRfULCDp7VnX9Ce2ZgbNZommcr8jXak_wyPmRkU-td6i-j8m-mssr7ereVpEVjuzl7vzKrWKooncnvqx4vlZUEkDTGNI2ZDdne9KTxYoVO10O5bap3OvzRA"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 12,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5",
+          "3pi"
+        ]
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 11,
+        "hosts": [
+          "user-sync.fwmrm.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://user-sync.fwmrm.net/ad/u"
+        ],
+        "cookies": [
+          "_uid",
+          "dsp_64",
+          "dsp_22",
+          "dsp_4",
+          "dsp_97",
+          "dsp_20",
+          "dsp_43",
+          "dsp_79",
+          "dsp_55",
+          "dsp_71",
+          "dsp_48"
+        ]
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 11,
+        "hosts": [
+          "pixel.tapad.com",
+          "pandg.tapad.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check",
+          "https://pixel.tapad.com/idsync/ex/push"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/usync/",
+          "https://onetag-sys.com/match/"
+        ],
+        "cookies": [
+          "OTP"
+        ]
+      },
+      {
+        "domain": "sonobi.com",
+        "owner": "Sonobi",
+        "owner_id": "Sonobi, Inc",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0371,
+        "fingerprinting": 0,
+        "n_requests": 10,
+        "hosts": [
+          "sync.go.sonobi.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.go.sonobi.com/us",
+          "https://sync.go.sonobi.com/us.gif",
+          "https://sync.go.sonobi.com/uc.html"
+        ],
+        "cookies": [
+          "__uis",
+          "__uin_cx",
+          "__uir_cx",
+          "__uin_i5",
+          "__uir_i5",
+          "__uin_tp",
+          "__uir_tp",
+          "__uir_td",
+          "__uin_td",
+          "__uir_zt",
+          "__uin_zt",
+          "__uir_st",
+          "__uin_st",
+          "__uir_if",
+          "__uin_if",
+          "__uir_kr",
+          "__uin_kr",
+          "__uir_bw",
+          "__uin_bw",
+          "__uir_bs",
+          "__uin_bs",
+          "__uir_rh",
+          "__uin_rh",
+          "HAPLB8G"
+        ]
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "ups.analytics.yahoo.com",
+          "c2shb.pubgw.yahoo.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58404/fed",
+          "https://c2shb.pubgw.yahoo.com/bidRequest",
+          "https://ups.analytics.yahoo.com/ups/58545/occ"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC"
+        ]
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 9,
+        "hosts": [
+          "x.bidswitch.net",
+          "r.bidswitch.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync",
+          "https://r.bidswitch.net/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "slickstream.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00704,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "app.slickstream.com",
+          "c01f.app.slickstream.com",
+          "c.slickstream.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://app.slickstream.com/d/page-boot-data",
+          "https://c01f.app.slickstream.com/d/page-boot-data",
+          "https://c.slickstream.com/app/3.1.26/boot-loader.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmphb",
+          "https://sync.1rx.io/usersync2/rmpssp",
+          "https://sync.1rx.io/usersync/turn/7366981372731343867"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "s0.2mdn.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://s0.2mdn.net/instream/video/client.js",
+          "https://s0.2mdn.net/879366/express_html_inpage_rendering_lib_200_287.js",
+          "https://s0.2mdn.net/sadbundle/13227302842277143952/index.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "ib.adnxs.com",
+          "secure.adnxs.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/ut/v3/prebid",
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/prebid/setuid"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "icu",
+          "uuid2",
+          "anj",
+          "uids"
+        ]
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 8,
+        "hosts": [
+          "web.ads.aps.amazon-adsystem.com",
+          "s.amazon-adsystem.com",
+          "aax-eu.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://web.ads.aps.amazon-adsystem.com/e/pb/bid",
+          "https://s.amazon-adsystem.com/ecm3",
+          "https://aax-eu.amazon-adsystem.com/s/dcm"
+        ],
+        "cookies": [
+          "ad-privacy",
+          "ad-id"
+        ]
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io",
+          "ats-wrapper.privacymanager.io"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/69e75073-3763-483e-a64c-0d281bfd9225/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "searchiq.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000199,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "pub.searchiq.co",
+          "api.searchiq.co",
+          "static.searchiq.co"
+        ],
+        "pages": [
+          "https://cookieandkate.com/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://pub.searchiq.co/js/container/siq-container-2.js",
+          "https://api.searchiq.co/api/searchEngines/302538c74e8e284e686c3a35817536b3/settings.js",
+          "https://static.searchiq.co/t/pxl.gif"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "adsafeprotected.com",
+        "owner": "Integral Ad Science",
+        "owner_id": "Integral Ad Science, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0194,
+        "fingerprinting": 3,
+        "n_requests": 7,
+        "hosts": [
+          "fw.adsafeprotected.com",
+          "jsconfig.adsafeprotected.com",
+          "static.adsafeprotected.com",
+          "dt.adsafeprotected.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://fw.adsafeprotected.com/rjss/st/3132289/97139070/skeleton.js",
+          "https://jsconfig.adsafeprotected.com/jsconfig/rjss/st/3132289/97139070/skeleton.js",
+          "https://jsconfig.adsafeprotected.com/rfw/st/3132289/97139070/4.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ay.delivery",
+        "owner": "Assertive Yield",
+        "owner_id": "Assertive Yield B.V.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0212,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "pbs-raptive-us.ay.delivery"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://pbs-raptive-us.ay.delivery/cookie_sync",
+          "https://pbs-raptive-us.ay.delivery/openrtb2/auction",
+          "https://pbs-raptive-us.ay.delivery/setuid"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/rp",
+          "https://match.prod.bidr.io/cookie-sync/pm",
+          "https://match.prod.bidr.io/cookie-sync/stv"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "htlb.casalemedia.com",
+          "dsum-sec.casalemedia.com",
+          "ssum.casalemedia.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://htlb.casalemedia.com/openrtb/pbjs",
+          "https://dsum-sec.casalemedia.com/rrum",
+          "https://dsum-sec.casalemedia.com/rum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "plusoneads.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00793,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "sync.plusoneads.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.plusoneads.com/sync/out/adaptmx",
+          "https://sync.plusoneads.com/sync/in",
+          "https://sync.plusoneads.com/sync/out/krushmedia"
+        ],
+        "cookies": [
+          "rxs_p_adaptmx",
+          "rxs_p_krushmedia",
+          "rxs_b_krushmedia",
+          "rxs_b_adaptmx",
+          "rxs_b_mediaforce",
+          "rxid"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "ssb-global.smartadserver.com",
+          "ssbsync-global.smartadserver.com",
+          "ssbsync.smartadserver.com",
+          "sync.smartadserver.com",
+          "rtb-csync.smartadserver.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ssb-global.smartadserver.com/api/bid",
+          "https://ssbsync-global.smartadserver.com/api/sync",
+          "https://ssbsync.smartadserver.com/api/sync"
+        ],
+        "cookies": [
+          "pid",
+          "TestIfCookieP",
+          "pbw",
+          "csync"
+        ]
+      },
+      {
+        "domain": "cootlogix.com",
+        "owner": "Vidazoo",
+        "owner_id": "Vidazoo Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "sync.cootlogix.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.cootlogix.com/api/user/image/55537adc33d1b40300987e8e",
+          "https://sync.cootlogix.com/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "prebid-match.dotomi.com",
+          "krush-match.dotomi.com",
+          "match.sync.ad.cpe.dotomi.com",
+          "pubmatic-match.dotomi.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://prebid-match.dotomi.com/match/bounce/current",
+          "https://krush-match.dotomi.com/match/bounce/current",
+          "https://match.sync.ad.cpe.dotomi.com/w/user.sync"
+        ],
+        "cookies": [
+          "DotomiTest",
+          "DotomiUser",
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "idx.liadm.com",
+          "rp.liadm.com",
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://idx.liadm.com/idex/unknown/any",
+          "https://rp.liadm.com/j",
+          "https://i.liadm.com/s/60909"
+        ],
+        "cookies": [
+          "lidid",
+          "_li_ss"
+        ]
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "prebid.id5-tech.io",
+          "analytics.id5-tech.io",
+          "telemetry.id5-tech.io"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/",
+          "https://cookieandkate.com/love-real-food-cookbook"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.id5-tech.io/v1/config",
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/367",
+          "https://telemetry.id5-tech.io/v1/measurements"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "cdn.jwplayer.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.jwplayer.com/v2/playlists/0VX6cqXB",
+          "https://cdn.jwplayer.com/v2/media/MVMEpD5J",
+          "https://cdn.jwplayer.com/v2/media/MVMEpD5J/poster.jpg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "ce.lijit.com",
+          "ap.lijit.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ce.lijit.com/merge",
+          "https://ap.lijit.com/pixel"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "rtb.openx.net",
+          "us-u.openx.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.openx.net/openrtbb/prebidjs",
+          "https://us-u.openx.net/w/1.0/cm",
+          "https://rtb.openx.net/sync/prebid"
+        ],
+        "cookies": [
+          "i"
+        ]
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-bdc90172-8337-4092-ab29-b933ac528443-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "tlx.3lift.com",
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://tlx.3lift.com/header/auction",
+          "https://eb2.3lift.com/getuid"
+        ],
+        "cookies": [
+          "tluid"
+        ]
+      },
+      {
+        "domain": "a-mx.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "id.a-mx.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://id.a-mx.com/u",
+          "https://id.a-mx.com/sync"
+        ],
+        "cookies": [
+          "_amuts",
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "adform.net",
+        "owner": "Adform",
+        "owner_id": "Adform A/S",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "cm.adform.net",
+          "c1.adform.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://cm.adform.net/cookie",
+          "https://c1.adform.net/serving/cookie/match",
+          "https://c1.adform.net/serving/cookie/match/"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/pbmtc.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "gum.criteo.com",
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json",
+          "https://dis.criteo.com/dis/usersync.aspx"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=19566&dpuuid=46A375B8-E58C-48DD-945C-F8709D61FBFC",
+          "https://dpm.demdex.net/ibs:dpid=540&dpuuid=7419cfd4-d900-4acd-ac67-8c60ec02526b&redir=https%3A%2F%2Fpixel.tapad.com%2Fidsync%2Fex%2Freceive%3Fpartner_id%3DADB%26partner_device_id%3D%24%7BDD_UUID%7D%26pt%3D7419cfd4-d900-4acd-ac67-8c60ec02526b%252C%252C",
+          "https://dpm.demdex.net/demconf.jpg"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "gumgum.com",
+        "owner": "GumGum",
+        "owner_id": "GumGum",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0478,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "g2.gumgum.com",
+          "usersync.gumgum.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://g2.gumgum.com/hbid/imp",
+          "https://usersync.gumgum.com/usersync"
+        ],
+        "cookies": [
+          "vst"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "hbx.media.net",
+          "cs.media.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://hbx.media.net/cksync.php",
+          "https://hbx.media.net/checksync.php",
+          "https://cs.media.net/cst"
+        ],
+        "cookies": [
+          "data-pbs",
+          "visitor-id",
+          "data-ttd"
+        ]
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "rtb.mfadsrvr.com",
+          "rtb-use.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync",
+          "https://rtb-use.mfadsrvr.com/sync",
+          "https://rtb-use.mfadsrvr.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "sitescout.com",
+        "owner": "Centro",
+        "owner_id": "Centro, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "pixel-sync.sitescout.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel-sync.sitescout.com/dmp/pixelSync"
+        ],
+        "cookies": [
+          "ssi",
+          "_ssuma"
+        ]
+      },
+      {
+        "domain": "tynt.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Social - Share",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00886,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "de.tynt.com",
+          "hde.tynt.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://de.tynt.com/deb/",
+          "https://hde.tynt.com/deb/"
+        ],
+        "cookies": [
+          "uid",
+          "pids"
+        ]
+      },
+      {
+        "domain": "360yield.com",
+        "owner": "Improve Digital",
+        "owner_id": "Improve Digital BV",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0428,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "ad.360yield.com",
+          "ice.360yield.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ad.360yield.com/server_match",
+          "https://ad.360yield.com/ul_cb/server_match",
+          "https://ice.360yield.com/match"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu",
+          "um",
+          "umeh"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "ccpa",
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/@id5io/id5-api.js@1/build/dist/id5-prebid-enabler.js",
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid",
+          "https://px.ads.linkedin.com/db_sync"
+        ],
+        "cookies": [
+          "bcookie",
+          "lidc",
+          "__cf_bm",
+          "li_sugr"
+        ]
+      },
+      {
+        "domain": "outbrain.com",
+        "owner": "Outbrain",
+        "owner_id": "Outbrain",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0361,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "sync.outbrain.com",
+          "b1sync.outbrain.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.outbrain.com/cookie-sync",
+          "https://b1sync.outbrain.com/usersync/pubmatic/"
+        ],
+        "cookies": [
+          "obuid"
+        ]
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "exchange.postrelease.com",
+          "jadserve.postrelease.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://exchange.postrelease.com/prebid",
+          "https://jadserve.postrelease.com/suid/101787"
+        ],
+        "cookies": [
+          "visitor",
+          "status",
+          "ver"
+        ]
+      },
+      {
+        "domain": "rapt-c-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "ads.rapt-c-1.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-1.net/sites/53237591208f222c05b9a652/ads.min.js",
+          "https://ads.rapt-c-1.net/abd/abd.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "api.rlcdn.com",
+          "id.rlcdn.com",
+          "idsync.rlcdn.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope",
+          "https://id.rlcdn.com/709414.gif",
+          "https://idsync.rlcdn.com/420486.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "turn.com",
+        "owner": "Amobee",
+        "owner_id": "Amobee, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0513,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "ad.turn.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ad.turn.com/r/cs"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "ads.yieldmo.com",
+          "sync-km.ads.yieldmo.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.yieldmo.com/pbsync",
+          "https://sync-km.ads.yieldmo.com/sync"
+        ],
+        "cookies": [
+          "yieldmo_id"
+        ]
+      },
+      {
+        "domain": "adgrx.com",
+        "owner": "AdGear",
+        "owner_id": "AdGear Technologies Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00246,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cm.adgrx.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://cm.adgrx.com/bridge",
+          "https://cm.adgrx.com/bridge.gif"
+        ],
+        "cookies": [
+          "ADGRX_UID",
+          "ADGRX_CM_PUBMATIC_BRIDGED"
+        ]
+      },
+      {
+        "domain": "adkernel.com",
+        "owner": "Adkernel",
+        "owner_id": "Adkernel, LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0111,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.adkernel.com",
+          "dsp.adkernel.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.adkernel.com/user-sync",
+          "https://dsp.adkernel.com/sync"
+        ],
+        "cookies": [
+          "ADKUID"
+        ]
+      },
+      {
+        "domain": "amxrtb.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.016,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "a.amxrtb.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://a.amxrtb.com/js/cframe.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "aniview.com",
+        "owner": "ANIVIEW",
+        "owner_id": "ANIVIEW LTD",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00264,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "sync.aniview.com",
+          "player.aniview.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.aniview.com/cookiesyncendpoint",
+          "https://player.aniview.com/ssync/624e25402d2a7c268c34f1d8/ssync.html"
+        ],
+        "cookies": [
+          "1_C_61"
+        ]
+      },
+      {
+        "domain": "bfmio.com",
+        "owner": "Beachfront Media",
+        "owner_id": "Beachfront Media LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00555,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.bfmio.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.bfmio.com/syncb",
+          "https://sync.bfmio.com/sync"
+        ],
+        "cookies": [
+          "__106_cid",
+          "__io_cid"
+        ]
+      },
+      {
+        "domain": "cafemedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00254,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pandaproxy.production.cafemedia.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://pandaproxy.production.cafemedia.com/topics/clickstream-event"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ck-ie.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0114,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "us.ck-ie.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us.ck-ie.com/krsh1.gif",
+          "https://us.ck-ie.com/krshme82.gif"
+        ],
+        "cookies": [
+          "CID"
+        ]
+      },
+      {
+        "domain": "cloudflareinsights.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.216,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "static.cloudflareinsights.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "connatix.com",
+        "owner": "Connatix",
+        "owner_id": "Connatix",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0129,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "capi.connatix.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://capi.connatix.com/us/pixel"
+        ],
+        "cookies": [
+          "cnx_userId"
+        ]
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/id5PrebidModule.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync-tm.everesttech.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync-tm.everesttech.net/upi/pid/b9pj45k4",
+          "https://sync-tm.everesttech.net/ct/upi/pid/b9pj45k4"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "news.google.com",
+          "www.google.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://news.google.com/swg/js/v1/publisher.js",
+          "https://www.google.com/recaptcha/api2/aframe"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imasdk.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0427,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "imasdk.googleapis.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+          "https://imasdk.googleapis.com/js/core/bridge3.802.1_en.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "iqzonertb.live",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00103,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.iqzonertb.live"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.iqzonertb.live/psync"
+        ],
+        "cookies": [
+          "xeiqid",
+          "s-444"
+        ]
+      },
+      {
+        "domain": "lkqd.net",
+        "owner": "Nexstar Media Group",
+        "owner_id": "Nexstar Media Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00957,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cs.lkqd.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.lkqd.net/cs"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.mathtag.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "mxptint.net",
+        "owner": "Valassis Digital",
+        "owner_id": "Valassis Digital",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00326,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pmp.mxptint.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pmp.mxptint.net/sn.ashx"
+        ],
+        "cookies": [
+          "mxpim"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "t.adx.opera.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "pghub.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0203,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pghub.io",
+          "feed.pghub.io"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://pghub.io/js/pandg-sdk.js",
+          "https://feed.pghub.io/tag"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/pixel/p-5aWVS_roA1dVM.gif"
+        ],
+        "cookies": [
+          "mc",
+          "sp"
+        ]
+      },
+      {
+        "domain": "rapt-c-0.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0113,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "ads.rapt-c-0.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ads.rapt-c-0.net/sites/53237591208f222c05b9a652/ads.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-i-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ads.rapt-i-i-1.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-i-1.net/builds/core/64fa2fa/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/d767ad2/html/i.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-rnf-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ads.rapt-i-rnf-1.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-rnf-1.net/rnf/64fa2fa/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/d767ad2/rnf.html"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "raptive.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "assistant.raptive.ai"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://assistant.raptive.ai/embed.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "raptivecdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.02,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "bd.raptivecdn.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bd.raptivecdn.com/cf/bd.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "rud",
+          "ruds",
+          "eud"
+        ]
+      },
+      {
+        "domain": "richaudience.com",
+        "owner": "Rich Audience",
+        "owner_id": "Rich Audience Technologies",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0259,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.richaudience.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.richaudience.com/f7872c90c5d3791e2b51f7edce1a0a5d/"
+        ],
+        "cookies": [
+          "pdid"
+        ]
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "prebid.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/"
+        ],
+        "cookies": [
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "rtb-oveeo.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00268,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "tracker.rtb-oveeo.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://tracker.rtb-oveeo.com/sync"
+        ],
+        "cookies": [
+          "lluid"
+        ]
+      },
+      {
+        "domain": "rtb.mx",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00282,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "id.rtb.mx"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://id.rtb.mx/rum"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "smaato.net",
+        "owner": "Smaato",
+        "owner_id": "Smaato Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0265,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "s.ad.smaato.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.ad.smaato.net/c/"
+        ],
+        "cookies": [
+          "SCM1132",
+          "SCMo",
+          "SCM",
+          "SCMkrush"
+        ]
+      },
+      {
+        "domain": "sportradarserving.com",
+        "owner": "Sportradar",
+        "owner_id": "Sportradar AG",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00474,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "a.sportradarserving.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://a.sportradarserving.com/sync",
+          "https://a.sportradarserving.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "zuuid",
+          "c",
+          "zuuid_lu",
+          "zuuid_k",
+          "zuuid_k_lu"
+        ]
+      },
+      {
+        "domain": "springserve.com",
+        "owner": "SpringServe",
+        "owner_id": "SpringServe, LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00695,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.springserve.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.springserve.com/usersync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel-pubmatic"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tribalfusion.com",
+        "owner": "Exponential Interactive",
+        "owner_id": "Exponential Interactive Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00972,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "a.tribalfusion.com",
+          "s.tribalfusion.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://a.tribalfusion.com/i.match",
+          "https://s.tribalfusion.com/z/i.match"
+        ],
+        "cookies": [
+          "ANON_ID"
+        ]
+      },
+      {
+        "domain": "wppresolve.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "api.raptive.wppresolve.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/",
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.raptive.wppresolve.com/get_cohorts"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "acuityplatform.com",
+        "owner": "AcuityAds",
+        "owner_id": "AcuityAds",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00725,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ums.acuityplatform.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ums.acuityplatform.com/tum"
+        ],
+        "cookies": [
+          "auid"
+        ]
+      },
+      {
+        "domain": "adentifi.com",
+        "owner": "AdTheorent",
+        "owner_id": "AdTheorent Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "rtb.adentifi.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.adentifi.com/CookieSyncPubMatic&gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid="
+        ],
+        "cookies": [
+          "adtheorent[cuid]"
+        ]
+      },
+      {
+        "domain": "adition.com",
+        "owner": "Virtual Minds",
+        "owner_id": "Virtual Minds AG",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00432,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "dsp-cookie.adfarm1.adition.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://dsp-cookie.adfarm1.adition.com/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "admanmedia.com",
+        "owner": "ADman Media",
+        "owner_id": "ADman Media",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.admanmedia.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.admanmedia.com/73c1e1bfc3bde354d60b80e601ae3914.gif"
+        ],
+        "cookies": [
+          "admtr",
+          "ac_r"
+        ]
+      },
+      {
+        "domain": "admixer.net",
+        "owner": "Admixer",
+        "owner_id": "Admixer Technologies",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.000851,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "eu-rtbstack-cm.admixer.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://eu-rtbstack-cm.admixer.net/cm"
+        ],
+        "cookies": [
+          "am-uid"
+        ]
+      },
+      {
+        "domain": "axis-marketplace.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 8.24e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cookiesync.axis-marketplace.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cookiesync.axis-marketplace.com/krshm"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/pubmatic"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "company-target.com",
+        "owner": "Demandbase",
+        "owner_id": "Demandbase, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Obscure Ownership",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00764,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "s.company-target.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://s.company-target.com/s/pm"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "id.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://cookieandkate.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://match.deepintent.com/usersync/141"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "example.com",
+        "owner": "Internet Corporation for Assigned Names and Numbers",
+        "owner_id": "Internet Corporation for Assigned Names and Numbers",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000151,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "example.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://example.com/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "secure-gl.imrworldwide.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure-gl.imrworldwide.com/cgi-bin/m"
+        ],
+        "cookies": [
+          "IMRID"
+        ]
+      },
+      {
+        "domain": "iqzone.com",
+        "owner": "IQzone",
+        "owner_id": "IQzone Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000563,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.iqzone.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "iris.tv",
+        "owner": "Iris.TV",
+        "owner_id": "Iris.TV, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000666,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "context.iris.tv"
+        ],
+        "pages": [
+          "https://cookieandkate.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://context.iris.tv/video_info"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwpsrv.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.00791,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "assets-jpcust.jwpsrv.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://assets-jpcust.jwpsrv.com/thumbnails/610p6h65-720.jpg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "krk2.kargo.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://krk2.kargo.com/api/v1/prebid"
+        ],
+        "cookies": [
+          "ktcid"
+        ]
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/setuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "programmaticx.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00223,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.programmaticx.ai"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.programmaticx.ai/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "resetdigital.co",
+        "owner": "Reset Digital",
+        "owner_id": "Reset Digital LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000528,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.resetdigital.co"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.resetdigital.co/csync/pubmatic&gdpr=0&gdpr_consent=&us_privacy=&gpp=DBABzw~1YNY~BVQqAAAAAgA&gpp_sid=6,7"
+        ],
+        "cookies": [
+          "ckbk"
+        ]
+      },
+      {
+        "domain": "seedtag.com",
+        "owner": "SEEDTAG ADVERTISING",
+        "owner_id": "SEEDTAG ADVERTISING S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0346,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "s.seedtag.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.seedtag.com/cs/cookiesync/id5"
+        ],
+        "cookies": [
+          "st_uid"
+        ]
+      },
+      {
+        "domain": "sharethrough.com",
+        "owner": "Sharethrough",
+        "owner_id": "Sharethrough, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0278,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "match.sharethrough.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.sharethrough.com/sync/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/pubmatic"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "smilewanted.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0219,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "csync.smilewanted.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.smilewanted.com/getuid"
+        ],
+        "cookies": [
+          "sw_marker"
+        ]
+      },
+      {
+        "domain": "stickyadstv.com",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.000295,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ads.stickyadstv.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.stickyadstv.com/user-matching"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "a.teads.tv"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://a.teads.tv/hb/bid-request"
+        ],
+        "cookies": [
+          "tt_viewer"
+        ]
+      },
+      {
+        "domain": "ymmobi.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0149,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gw-iad-bid.ymmobi.com"
+        ],
+        "pages": [
+          "https://cookieandkate.com/about/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gw-iad-bid.ymmobi.com/dsp/user/sync"
+        ],
+        "cookies": [
+          "ym_user_cookie"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {
+      "amx1.net": 1
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "adthrive.com",
+        "pubmatic.com",
+        "rubiconproject.com",
+        "doubleclick.net",
+        "googlesyndication.com",
+        "adsrvr.org",
+        "undertone.com",
+        "33across.com",
+        "id5-sync.com",
+        "fwmrm.net",
+        "tapad.com",
+        "sonobi.com",
+        "yahoo.com",
+        "bidswitch.net",
+        "1rx.io",
+        "2mdn.net",
+        "adnxs.com",
+        "amazon-adsystem.com",
+        "adsafeprotected.com",
+        "bidr.io",
+        "casalemedia.com",
+        "smartadserver.com",
+        "dotomi.com",
+        "liadm.com",
+        "jwplayer.com",
+        "lijit.com",
+        "openx.net",
+        "unrulymedia.com",
+        "3lift.com",
+        "adform.net",
+        "criteo.com",
+        "demdex.net",
+        "gumgum.com",
+        "loopme.me",
+        "media.net",
+        "mfadsrvr.com",
+        "sitescout.com",
+        "tynt.com",
+        "360yield.com",
+        "contextweb.com",
+        "creativecdn.com",
+        "ipredictive.com",
+        "linkedin.com",
+        "outbrain.com",
+        "postrelease.com",
+        "rlcdn.com",
+        "stackadapt.com",
+        "turn.com",
+        "yieldmo.com",
+        "adgrx.com",
+        "adkernel.com",
+        "bfmio.com",
+        "everesttech.net",
+        "google-analytics.com",
+        "google.com",
+        "googletagmanager.com",
+        "lkqd.net",
+        "mathtag.com",
+        "mxptint.net",
+        "quantserve.com",
+        "rfihub.com",
+        "rkdms.com",
+        "smaato.net",
+        "springserve.com",
+        "tribalfusion.com",
+        "acuityplatform.com",
+        "adentifi.com",
+        "adition.com",
+        "admixer.net",
+        "blismedia.com",
+        "company-target.com",
+        "crwdcntrl.net",
+        "deepintent.com",
+        "imrworldwide.com",
+        "kargo.com",
+        "pippio.com",
+        "sharethrough.com",
+        "simpli.fi",
+        "stickyadstv.com",
+        "teads.tv"
+      ],
+      "analytics": [
+        "pubmatic.com",
+        "33across.com",
+        "cloudflare.com",
+        "fwmrm.net",
+        "tapad.com",
+        "yahoo.com",
+        "1rx.io",
+        "casalemedia.com",
+        "scorecardresearch.com",
+        "liadm.com",
+        "jwplayer.com",
+        "lijit.com",
+        "openx.net",
+        "unrulymedia.com",
+        "adform.net",
+        "criteo.com",
+        "demdex.net",
+        "loopme.me",
+        "sitescout.com",
+        "tynt.com",
+        "360yield.com",
+        "contextweb.com",
+        "linkedin.com",
+        "outbrain.com",
+        "postrelease.com",
+        "rlcdn.com",
+        "stackadapt.com",
+        "adgrx.com",
+        "adkernel.com",
+        "bfmio.com",
+        "everesttech.net",
+        "google-analytics.com",
+        "googletagmanager.com",
+        "lkqd.net",
+        "mathtag.com",
+        "mxptint.net",
+        "quantserve.com",
+        "rfihub.com",
+        "rkdms.com",
+        "smaato.net",
+        "blismedia.com",
+        "company-target.com",
+        "crwdcntrl.net",
+        "deepintent.com",
+        "imrworldwide.com",
+        "simpli.fi",
+        "stickyadstv.com",
+        "teads.tv"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\cookieandkate.com.html",
+    "n_paragraphs": 38,
+    "sharing_paragraphs": [
+      {
+        "idx": 11,
+        "text": "Google Analytics Demographics and Interest Reporting is in use on this website. Collected aggregate data (such as age, gender and interests) is used to guide content in order to better serve visitors. It may also be cited in media kits and referenced in discussion with potential partnerships. Since we take your privacy seriously, our Google Analytics set-up anonymizes IP addresses."
+      },
+      {
+        "idx": 22,
+        "text": "Your email address may also be shared with the technology provider we use in connection with the purposes for which you provided it. For instance, we use Mailchimp to deliver our email newsletters. Information provided is transferred to Mailchimp for processing in accordance to their Privacy Policy and Terms."
+      },
+      {
+        "idx": 35,
+        "text": "Sale of Business or Assets\nIn the event that the Site or substantially all of its assets is sold or disposed of as a going concern, whether by merger, sale of assets or otherwise, or in the event of an insolvency, bankruptcy or receivership, the information we have collected about you may be one of the assets sold or merged in connection with that transaction."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Google Analytics Demographics and Interest Reporting is in use on this website.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0726,
+        "analytics": 0.0726,
+        "service": 0.0197,
+        "legal": 0.0307,
+        "other": 0.0346
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Collected aggregate data (such as age, gender and interests) is used to guide content in order to better serve visitors.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.4859,
+        "analytics": 0.8289,
+        "service": 0.4297,
+        "legal": 0.0298,
+        "other": 0.1023
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "It may also be cited in media kits and referenced in discussion with potential partnerships.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1128,
+        "analytics": 0.0159,
+        "service": 0.0213,
+        "legal": 0.055,
+        "other": 0.044
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Since we take your privacy seriously, our Google Analytics set-up anonymizes IP addresses.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 11,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0185,
+        "analytics": 0.0526,
+        "service": 0.0373,
+        "legal": 0.046,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your email address may also be shared with the technology provider we use in connection with the purposes for which you provided it.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0268,
+        "service": 0.8903,
+        "legal": 0.0447,
+        "other": 0.0804
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For instance, we use Mailchimp to deliver our email newsletters.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0792,
+        "analytics": 0.1277,
+        "service": 0.9196,
+        "legal": 0.0185,
+        "other": 0.0685
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Information provided is transferred to Mailchimp for processing in accordance to their Privacy Policy and Terms.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0169,
+        "analytics": 0.0216,
+        "service": 0.0804,
+        "legal": 0.0331,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In the event that the Site or substantially all of its assets is sold or disposed of as a going concern, whether by merger, sale of assets or otherwise, or in the event of an insolvency, bankruptcy or receivership, the information we have collected about you may be one of the assets sold or merged in connection with that transaction.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0567,
+        "analytics": 0.0601,
+        "service": 0.0737,
+        "legal": 0.9417,
+        "other": 0.0737
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Collected aggregate data (such as age, gender and interests) is used to guide content in order to better serve visitors.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 11,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "adthrive.com",
+          "owner": "AdThrive",
+          "categories": [
+            "Advertising"
+          ],
+          "n_requests": 58,
+          "pages": [
+            "https://cookieandkate.com/",
+            "https://cookieandkate.com/about/",
+            "https://cookieandkate.com/love-real-food-cookbook"
+          ],
+          "example_urls": [
+            "https://ads.adthrive.com/sites/53237591208f222c05b9a652/ads.min.js",
+            "https://ads.adthrive.com/http-api/cv2",
+            "https://ads.adthrive.com/api/v1/marmalade"
+          ],
+          "cookies": [
+            "adthrive_rnf",
+            "uids"
+          ],
+          "prevalence": 0.0202
+        },
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 54,
+          "pages": [
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://hbopenbid.pubmatic.com/translator",
+            "https://image8.pubmatic.com/AdServer/ImgSync",
+            "https://image2.pubmatic.com/AdServer/Pug"
+          ],
+          "cookies": [
+            "receive-cookie-deprecation",
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "rubiconproject.com",
+          "owner": "Magnite",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 53,
+          "pages": [
+            "https://cookieandkate.com/",
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://pixel.rubiconproject.com/token",
+            "https://fastlane.rubiconproject.com/a/api/fastlane.json",
+            "https://pixel.rubiconproject.com/exchange/sync.php"
+          ],
+          "cookies": [
+            "audit_p",
+            "khaos",
+            "khaos_p"
+          ],
+          "prevalence": 0.108
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 32,
+          "pages": [
+            "https://cookieandkate.com/",
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+          ],
+          "cookies": [
+            "IDE",
+            "APC"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 29,
+          "pages": [
+            "https://cookieandkate.com/",
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js",
+            "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        }
+      ],
+      "n_trackers": 80,
+      "n_requests": 549
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Collected aggregate data (such as age, gender and interests) is used to guide content in order to better serve visitors.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 11,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 54,
+          "pages": [
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://hbopenbid.pubmatic.com/translator",
+            "https://image8.pubmatic.com/AdServer/ImgSync",
+            "https://image2.pubmatic.com/AdServer/Pug"
+          ],
+          "cookies": [
+            "receive-cookie-deprecation",
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "33across.com",
+          "owner": "33Across",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://cookieandkate.com/",
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://lexicon.33across.com/v1/envelope",
+            "https://ssc-cms.33across.com/ps/",
+            "https://et-c-ash.33across.com/match"
+          ],
+          "cookies": [
+            "33x_ps"
+          ],
+          "prevalence": 0.0573
+        },
+        {
+          "domain": "cloudflare.com",
+          "owner": "Cloudflare",
+          "categories": [
+            "Analytics",
+            "CDN",
+            "Embedded Content"
+          ],
+          "n_requests": 14,
+          "pages": [
+            "https://cookieandkate.com/love-real-food-cookbook",
+            "https://cookieandkate.com/videos"
+          ],
+          "example_urls": [
+            "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+            "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/5zuo2/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal",
+            "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/fo/321775243:1797046509:J0oG6jaj9n2M0vXQMpzraIIt1rP_bDc07F5PHTgPRMc/a68a0b09ea284e6f/CgAk-C8Aj7WiRfULCDp7VnX9Ce2ZgbNZommcr8jXak_wyPmRkU-td6i-j8m-mssr7ereVpEVjuzl7vzKrWKooncnvqx4vlZUEkDTGNI2ZDdne9KTxYoVO10O5bap3OvzRA"
+          ],
+          "cookies": [],
+          "prevalence": 0.256
+        },
+        {
+          "domain": "fwmrm.net",
+          "owner": "FreeWheel",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 11,
+          "pages": [
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://user-sync.fwmrm.net/ad/u"
+          ],
+          "cookies": [
+            "_uid",
+            "dsp_64",
+            "dsp_22"
+          ],
+          "prevalence": 0.0277
+        },
+        {
+          "domain": "tapad.com",
+          "owner": "Tapad",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 11,
+          "pages": [
+            "https://cookieandkate.com/about/"
+          ],
+          "example_urls": [
+            "https://pixel.tapad.com/idsync/ex/receive",
+            "https://pixel.tapad.com/idsync/ex/receive/check",
+            "https://pixel.tapad.com/idsync/ex/push"
+          ],
+          "cookies": [
+            "TapAd_TS",
+            "TapAd_DID",
+            "TapAd_3WAY_SYNCS"
+          ],
+          "prevalence": 0.0854
+        }
+      ],
+      "n_trackers": 48,
+      "n_requests": 242
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.7
+}

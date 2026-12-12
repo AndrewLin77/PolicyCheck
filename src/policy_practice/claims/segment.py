@@ -76,6 +76,19 @@ _MARK = "\x00"            # marks the start of a block in the flattened text; fo
 MAX_PARAGRAPH_WORDS = 250  # stop growing a paragraph (with list items) past this length
 
 
+_ESCAPED_TAG = re.compile(r"</?(?:p|a|div|span|b|i|em|strong|ul|li)\b[^<>]*>", re.I)
+_ESCAPED_BLOCK = re.compile(r"<(p|div|span)\b[^<>]*>.*?</\1>|<a\b[^<>]*>.*?</a>", re.I | re.S)
+
+
+_HIDDEN_STYLE = re.compile(r"display\s*:\s*none", re.I)
+
+
+def _strip_escaped_html(text: str) -> str:
+    """Drop literal tag-wrapped fragments (tooltips, "Learn More" links), then stray tags."""
+    text = _ESCAPED_BLOCK.sub(" ", text)
+    return re.sub(r"\s{2,}", " ", _ESCAPED_TAG.sub(" ", text))
+
+
 def html_to_paragraphs(html: str) -> list[str]:
     """Readable paragraphs of a privacy policy page, in reading order.
 
@@ -105,6 +118,14 @@ def html_to_paragraphs(html: str) -> list[str]:
         if total and len(candidate.get_text(" ", strip=True)) >= 0.5 * total:
             root = candidate
             break
+
+    # Glossary tooltips: Disney's policy repeats a definition inside every sentence that uses the
+    # term, as a hidden <span style="display:none"> holding escaped HTML ("<p>definition</p>
+    # <a href=...>Learn More</a>"). Hidden inline spans go; escaped tags left anywhere are stripped.
+    for span in root.find_all("span", style=_HIDDEN_STYLE):
+        span.decompose()
+    for node in root.find_all(string=_ESCAPED_TAG):
+        node.replace_with(_strip_escaped_html(str(node)))
 
     for br in root.find_all("br"):
         br.replace_with("\n")

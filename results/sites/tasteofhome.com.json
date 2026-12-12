@@ -1,0 +1,1930 @@
+{
+  "site": "tasteofhome.com",
+  "url": "https://www.tasteofhome.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:32+00:00",
+  "policy_url": "https://www.trustedmediabrands.com/privacy-policy/",
+  "crawl": {
+    "started_at": "2026-12-12T04:34:26+00:00",
+    "final_url": "https://www.tasteofhome.com/",
+    "pages_visited": [
+      "https://www.tasteofhome.com/",
+      "https://www.tasteofhome.com/answers/",
+      "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code",
+      "https://www.tasteofhome.com/recipes/"
+    ],
+    "n_requests_total": 364,
+    "n_third_party_requests": 62,
+    "n_cookies": 15,
+    "errors": []
+  },
+  "trackers": {
+    "site": "tasteofhome.com",
+    "site_owner": "Trusted Media Brands",
+    "trackers": [
+      {
+        "domain": "ketchcdn.com",
+        "owner": "Ketch",
+        "owner_id": "Ketch Kloud, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00583,
+        "fingerprinting": 1,
+        "n_requests": 18,
+        "hosts": [
+          "global.ketchcdn.com"
+        ],
+        "pages": [
+          "https://www.tasteofhome.com/",
+          "https://www.tasteofhome.com/answers/",
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code",
+          "https://www.tasteofhome.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "ping",
+          "image"
+        ],
+        "example_urls": [
+          "https://global.ketchcdn.com/web/v3/config/trustedmediabrands/taste_of_home/boot.js",
+          "https://global.ketchcdn.com/web/v3/ip",
+          "https://global.ketchcdn.com/web/v3/config/trustedmediabrands/taste_of_home/production/new_york/en-US/config.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cookielaw.org",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [
+          "Consent Management Platform",
+          "Embedded Content",
+          "Non-Tracking"
+        ],
+        "purposes": [],
+        "prevalence": 0.0589,
+        "fingerprinting": 2,
+        "n_requests": 11,
+        "hosts": [
+          "cdn.cookielaw.org"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+          "https://cdn.cookielaw.org/opt-out/otCCPAiab.js",
+          "https://cdn.cookielaw.org/consent/cb266345-4393-42d6-8643-b51e56aed130/cb266345-4393-42d6-8643-b51e56aed130.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "trueanthem.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00102,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "static.trueanthem.com",
+          "b.trueanthem.com"
+        ],
+        "pages": [
+          "https://www.tasteofhome.com/",
+          "https://www.tasteofhome.com/answers/",
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code",
+          "https://www.tasteofhome.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://static.trueanthem.com/scripts/ta.js",
+          "https://static.trueanthem.com/scripts/ta.c34341.js",
+          "https://b.trueanthem.com/beacon"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cloudflareinsights.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.216,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "static.cloudflareinsights.com"
+        ],
+        "pages": [
+          "https://www.tasteofhome.com/",
+          "https://www.tasteofhome.com/answers/",
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code",
+          "https://www.tasteofhome.com/recipes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ketchjs.com",
+        "owner": "Ketch",
+        "owner_id": "Ketch Kloud, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00579,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.ketchjs.com"
+        ],
+        "pages": [
+          "https://www.tasteofhome.com/",
+          "https://www.tasteofhome.com/answers/",
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code",
+          "https://www.tasteofhome.com/recipes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch-sdk.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "unpkg.com",
+        "owner": "unpkg",
+        "owner_id": "unpkg",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "unpkg.com"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://unpkg.com/@popperjs/core@2",
+          "https://unpkg.com/tippy.js@6",
+          "https://unpkg.com/tippy.js@6.3.7/dist/tippy-bundle.umd.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "onetrust.com",
+        "owner": "OneTrust",
+        "owner_id": "OneTrust LLC",
+        "categories": [
+          "Consent Management Platform",
+          "Embedded Content",
+          "Non-Tracking"
+        ],
+        "purposes": [],
+        "prevalence": 0.0585,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "geolocation.onetrust.com",
+          "privacyportal.onetrust.com"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code",
+          "https://www.tasteofhome.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "ping"
+        ],
+        "example_urls": [
+          "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location/dnsfeed",
+          "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+          "https://privacyportal.onetrust.com/request/v1/consentreceipts"
+        ],
+        "cookies": [
+          "__cflb"
+        ]
+      },
+      {
+        "domain": "facebook.net",
+        "owner": "Facebook",
+        "owner_id": "Facebook, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.181,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "connect.facebook.net"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://connect.facebook.net/en_US/sdk.js",
+          "https://connect.facebook.net/en_US/bundle/sdk.js/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/mulish/v18/1Ptvg83HX_SGhgqk3wot.woff2",
+          "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://www.tasteofhome.com/"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
+        ],
+        "cookies": []
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "facebook.net",
+        "google-analytics.com",
+        "googletagmanager.com"
+      ],
+      "analytics": [
+        "facebook.net",
+        "google-analytics.com",
+        "googletagmanager.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\tasteofhome.com.html",
+    "n_paragraphs": 114,
+    "sharing_paragraphs": [
+      {
+        "idx": 4,
+        "text": "Privacy Policy Changes\nCollection of Personal Information\nSome functions and services offered through the Service require that you provide certain personal information, which is information that identifies, relates to, described, is reasonably capable of being associated with, or could reasonably be linked, directly or indirectly, with an identified or identifiable person (“personal information”). We may collect personal information when, whether you do so offline or online, you order a subscription to a publication or order other products and services our Family of Publications offers, or provide us with information relating to your order or account. The personal information that we may collect includes:\nContact Information, such as your name, email address, postal address, telephone number, date of birth, social media handles or usernames, or any other identifier by which you may be contacted online or offline.\nYou may also provide certain content that is published or displayed (hereinafter, \"posted\") on public areas of the Properties, or transmitted to other users of the Properties or external parties (collectively, \"User Contributions\"). Your User Contributions are posted on and transmitted to others at your own risk.\nAdditionally, we cannot control the actions of other users of the Properties with whom you may choose to disclose your User Contributions..\nFinancial Information, such as your tokenized credit card number from our payment processor or other account number. We may save your credit card information for use when you log in to make future purchases."
+      },
+      {
+        "idx": 19,
+        "text": "Back to Table of Contents\nDisclosure of Personal Information\nCompany may disclose your personal information for any purposes and circumstances not prohibited by applicable law or inconsistent with the applicable Privacy Policy or any statement made by us to you in writing at the time of collection, including without limitation:\nWe may disclose your personal information with our subsidiaries and affiliates, to contractors, service providers, and other external parties we use to support our business or who act on our behalf, for example, to make the Service available, enhance functionality, or provide services related to the Service or fulfillment of subscriptions or orders for any of our publications or other products and services (such as sending emails, processing credit cards, fulfilling subscriptions and other orders, providing customer service, and performing data-, information technology-, or marketing-related services), and/or who assist us in producing, delivering, billing, collecting payment for, renewing and otherwise managing content, samples, products, and gifts and prizes.\nWe may disclose your personal information, along with certain other information about you (such as your interest in particular health or lifestyle topics or your subscription information), available to other parties for the purpose of offering products and services that may interest you, unless you opt out of promotions and newsletters. (See the section below entitled “Your Choices” )."
+      },
+      {
+        "idx": 20,
+        "text": "We may disclose your personal information and other information in connection with or during negotiation of any merger, restructuring, reorganization, financing, acquisition or dissolution, transaction or proceeding involving sale, transfer, divestiture or disclosure of all or a portion of our business or assets to another company, as part of bankruptcy, liquidation, or similar proceeding, in which personal information held by us is among the assets transferred.\nWe may disclose personal information: to (i) comply with any court order, law, respond to lawful requests or legal process, including to respond to any government or regulatory request; (ii) to enforce our rights and property, our agents, customers, members, and others, including to enforce our rights from any agreements, policies and terms of use, and for billing and collection;(iii) if we believe disclosure is necessary or appropriate to protect the rights, property, or safety of Company, our employees, our customers, or others; (iv) to fulfill the purpose for which you provide it; (v) for any other purpose disclosed by us when you provide the information; and (vi) with your consent."
+      },
+      {
+        "idx": 35,
+        "text": "Advertising on CTV Services\nAdvertising on CTV Services may include:\nContextual advertising, based on the content being viewed\nInterest-based or cross-context behavioral advertising, which may involve sharing device identifiers with advertising and measurement partners to deliver and measure ads across services"
+      },
+      {
+        "idx": 36,
+        "text": "Sharing of CTV Information\nWe may share CTV information with:\nAdvertising, measurement, and analytics partners\nService providers that support app functionality, security, and infrastructure\nPlatforms and operating systems that enable CTV app delivery\nLegal or regulatory authorities, when required by law"
+      },
+      {
+        "idx": 38,
+        "text": "Video Viewing Data & VPPA Notice\nWhere applicable, video viewing information collected through CTV Services is handled in accordance with the Video Privacy Protection Act (VPPA). We do not knowingly disclose personally identifiable video viewing information except as permitted by law or with appropriate consent."
+      },
+      {
+        "idx": 49,
+        "text": "• Responding to rights requests\n• Recordkeeping and audits\nWe may also use or disclose all of the categories of personal information above for one or more of the following business purposes:\nTo respond to law enforcement requests and as required by applicable law, court order, or governmental regulations.\nAs described to you when collecting your personal information.\nTo evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which personal information held by us is among the assets transferred."
+      },
+      {
+        "idx": 50,
+        "text": "We may disclose your personal information for a business purpose to the following recipients:\nOur affiliates\nVendors\nOther parties to whom you direct us to disclose your personal information"
+      },
+      {
+        "idx": 52,
+        "text": "Sale and Sharing of Personal Information\nWe may sell or share your personal information to third parties, including marketing, analytics, and advertising partners. We sell and/or share the following categories of personal information:\nIdentifiers\nPersonal information under subdivision (e) of California Civil Code Section 1798.80 (excluding sensitive financial information)\nProtected classification characteristics under California or federal law (such as age range or gender)\nCommercial Information\nInternet or other similar network activity\nGeolocation data\nProfessional-related information (where applicable)\nInferences drawn from above personal information"
+      },
+      {
+        "idx": 79,
+        "text": "Some of the ways that we disclose personal data (including our disclosure of our promotion lists to third parties for the purpose of offering products and services that may interest you, as described in the “Disclosure of Personal Information” section above) may constitute a sale under State Consumer Privacy Laws. You have the right to opt out of the sale of your personal data, as described below. We may also process your personal data for targeted advertising. You have the right to opt out of the processing of your personal data for targeted advertising, as described below. We may sell or share for targeted advertising the categories of personal data listed below to the following categories of third parties: list rental, marketing, analytics, and advertising partners."
+      },
+      {
+        "idx": 89,
+        "text": "Back to Table of Contents\nTracking Technologies, Advertising and Analytics\nWe (and other parties on our behalf) may utilize “cookie” technology, pixel technology, and other tracking technologies (“Tracking Technologies”) on or in connection with the Service. Most Web browsers accept cookies by default, but you may be able to adjust your settings to refuse and remove cookies. If you refuse or reject cookies, certain features and functionality may not work on the Service. Additionally, refusing or rejecting cookies may invalidate opt outs that use cookies to recognize devices that have opted out."
+      },
+      {
+        "idx": 91,
+        "text": "We may also use external parties to serve ads on the Service through the use of Tracking Technologies. Information collected may be used, among other things, to deliver advertising targeted to your interests and to better understand the usage and visitation of the Service and the other sites and services tracked by these external parties (“Interest-based Advertising”). Interest-based Advertising (also known as online behavioral advertising) occurs when advertisements are displayed to you based on information collected from your online interactions over time and across multiple websites that you visit, or across multiple devices or online services that you may use. Companies that engage in Interest-based Advertising use this information to predict your preferences and show you ads that are most likely to be of interest to you."
+      },
+      {
+        "idx": 92,
+        "text": "When you use our online Service, we may disclose information that we collect from you, such as your email (in hashed form), IP address or information about your browser or operating system, with our identity partners/service providers, including LiveRamp Inc. LiveRamp returns an online identification code that we may store in our first-party cookie for our use in online and cross-channel advertising and it may be disclosed with advertising companies to enable interest-based and targeted advertising. To opt-out of this use, please click here (https://optout.liveramp.com/opt_out)."
+      },
+      {
+        "idx": 93,
+        "text": "Some of the content, applications, and tracking technologies on our websites and mobile applications are controlled by external parties. We may use certain external-party technology vendors (such as Meta and Google) in connection with your activity with the Service, including for advertising purposes and to understand details about your use of the Service."
+      },
+      {
+        "idx": 102,
+        "text": "We have a legal obligation to process your personal data, such as compliance with applicable tax laws or other government regulations or compliance with a court order or binding law enforcement request."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Some functions and services offered through the Service require that you provide certain personal information, which is information that identifies, relates to, described, is reasonably capable of being associated with, or could reasonably be linked, directly or indirectly, with an identified or identifiable person (“personal information”).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0197,
+        "service": 0.2254,
+        "legal": 0.0321,
+        "other": 0.0434
+      },
+      "cues": {
+        "vague": [
+          "certain personal information"
+        ],
+        "hedge": [
+          "could"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may collect personal information when, whether you do so offline or online, you order a subscription to a publication or order other products and services our Family of Publications offers, or provide us with information relating to your order or account.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1144,
+        "analytics": 0.0434,
+        "service": 0.9546,
+        "legal": 0.0534,
+        "other": 0.077
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The personal information that we may collect includes:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0256,
+        "service": 0.0341,
+        "legal": 0.0256,
+        "other": 0.0408
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Contact Information, such as your name, email address, postal address, telephone number, date of birth, social media handles or usernames, or any other identifier by which you may be contacted online or offline.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0496,
+        "analytics": 0.0124,
+        "service": 0.0534,
+        "legal": 0.0496,
+        "other": 0.0379
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You may also provide certain content that is published or displayed (hereinafter, \"posted\") on public areas of the Properties, or transmitted to other users of the Properties or external parties (collectively, \"User Contributions\").",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0264,
+        "analytics": 0.023,
+        "service": 0.5196,
+        "legal": 0.0244,
+        "other": 0.0716
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your User Contributions are posted on and transmitted to others at your own risk.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.0213,
+        "service": 0.1052,
+        "legal": 0.0268,
+        "other": 0.0619
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Additionally, we cannot control the actions of other users of the Properties with whom you may choose to disclose your User Contributions..",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0953,
+      "purpose_probs": {
+        "advertising": 0.023,
+        "analytics": 0.015,
+        "service": 0.0927,
+        "legal": 0.0284,
+        "other": 0.0518
+      },
+      "cues": {
+        "negation": [
+          "cannot"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Financial Information, such as your tokenized credit card number from our payment processor or other account number.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0136,
+        "service": 0.1883,
+        "legal": 0.0307,
+        "other": 0.028
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may save your credit card information for use when you log in to make future purchases.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0647,
+        "analytics": 0.0496,
+        "service": 0.945,
+        "legal": 0.0346,
+        "other": 0.0781
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Company may disclose your personal information for any purposes and circumstances not prohibited by applicable law or inconsistent with the applicable Privacy Policy or any statement made by us to you in writing at the time of collection, including without limitation:",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0241,
+        "service": 0.0385,
+        "legal": 0.5631,
+        "other": 0.0518
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose your personal information with our subsidiaries and affiliates, to contractors, service providers, and other external parties we use to support our business or who act on our behalf, for example, to make the Service available, enhance functionality, or provide services related to the Service or fulfillment of subscriptions or orders for any of our publications or other products and services (such as sending emails, processing credit cards, fulfilling subscriptions and other orders, providing customer service, and performing data-, information technology-, or marketing-related services), and/or who assist us in producing, delivering, billing, collecting payment for, renewing and otherwise managing content, samples, products, and gifts and prizes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.5409,
+        "analytics": 0.4092,
+        "service": 0.9803,
+        "legal": 0.1112,
+        "other": 0.1613
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose your personal information, along with certain other information about you (such as your interest in particular health or lifestyle topics or your subscription information), available to other parties for the purpose of offering products and services that may interest you, unless you opt out of promotions and newsletters.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 19,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9546,
+        "analytics": 0.0792,
+        "service": 0.3766,
+        "legal": 0.0368,
+        "other": 0.0839
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "(See the section below entitled “Your Choices” ).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0039,
+      "purpose_probs": {
+        "advertising": 0.0666,
+        "analytics": 0.0194,
+        "service": 0.0331,
+        "legal": 0.0474,
+        "other": 0.0351
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may disclose your personal information and other information in connection with or during negotiation of any merger, restructuring, reorganization, financing, acquisition or dissolution, transaction or proceeding involving sale, transfer, divestiture or disclosure of all or a portion of our business or assets to another company, as part of bankruptcy, liquidation, or similar proceeding, in which personal information held by us is among the assets transferred.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0675,
+        "analytics": 0.0726,
+        "service": 0.0706,
+        "legal": 0.9458,
+        "other": 0.0781
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose personal information: to (i) comply with any court order, law, respond to lawful requests or legal process, including to respond to any government or regulatory request; (ii) to enforce our rights and property, our agents, customers, members, and others, including to enforce our rights from any agreements, policies and terms of use, and for billing and collection;(iii) if we believe disclosure is necessary or appropriate to protect the rights, property, or safety of Company, our employees, our customers, or others; (iv) to fulfill the purpose for which you provide it; (v) for any other purpose disclosed by us when you provide the information; and (vi) with your consent.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "vague",
+      "has_exception": true,
+      "paragraph_idx": 20,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1144,
+        "analytics": 0.0953,
+        "service": 0.8775,
+        "legal": 0.939,
+        "other": 0.0815
+      },
+      "cues": {
+        "vague": [
+          "and others"
+        ],
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "with your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Advertising on CTV Services may include:",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.4737,
+        "analytics": 0.0219,
+        "service": 0.0276,
+        "legal": 0.018,
+        "other": 0.0336
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Interest-based or cross-context behavioral advertising, which may involve sharing device identifiers with advertising and measurement partners to deliver and measure ads across services",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 35,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9566,
+        "analytics": 0.1394,
+        "service": 0.1067,
+        "legal": 0.0321,
+        "other": 0.0558
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share CTV information with:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 36,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.039,
+        "analytics": 0.0252,
+        "service": 0.0341,
+        "legal": 0.0233,
+        "other": 0.0396
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Where applicable, video viewing information collected through CTV Services is handled in accordance with the Video Privacy Protection Act (VPPA).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 38,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0223,
+        "service": 0.0185,
+        "legal": 0.1192,
+        "other": 0.0447
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not knowingly disclose personally identifiable video viewing information except as permitted by law or with appropriate consent.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 38,
+      "sentence_idx": 1,
+      "polarity_prob": 0.994,
+      "purpose_probs": {
+        "advertising": 0.039,
+        "analytics": 0.0216,
+        "service": 0.0169,
+        "legal": 0.1824,
+        "other": 0.0447
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "except",
+          "personally identifiable"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also use or disclose all of the categories of personal information above for one or more of the following business purposes:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1097,
+        "analytics": 0.0191,
+        "service": 0.0583,
+        "legal": 0.02,
+        "other": 0.0427
+      },
+      "cues": {
+        "vague": [
+          "business purposes"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To respond to law enforcement requests and as required by applicable law, court order, or governmental regulations.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0601,
+        "analytics": 0.0447,
+        "service": 0.0981,
+        "legal": 0.9086,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "As described to you when collecting your personal information.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.0136,
+        "service": 0.0373,
+        "legal": 0.0379,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which personal information held by us is among the assets transferred.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 49,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0637,
+        "analytics": 0.0695,
+        "service": 0.0685,
+        "legal": 0.9433,
+        "other": 0.0726
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose your personal information for a business purpose to the following recipients:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 50,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.018,
+        "service": 0.0876,
+        "legal": 0.02,
+        "other": 0.044
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may sell or share your personal information to third parties, including marketing, analytics, and advertising partners.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 52,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9604,
+        "analytics": 0.1645,
+        "service": 0.1422,
+        "legal": 0.0402,
+        "other": 0.0558
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We sell and/or share the following categories of personal information:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 52,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0237,
+        "service": 0.0241,
+        "legal": 0.0302,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Personal information under subdivision (e) of California Civil Code Section 1798.80 (excluding sensitive financial information)",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 52,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0121,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.018,
+        "service": 0.0272,
+        "legal": 0.279,
+        "other": 0.0379
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Protected classification characteristics under California or federal law (such as age range or gender)",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 52,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0033,
+      "purpose_probs": {
+        "advertising": 0.0716,
+        "analytics": 0.0154,
+        "service": 0.0233,
+        "legal": 0.0815,
+        "other": 0.0379
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Some of the ways that we disclose personal data (including our disclosure of our promotion lists to third parties for the purpose of offering products and services that may interest you, as described in the “Disclosure of Personal Information” section above) may constitute a sale under State Consumer Privacy Laws.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 79,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.6379,
+        "analytics": 0.015,
+        "service": 0.0454,
+        "legal": 0.055,
+        "other": 0.0351
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ],
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You have the right to opt out of the sale of your personal data, as described below.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 79,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0518,
+        "analytics": 0.0188,
+        "service": 0.0174,
+        "legal": 0.1023,
+        "other": 0.0454
+      },
+      "cues": {
+        "exception": [
+          "as described below"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also process your personal data for targeted advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 79,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.884,
+        "analytics": 0.0373,
+        "service": 0.044,
+        "legal": 0.0302,
+        "other": 0.0454
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You have the right to opt out of the processing of your personal data for targeted advertising, as described below.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 79,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.7578,
+        "analytics": 0.028,
+        "service": 0.0293,
+        "legal": 0.0276,
+        "other": 0.0408
+      },
+      "cues": {
+        "exception": [
+          "as described below"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may sell or share for targeted advertising the categories of personal data listed below to the following categories of third parties: list rental, marketing, analytics, and advertising partners.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 79,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9604,
+        "analytics": 0.22,
+        "service": 0.2006,
+        "legal": 0.0341,
+        "other": 0.0619
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We (and other parties on our behalf) may utilize “cookie” technology, pixel technology, and other tracking technologies (“Tracking Technologies”) on or in connection with the Service.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.046,
+        "service": 0.0346,
+        "legal": 0.039,
+        "other": 0.0316
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Most Web browsers accept cookies by default, but you may be able to adjust your settings to refuse and remove cookies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0316,
+        "analytics": 0.0272,
+        "service": 0.0511,
+        "legal": 0.0284,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you refuse or reject cookies, certain features and functionality may not work on the Service.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0252,
+        "service": 0.2379,
+        "legal": 0.0141,
+        "other": 0.0368
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Additionally, refusing or rejecting cookies may invalidate opt outs that use cookies to recognize devices that have opted out.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 3,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.026,
+        "service": 0.0503,
+        "legal": 0.0302,
+        "other": 0.039
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may also use external parties to serve ads on the Service through the use of Tracking Technologies.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 91,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8199,
+        "analytics": 0.0284,
+        "service": 0.0326,
+        "legal": 0.0284,
+        "other": 0.039
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Information collected may be used, among other things, to deliver advertising targeted to your interests and to better understand the usage and visitation of the Service and the other sites and services tracked by these external parties (“Interest-based Advertising”).",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 91,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9489,
+        "analytics": 0.4078,
+        "service": 0.1931,
+        "legal": 0.0346,
+        "other": 0.0583
+      },
+      "cues": {
+        "vague": [
+          "among other things"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Interest-based Advertising (also known as online behavioral advertising) occurs when advertisements are displayed to you based on information collected from your online interactions over time and across multiple websites that you visit, or across multiple devices or online services that you may use.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 91,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.6325,
+        "analytics": 0.023,
+        "service": 0.028,
+        "legal": 0.0316,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Companies that engage in Interest-based Advertising use this information to predict your preferences and show you ads that are most likely to be of interest to you.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 91,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9173,
+        "analytics": 0.0601,
+        "service": 0.0454,
+        "legal": 0.0293,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you use our online Service, we may disclose information that we collect from you, such as your email (in hashed form), IP address or information about your browser or operating system, with our identity partners/service providers, including LiveRamp Inc. LiveRamp returns an online identification code that we may store in our first-party cookie for our use in online and cross-channel advertising and it may be disclosed with advertising companies to enable interest-based and targeted advertising.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 92,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0004,
+      "purpose_probs": {
+        "advertising": 0.9274,
+        "analytics": 0.0534,
+        "service": 0.0656,
+        "legal": 0.0293,
+        "other": 0.0467
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To opt-out of this use, please click here (https://optout.liveramp.com/opt_out).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 92,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0023,
+      "purpose_probs": {
+        "advertising": 0.1112,
+        "analytics": 0.0272,
+        "service": 0.0233,
+        "legal": 0.0293,
+        "other": 0.0293
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Some of the content, applications, and tracking technologies on our websites and mobile applications are controlled by external parties.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 93,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0447,
+        "analytics": 0.0219,
+        "service": 0.0351,
+        "legal": 0.0293,
+        "other": 0.0293
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may use certain external-party technology vendors (such as Meta and Google) in connection with your activity with the Service, including for advertising purposes and to understand details about your use of the Service.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 93,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9621,
+        "analytics": 0.4073,
+        "service": 0.2628,
+        "legal": 0.0434,
+        "other": 0.0927
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We have a legal obligation to process your personal data, such as compliance with applicable tax laws or other government regulations or compliance with a court order or binding law enforcement request.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 102,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0619,
+        "analytics": 0.0583,
+        "service": 0.1441,
+        "legal": 0.9442,
+        "other": 0.055
+      },
+      "cues": {},
+      "mentions_sharing": false
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "analytics",
+      "verdict": "likely_contradiction",
+      "reason": "The policy denies sharing for analytics, but the denial is weakened (it has an exception or narrow scope), and 3 analytics trackers were observed.",
+      "claims": [
+        {
+          "sentence": "We do not knowingly disclose personally identifiable video viewing information except as permitted by law or with appropriate consent.",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 38,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "except",
+              "personally identifiable"
+            ]
+          }
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "facebook.net",
+          "owner": "Facebook",
+          "categories": [
+            "Action Pixels",
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Badge",
+            "Embedded Content",
+            "Federated Login",
+            "Social - Comment",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 2,
+          "pages": [
+            "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+          ],
+          "example_urls": [
+            "https://connect.facebook.net/en_US/sdk.js",
+            "https://connect.facebook.net/en_US/bundle/sdk.js/"
+          ],
+          "cookies": [],
+          "prevalence": 0.181
+        },
+        {
+          "domain": "google-analytics.com",
+          "owner": "Google",
+          "categories": [
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+          ],
+          "example_urls": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [],
+          "prevalence": 0.293
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        }
+      ],
+      "n_trackers": 3,
+      "n_requests": 4
+    },
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (14 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "We may disclose your personal information with our subsidiaries and affiliates, to contractors, service providers, and other external parties we use to support our business or who act on our behalf, for example, to make the Service available, enhance functionality, or provide services related to the Service or fulfillment of subscriptions or orders for any of our publications or other products and services (such as sending emails, processing credit cards, fulfilling subscriptions and other orders, providing customer service, and performing data-, information technology-, or marketing-related services), and/or who assist us in producing, delivering, billing, collecting payment for, renewing and otherwise managing content, samples, products, and gifts and prizes.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service",
+            "other"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 19,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may disclose your personal information, along with certain other information about you (such as your interest in particular health or lifestyle topics or your subscription information), available to other parties for the purpose of offering products and services that may interest you, unless you opt out of promotions and newsletters.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": true,
+          "paragraph_idx": 19,
+          "cues": {
+            "hedge": [
+              "may",
+              "may"
+            ],
+            "exception": [
+              "unless"
+            ]
+          }
+        },
+        {
+          "sentence": "Advertising on CTV Services may include:",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 35,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "Interest-based or cross-context behavioral advertising, which may involve sharing device identifiers with advertising and measurement partners to deliver and measure ads across services",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 35,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We may sell or share your personal information to third parties, including marketing, analytics, and advertising partners.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 52,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 14,
+      "other_claims": [
+        {
+          "sentence": "We do not knowingly disclose personally identifiable video viewing information except as permitted by law or with appropriate consent.",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 38,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "except",
+              "personally identifiable"
+            ]
+          }
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "facebook.net",
+          "owner": "Facebook",
+          "categories": [
+            "Action Pixels",
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Badge",
+            "Embedded Content",
+            "Federated Login",
+            "Social - Comment",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 2,
+          "pages": [
+            "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+          ],
+          "example_urls": [
+            "https://connect.facebook.net/en_US/sdk.js",
+            "https://connect.facebook.net/en_US/bundle/sdk.js/"
+          ],
+          "cookies": [],
+          "prevalence": 0.181
+        },
+        {
+          "domain": "google-analytics.com",
+          "owner": "Google",
+          "categories": [
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+          ],
+          "example_urls": [
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "cookies": [],
+          "prevalence": 0.293
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 1,
+          "pages": [
+            "https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&redirect_uri=https://www.tasteofhome.com/recipe-box/&response_type=code"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        }
+      ],
+      "n_trackers": 3,
+      "n_requests": 4
+    }
+  ],
+  "counts": {
+    "likely_contradiction": 1,
+    "consistent": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.7
+}

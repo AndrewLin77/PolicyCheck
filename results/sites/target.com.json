@@ -1,0 +1,1867 @@
+{
+  "site": "target.com",
+  "url": "https://www.target.com",
+  "status": "no_policy",
+  "warnings": [
+    "the saved policy page has only 17 words of text; it did not render or is not the policy: give one with --policy-url"
+  ],
+  "generated_at": "2026-12-12T04:49:47+00:00",
+  "policy_url": "https://www.target.com/c/target-privacy-policy/-/N-4sr7p",
+  "crawl": {
+    "started_at": "2026-12-12T02:57:19+00:00",
+    "final_url": "https://www.target.com/",
+    "pages_visited": [
+      "https://www.target.com/",
+      "https://www.target.com/l/target-circle/-/N-pzno9",
+      "https://www.target.com/circlecard",
+      "https://www.target.com/gift-registry"
+    ],
+    "n_requests_total": 1091,
+    "n_third_party_requests": 753,
+    "n_cookies": 96,
+    "errors": []
+  },
+  "trackers": {
+    "site": "target.com",
+    "site_owner": "Target",
+    "trackers": [
+      {
+        "domain": "scene7.com",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Advertising",
+          "CDN"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00362,
+        "fingerprinting": 2,
+        "n_requests": 71,
+        "hosts": [
+          "target.scene7.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/circlecard",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://target.scene7.com/is/image/Target/GUEST_1aca1b7c-e346-4d39-90b9-f30e6c57eb44",
+          "https://target.scene7.com/is/image/Target/GUEST_2918b0c5-d993-4d8c-958d-14786ec88404",
+          "https://target.scene7.com/is/image/Target/GUEST_5bbb696f-058f-4087-b710-44e3a20c38e2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "px-cloud.net",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [
+          "Fraud Prevention"
+        ],
+        "purposes": [],
+        "prevalence": 0.00646,
+        "fingerprinting": 3,
+        "n_requests": 53,
+        "hosts": [
+          "client.px-cloud.net",
+          "ift.px-cloud.net",
+          "collector-pxgwpp4wus.px-cloud.net",
+          "ri.px-cloud.net",
+          "fst-ec.px-cloud.net",
+          "dvp.px-cloud.net"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/circlecard",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://client.px-cloud.net/PXGWPp4wUS/main.min.js",
+          "https://ift.px-cloud.net/ns",
+          "https://collector-pxgwpp4wus.px-cloud.net/api/v2/collector"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 46,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "ad.doubleclick.net",
+          "googleads.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "fetch",
+          "other",
+          "image"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://cm.g.doubleclick.net/partnerpixels"
+        ],
+        "cookies": [
+          "IDE"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 29,
+        "hosts": [
+          "db909aa505f878e838e3302c699260e5.safeframe.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "pagead2.googlesyndication.com",
+          "413f9cc2db2ab2d9905e60c4aa0094f2.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "document",
+          "script",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://db909aa505f878e838e3302c699260e5.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://tpc.googlesyndication.com/safeframe/1-0-46/js/ext.js",
+          "https://tpc.googlesyndication.com/simgad/5929743768936500407"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fullstory.com",
+        "owner": "FullStory",
+        "owner_id": "FullStory",
+        "categories": [
+          "Analytics",
+          "Session Replay"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00432,
+        "fingerprinting": 2,
+        "n_requests": 27,
+        "hosts": [
+          "edge.fullstory.com",
+          "rs.fullstory.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://edge.fullstory.com/d/snippet/v2.js",
+          "https://edge.fullstory.com/s/fs.js",
+          "https://edge.fullstory.com/s/settings/o-221JN4-na1/v1/web"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "attn.tv",
+        "owner": "Attentive Mobile",
+        "owner_id": "Attentive Mobile",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0144,
+        "fingerprinting": 2,
+        "n_requests": 25,
+        "hosts": [
+          "cdn.attn.tv",
+          "target-us.attn.tv",
+          "creatives.attn.tv"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "document",
+          "stylesheet",
+          "image",
+          "font"
+        ],
+        "example_urls": [
+          "https://cdn.attn.tv/target/dtag.js",
+          "https://cdn.attn.tv/tag/2026-latest/unified-tag.js",
+          "https://target-us.attn.tv/d"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adobedtm.com",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0238,
+        "fingerprinting": 3,
+        "n_requests": 16,
+        "hosts": [
+          "assets.adobedtm.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/circlecard",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://assets.adobedtm.com/92025c83a551/2653a632bdc7/launch-270dfdaa71b7.min.js",
+          "https://assets.adobedtm.com/extensions/EP4685e1484d4c49d79f180a62d1198b9b/adobe-client-data-layer.min.js",
+          "https://assets.adobedtm.com/92025c83a551/2653a632bdc7/d88709913ee8/RC64c51fb6618145e1aedf8286f1ad7279-source.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 13,
+        "hosts": [
+          "vtrk.dv.tech",
+          "pub.dv.tech",
+          "cdn.dv.tech",
+          "maestro-ue1.tps.dv.tech"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "ping",
+          "script"
+        ],
+        "example_urls": [
+          "https://vtrk.dv.tech/",
+          "https://pub.dv.tech/display-omnitag/21728514/DV503696/pub.js",
+          "https://cdn.dv.tech/dvbm.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 12,
+        "hosts": [
+          "www.google.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "fetch",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.google.com/ccm/collect",
+          "https://www.google.com/pagead/1p-conversion/1069118966/",
+          "https://www.google.com/recaptcha/api2/aframe"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 11,
+        "hosts": [
+          "pub.doubleverify.com",
+          "tps.doubleverify.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pub.doubleverify.com/dvtag/21728514/DV1026531/pub.js",
+          "https://pub.doubleverify.com/dvtag/signals/ids/pub.json",
+          "https://pub.doubleverify.com/dvtag/signals/bsc/pub.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 9,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+          "https://fonts.gstatic.com/s/robotocondensed/v31/ieVo2ZhZI2eCN5jzbjEETS9weq8-_d6T_POl0fRJeyWyosBO5Xw.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css2",
+          "https://fonts.googleapis.com/css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "px-cdn.net",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [
+          "Fraud Prevention"
+        ],
+        "purposes": [],
+        "prevalence": 0.000837,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "captcha.px-cdn.net"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://captcha.px-cdn.net/PXGWPp4wUS/captcha.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "crcldu.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00356,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "crcldu.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://crcldu.com/bd/sync.html",
+          "https://crcldu.com/bd/auditor.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "medallia.com",
+        "owner": "Medallia",
+        "owner_id": "Medallia Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00264,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "resources.digital-cloud.medallia.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://resources.digital-cloud.medallia.com/wdcus/235967/onsite/generic1786277246371.js",
+          "https://resources.digital-cloud.medallia.com/wdcus/235967/onsite/onsiteData1787855016612.json",
+          "https://resources.digital-cloud.medallia.com/wdcus/235967/forms/15806/formDataV2_1781684603133_en.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adobedc.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00685,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "edge.adobedc.net"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://edge.adobedc.net/ee/v1/identity/acquire"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "attentivemobile.com",
+        "owner": "Attentive Mobile",
+        "owner_id": "Attentive Mobile",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00727,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "events.attentivemobile.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://events.attentivemobile.com/ct-ev"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "speedcurve.com",
+        "owner": "SpeedCurve",
+        "owner_id": "SpeedCurve Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.speedcurve.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/circlecard",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.speedcurve.com/js/lux.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "zeronaught.com",
+        "owner": "F5 Networks",
+        "owner_id": "F5 Networks Inc",
+        "categories": [
+          "Fraud Prevention"
+        ],
+        "purposes": [],
+        "prevalence": 0.000178,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "ponos.zeronaught.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/circlecard",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ponos.zeronaught.com/2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/adx.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "dpm.demdex.net",
+          "target.demdex.net"
+        ],
+        "pages": [
+          "https://www.target.com/"
+        ],
+        "resource_types": [
+          "xhr",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/id",
+          "https://target.demdex.net/dest5.html",
+          "https://dpm.demdex.net/ibs:dpid=411&dpuuid=axy30gAAAEk83A2t"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "googleadservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0607,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "www.googleadservices.com"
+        ],
+        "pages": [
+          "https://www.target.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.googleadservices.com/pagead/conversion/1069118966/",
+          "https://www.googleadservices.com/ccm/conversion/1069118966/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "p-n.io",
+        "owner": "Pushly",
+        "owner_id": "Pushly",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00371,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "cdn.p-n.io",
+          "k.p-n.io"
+        ],
+        "pages": [
+          "https://www.target.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.p-n.io/domain-settings/5txlNJi16LngWc9SHyMpzP9U9xJKkQh7btFh/web/settings",
+          "https://k.p-n.io/event-stream"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "px-client.net",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00362,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "collector-pxgwpp4wus.px-client.net"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://collector-pxgwpp4wus.px-client.net/b/g"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmpssp"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/adx"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "cadent.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0101,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pcs.ssp.cadent.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pcs.ssp.cadent.com/um",
+          "https://pcs.ssp.cadent.com/umcheck"
+        ],
+        "cookies": [
+          "uid",
+          "new_app"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "bb.lijit.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bb.lijit.com/dsp/google/pixelmatch"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "4dex.io",
+        "owner": "Adagio",
+        "owner_id": "Adagio",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00987,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "u.4dex.io"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://u.4dex.io/ob/usync"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "advolve.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00348,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cm-mx.advolve.io"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm-mx.advolve.io/pixel"
+        ],
+        "cookies": [
+          "x"
+        ]
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/AdxPixel"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "dis.criteo.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dis.criteo.com/dis/usersync.aspx"
+        ],
+        "cookies": [
+          "uid",
+          "cto_bundle"
+        ]
+      },
+      {
+        "domain": "datadoghq-browser-agent.com",
+        "owner": "Datadog",
+        "owner_id": "Datadog, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0105,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "www.datadoghq-browser-agent.com"
+        ],
+        "pages": [
+          "https://www.target.com/l/target-circle/-/N-pzno9"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.datadoghq-browser-agent.com/datadog-logs.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cm.everesttech.net"
+        ],
+        "pages": [
+          "https://www.target.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cm.everesttech.net/cm/dd"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "inmobi.com",
+        "owner": "InMobi",
+        "owner_id": "InMobi Pte Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0364,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mweb.ck.inmobi.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mweb.ck.inmobi.com/sync/3"
+        ],
+        "cookies": [
+          "idsp_c"
+        ]
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid"
+        ],
+        "cookies": [
+          "bcookie",
+          "lidc",
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.mathtag.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid",
+          "mt_mop"
+        ]
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/getuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/match/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rtbscale.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "t.rtbscale.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.rtbscale.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "pixel.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/exchange/sync.php"
+        ],
+        "cookies": [
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "seedtag.com",
+        "owner": "SEEDTAG ADVERTISING",
+        "owner_id": "SEEDTAG ADVERTISING S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0346,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "s.seedtag.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.seedtag.com/cs/cookiesync/google"
+        ],
+        "cookies": [
+          "st_uid",
+          "st_usi"
+        ]
+      },
+      {
+        "domain": "servicesadmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000508,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gpm.servicesadmedia.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gpm.servicesadmedia.com/google-pixel-match"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/gp_match"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ssbsync.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssbsync.smartadserver.com/api/sync"
+        ],
+        "cookies": [
+          "pid"
+        ]
+      },
+      {
+        "domain": "smartytech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00153,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "server.smartytech.io"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://server.smartytech.io/gm"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "sonobi.com",
+        "owner": "Sonobi",
+        "owner_id": "Sonobi, Inc",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0371,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.go.sonobi.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.go.sonobi.com/us"
+        ],
+        "cookies": [
+          "__uis",
+          "HAPLB8G"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-f66494db-da12-4191-815e-7e3fc416d9b2-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "targetimg1.com",
+        "owner": "Target",
+        "owner_id": "Target Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 330,
+        "hosts": [
+          "assets.targetimg1.com"
+        ],
+        "pages": [
+          "https://www.target.com/",
+          "https://www.target.com/l/target-circle/-/N-pzno9",
+          "https://www.target.com/circlecard",
+          "https://www.target.com/gift-registry"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "font",
+          "other",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://assets.targetimg1.com/ssx/ssx.mod.js",
+          "https://assets.targetimg1.com/webui/scripts/ads-safeframe/safeframe.20260622-01.js",
+          "https://assets.targetimg1.com/webui/top-of-funnel/_next/static/css/36f2aae03a5c8f43.css"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "scene7.com",
+        "doubleclick.net",
+        "googlesyndication.com",
+        "attn.tv",
+        "adobedtm.com",
+        "google.com",
+        "doubleverify.com",
+        "googletagmanager.com",
+        "demdex.net",
+        "googleadservices.com",
+        "1rx.io",
+        "bidr.io",
+        "creativecdn.com",
+        "lijit.com",
+        "tapad.com",
+        "blismedia.com",
+        "contextweb.com",
+        "criteo.com",
+        "everesttech.net",
+        "ipredictive.com",
+        "linkedin.com",
+        "loopme.me",
+        "mathtag.com",
+        "rubiconproject.com",
+        "simpli.fi",
+        "smartadserver.com",
+        "sonobi.com",
+        "stackadapt.com",
+        "unrulymedia.com"
+      ],
+      "analytics": [
+        "fullstory.com",
+        "attn.tv",
+        "adobedtm.com",
+        "googletagmanager.com",
+        "demdex.net",
+        "1rx.io",
+        "lijit.com",
+        "tapad.com",
+        "blismedia.com",
+        "contextweb.com",
+        "criteo.com",
+        "everesttech.net",
+        "linkedin.com",
+        "loopme.me",
+        "mathtag.com",
+        "simpli.fi",
+        "stackadapt.com",
+        "unrulymedia.com"
+      ]
+    }
+  },
+  "seconds": 0.0
+}

@@ -20,12 +20,15 @@ from pathlib import Path
 
 import yaml
 
+from policy_practice.claims.segment import html_to_paragraphs
 from policy_practice.crawler.domains import registrable_domain
+from policy_practice.crawler.policy_fetch import looks_blocked
 from policy_practice.matching.verdicts import match
 from policy_practice.trackers.tracker_radar import TrackerRadar, observed_trackers
 
 ROOT = Path(__file__).resolve().parents[2]
 MIN_POLICY_PARAGRAPHS = 8   # fewer suggests the policy page did not render or was not the policy
+MIN_POLICY_WORDS = 100      # fewer: the page is an error page or never rendered; treated as no policy
 
 
 class Pipeline:
@@ -74,7 +77,19 @@ class Pipeline:
                 result["warnings"].append("no privacy policy saved for this site; give one with --policy-url")
                 return self._finish(result, t0, save)
 
-            analysis = self.builder.analyze(policy.read_text(encoding="utf-8"))
+            html = policy.read_text(encoding="utf-8")
+            if looks_blocked(html):
+                result["status"] = "no_policy"
+                result["warnings"].append("the saved policy page is a bot-protection or error page; "
+                                          "refetch it (scripts/crawl.py --policy-only) or give one with --policy-url")
+                return self._finish(result, t0, save)
+            n_words = sum(len(p.split()) for p in html_to_paragraphs(html))
+            if n_words < MIN_POLICY_WORDS:
+                result["status"] = "no_policy"
+                result["warnings"].append(f"the saved policy page has only {n_words} words of text; "
+                                          "it did not render or is not the policy: give one with --policy-url")
+                return self._finish(result, t0, save)
+            analysis = self.builder.analyze(html)
             if len(analysis.paragraphs) < MIN_POLICY_PARAGRAPHS:
                 result["warnings"].append(f"policy text has only {len(analysis.paragraphs)} paragraphs: "
                                           "check that the saved page is the full policy")

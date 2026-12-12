@@ -100,3 +100,24 @@ def test_only_observed_purposes_get_verdicts_most_severe_first():
                  claim("We use analytics providers to measure traffic.", "Does", ["analytics"])], observed)
     assert [(v["purpose"], v["verdict"]) for v in out] == [
         ("advertising", Verdict.CONTRADICTION), ("analytics", Verdict.CONSISTENT)]
+
+
+import pytest  # noqa: E402
+
+
+@pytest.mark.parametrize("sentence", [  # purpose-less Does Not sentences seen in real policies
+    "We are not responsible for any Third Party Payment Service's use of information collected through that Service.",
+    "This Privacy Policy does not apply to any third parties you may interact with through our Services.",
+    "We do not honor “Do Not Track” signals.",
+    "We do not control these third parties, nor their privacy practices and policies.",
+    "We do not “sell” or “share” the personal information of known minors under 16 years of age.",
+    "This text messaging opt-in data will not be shared with any third parties.",
+])
+def test_purposeless_non_denials_are_not_blanket_denials(sentence):
+    v = verdict_for([claim(sentence, "Does Not")])
+    assert v["verdict"] == Verdict.UNDISCLOSED
+
+
+def test_narrow_data_denial_for_a_purpose_is_weakened():
+    v = verdict_for([claim("We do not share health information with advertisers.", "Does Not", ["advertising"])])
+    assert v["verdict"] == Verdict.LIKELY_CONTRADICTION

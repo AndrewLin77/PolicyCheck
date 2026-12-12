@@ -1,0 +1,3903 @@
+{
+  "site": "loveandlemons.com",
+  "url": "https://www.loveandlemons.com",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T04:50:36+00:00",
+  "policy_url": "https://www.loveandlemons.com/privacy-policy/",
+  "crawl": {
+    "started_at": "2026-12-12T04:42:53+00:00",
+    "final_url": "https://www.loveandlemons.com/",
+    "pages_visited": [
+      "https://www.loveandlemons.com/",
+      "https://www.loveandlemons.com/recipes/",
+      "https://www.loveandlemons.com/about-us/",
+      "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+    ],
+    "n_requests_total": 1309,
+    "n_third_party_requests": 1037,
+    "n_cookies": 145,
+    "errors": []
+  },
+  "trackers": {
+    "site": "loveandlemons.com",
+    "site_owner": null,
+    "trackers": [
+      {
+        "domain": "adthrive.com",
+        "owner": "AdThrive",
+        "owner_id": "AdThrive, LLC",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0202,
+        "fingerprinting": 2,
+        "n_requests": 99,
+        "hosts": [
+          "ads.adthrive.com",
+          "logger.adthrive.com",
+          "prebid.production.adthrive.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "stylesheet",
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.adthrive.com/sites/5c62da580a04d93936608c49/ads.min.js",
+          "https://ads.adthrive.com/http-api/cv2",
+          "https://ads.adthrive.com/api/v1/marmalade"
+        ],
+        "cookies": [
+          "adthrive_rnf",
+          "uids"
+        ]
+      },
+      {
+        "domain": "optable.co",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0366,
+        "fingerprinting": 2,
+        "n_requests": 89,
+        "hosts": [
+          "raptive.solutions.cdn.optable.co",
+          "na.edge.optable.co",
+          "us.edge.optable.co"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://raptive.solutions.cdn.optable.co/public-assets/raptive-sdk-qa-pr-91.js",
+          "https://na.edge.optable.co/config",
+          "https://us.edge.optable.co/config"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 83,
+        "hosts": [
+          "pagead2.googlesyndication.com",
+          "9b18347615abd1207897334b1302859a.safeframe.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "ade.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "image",
+          "script",
+          "ping",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/pagead/ping",
+          "https://9b18347615abd1207897334b1302859a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/pagead/sodar"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 71,
+        "hosts": [
+          "stats.g.doubleclick.net",
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "ad.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "googleads4.g.doubleclick.net",
+          "pubads.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "ping",
+          "script",
+          "other",
+          "document",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://stats.g.doubleclick.net/g/collect",
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js"
+        ],
+        "cookies": [
+          "IDE",
+          "APC"
+        ]
+      },
+      {
+        "domain": "flashtalking.com",
+        "owner": "Mediaocean",
+        "owner_id": "Mediaocean LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00893,
+        "fingerprinting": 2,
+        "n_requests": 69,
+        "hosts": [
+          "cdn.flashtalking.com",
+          "servedby.flashtalking.com",
+          "fm.flashtalking.com",
+          "img.flashtalking.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image",
+          "xhr",
+          "fetch",
+          "stylesheet",
+          "font"
+        ],
+        "example_urls": [
+          "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.js",
+          "https://servedby.flashtalking.com/imp/8/336616;11290546;201;jsappend;18330;11290546/",
+          "https://cdn.flashtalking.com/231646/5883017/index.html"
+        ],
+        "cookies": [
+          "flashtalkingad1"
+        ]
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 49,
+        "hosts": [
+          "cdn.dv.tech",
+          "maestro-ue1.tps.dv.tech",
+          "vtrk.dv.tech"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://cdn.dv.tech/vpaid/1.3.1/vpaid-transformer-no-csw.js",
+          "https://maestro-ue1.tps.dv.tech/event.png",
+          "https://maestro-ue1.tps.dv.tech/bsevent.gif"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 39,
+        "hosts": [
+          "cdn.doubleverify.com",
+          "tps.doubleverify.com",
+          "rtb0.doubleverify.com",
+          "vast.doubleverify.com",
+          "tpsc-video-ue.doubleverify.com",
+          "tps-dn-ue1.doubleverify.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.doubleverify.com/dvtp_src.js",
+          "https://cdn.doubleverify.com/dvbm.js",
+          "https://cdn.doubleverify.com/dv-measurements11594.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 38,
+        "hosts": [
+          "pixel.rubiconproject.com",
+          "fastlane.rubiconproject.com",
+          "prebid-server.rubiconproject.com",
+          "eus.rubiconproject.com",
+          "token.rubiconproject.com",
+          "pixel-us-west.rubiconproject.com",
+          "beacon-nf-iad6.rubiconproject.com",
+          "beacon-iad6.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "image",
+          "xhr",
+          "document",
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/token",
+          "https://fastlane.rubiconproject.com/a/api/fastlane.json",
+          "https://prebid-server.rubiconproject.com/openrtb2/auction"
+        ],
+        "cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit",
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 33,
+        "hosts": [
+          "s0.2mdn.net",
+          "gcdn.2mdn.net",
+          "rr5---sn-ab5l6nrd.c.2mdn.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "stylesheet",
+          "font",
+          "image",
+          "media",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://s0.2mdn.net/instream/video/client.js",
+          "https://s0.2mdn.net/879366/html_inpage_rendering_lib_200_287.js",
+          "https://s0.2mdn.net/sadbundle/9755418839975366111/300x600-Display/index.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 29,
+        "hosts": [
+          "tlx.3lift.com",
+          "ib.3lift.com",
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://tlx.3lift.com/header/auction",
+          "https://ib.3lift.com/ttj/AdThrive_RON_hdx_A9",
+          "https://tlx.3lift.com/s2s/notify"
+        ],
+        "cookies": [
+          "sync",
+          "tluid"
+        ]
+      },
+      {
+        "domain": "celtra.com",
+        "owner": "Celtra",
+        "owner_id": "Celtra Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00294,
+        "fingerprinting": 2,
+        "n_requests": 24,
+        "hosts": [
+          "cdn.celtra.com",
+          "cache-ssl.celtra.com",
+          "track.celtra.com",
+          "campaigns-cdn.celtra.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/"
+        ],
+        "resource_types": [
+          "script",
+          "ping",
+          "font",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.celtra.com/ads/73776a03/web.js",
+          "https://cache-ssl.celtra.com/api/creatives/c35d6d92/compiled/web.js",
+          "https://track.celtra.com/collect"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 22,
+        "hosts": [
+          "match.adsrvr.org",
+          "direct.adsrvr.org",
+          "insight.adsrvr.org",
+          "s.update.adsrvr.org",
+          "enduser.adsrvr.org",
+          "ny4-bid.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "script"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/rid",
+          "https://direct.adsrvr.org/bid/bidder/cafemedia",
+          "https://insight.adsrvr.org/track/evnt/"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 22,
+        "hosts": [
+          "cdn.deepintent.com",
+          "useast-beacon.deepintent.com",
+          "beacon.deepintent.com",
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.deepintent.com/adchoices/di-adchoices_white.png",
+          "https://useast-beacon.deepintent.com/impression/89412d17-4d34-5148-a52f-b5872d00bacc",
+          "https://cdn.deepintent.com/syncpixel.html"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 21,
+        "hosts": [
+          "web.ads.aps.amazon-adsystem.com",
+          "s.amazon-adsystem.com",
+          "client.aps.amazon-adsystem.com",
+          "aax-eu.amazon-adsystem.com",
+          "web-cf-event-cell8001.ads.aps.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "script",
+          "fetch",
+          "document"
+        ],
+        "example_urls": [
+          "https://web.ads.aps.amazon-adsystem.com/e/pb/bid",
+          "https://s.amazon-adsystem.com/ecm3",
+          "https://client.aps.amazon-adsystem.com/prebid-creative.js"
+        ],
+        "cookies": [
+          "ad-privacy",
+          "ad-id"
+        ]
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 20,
+        "hosts": [
+          "hbopenbid.pubmatic.com",
+          "image8.pubmatic.com",
+          "ads.pubmatic.com",
+          "ut.pubmatic.com",
+          "image6.pubmatic.com",
+          "simage2.pubmatic.com",
+          "image4.pubmatic.com",
+          "image2.pubmatic.com",
+          "simage4.pubmatic.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://hbopenbid.pubmatic.com/translator",
+          "https://image8.pubmatic.com/AdServer/ImgSync",
+          "https://ads.pubmatic.com/AdServer/js/showad.js"
+        ],
+        "cookies": [
+          "receive-cookie-deprecation",
+          "KADUSERCOOKIE",
+          "chkChromeAb67Sec",
+          "pi",
+          "SyncRTB4",
+          "KRTBCOOKIE_148",
+          "KRTBCOOKIE_80",
+          "KRTBCOOKIE_377",
+          "KRTBCOOKIE_452",
+          "PugT",
+          "SPugT"
+        ]
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 17,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 17,
+        "hosts": [
+          "id5-sync.com",
+          "cdn.id5-sync.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id5-sync.com/api/config/prebid",
+          "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+          "https://id5-sync.com/bounce"
+        ],
+        "cookies": [
+          "id5",
+          "3pi"
+        ]
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "idx.liadm.com",
+          "rp.liadm.com",
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://idx.liadm.com/idex/unknown/any",
+          "https://rp.liadm.com/j",
+          "https://i.liadm.com/s/60909"
+        ],
+        "cookies": [
+          "lidid",
+          "_li_ss"
+        ]
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 13,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/td"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 13,
+        "hosts": [
+          "rtb.openx.net",
+          "ox-rtb-northamerica-northeast1.openx.net",
+          "us-u.openx.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.openx.net/openrtbb/prebidjs",
+          "https://ox-rtb-northamerica-northeast1.openx.net/win/a9",
+          "https://us-u.openx.net/w/1.0/pd"
+        ],
+        "cookies": [
+          "i",
+          "pd"
+        ]
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6035453/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "ib.adnxs.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/ut/v3/prebid",
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/setuid"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "icu",
+          "anj"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 12,
+        "hosts": [
+          "htlb.casalemedia.com",
+          "dsum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://htlb.casalemedia.com/openrtb/pbjs",
+          "https://dsum-sec.casalemedia.com/rum",
+          "https://dsum-sec.casalemedia.com/rrum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "ay.delivery",
+        "owner": "Assertive Yield",
+        "owner_id": "Assertive Yield B.V.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0212,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "pbs-raptive-us.ay.delivery"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://pbs-raptive-us.ay.delivery/cookie_sync",
+          "https://pbs-raptive-us.ay.delivery/openrtb2/auction",
+          "https://pbs-raptive-us.ay.delivery/setuid"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "ups.analytics.yahoo.com",
+          "pbs.yahoo.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58404/fed",
+          "https://ups.analytics.yahoo.com/ups/58830/sync",
+          "https://ups.analytics.yahoo.com/ups/58912/cms"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC",
+          "uids"
+        ]
+      },
+      {
+        "domain": "thrtle.com",
+        "owner": "Throtle",
+        "owner_id": "Throtle",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0172,
+        "fingerprinting": 0,
+        "n_requests": 9,
+        "hosts": [
+          "thrtle.com",
+          "nlsn.thrtle.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://thrtle.com/insync",
+          "https://thrtle.com/sync",
+          "https://nlsn.thrtle.com/sync"
+        ],
+        "cookies": [
+          "mc",
+          "sc"
+        ]
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "prebid.id5-tech.io",
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://prebid.id5-tech.io/v1/config",
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/367"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/usync/",
+          "https://onetag-sys.com/match/"
+        ],
+        "cookies": [
+          "OTP"
+        ]
+      },
+      {
+        "domain": "privacymanager.io",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "launchpad-wrapper.privacymanager.io",
+          "launchpad.privacymanager.io",
+          "geo.privacymanager.io",
+          "ats-wrapper.privacymanager.io"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://launchpad-wrapper.privacymanager.io/69e75073-3763-483e-a64c-0d281bfd9225/launchpad-liveramp.js",
+          "https://launchpad.privacymanager.io/latest/launchpad.bundle.js",
+          "https://geo.privacymanager.io/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "ssb-global.smartadserver.com",
+          "ssbsync-global.smartadserver.com",
+          "rtb-csync.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ssb-global.smartadserver.com/api/bid",
+          "https://ssbsync-global.smartadserver.com/api/sync",
+          "https://rtb-csync.smartadserver.com/redir"
+        ],
+        "cookies": [
+          "pid",
+          "TestIfCookieP",
+          "csync"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/rp",
+          "https://match.prod.bidr.io/cookie-sync/pm",
+          "https://match.prod.bidr.io/cookie-sync/adx"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "gumgum.com",
+        "owner": "GumGum",
+        "owner_id": "GumGum",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0478,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "g2.gumgum.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://g2.gumgum.com/hbid/imp"
+        ],
+        "cookies": [
+          "vst"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "prebid-match.dotomi.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid-match.dotomi.com/match/bounce/current"
+        ],
+        "cookies": [
+          "DotomiTest"
+        ]
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "krk2.kargo.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://krk2.kargo.com/api/v1/prebid"
+        ],
+        "cookies": [
+          "ktcid"
+        ]
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "a.teads.tv",
+          "sync.teads.tv"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://a.teads.tv/hb/bid-request",
+          "https://sync.teads.tv/um"
+        ],
+        "cookies": [
+          "tt_viewer"
+        ]
+      },
+      {
+        "domain": "raptive.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0193,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "stormgate.production.raptive.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://stormgate.production.raptive.com/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "cloudflareinsights.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.216,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "static.cloudflareinsights.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "gum.criteo.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://gum.criteo.com/sid/json"
+        ],
+        "cookies": [
+          "cto_bundle",
+          "uid"
+        ]
+      },
+      {
+        "domain": "delivrfy.cloud",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0238,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.delivrfy.cloud"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.delivrfy.cloud/api/1.0/id5PrebidModule.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ftstatic.com",
+        "owner": "Mediaocean",
+        "owner_id": "Mediaocean LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00327,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "ajs-assets.ftstatic.com",
+          "agen-assets.ftstatic.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ajs-assets.ftstatic.com/ftUtils.js",
+          "https://agen-assets.ftstatic.com/display/11290546/5883017.json",
+          "https://agen-assets.ftstatic.com/display/10574766/5898999.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/analytics.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "analytics.google.com",
+          "www.google.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://analytics.google.com/g/collect",
+          "https://www.google.com/recaptcha/api2/aframe",
+          "https://www.google.com/ads/measurement/l"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "googletagservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0216,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "www.googletagservices.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagservices.com/dcm/dcmads.js",
+          "https://www.googletagservices.com/dcm/impl_v107.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jsdelivr.net",
+        "owner": "Prospect One",
+        "owner_id": "Prospect One",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.133,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.jsdelivr.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.jsdelivr.net/npm/@id5io/id5-api.js@1/build/dist/id5-prebid-enabler.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "jwplayer.com",
+        "owner": "LongTail Ad Solutions",
+        "owner_id": "LongTail Ad Solutions, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0222,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.jwplayer.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.jwplayer.com/v2/playlists/VfKy8aG5"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-i-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-i-i-1.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-i-1.net/builds/core/6959a09/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/42224ce/html/i.html",
+          "https://ads.rapt-i-i-1.net/builds/core/a21181d/html/i.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rapt-i-rnf-1.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0192,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "ads.rapt-i-rnf-1.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ads.rapt-i-rnf-1.net/rnf/6959a09/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/42224ce/rnf.html",
+          "https://ads.rapt-i-rnf-1.net/rnf/a21181d/rnf.html"
+        ],
+        "cookies": [
+          "adthrive_rnf"
+        ]
+      },
+      {
+        "domain": "raptivecdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.02,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "bd.raptivecdn.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bd.raptivecdn.com/cf/bd.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rkdms.com",
+        "owner": "Merkle",
+        "owner_id": "Merkle Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "prebid.sv.rkdms.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://prebid.sv.rkdms.com/identity/"
+        ],
+        "cookies": [
+          "sessionid"
+        ]
+      },
+      {
+        "domain": "wppresolve.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "api.raptive.wppresolve.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/",
+          "https://www.loveandlemons.com/about-us/",
+          "https://www.loveandlemons.com/pop-of-flavor-cookbook/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://api.raptive.wppresolve.com/get_cohorts"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "x.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ]
+      },
+      {
+        "domain": "imasdk.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0427,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "imasdk.googleapis.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+          "https://imasdk.googleapis.com/js/core/bridge3.802.1_en.html",
+          "https://imasdk.googleapis.com/js/sdkloader/loader.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "exchange.postrelease.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://exchange.postrelease.com/prebid"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check",
+          "https://pixel.tapad.com/idsync/ex/push"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmpssp"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "lexicon.33across.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/about-us/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://lexicon.33across.com/v1/envelope"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "360yield.com",
+        "owner": "Improve Digital",
+        "owner_id": "Improve Digital BV",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0428,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ice.360yield.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ice.360yield.com/match",
+          "https://ice.360yield.com/ul_cb/match"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu",
+          "um",
+          "umeh"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "ccpa",
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "id.crwdcntrl.net",
+          "sync.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://id.crwdcntrl.net/id",
+          "https://sync.crwdcntrl.net/qmap"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id",
+          "_cc_cc",
+          "_cc_aud"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "secure-gl.imrworldwide.com",
+          "thrtl.redinuid.imrworldwide.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure-gl.imrworldwide.com/cgi-bin/m",
+          "https://thrtl.redinuid.imrworldwide.com/thrtl"
+        ],
+        "cookies": [
+          "IMRID"
+        ]
+      },
+      {
+        "domain": "insightexpressai.com",
+        "owner": "Kantar Operations",
+        "owner_id": "Kantar Operations",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00413,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "secure.insightexpressai.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://secure.insightexpressai.com/adServer/adServerESI.aspx"
+        ],
+        "cookies": [
+          "IXAI88559",
+          "DW",
+          "DW_Time",
+          "TID"
+        ]
+      },
+      {
+        "domain": "intentiq.com",
+        "owner": "Almondnet Group",
+        "owner_id": "Almondnet Group",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.intentiq.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet"
+        ],
+        "cookies": [
+          "intentIQ",
+          "IQver",
+          "intentIQCDate",
+          "IQPData"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid"
+        ],
+        "cookies": [
+          "bcookie",
+          "lidc",
+          "__cf_bm",
+          "li_sugr"
+        ]
+      },
+      {
+        "domain": "lkqd.net",
+        "owner": "Nexstar Media Group",
+        "owner_id": "Nexstar Media Group",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00957,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "cs.lkqd.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.lkqd.net/cs"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "pix.pub",
+        "owner": "MarketCast",
+        "owner_id": "MarketCast LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000618,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pix.pub"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pix.pub/t.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "api.rlcdn.com",
+          "id.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/",
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://api.rlcdn.com/api/identity/envelope",
+          "https://id.rlcdn.com/709414.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "trustarc.com",
+        "owner": "TrustArc",
+        "owner_id": "TrustArc Inc.",
+        "categories": [
+          "Badge"
+        ],
+        "purposes": [],
+        "prevalence": 0.00957,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "choices.trustarc.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://choices.trustarc.com/get",
+          "https://choices.trustarc.com/cap"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "truste.com",
+        "owner": "TrustArc",
+        "owner_id": "TrustArc Inc.",
+        "categories": [
+          "Badge"
+        ],
+        "purposes": [],
+        "prevalence": 0.00719,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "choices.truste.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://choices.truste.com/ca"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "admanmedia.com",
+        "owner": "ADman Media",
+        "owner_id": "ADman Media",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.admanmedia.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.admanmedia.com/73c1e1bfc3bde354d60b80e601ae3914.gif"
+        ],
+        "cookies": [
+          "admtr",
+          "ac_r"
+        ]
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "d.agkn.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://d.agkn.com/pixel/10690/"
+        ],
+        "cookies": [
+          "ab",
+          "u"
+        ]
+      },
+      {
+        "domain": "ajax.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0578,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "ajax.googleapis.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "alcmpn.com",
+        "owner": "ALC",
+        "owner_id": "ALC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00104,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "p.alcmpn.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://p.alcmpn.com/idr/ven/1042/idr.gif"
+        ],
+        "cookies": [
+          "_3ci"
+        ]
+      },
+      {
+        "domain": "bluecava.com",
+        "owner": "ALC",
+        "owner_id": "ALC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.000975,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "sync.graph.bluecava.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://sync.graph.bluecava.com/ds.png"
+        ],
+        "cookies": [
+          "lv",
+          "acx",
+          "idx"
+        ]
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "user-sync.fwmrm.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://user-sync.fwmrm.net/ad/u"
+        ],
+        "cookies": [
+          "_uid"
+        ]
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "cs.media.net"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://cs.media.net/cksync"
+        ],
+        "cookies": [
+          "visitor-id",
+          "data-thr"
+        ]
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "rtb.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/setuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "t.adx.opera.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "primis.tech",
+        "owner": "McCann",
+        "owner_id": "McCann Disciplines Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0112,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "live.primis.tech"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.primis.tech/live/liveCS.php"
+        ],
+        "cookies": [
+          "csuuid"
+        ]
+      },
+      {
+        "domain": "servedbyopenx.org",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 1.37e-05,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "s.ads.servedbyopenx.org"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.ads.servedbyopenx.org/2/845163/analytics.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sharethrough.com",
+        "owner": "Sharethrough",
+        "owner_id": "Sharethrough, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0278,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "match.sharethrough.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://match.sharethrough.com/sync/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/pubmatic"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "sonobi.com",
+        "owner": "Sonobi",
+        "owner_id": "Sonobi, Inc",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0371,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.go.sonobi.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.go.sonobi.com/us"
+        ],
+        "cookies": [
+          "__uis",
+          "HAPLB8G"
+        ]
+      },
+      {
+        "domain": "springserve.com",
+        "owner": "SpringServe",
+        "owner_id": "SpringServe, LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00695,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.springserve.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.springserve.com/usersync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.loveandlemons.com/recipes/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-b9939f8c-ec37-477e-8a4a-b9437b51d87c-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      }
+    ],
+    "same_owner": [],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "adthrive.com",
+        "googlesyndication.com",
+        "doubleclick.net",
+        "flashtalking.com",
+        "doubleverify.com",
+        "rubiconproject.com",
+        "2mdn.net",
+        "3lift.com",
+        "adsrvr.org",
+        "deepintent.com",
+        "amazon-adsystem.com",
+        "pubmatic.com",
+        "id5-sync.com",
+        "liadm.com",
+        "googletagmanager.com",
+        "openx.net",
+        "adnxs.com",
+        "casalemedia.com",
+        "yahoo.com",
+        "thrtle.com",
+        "smartadserver.com",
+        "bidr.io",
+        "gumgum.com",
+        "dotomi.com",
+        "kargo.com",
+        "teads.tv",
+        "criteo.com",
+        "google-analytics.com",
+        "google.com",
+        "googletagservices.com",
+        "jwplayer.com",
+        "rkdms.com",
+        "bidswitch.net",
+        "postrelease.com",
+        "tapad.com",
+        "1rx.io",
+        "33across.com",
+        "360yield.com",
+        "contextweb.com",
+        "crwdcntrl.net",
+        "imrworldwide.com",
+        "insightexpressai.com",
+        "intentiq.com",
+        "linkedin.com",
+        "lkqd.net",
+        "rlcdn.com",
+        "agkn.com",
+        "alcmpn.com",
+        "bluecava.com",
+        "fwmrm.net",
+        "media.net",
+        "mfadsrvr.com",
+        "sharethrough.com",
+        "simpli.fi",
+        "sonobi.com",
+        "springserve.com",
+        "stackadapt.com",
+        "unrulymedia.com"
+      ],
+      "analytics": [
+        "flashtalking.com",
+        "deepintent.com",
+        "pubmatic.com",
+        "liadm.com",
+        "googletagmanager.com",
+        "openx.net",
+        "scorecardresearch.com",
+        "casalemedia.com",
+        "yahoo.com",
+        "thrtle.com",
+        "teads.tv",
+        "criteo.com",
+        "google-analytics.com",
+        "googletagservices.com",
+        "jwplayer.com",
+        "rkdms.com",
+        "postrelease.com",
+        "tapad.com",
+        "1rx.io",
+        "33across.com",
+        "360yield.com",
+        "contextweb.com",
+        "crwdcntrl.net",
+        "imrworldwide.com",
+        "insightexpressai.com",
+        "intentiq.com",
+        "linkedin.com",
+        "lkqd.net",
+        "rlcdn.com",
+        "alcmpn.com",
+        "bluecava.com",
+        "fwmrm.net",
+        "simpli.fi",
+        "stackadapt.com",
+        "unrulymedia.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\loveandlemons.com.html",
+    "n_paragraphs": 19,
+    "sharing_paragraphs": [
+      {
+        "idx": 0,
+        "text": "Analytics\nLove and Lemons uses Google Analytics and other tracking pixels to collect demographic and advertising information. For visitors who are not signed in, none of this information is personally identifiable. Love and Lemons may share this information with third parties, primarily for sponsorship purposes."
+      },
+      {
+        "idx": 1,
+        "text": "If you sign in to a Love and Lemons account, we also send Google Analytics a coded identifier for your account, so we can understand how account features such as saved recipes, collections, meal plans, and shopping lists are used across visits and devices. This identifier is not your name or email address, and we do not share it with sponsors or other third parties. Signing out stops it from being sent."
+      },
+      {
+        "idx": 3,
+        "text": "Email\nEmail addresses collected for comments are never used for anything besides comment notification and occasionally for private responses to comments by site administrators. These email addresses will not be sold or distributed to third parties, except for the winners of contests and giveaways, or if a post calls out a specific exclusion to this policy."
+      },
+      {
+        "idx": 4,
+        "text": "Advertising\nCMI Marketing, Inc., d/b/a Raptive (“Raptive”) is a service provider of this Site for the purposes of placing advertising on the Site, and Raptive will collect and use certain data for advertising purposes. To learn more about Raptive’s data usage, click here: https://raptive.com/creator-advertising-privacy-statement"
+      },
+      {
+        "idx": 12,
+        "text": "We do not use MCP app request data for third-party advertising or third-party analytics purposes."
+      },
+      {
+        "idx": 13,
+        "text": "Categories of Recipients\nWe may disclose or make this information available to:\nservice providers that help us operate, host, secure, and deliver the app and website infrastructure;\nsecurity and performance providers, including Cloudflare;\nhosting or infrastructure providers that process requests on our behalf."
+      },
+      {
+        "idx": 14,
+        "text": "We do not sell MCP app personal information, and we do not share MCP app request data with third-party advertising or analytics providers."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Love and Lemons uses Google Analytics and other tracking pixels to collect demographic and advertising information.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 0,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.8278,
+        "analytics": 0.1192,
+        "service": 0.0341,
+        "legal": 0.0219,
+        "other": 0.0379
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For visitors who are not signed in, none of this information is personally identifiable.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 0,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9627,
+      "purpose_probs": {
+        "advertising": 0.0284,
+        "analytics": 0.0219,
+        "service": 0.0421,
+        "legal": 0.0284,
+        "other": 0.0402
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "personally identifiable"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Love and Lemons may share this information with third parties, primarily for sponsorship purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 0,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9005,
+        "analytics": 0.0408,
+        "service": 0.0981,
+        "legal": 0.0206,
+        "other": 0.0656
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you sign in to a Love and Lemons account, we also send Google Analytics a coded identifier for your account, so we can understand how account features such as saved recipes, collections, meal plans, and shopping lists are used across visits and devices.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.5103,
+        "service": 0.6114,
+        "legal": 0.0219,
+        "other": 0.0815
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This identifier is not your name or email address, and we do not share it with sponsors or other third parties.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9923,
+      "purpose_probs": {
+        "advertising": 0.1259,
+        "analytics": 0.0197,
+        "service": 0.021,
+        "legal": 0.0244,
+        "other": 0.0434
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Signing out stops it from being sent.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 1,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0256,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0244,
+        "service": 0.2613,
+        "legal": 0.0141,
+        "other": 0.0408
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Email addresses collected for comments are never used for anything besides comment notification and occasionally for private responses to comments by site administrators.",
+      "polarity": "Does Not",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 3,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9942,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0637,
+        "service": 0.9408,
+        "legal": 0.0427,
+        "other": 0.1242
+      },
+      "cues": {
+        "negation": [
+          "never"
+        ],
+        "hedge": [
+          "occasionally"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These email addresses will not be sold or distributed to third parties, except for the winners of contests and giveaways, or if a post calls out a specific exclusion to this policy.",
+      "polarity": "Does Not",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 3,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9929,
+      "purpose_probs": {
+        "advertising": 0.3183,
+        "analytics": 0.0302,
+        "service": 0.5974,
+        "legal": 0.0244,
+        "other": 0.0927
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "except"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "CMI Marketing, Inc., d/b/a Raptive (“Raptive”) is a service provider of this Site for the purposes of placing advertising on the Site, and Raptive will collect and use certain data for advertising purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 4,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9381,
+        "analytics": 0.0467,
+        "service": 0.0716,
+        "legal": 0.0421,
+        "other": 0.0558
+      },
+      "cues": {
+        "vague": [
+          "certain data"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not use MCP app request data for third-party advertising or third-party analytics purposes.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 12,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9941,
+      "purpose_probs": {
+        "advertising": 0.9294,
+        "analytics": 0.1097,
+        "service": 0.0534,
+        "legal": 0.0326,
+        "other": 0.0542
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose or make this information available to:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0302,
+        "analytics": 0.0213,
+        "service": 0.0373,
+        "legal": 0.0284,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "service providers that help us operate, host, secure, and deliver the app and website infrastructure;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.061,
+        "analytics": 0.1067,
+        "service": 0.9592,
+        "legal": 0.0583,
+        "other": 0.0863
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "security and performance providers, including Cloudflare;",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0216,
+        "analytics": 0.061,
+        "service": 0.4723,
+        "legal": 0.0302,
+        "other": 0.0321
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "hosting or infrastructure providers that process requests on our behalf.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 13,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0326,
+        "service": 0.8568,
+        "legal": 0.0385,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not sell MCP app personal information, and we do not share MCP app request data with third-party advertising or analytics providers.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 0,
+      "polarity_prob": 0.9937,
+      "purpose_probs": {
+        "advertising": 0.8578,
+        "analytics": 0.0695,
+        "service": 0.0341,
+        "legal": 0.0252,
+        "other": 0.0385
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "analytics",
+      "verdict": "contradiction",
+      "reason": "The policy denies sharing for analytics (1 definite denial), but 35 analytics trackers were observed.",
+      "claims": [
+        {
+          "sentence": "This identifier is not your name or email address, and we do not share it with sponsors or other third parties.",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 1,
+          "cues": {
+            "negation": [
+              "not"
+            ]
+          }
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "flashtalking.com",
+          "owner": "Mediaocean",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Embedded Content",
+            "Session Replay",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 69,
+          "pages": [
+            "https://www.loveandlemons.com/recipes/"
+          ],
+          "example_urls": [
+            "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.js",
+            "https://servedby.flashtalking.com/imp/8/336616;11290546;201;jsappend;18330;11290546/",
+            "https://cdn.flashtalking.com/231646/5883017/index.html"
+          ],
+          "cookies": [
+            "flashtalkingad1"
+          ],
+          "prevalence": 0.00893
+        },
+        {
+          "domain": "deepintent.com",
+          "owner": "DeepIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement"
+          ],
+          "n_requests": 22,
+          "pages": [
+            "https://www.loveandlemons.com/recipes/"
+          ],
+          "example_urls": [
+            "https://cdn.deepintent.com/adchoices/di-adchoices_white.png",
+            "https://useast-beacon.deepintent.com/impression/89412d17-4d34-5148-a52f-b5872d00bacc",
+            "https://cdn.deepintent.com/syncpixel.html"
+          ],
+          "cookies": [
+            "CDIUSER",
+            "CDIPARTNERS"
+          ],
+          "prevalence": 0.0306
+        },
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 20,
+          "pages": [
+            "https://www.loveandlemons.com/recipes/"
+          ],
+          "example_urls": [
+            "https://hbopenbid.pubmatic.com/translator",
+            "https://image8.pubmatic.com/AdServer/ImgSync",
+            "https://ads.pubmatic.com/AdServer/js/showad.js"
+          ],
+          "cookies": [
+            "receive-cookie-deprecation",
+            "KADUSERCOOKIE",
+            "chkChromeAb67Sec"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "liadm.com",
+          "owner": "LiveIntent",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 16,
+          "pages": [
+            "https://www.loveandlemons.com/",
+            "https://www.loveandlemons.com/recipes/",
+            "https://www.loveandlemons.com/about-us/"
+          ],
+          "example_urls": [
+            "https://idx.liadm.com/idex/unknown/any",
+            "https://rp.liadm.com/j",
+            "https://i.liadm.com/s/60909"
+          ],
+          "cookies": [
+            "lidid",
+            "_li_ss"
+          ],
+          "prevalence": 0.0762
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 13,
+          "pages": [
+            "https://www.loveandlemons.com/",
+            "https://www.loveandlemons.com/recipes/",
+            "https://www.loveandlemons.com/about-us/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/td"
+          ],
+          "cookies": [],
+          "prevalence": 0.548
+        }
+      ],
+      "n_trackers": 35,
+      "n_requests": 257
+    },
+    {
+      "purpose": "advertising",
+      "verdict": "likely_contradiction",
+      "reason": "The policy denies sharing for advertising, but the denial is weakened (the policy discloses this purpose elsewhere), and 58 advertising trackers were observed.",
+      "claims": [
+        {
+          "sentence": "This identifier is not your name or email address, and we do not share it with sponsors or other third parties.",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 1,
+          "cues": {
+            "negation": [
+              "not"
+            ]
+          }
+        },
+        {
+          "sentence": "We do not use MCP app request data for third-party advertising or third-party analytics purposes.",
+          "polarity": "Does Not",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 12,
+          "cues": {
+            "negation": [
+              "not"
+            ]
+          }
+        },
+        {
+          "sentence": "We do not sell MCP app personal information, and we do not share MCP app request data with third-party advertising or analytics providers.",
+          "polarity": "Does Not",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 14,
+          "cues": {
+            "negation": [
+              "not"
+            ]
+          }
+        }
+      ],
+      "n_claims": 3,
+      "other_claims": [
+        {
+          "sentence": "Love and Lemons uses Google Analytics and other tracking pixels to collect demographic and advertising information.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 0,
+          "cues": {}
+        },
+        {
+          "sentence": "Love and Lemons may share this information with third parties, primarily for sponsorship purposes.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 0,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "adthrive.com",
+          "owner": "AdThrive",
+          "categories": [
+            "Advertising"
+          ],
+          "n_requests": 99,
+          "pages": [
+            "https://www.loveandlemons.com/",
+            "https://www.loveandlemons.com/recipes/",
+            "https://www.loveandlemons.com/about-us/"
+          ],
+          "example_urls": [
+            "https://ads.adthrive.com/sites/5c62da580a04d93936608c49/ads.min.js",
+            "https://ads.adthrive.com/http-api/cv2",
+            "https://ads.adthrive.com/api/v1/marmalade"
+          ],
+          "cookies": [
+            "adthrive_rnf",
+            "uids"
+          ],
+          "prevalence": 0.0202
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 83,
+          "pages": [
+            "https://www.loveandlemons.com/",
+            "https://www.loveandlemons.com/recipes/",
+            "https://www.loveandlemons.com/about-us/"
+          ],
+          "example_urls": [
+            "https://pagead2.googlesyndication.com/pagead/ping",
+            "https://9b18347615abd1207897334b1302859a.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/pagead/sodar"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 71,
+          "pages": [
+            "https://www.loveandlemons.com/",
+            "https://www.loveandlemons.com/recipes/",
+            "https://www.loveandlemons.com/about-us/"
+          ],
+          "example_urls": [
+            "https://stats.g.doubleclick.net/g/collect",
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js"
+          ],
+          "cookies": [
+            "IDE",
+            "APC"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "flashtalking.com",
+          "owner": "Mediaocean",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Embedded Content",
+            "Session Replay",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 69,
+          "pages": [
+            "https://www.loveandlemons.com/recipes/"
+          ],
+          "example_urls": [
+            "https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.js",
+            "https://servedby.flashtalking.com/imp/8/336616;11290546;201;jsappend;18330;11290546/",
+            "https://cdn.flashtalking.com/231646/5883017/index.html"
+          ],
+          "cookies": [
+            "flashtalkingad1"
+          ],
+          "prevalence": 0.00893
+        },
+        {
+          "domain": "doubleverify.com",
+          "owner": "DoubleVerify",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 39,
+          "pages": [
+            "https://www.loveandlemons.com/recipes/"
+          ],
+          "example_urls": [
+            "https://cdn.doubleverify.com/dvtp_src.js",
+            "https://cdn.doubleverify.com/dvbm.js",
+            "https://cdn.doubleverify.com/dv-measurements11594.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.0196
+        }
+      ],
+      "n_trackers": 58,
+      "n_requests": 755
+    }
+  ],
+  "counts": {
+    "contradiction": 1,
+    "likely_contradiction": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 0.2
+}
