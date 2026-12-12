@@ -129,3 +129,29 @@ python scripts/build_tracker_index.py
 On Windows, `git checkout` of the repo fails, because one file (`com3.edgekey.net.json`) uses a
 reserved device name. The script reads the files from git objects instead, so no checkout is
 needed.
+
+## Policy → claims
+
+```python
+from policy_practice.claims.build_claims import ClaimBuilder
+
+builder = ClaimBuilder("models")   # loads the three PrivBERT models once (~10 s)
+analysis = builder.analyze(open("data/policies/bbc.co.uk.html", encoding="utf-8").read())
+analysis.claims                    # list[Claim]: sentence, polarity, purposes, certainty, has_exception, ...
+```
+
+1. `segment.html_to_paragraphs` drops scripts, navigation, the page header and footer, and
+   cookie banners. It reads `<main>`/`<article>` and builds paragraphs that look like OPP-115
+   segments: headings join the text under them, and lists join the sentence that introduces them.
+2. The category model keeps Third Party Sharing/Collection paragraphs. Each of their sentences
+   gets polarity (Does / Does Not), purposes (advertising, analytics, service, legal, other)
+   and the certainty rules.
+3. `certainty.analyze` labels each sentence definite, hedged ("may", "from time to time") or
+   vague ("trusted partners", "certain information", "various purposes"). It also flags
+   exceptions ("except", "unless", "without your consent", or a denial limited to personally
+   identifiable data). `Claim.cues` records the words behind each decision.
+   - Generic recipients ("third parties") are not vague.
+   - Negated modals ("cannot", "may not") and user choices ("you may opt out") are not hedges.
+
+`Claim.purposes == []` means no purpose is stated. For a Does Not claim that is a blanket
+denial, which applies to every observed purpose.
