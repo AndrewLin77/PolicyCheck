@@ -155,3 +155,35 @@ analysis.claims                    # list[Claim]: sentence, polarity, purposes, 
 
 `Claim.purposes == []` means no purpose is stated. For a Does Not claim that is a blanket
 denial, which applies to every observed purpose.
+
+## Running the pipeline
+
+```bash
+python scripts/run_site.py https://www.bbc.co.uk        # one or more sites; reuses data/crawls/<site>.json
+python scripts/run_site.py example.com --recrawl         # visit the site again
+python scripts/run_site.py example.com --policy-url https://example.com/legal/privacy
+python scripts/run_all_sites.py                          # every site in data/labels/sites.csv
+```
+
+Each site takes about 1 s once the models are loaded, as long as the crawl is already saved.
+`results/sites/<site>.json` holds the crawl summary, observed trackers, Third Party Sharing
+paragraphs, claims and one verdict per observed purpose. Each verdict carries the quoted claim
+sentences and the trackers behind it. Status values:
+
+| status | meaning |
+|---|---|
+| `ok` | verdicts computed (warnings flag a short policy page or no sharing paragraphs) |
+| `blocked` | bot protection served a challenge page, so no verdicts |
+| `no_policy` | no policy saved; rerun with `--policy-url` |
+| `error` | an exception; the traceback is in the JSON, and a batch run continues |
+
+Verdicts: a definite denial with no exception and no disclosure is a `contradiction`. A hedged
+denial, or one with an exception, is a `likely_contradiction`. A specific disclosure makes the
+site `consistent`. Only vague or generic statements make it `unverifiable`, and no claim at all
+makes it `undisclosed`.
+
+`run_all_sites.py` reads `data/labels/sites.csv` (a `url` column, plus an optional `policy_url`
+column) and writes `results/summary.csv`. It appends every contradiction or likely
+contradiction to `data/labels/flag_verification.csv`. Each annotator fills in their own column
+(`annotator_a` / `annotator_b`: correct, incorrect or unsure) without looking at the other's.
+Rerunning only adds new flags and never changes annotations already there.

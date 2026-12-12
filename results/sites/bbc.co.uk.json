@@ -1,0 +1,6552 @@
+{
+  "site": "bbc.co.uk",
+  "url": "https://www.bbc.co.uk",
+  "status": "ok",
+  "warnings": [],
+  "generated_at": "2026-12-12T02:34:10+00:00",
+  "policy_url": "https://www.bbc.com/pages/privacy-policy",
+  "crawl": {
+    "started_at": "2026-12-12T01:50:58+00:00",
+    "final_url": "https://www.bbc.com/",
+    "pages_visited": [
+      "https://www.bbc.com/",
+      "https://www.bbc.com/watch-live-news",
+      "https://www.bbc.com/news",
+      "https://www.bbc.com/sport"
+    ],
+    "n_requests_total": 2094,
+    "n_third_party_requests": 1986,
+    "n_cookies": 322,
+    "errors": []
+  },
+  "trackers": {
+    "site": "bbc.co.uk",
+    "site_owner": "BBC",
+    "trackers": [
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 127,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "ad.doubleclick.net",
+          "googleads4.g.doubleclick.net",
+          "pubads.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "fetch",
+          "other",
+          "image"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://cm.g.doubleclick.net/partnerpixels"
+        ],
+        "cookies": [
+          "IDE"
+        ]
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 89,
+        "hosts": [
+          "pagead2.googlesyndication.com",
+          "a805bedfd789a2dbc760830c74589e7c.safeframe.googlesyndication.com",
+          "tpc.googlesyndication.com",
+          "c1c10bcd2e2935f78ab5773546a999d5.safeframe.googlesyndication.com",
+          "08ec20f41a8d68e4fb6c3b2a33962d7d.safeframe.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "fetch",
+          "document",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+          "https://a805bedfd789a2dbc760830c74589e7c.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 61,
+        "hosts": [
+          "pixel.rubiconproject.com",
+          "secure-assets.rubiconproject.com",
+          "eus.rubiconproject.com",
+          "token.rubiconproject.com",
+          "pixel-us-west.rubiconproject.com",
+          "pixel-us-east.rubiconproject.com",
+          "pixel-eu.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/exchange/sync.php",
+          "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html",
+          "https://eus.rubiconproject.com/usync.html"
+        ],
+        "cookies": [
+          "receive-cookie-deprecation",
+          "khaos",
+          "khaos_p",
+          "audit_p",
+          "audit"
+        ]
+      },
+      {
+        "domain": "pubmatic.com",
+        "owner": "PubMatic",
+        "owner_id": "PubMatic, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0953,
+        "fingerprinting": 2,
+        "n_requests": 60,
+        "hosts": [
+          "image6.pubmatic.com",
+          "ads.pubmatic.com",
+          "image8.pubmatic.com",
+          "image2.pubmatic.com",
+          "image4.pubmatic.com",
+          "ut.pubmatic.com",
+          "simage2.pubmatic.com",
+          "simage4.pubmatic.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "xhr",
+          "script"
+        ],
+        "example_urls": [
+          "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+          "https://ads.pubmatic.com/AdServer/js/user_sync.html",
+          "https://image8.pubmatic.com/AdServer/ImgSync"
+        ],
+        "cookies": [
+          "KTPCACOOKIE",
+          "KADUSERCOOKIE",
+          "KRTBCOOKIE_80",
+          "KRTBCOOKIE_1251",
+          "KRTBCOOKIE_377",
+          "KRTBCOOKIE_148",
+          "KRTBCOOKIE_452",
+          "KRTBCOOKIE_860",
+          "KRTBCOOKIE_279",
+          "KRTBCOOKIE_32",
+          "DPSync4",
+          "KRTBCOOKIE_218",
+          "KRTBCOOKIE_1278",
+          "KRTBCOOKIE_964",
+          "KRTBCOOKIE_188",
+          "KRTBCOOKIE_632",
+          "KRTBCOOKIE_52",
+          "KRTBCOOKIE_1323",
+          "KRTBCOOKIE_466",
+          "KRTBCOOKIE_22",
+          "chkChromeAb67Sec",
+          "pi",
+          "SyncRTB4",
+          "KRTBCOOKIE_57",
+          "PugT",
+          "KRTBCOOKIE_153",
+          "KRTBCOOKIE_18",
+          "SPugT"
+        ]
+      },
+      {
+        "domain": "onetag-sys.com",
+        "owner": "OneTag",
+        "owner_id": "OneTag Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0472,
+        "fingerprinting": 1,
+        "n_requests": 53,
+        "hosts": [
+          "onetag-sys.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://onetag-sys.com/usync/",
+          "https://onetag-sys.com/match/"
+        ],
+        "cookies": [
+          "OTP"
+        ]
+      },
+      {
+        "domain": "doubleverify.com",
+        "owner": "DoubleVerify",
+        "owner_id": "DoubleVerify",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0196,
+        "fingerprinting": 3,
+        "n_requests": 44,
+        "hosts": [
+          "pub.doubleverify.com",
+          "cdn.doubleverify.com",
+          "tps.doubleverify.com",
+          "tps-dn-ue1.doubleverify.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pub.doubleverify.com/dvtag/29028254/DV1298722/pub.js",
+          "https://pub.doubleverify.com/dvtag/signals/ids/pub.json",
+          "https://pub.doubleverify.com/dvtag/signals/bsc/pub.json"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "permutive.app",
+        "owner": "Permutive",
+        "owner_id": "Permutive, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00798,
+        "fingerprinting": 1,
+        "n_requests": 44,
+        "hosts": [
+          "cdn.permutive.app",
+          "api.permutive.app"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "xhr",
+          "ping"
+        ],
+        "example_urls": [
+          "https://cdn.permutive.app/e488cdb0-e7cb-4d91-9648-60d437d8e491-web.js",
+          "https://api.permutive.app/ctx/v1/segment",
+          "https://api.permutive.app/v2.0/geoip"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 41,
+        "hosts": [
+          "c.amazon-adsystem.com",
+          "config.aps.amazon-adsystem.com",
+          "aax.amazon-adsystem.com",
+          "web-banner.ads.aps.amazon-adsystem.com",
+          "s.amazon-adsystem.com",
+          "aax-eu.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "fetch",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://c.amazon-adsystem.com/aax2/apstag.js",
+          "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+          "https://config.aps.amazon-adsystem.com/configs/5157"
+        ],
+        "cookies": [
+          "ad-id",
+          "ad-privacy"
+        ]
+      },
+      {
+        "domain": "gumgum.com",
+        "owner": "GumGum",
+        "owner_id": "GumGum",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0478,
+        "fingerprinting": 2,
+        "n_requests": 38,
+        "hosts": [
+          "rtb.gumgum.com",
+          "usersync.gumgum.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb.gumgum.com/usync/13160",
+          "https://usersync.gumgum.com/usersync",
+          "https://rtb.gumgum.com/usersync"
+        ],
+        "cookies": [
+          "vst"
+        ]
+      },
+      {
+        "domain": "the-ozone-project.com",
+        "owner": "The Ozone Project",
+        "owner_id": "The Ozone Project",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00712,
+        "fingerprinting": 2,
+        "n_requests": 37,
+        "hosts": [
+          "prebid.the-ozone-project.com",
+          "elb.the-ozone-project.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "document",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid.the-ozone-project.com/hw2/OZONEBBC4784/1500000107/current/ozpb.min.js",
+          "https://prebid.the-ozone-project.com/hw2/OZONEBBC4784/1500000107/current/adUnits.min.js",
+          "https://prebid.the-ozone-project.com/hw2/OZONEBBC4784/1500000107/current/customized_plugin.js"
+        ],
+        "cookies": [
+          "ozone_uid",
+          "uids"
+        ]
+      },
+      {
+        "domain": "seedtag.com",
+        "owner": "SEEDTAG ADVERTISING",
+        "owner_id": "SEEDTAG ADVERTISING S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0346,
+        "fingerprinting": 1,
+        "n_requests": 31,
+        "hosts": [
+          "s.seedtag.com",
+          "cs.seedtag.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://s.seedtag.com/cs/cookiesync/google",
+          "https://s.seedtag.com/cs/cookiesync/prebid",
+          "https://cs.seedtag.com/cs.html"
+        ],
+        "cookies": [
+          "st_uid",
+          "st_usi",
+          "st_par",
+          "st_cs",
+          "st_csd"
+        ]
+      },
+      {
+        "domain": "yellowblue.io",
+        "owner": "Unity (ironSource)",
+        "owner_id": "Unity Software Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0243,
+        "fingerprinting": 0,
+        "n_requests": 29,
+        "hosts": [
+          "pbs-cs.yellowblue.io",
+          "cs.yellowblue.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://pbs-cs.yellowblue.io/pbs-iframe",
+          "https://cs.yellowblue.io/cs"
+        ],
+        "cookies": [
+          "wrvUserID"
+        ]
+      },
+      {
+        "domain": "cxense.com",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00369,
+        "fingerprinting": 2,
+        "n_requests": 28,
+        "hosts": [
+          "cdn.cxense.com",
+          "id.cxense.com",
+          "comcluster.cxense.com",
+          "stats-collector.cxense.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.cxense.com/ari.js",
+          "https://cdn.cxense.com/cx.cce.js",
+          "https://cdn.cxense.com/cx.js"
+        ],
+        "cookies": [
+          "gckp"
+        ]
+      },
+      {
+        "domain": "privacy-mgmt.com",
+        "owner": "Sourcepoint",
+        "owner_id": "Sourcepoint Technologies Inc",
+        "categories": [
+          "Consent Management Platform"
+        ],
+        "purposes": [],
+        "prevalence": 0.00729,
+        "fingerprinting": 1,
+        "n_requests": 28,
+        "hosts": [
+          "cdn.privacy-mgmt.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js",
+          "https://cdn.privacy-mgmt.com/unified/4.42.0/gdpr-tcf.e7290277d588e0de9bb9.bundle.js",
+          "https://cdn.privacy-mgmt.com/unified/4.42.0/usnat-gpp.1af7b0a971740919848e.bundle.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "bidswitch.net",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.061,
+        "fingerprinting": 0,
+        "n_requests": 27,
+        "hosts": [
+          "x.bidswitch.net",
+          "r.bidswitch.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://x.bidswitch.net/sync",
+          "https://x.bidswitch.net/ul_cb/sync",
+          "https://r.bidswitch.net/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "google_push"
+        ]
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 25,
+        "hosts": [
+          "www.google.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "fetch",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.google.com/rmkt/collect/417091839/",
+          "https://www.google.com/ccm/collect",
+          "https://www.google.com/pagead/1p-user-list/417091839/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 23,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "dv.tech",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0087,
+        "fingerprinting": 3,
+        "n_requests": 23,
+        "hosts": [
+          "vtrk.dv.tech",
+          "maestro-ue1.tps.dv.tech"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://vtrk.dv.tech/",
+          "https://maestro-ue1.tps.dv.tech/event.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "piano.io",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00447,
+        "fingerprinting": 2,
+        "n_requests": 23,
+        "hosts": [
+          "c2-eu.piano.io",
+          "buy-eu.piano.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "xhr",
+          "document",
+          "stylesheet",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://c2-eu.piano.io/xbuilder/experience/execute",
+          "https://buy-eu.piano.io/checkout/offer/show",
+          "https://buy-eu.piano.io/ng/common/pn-spinner/pn-spinner.css"
+        ],
+        "cookies": [
+          "__cf_bm",
+          "ch_sid",
+          "LANG"
+        ]
+      },
+      {
+        "domain": "cloudflare.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.256,
+        "fingerprinting": 2,
+        "n_requests": 22,
+        "hosts": [
+          "cdnjs.cloudflare.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+          "https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js",
+          "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular.min.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 19,
+        "hosts": [
+          "ib.adnxs.com",
+          "secure.adnxs.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "xhr",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/getuidj",
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/bounce"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "anj"
+        ]
+      },
+      {
+        "domain": "dotomi.com",
+        "owner": "Conversant",
+        "owner_id": "Conversant LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0468,
+        "fingerprinting": 1,
+        "n_requests": 18,
+        "hosts": [
+          "dclk-match.dotomi.com",
+          "gumgum-match.dotomi.com",
+          "prebid-match.dotomi.com",
+          "beachfront-match.dotomi.com",
+          "pubmatic-match.dotomi.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://dclk-match.dotomi.com/match/bounce/current",
+          "https://gumgum-match.dotomi.com/match/bounce/current",
+          "https://prebid-match.dotomi.com/match/bounce/current"
+        ],
+        "cookies": [
+          "DotomiTest"
+        ]
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 17,
+        "hosts": [
+          "match.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.adsrvr.org/track/cmf/generic",
+          "https://match.adsrvr.org/track/cmb/generic",
+          "https://match.adsrvr.org/track/cmf/rubicon"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ]
+      },
+      {
+        "domain": "id5-sync.com",
+        "owner": "ID5",
+        "owner_id": "ID5 Technology Ltd",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0865,
+        "fingerprinting": 2,
+        "n_requests": 16,
+        "hosts": [
+          "cdn.id5-sync.com",
+          "id5-sync.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.id5-sync.com/api/1.0/id5-api.js",
+          "https://id5-sync.com/bounce",
+          "https://id5-sync.com/gm/v3"
+        ],
+        "cookies": [
+          "id5",
+          "3pi"
+        ]
+      },
+      {
+        "domain": "2mdn.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0506,
+        "fingerprinting": 2,
+        "n_requests": 15,
+        "hosts": [
+          "s0.2mdn.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://s0.2mdn.net/879366/express_html_inpage_rendering_lib_200_287.js",
+          "https://s0.2mdn.net/sadbundle/13127107759252228603/index.html",
+          "https://s0.2mdn.net/sadbundle/13127107759252228603/images/c4fd810836697e7c54336438881a7e0d.svg"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "openx.net",
+        "owner": "OpenX",
+        "owner_id": "OpenX Technologies Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0883,
+        "fingerprinting": 0,
+        "n_requests": 15,
+        "hosts": [
+          "us-u.openx.net",
+          "u.openx.net",
+          "rtb.openx.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://us-u.openx.net/w/1.0/cm",
+          "https://u.openx.net/w/1.0/cm",
+          "https://rtb.openx.net/sync/prebid"
+        ],
+        "cookies": [
+          "i",
+          "pd"
+        ]
+      },
+      {
+        "domain": "mparticle.com",
+        "owner": "mParticle",
+        "owner_id": "mParticle, Inc",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00179,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "jssdkcdns.mparticle.com",
+          "identity.mparticle.com",
+          "jssdks.mparticle.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://jssdkcdns.mparticle.com/JS/v2/eu1-ef76cdfb8673b34095fff2156cdfa7d8/config",
+          "https://identity.mparticle.com/v1/identify",
+          "https://jssdks.mparticle.com/v1/JS/eu1-ef76cdfb8673b34095fff2156cdfa7d8/Forwarding"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "optimizely.com",
+        "owner": "Optimizely",
+        "owner_id": "Optimizely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00673,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "cdn.optimizely.com",
+          "a4621041136.cdn.optimizely.com",
+          "logx.optimizely.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://cdn.optimizely.com/datafiles/Au22auYqZXzjcyGBqtzfa.json",
+          "https://cdn.optimizely.com/public/4621041136/s/bbcx_prod.js",
+          "https://cdn.optimizely.com/datafiles/Y67aV8AjKqtntTQvKqk1A.json"
+        ],
+        "cookies": [
+          "https://www.bbc.com_oeu1797040272930r0.7766469300409884$$27302320011$$session_state"
+        ]
+      },
+      {
+        "domain": "yahoo.com",
+        "owner": "Verizon Media",
+        "owner_id": "Yahoo Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Federated Login"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0867,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "ups.analytics.yahoo.com",
+          "cms.analytics.yahoo.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ups.analytics.yahoo.com/ups/58933/cms",
+          "https://ups.analytics.yahoo.com/ups/58935/cms",
+          "https://ups.analytics.yahoo.com/ups/58912/cms"
+        ],
+        "cookies": [
+          "A3",
+          "IDSYNC"
+        ]
+      },
+      {
+        "domain": "1rx.io",
+        "owner": "RhythmOne",
+        "owner_id": "RhythmOne",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0445,
+        "fingerprinting": 0,
+        "n_requests": 13,
+        "hosts": [
+          "sync.1rx.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.1rx.io/usersync2/rmpssp",
+          "https://sync.1rx.io/usersync/turn/7140852271114810485",
+          "https://sync.1rx.io/usersync/tradedesk/f4ceddb7-dee1-4e03-be6b-1b8e9af7b07b"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "fwmrm.net",
+        "owner": "FreeWheel",
+        "owner_id": "FreeWheel",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0277,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "user-sync.fwmrm.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://user-sync.fwmrm.net/ad/u"
+        ],
+        "cookies": [
+          "_uid",
+          "dsp_64",
+          "dsp_22",
+          "dsp_4",
+          "dsp_97",
+          "dsp_20",
+          "dsp_43",
+          "dsp_79",
+          "dsp_55",
+          "dsp_71"
+        ]
+      },
+      {
+        "domain": "smartadserver.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0675,
+        "fingerprinting": 1,
+        "n_requests": 13,
+        "hosts": [
+          "ssbsync.smartadserver.com",
+          "ssbsync-global.smartadserver.com",
+          "csync.smartadserver.com",
+          "sync.smartadserver.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://ssbsync.smartadserver.com/api/sync",
+          "https://ssbsync-global.smartadserver.com/api/sync",
+          "https://csync.smartadserver.com/rtb/csync/CookieSync.html"
+        ],
+        "cookies": [
+          "pid",
+          "TestIfCookieP",
+          "pbw"
+        ]
+      },
+      {
+        "domain": "a-mo.net",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0377,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "prebid.a-mo.net",
+          "sync.a-mo.net",
+          "use3-sync.a-mo.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://prebid.a-mo.net/cchain/0",
+          "https://sync.a-mo.net/getuid",
+          "https://use3-sync.a-mo.net/setuid"
+        ],
+        "cookies": [
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2",
+          "_sv3_7",
+          "p_sv3_7",
+          "_sv3_17",
+          "p_sv3_17",
+          "_sv3_0",
+          "p_sv3_0",
+          "_sv3_3",
+          "p_sv3_3",
+          "_sv3_13",
+          "p_sv3_13",
+          "_sv3_11",
+          "p_sv3_11",
+          "_sv3_4",
+          "p_sv3_4",
+          "_sv3_6",
+          "p_sv3_6",
+          "_sv3_8",
+          "p_sv3_8",
+          "_sv3_14",
+          "p_sv3_14"
+        ]
+      },
+      {
+        "domain": "secretivesponge.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 2.75e-05,
+        "fingerprinting": 2,
+        "n_requests": 12,
+        "hosts": [
+          "secretivesponge.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://secretivesponge.com/dist/qiwf1_xzb1hv6.module.js",
+          "https://secretivesponge.com/r1jg3ph/zd035s716en6lj06mk"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "semasio.net",
+        "owner": "Semasio",
+        "owner_id": "Semasio GmbH",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0061,
+        "fingerprinting": 0,
+        "n_requests": 12,
+        "hosts": [
+          "uipglob.semasio.net",
+          "sg.semasio.net",
+          "su.semasio.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://uipglob.semasio.net/pubmatic/1/info",
+          "https://uipglob.semasio.net/pubmatic/1/info2",
+          "https://sg.semasio.net/sync/1/15927723"
+        ],
+        "cookies": [
+          "SEUNCY"
+        ]
+      },
+      {
+        "domain": "undertone.com",
+        "owner": "Undertone Networks",
+        "owner_id": "Undertone Networks",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0168,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "cdn.undertone.com",
+          "ads.undertone.com",
+          "usr.undertone.com",
+          "evt.undertone.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.undertone.com/js/ajs.js",
+          "https://ads.undertone.com/dj",
+          "https://cdn.undertone.com/js/usersync.html"
+        ],
+        "cookies": [
+          "vdz_sync",
+          "UTID",
+          "UTID_ENC",
+          "UID_EXT_46"
+        ]
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 11,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check",
+          "https://pixel.tapad.com/idsync/ex/push"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ]
+      },
+      {
+        "domain": "adform.net",
+        "owner": "Adform",
+        "owner_id": "Adform A/S",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 2,
+        "n_requests": 10,
+        "hosts": [
+          "c1.adform.net",
+          "cm.adform.net",
+          "track.adform.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://c1.adform.net/serving/cookie/match",
+          "https://c1.adform.net/serving/cookie/match/",
+          "https://cm.adform.net/cookie"
+        ],
+        "cookies": [
+          "C",
+          "uid"
+        ]
+      },
+      {
+        "domain": "bidr.io",
+        "owner": "Beeswax",
+        "owner_id": "Beeswax",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0543,
+        "fingerprinting": 0,
+        "n_requests": 10,
+        "hosts": [
+          "match.prod.bidr.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.prod.bidr.io/cookie-sync/id5",
+          "https://match.prod.bidr.io/cookie-sync/gum",
+          "https://match.prod.bidr.io/cookie-sync/rp"
+        ],
+        "cookies": [
+          "bito",
+          "bitoIsSecure"
+        ]
+      },
+      {
+        "domain": "googleadservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0607,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "www.googleadservices.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.googleadservices.com/pagead/conversion/417091839/",
+          "https://www.googleadservices.com/ccm/conversion/417091839/"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ]
+      },
+      {
+        "domain": "mfadsrvr.com",
+        "owner": "IPONWEB",
+        "owner_id": "IPONWEB GmbH",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0226,
+        "fingerprinting": 1,
+        "n_requests": 9,
+        "hosts": [
+          "rtb.mfadsrvr.com",
+          "rtb-use.mfadsrvr.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.mfadsrvr.com/sync",
+          "https://rtb.mfadsrvr.com/ul_cb/sync",
+          "https://rtb-use.mfadsrvr.com/sync"
+        ],
+        "cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ]
+      },
+      {
+        "domain": "contextweb.com",
+        "owner": "Pulsepoint",
+        "owner_id": "Pulsepoint, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "bh.contextweb.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://bh.contextweb.com/bh/rtset"
+        ],
+        "cookies": [
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part"
+        ]
+      },
+      {
+        "domain": "opera.com",
+        "owner": "Opera Software",
+        "owner_id": "Opera Software AS",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0324,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "t.adx.opera.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://t.adx.opera.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "360yield.com",
+        "owner": "Improve Digital",
+        "owner_id": "Improve Digital BV",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0428,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "ice.360yield.com",
+          "ad.360yield.com",
+          "dsp.360yield.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ice.360yield.com/match",
+          "https://ice.360yield.com/ul_cb/match",
+          "https://ad.360yield.com/server_match"
+        ],
+        "cookies": [
+          "tuuid",
+          "tuuid_lu",
+          "um",
+          "umeh",
+          "receive-cookie-deprecation"
+        ]
+      },
+      {
+        "domain": "admanmedia.com",
+        "owner": "ADman Media",
+        "owner_id": "ADman Media",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0343,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "cs.admanmedia.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://cs.admanmedia.com/73c1e1bfc3bde354d60b80e601ae3914.gif",
+          "https://cs.admanmedia.com/77bb8e39d66271fda1db01d45766b9d9.gif",
+          "https://cs.admanmedia.com/45f6616f8301569fb3628edffa5edae8.gif"
+        ],
+        "cookies": [
+          "admtr",
+          "ac_r"
+        ]
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 7,
+        "hosts": [
+          "dsum-sec.casalemedia.com",
+          "ssum.casalemedia.com",
+          "ssum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://dsum-sec.casalemedia.com/rrum",
+          "https://dsum-sec.casalemedia.com/rum",
+          "https://ssum.casalemedia.com/usermatchredir"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ]
+      },
+      {
+        "domain": "creativecdn.com",
+        "owner": "RTB House",
+        "owner_id": "RTB House S.A.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0616,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "creativecdn.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://creativecdn.com/cm-notify"
+        ],
+        "cookies": [
+          "g",
+          "ts"
+        ]
+      },
+      {
+        "domain": "stackadapt.com",
+        "owner": "Collective Roll",
+        "owner_id": "Collective Roll",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0645,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "sync.srv.stackadapt.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.srv.stackadapt.com/sync"
+        ],
+        "cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ]
+      },
+      {
+        "domain": "webcontentassessor.com",
+        "owner": "The Media Trust",
+        "owner_id": "TMT Digital Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00789,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "scripts.webcontentassessor.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://scripts.webcontentassessor.com/scripts/64ca3dfd44dd68a629e2e51a27e7ccd960974b5961e4ca2897139d14bf10be8b",
+          "https://scripts.webcontentassessor.com/scripts/727d9b43a076aa925788e8b215b1d39a710cbe7ace5268ab65490af6db50168b"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "yieldmo.com",
+        "owner": "YieldMo",
+        "owner_id": "YieldMo, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0341,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "sync-amz.ads.yieldmo.com",
+          "ads.yieldmo.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://sync-amz.ads.yieldmo.com/tamptsync",
+          "https://ads.yieldmo.com/v000/sync",
+          "https://ads.yieldmo.com/pbsync"
+        ],
+        "cookies": [
+          "yieldmo_id",
+          "re_sync"
+        ]
+      },
+      {
+        "domain": "3lift.com",
+        "owner": "TripleLift",
+        "owner_id": "TripleLift",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0685,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "eb2.3lift.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://eb2.3lift.com/getuid",
+          "https://eb2.3lift.com/ebda"
+        ],
+        "cookies": [
+          "tluid"
+        ]
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "i.liadm.com",
+          "i6.liadm.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://i.liadm.com/s/93016",
+          "https://i6.liadm.com/s/93016",
+          "https://i.liadm.com/s/60909"
+        ],
+        "cookies": [
+          "_li_ss",
+          "lidid"
+        ]
+      },
+      {
+        "domain": "lijit.com",
+        "owner": "Sovrn Holdings",
+        "owner_id": "Sovrn Holdings",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0522,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "bb.lijit.com",
+          "ce.lijit.com",
+          "ap.lijit.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://bb.lijit.com/dsp/google/pixelmatch",
+          "https://ce.lijit.com/merge",
+          "https://ap.lijit.com/pixel"
+        ],
+        "cookies": [
+          "ljt_reader"
+        ]
+      },
+      {
+        "domain": "rlcdn.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0979,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "check.analytics.rlcdn.com",
+          "id.rlcdn.com",
+          "idsync.rlcdn.com",
+          "api.rlcdn.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://check.analytics.rlcdn.com/check/14523",
+          "https://id.rlcdn.com/709414.gif",
+          "https://idsync.rlcdn.com/403716.gif"
+        ],
+        "cookies": [
+          "rlas3",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "unrulymedia.com",
+        "owner": "Unruly Group",
+        "owner_id": "Unruly Group Limited",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0338,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "sync.targeting.unrulymedia.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.targeting.unrulymedia.com/csync/RX-9c9278de-d33a-4f6c-88d3-fcba74fc2239-005"
+        ],
+        "cookies": [
+          "_rxuuid"
+        ]
+      },
+      {
+        "domain": "cognitivlabs.com",
+        "owner": "Cognitiv",
+        "owner_id": "Cognitiv Corp.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0081,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "beacon.lynx.cognitivlabs.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://beacon.lynx.cognitivlabs.com/adx.gif",
+          "https://beacon.lynx.cognitivlabs.com/resume",
+          "https://beacon.lynx.cognitivlabs.com/pbmtc.gif"
+        ],
+        "cookies": [
+          "UID",
+          "ss"
+        ]
+      },
+      {
+        "domain": "criteo.com",
+        "owner": "Criteo",
+        "owner_id": "Criteo SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.102,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "dis.criteo.com",
+          "ssp-sync.criteo.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://dis.criteo.com/dis/usersync.aspx",
+          "https://ssp-sync.criteo.com/user-sync/redirect",
+          "https://ssp-sync.criteo.com/user-sync/match"
+        ],
+        "cookies": [
+          "uid",
+          "cto_bundle"
+        ]
+      },
+      {
+        "domain": "dotmetrics.net",
+        "owner": "Dotmetrics",
+        "owner_id": "Dotmetrics",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00222,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "uk-script.dotmetrics.net",
+          "rm-script.dotmetrics.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://uk-script.dotmetrics.net/door.js",
+          "https://uk-script.dotmetrics.net/hit.gif",
+          "https://rm-script.dotmetrics.net/hit.gif"
+        ],
+        "cookies": [
+          "DotMetrics.DeviceKey",
+          "DotMetrics.UniqueUserIdentityCookie"
+        ]
+      },
+      {
+        "domain": "edigitalsurvey.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 5,
+        "hosts": [
+          "edigitalsurvey.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://edigitalsurvey.com/l.php",
+          "https://edigitalsurvey.com/log.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imrworldwide.com",
+        "owner": "The Nielsen Company",
+        "owner_id": "The Nielsen Company",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0237,
+        "fingerprinting": 1,
+        "n_requests": 5,
+        "hosts": [
+          "secure-us.imrworldwide.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://secure-us.imrworldwide.com/cgi-bin/m"
+        ],
+        "cookies": [
+          "IMRID"
+        ]
+      },
+      {
+        "domain": "loopme.me",
+        "owner": "Brightcom",
+        "owner_id": "Online Media Solutions Ltd. dba Brightcom",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0379,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "csync.loopme.me"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.loopme.me/"
+        ],
+        "cookies": [
+          "viewer_token"
+        ]
+      },
+      {
+        "domain": "chartbeat.com",
+        "owner": "Chartbeat",
+        "owner_id": "Chartbeat",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0102,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "static.chartbeat.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.chartbeat.com/js/chartbeat.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "chartbeat.net",
+        "owner": "Chartbeat",
+        "owner_id": "Chartbeat",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00992,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "ping.chartbeat.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ping.chartbeat.net/ping"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "deepintent.com",
+        "owner": "DeepIntent",
+        "owner_id": "DeepIntent Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "match.deepintent.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.deepintent.com/usersync/142",
+          "https://match.deepintent.com/usersync/141",
+          "https://match.deepintent.com/usersync/154"
+        ],
+        "cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ]
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=152416&dpuuid=blk5l56srt235sqatoia52ufu",
+          "https://dpm.demdex.net/demconf.jpg",
+          "https://dpm.demdex.net/ibs:dpid=19566&dpuuid=3571D8ED-04D0-4066-8D89-192B4B0AD2B3"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ]
+      },
+      {
+        "domain": "everesttech.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "sync-tm.everesttech.net",
+          "rtd-tm.everesttech.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://sync-tm.everesttech.net/upi/pid/URnmbSKM",
+          "https://sync-tm.everesttech.net/ct/upi/pid/URnmbSKM",
+          "https://rtd-tm.everesttech.net/upi/pid/dm4ha19W"
+        ],
+        "cookies": [
+          "everest_g_v2"
+        ]
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "www.gstatic.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.gstatic.com/mysidia/1a6c8d76751db1ca6b691968c556700c.js",
+          "https://www.gstatic.com/mysidia/d1e56b3a1c0b70b35ecbe765aa7dcc7e.js",
+          "https://www.gstatic.com/mysidia/c7399d6d44329f7d36fd0d9b44445e80.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ipredictive.com",
+        "owner": "Adelphic",
+        "owner_id": "Adelphic, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0389,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "sync.ipredictive.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.ipredictive.com/d/sync/cookie/generic"
+        ],
+        "cookies": [
+          "cu"
+        ]
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "px.ads.linkedin.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/setuid",
+          "https://px.ads.linkedin.com/db_sync"
+        ],
+        "cookies": [
+          "bcookie",
+          "lidc",
+          "__cf_bm",
+          "li_sugr"
+        ]
+      },
+      {
+        "domain": "outbrain.com",
+        "owner": "Outbrain",
+        "owner_id": "Outbrain",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0361,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "b1sync.outbrain.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b1sync.outbrain.com/usersync/googleadx/",
+          "https://b1sync.outbrain.com/usersync/gumgum/",
+          "https://b1sync.outbrain.com/usersync/seedtag"
+        ],
+        "cookies": [
+          "obuid"
+        ]
+      },
+      {
+        "domain": "pmbmonetize.live",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0108,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "sync.pmbmonetize.live"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.pmbmonetize.live/psync"
+        ],
+        "cookies": [
+          "s-249",
+          "xeadiu",
+          "s-219"
+        ]
+      },
+      {
+        "domain": "rfihub.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0431,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "a.rfihub.com",
+          "p.rfihub.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://a.rfihub.com/cm",
+          "https://p.rfihub.com/cm"
+        ],
+        "cookies": [
+          "eud",
+          "rud",
+          "ruds",
+          "euds"
+        ]
+      },
+      {
+        "domain": "sitescout.com",
+        "owner": "Centro",
+        "owner_id": "Centro, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "pixel-sync.sitescout.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel-sync.sitescout.com/dmp/pixelSync"
+        ],
+        "cookies": [
+          "ssi",
+          "_ssuma"
+        ]
+      },
+      {
+        "domain": "tinypass.com",
+        "owner": "Piano Software",
+        "owner_id": "Piano Software",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "SSO",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00283,
+        "fingerprinting": 3,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.tinypass.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.tinypass.com/api/tinypass.min.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ]
+      },
+      {
+        "domain": "adentifi.com",
+        "owner": "AdTheorent",
+        "owner_id": "AdTheorent Inc",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "rtb.adentifi.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://rtb.adentifi.com/CookieSyncAdX",
+          "https://rtb.adentifi.com/CookieSyncPubMatic&gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid="
+        ],
+        "cookies": [
+          "adtheorent[cuid]"
+        ]
+      },
+      {
+        "domain": "cootlogix.com",
+        "owner": "Vidazoo",
+        "owner_id": "Vidazoo Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "sync.cootlogix.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.cootlogix.com/api/user/image/55537adc33d1b40300987e8e",
+          "https://sync.cootlogix.com/api/cookie"
+        ],
+        "cookies": [
+          "vdz_sync"
+        ]
+      },
+      {
+        "domain": "crwdcntrl.net",
+        "owner": "Lotame Solutions",
+        "owner_id": "Lotame Solutions, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0868,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sync.crwdcntrl.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.crwdcntrl.net/qmap"
+        ],
+        "cookies": [
+          "_cc_dc",
+          "_cc_id"
+        ]
+      },
+      {
+        "domain": "disqus.com",
+        "owner": "Disqus",
+        "owner_id": "Disqus, Inc.",
+        "categories": [
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment"
+        ],
+        "purposes": [],
+        "prevalence": 0.0211,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "ssp.disqus.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ssp.disqus.com/redirectuser",
+          "https://ssp.disqus.com/match"
+        ],
+        "cookies": [
+          "zeta-ssp-user-id"
+        ]
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "id5-tech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0513,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "analytics.id5-tech.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://analytics.id5-tech.io/v1/config/id5-api-js/2010"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "inmobi.com",
+        "owner": "InMobi",
+        "owner_id": "InMobi Pte Ltd",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0364,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "mweb.ck.inmobi.com",
+          "sync.inmobi.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://mweb.ck.inmobi.com/sync/3",
+          "https://sync.inmobi.com/prebid",
+          "https://sync.inmobi.com/sync"
+        ],
+        "cookies": [
+          "idsp_c"
+        ]
+      },
+      {
+        "domain": "media.net",
+        "owner": "Media.net Advertising",
+        "owner_id": "Media.net Advertising FZ-LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0505,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "hbx.media.net",
+          "cs.media.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://hbx.media.net/cksync.php",
+          "https://cs.media.net/cksync"
+        ],
+        "cookies": [
+          "visitor-id",
+          "data-pbs"
+        ]
+      },
+      {
+        "domain": "onaudience.com",
+        "owner": "OnAudience",
+        "owner_id": "OnAudience Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0109,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pixel.onaudience.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixel.onaudience.com/"
+        ],
+        "cookies": [
+          "cookie",
+          "done_redirects252",
+          "done_redirects297",
+          "done_redirects271"
+        ]
+      },
+      {
+        "domain": "quantserve.com",
+        "owner": "Quantcast",
+        "owner_id": "Quantcast Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0376,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "cms.quantserve.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://cms.quantserve.com/pixel/p-zLwwakwy-hZw3.gif",
+          "https://cms.quantserve.com/pixel/p-5aWVS_roA1dVM.gif"
+        ],
+        "cookies": [
+          "mc",
+          "sp"
+        ]
+      },
+      {
+        "domain": "simpli.fi",
+        "owner": "Simplifi Holdings",
+        "owner_id": "Simplifi Holdings Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0411,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "um.simpli.fi"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://um.simpli.fi/gp_match",
+          "https://um.simpli.fi/bidswitch",
+          "https://um.simpli.fi/pubmatic"
+        ],
+        "cookies": [
+          "suid"
+        ]
+      },
+      {
+        "domain": "speedcurve.com",
+        "owner": "SpeedCurve",
+        "owner_id": "SpeedCurve Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0015,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "cdn.speedcurve.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.speedcurve.com/js/lux.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sportradarserving.com",
+        "owner": "Sportradar",
+        "owner_id": "Sportradar AG",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00474,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "a.sportradarserving.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.sportradarserving.com/sync",
+          "https://a.sportradarserving.com/ul_cb/sync"
+        ],
+        "cookies": [
+          "zuuid",
+          "c",
+          "zuuid_lu",
+          "zuuid_k",
+          "zuuid_k_lu"
+        ]
+      },
+      {
+        "domain": "temu.com",
+        "owner": "Pinduoduo",
+        "owner_id": "Pinduoduo Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0226,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "www.temu.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.temu.com/api/adx/cm/pixel",
+          "https://www.temu.com/api/adx/cm/pixel-pubmatic"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "tribalfusion.com",
+        "owner": "Exponential Interactive",
+        "owner_id": "Exponential Interactive Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00972,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "a.tribalfusion.com",
+          "s.tribalfusion.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://a.tribalfusion.com/i.match",
+          "https://s.tribalfusion.com/z/i.match"
+        ],
+        "cookies": [
+          "ANON_ID"
+        ]
+      },
+      {
+        "domain": "turn.com",
+        "owner": "Amobee",
+        "owner_id": "Amobee, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0513,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "ad.turn.com",
+          "d.turn.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ad.turn.com/r/cs",
+          "https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMjg1MjQ0NjQvdC8w/url/https%3A%2F%2Fsu.semasio.net%2Fsync%2F1%2F9732522%3FsExtCookieId%3D%24!%7BTURN_UUID%7D%26sInitiator%3Dinternal&gdpr=0&gdpr_consent="
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "a-mx.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.018,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "id.a-mx.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://id.a-mx.com/u",
+          "https://id.a-mx.com/sync"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "eu-1-id5-sync.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0699,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "lbs.eu-1-id5-sync.com",
+          "lb.eu-1-id5-sync.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://lbs.eu-1-id5-sync.com/lbs/v1",
+          "https://lb.eu-1-id5-sync.com/lb/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "imasdk.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.0427,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "imasdk.googleapis.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+          "https://imasdk.googleapis.com/js/core/bridge3.802.1_en.html"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "ingage.tech",
+        "owner": "Insticator",
+        "owner_id": "Insticator",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0269,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.ingage.tech"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.ingage.tech/"
+        ],
+        "cookies": [
+          "instUid"
+        ]
+      },
+      {
+        "domain": "intentiq.com",
+        "owner": "Almondnet Group",
+        "owner_id": "Almondnet Group",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0306,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.intentiq.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet"
+        ],
+        "cookies": [
+          "intentIQCDate",
+          "IQver",
+          "intentIQ",
+          "IQPData"
+        ]
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "socialcanvas-cdn.kargo.com",
+          "crb.kargo.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://socialcanvas-cdn.kargo.com/js/rh.min.js",
+          "https://crb.kargo.com/api/v1/dsync/PrebidServer"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mathtag.com",
+        "owner": "MediaMath",
+        "owner_id": "MediaMath, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0155,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.mathtag.com",
+          "pixel.mathtag.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.mathtag.com/sync/img",
+          "https://pixel.mathtag.com/sync/img"
+        ],
+        "cookies": [
+          "uuid"
+        ]
+      },
+      {
+        "domain": "mxptint.net",
+        "owner": "Valassis Digital",
+        "owner_id": "Valassis Digital",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00326,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "pmp.mxptint.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pmp.mxptint.net/sn.ashx"
+        ],
+        "cookies": [
+          "mxpim"
+        ]
+      },
+      {
+        "domain": "pippio.com",
+        "owner": "LiveRamp",
+        "owner_id": "LiveRamp Holdings, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0403,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pippio.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pippio.com/api/sync"
+        ],
+        "cookies": [
+          "did",
+          "didts",
+          "nnls",
+          "pxrc"
+        ]
+      },
+      {
+        "domain": "plusoneads.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00793,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.plusoneads.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.plusoneads.com/sync/out/adaptmx",
+          "https://sync.plusoneads.com/sync/in"
+        ],
+        "cookies": [
+          "rxs_p_adaptmx",
+          "rxs_b_mediaforce",
+          "rxid"
+        ]
+      },
+      {
+        "domain": "presage.io",
+        "owner": "Ogury",
+        "owner_id": "Ogury Limited",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0253,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "ms-cookie-sync.presage.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ms-cookie-sync.presage.io/user-sync"
+        ],
+        "cookies": [
+          "presage-ssp"
+        ]
+      },
+      {
+        "domain": "rezync.com",
+        "owner": "Zeta Global",
+        "owner_id": "Zeta Global",
+        "categories": [
+          "Ad Motivated Tracking"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0201,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "live.rezync.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://live.rezync.com/sync",
+          "https://live.rezync.com/pixel"
+        ],
+        "cookies": [
+          "zync-uuid",
+          "sd-session-id"
+        ]
+      },
+      {
+        "domain": "sharethrough.com",
+        "owner": "Sharethrough",
+        "owner_id": "Sharethrough, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0278,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "match.sharethrough.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://match.sharethrough.com/sync/v1",
+          "https://match.sharethrough.com/universal/v1"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "sonobi.com",
+        "owner": "Sonobi",
+        "owner_id": "Sonobi, Inc",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0371,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "sync.go.sonobi.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.go.sonobi.com/us"
+        ],
+        "cookies": [
+          "__uis",
+          "HAPLB8G"
+        ]
+      },
+      {
+        "domain": "teads.tv",
+        "owner": "Teads",
+        "owner_id": "Teads ( Luxenbourg ) SA",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.038,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "sync.teads.tv"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.teads.tv/um",
+          "https://sync.teads.tv/um/report"
+        ],
+        "cookies": [
+          "tt_viewer"
+        ]
+      },
+      {
+        "domain": "trustedstack.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0243,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "hb.trustedstack.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://hb.trustedstack.com/cksync.php"
+        ],
+        "cookies": [
+          "visitor-id"
+        ]
+      },
+      {
+        "domain": "voisetech.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 3.43e-05,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "rtb2-useast.voisetech.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://rtb2-useast.voisetech.com/sync"
+        ],
+        "cookies": [
+          "ADK_EX_1215",
+          "ADKUID"
+        ]
+      },
+      {
+        "domain": "33across.com",
+        "owner": "33Across",
+        "owner_id": "33Across, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0573,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ssc-cms.33across.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssc-cms.33across.com/ps/"
+        ],
+        "cookies": [
+          "33x_ps"
+        ]
+      },
+      {
+        "domain": "4dex.io",
+        "owner": "Adagio",
+        "owner_id": "Adagio",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00987,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "u.4dex.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://u.4dex.io/ob/usync"
+        ],
+        "cookies": [
+          "uids"
+        ]
+      },
+      {
+        "domain": "adkernel.com",
+        "owner": "Adkernel",
+        "owner_id": "Adkernel, LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0111,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "dsp.adkernel.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://dsp.adkernel.com/adkuid"
+        ],
+        "cookies": [
+          "ADKUID"
+        ]
+      },
+      {
+        "domain": "adroll.com",
+        "owner": "AdRoll",
+        "owner_id": "AdRoll, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.013,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "d.adroll.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://d.adroll.com/cm/b/tp_out"
+        ],
+        "cookies": [
+          "__adroll",
+          "receive-cookie-deprecation",
+          "__adroll_shared"
+        ]
+      },
+      {
+        "domain": "adserv-us.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00123,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "us.adserv-us.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us.adserv-us.com/google/cookie-match"
+        ],
+        "cookies": [
+          "__Host-ob-bb4e9c959996bf88e2d4cb0cf9815283"
+        ]
+      },
+      {
+        "domain": "agkn.com",
+        "owner": "TransUnion",
+        "owner_id": "TransUnion LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0393,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "aa.agkn.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://aa.agkn.com/adscores/g.pixel"
+        ],
+        "cookies": [
+          "ab"
+        ]
+      },
+      {
+        "domain": "amxrtb.com",
+        "owner": "Monet Engine",
+        "owner_id": "Monet Engine Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.016,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "a.amxrtb.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://a.amxrtb.com/js/cframe.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "appier.net",
+        "owner": "Appier",
+        "owner_id": "Appier Group, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00741,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "a.c.appier.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://a.c.appier.net/gcm"
+        ],
+        "cookies": [
+          "_auid"
+        ]
+      },
+      {
+        "domain": "applovin.com",
+        "owner": "AppLovin",
+        "owner_id": "AppLovin Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0123,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "b.applovin.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://b.applovin.com/v1/gcm/push"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "blismedia.com",
+        "owner": "Blis",
+        "owner_id": "Blis Global Ltd",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0235,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "tr.blismedia.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tr.blismedia.com/v1/api/sync/AdxPixel"
+        ],
+        "cookies": [
+          "b"
+        ]
+      },
+      {
+        "domain": "ck-ie.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0114,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "us.ck-ie.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://us.ck-ie.com/sdtg17938035154690.gif"
+        ],
+        "cookies": [
+          "CID"
+        ]
+      },
+      {
+        "domain": "cloudflareinsights.com",
+        "owner": "Cloudflare",
+        "owner_id": "Cloudflare, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.216,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "static.cloudflareinsights.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "connatix.com",
+        "owner": "Connatix",
+        "owner_id": "Connatix",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0129,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "capi.connatix.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://capi.connatix.com/us/pixel"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "copper6.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0128,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "csync.copper6.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://csync.copper6.com/b270b22cf383d513e731f1083d082c53.gif"
+        ],
+        "cookies": [
+          "copr_key",
+          "copr_red"
+        ]
+      },
+      {
+        "domain": "digitalaudience.io",
+        "owner": "Social Audience",
+        "owner_id": "Social Audience B.V.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00349,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "target.digitalaudience.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://target.digitalaudience.io/bakery/sync/g"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "flashtalking.com",
+        "owner": "Mediaocean",
+        "owner_id": "Mediaocean LLC",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00893,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "servedby.flashtalking.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://servedby.flashtalking.com/imp/1/302271;11224230;201;pixel;BBC;InternationalBBCSectionSponsorshipLogoAlldevicesNoINTL20261013/"
+        ],
+        "cookies": [
+          "flashtalkingad1"
+        ]
+      },
+      {
+        "domain": "krushmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0059,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "cs.krushmedia.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://cs.krushmedia.com/iframe/6307ddc2d7019ef262eac42d7cbd82f0"
+        ],
+        "cookies": [
+          "krm_usr",
+          "krm_r"
+        ]
+      },
+      {
+        "domain": "mediagotechnology.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.014,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "go.mediagotechnology.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://go.mediagotechnology.com/cs/seedtag"
+        ],
+        "cookies": [
+          "__mguid_"
+        ]
+      },
+      {
+        "domain": "moatads.com",
+        "owner": "Oracle",
+        "owner_id": "Oracle Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00322,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "z.moatads.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://z.moatads.com/hyperdiskusdcm270550638371/moatad.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "mobilefuse.com",
+        "owner": "MobileFuse",
+        "owner_id": "MobileFuse LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000748,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "mfx.mobilefuse.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://mfx.mobilefuse.com/setuid"
+        ],
+        "cookies": [
+          "mfuid"
+        ]
+      },
+      {
+        "domain": "moloco.com",
+        "owner": "Moloco",
+        "owner_id": "Moloco Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00545,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "pixelfnt-us.dsp-api.moloco.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/adxpm"
+        ],
+        "cookies": [
+          "mlcwc"
+        ]
+      },
+      {
+        "domain": "p7cloud.net",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00444,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "sync.p7cloud.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.p7cloud.net/p.png"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "postrelease.com",
+        "owner": "Nativo",
+        "owner_id": "Nativo, Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0414,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "jadserve.postrelease.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://jadserve.postrelease.com/suid/102050"
+        ],
+        "cookies": [
+          "visitor",
+          "status"
+        ]
+      },
+      {
+        "domain": "prmutv.co",
+        "owner": "Permutive",
+        "owner_id": "Permutive, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0041,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "e488cdb0-e7cb-4d91-9648-60d437d8e491.prmutv.co"
+        ],
+        "pages": [
+          "https://www.bbc.com/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://e488cdb0-e7cb-4d91-9648-60d437d8e491.prmutv.co/v2.0/pxid"
+        ],
+        "cookies": [
+          "pxid"
+        ]
+      },
+      {
+        "domain": "rbstsystems.live",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0122,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.rbstsystems.live"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.rbstsystems.live/psync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "rtb.mx",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00282,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "id.rtb.mx"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://id.rtb.mx/rum"
+        ],
+        "cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ]
+      },
+      {
+        "domain": "rtbscale.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "t.rtbscale.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://t.rtbscale.com/pub/sync"
+        ],
+        "cookies": [
+          "OAU"
+        ]
+      },
+      {
+        "domain": "sascdn.com",
+        "owner": "Smartadserver",
+        "owner_id": "Smartadserver S.A.S",
+        "categories": [
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0057,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ced-ns.sascdn.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://ced-ns.sascdn.com/diff/js/modules/cmp.js"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "servicesadmedia.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000508,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "gpm.servicesadmedia.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://gpm.servicesadmedia.com/google-pixel-match"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "smaato.net",
+        "owner": "Smaato",
+        "owner_id": "Smaato Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0265,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "s.ad.smaato.net"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://s.ad.smaato.net/c/"
+        ],
+        "cookies": [
+          "SCM",
+          "SCMrise"
+        ]
+      },
+      {
+        "domain": "smartytech.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00153,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "server.smartytech.io"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://server.smartytech.io/gm"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "springserve.com",
+        "owner": "SpringServe",
+        "owner_id": "SpringServe, LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.00695,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "sync.springserve.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://sync.springserve.com/usersync"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "syncingbridge.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0211,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "syncingbridge.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://syncingbridge.com/user"
+        ],
+        "cookies": [
+          "new",
+          "did",
+          "uid",
+          "ssplink",
+          "gdpr_consent",
+          "gdpr"
+        ]
+      },
+      {
+        "domain": "tappx.com",
+        "owner": "Tappx",
+        "owner_id": "Tappcelator Media S.L.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00495,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "ssp.api.tappx.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ssp.api.tappx.com/cs/usersync.php"
+        ],
+        "cookies": []
+      },
+      {
+        "domain": "theagenticx.ai",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00137,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "sync.theagenticx.ai"
+        ],
+        "pages": [
+          "https://www.bbc.com/news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sync.theagenticx.ai/sync"
+        ],
+        "cookies": [
+          "uid"
+        ]
+      },
+      {
+        "domain": "travelaudience.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00498,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "ads.travelaudience.com"
+        ],
+        "pages": [
+          "https://www.bbc.com/watch-live-news"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://ads.travelaudience.com/google_pixel"
+        ],
+        "cookies": [
+          "_tracker"
+        ]
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "bbci.co.uk",
+        "owner": "BBC",
+        "owner_id": "British Broadcasting Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 547,
+        "hosts": [
+          "ichef.bbci.co.uk",
+          "static.files.bbci.co.uk",
+          "nav.files.bbci.co.uk",
+          "static.bbci.co.uk",
+          "emp.bbci.co.uk",
+          "web-cdn.api.bbci.co.uk",
+          "mybbc-analytics.files.bbci.co.uk"
+        ],
+        "pages": [
+          "https://www.bbc.com/",
+          "https://www.bbc.com/watch-live-news",
+          "https://www.bbc.com/news",
+          "https://www.bbc.com/sport"
+        ],
+        "resource_types": [
+          "image",
+          "script",
+          "font",
+          "fetch",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/gingerbread_tiramisu_54277_16x9.jpg",
+          "https://ichef.bbci.co.uk/food/ic/food_16x9_608/recipes/korean_sausage_and_egg_94441_16x9.jpg",
+          "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg.webp"
+        ],
+        "cookies": []
+      }
+    ],
+    "unclassified": {
+      "amx1.net": 1,
+      "maru-cdn.com": 1
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "doubleclick.net",
+        "googlesyndication.com",
+        "rubiconproject.com",
+        "pubmatic.com",
+        "doubleverify.com",
+        "amazon-adsystem.com",
+        "gumgum.com",
+        "cxense.com",
+        "bidswitch.net",
+        "google.com",
+        "adnxs.com",
+        "dotomi.com",
+        "adsrvr.org",
+        "id5-sync.com",
+        "2mdn.net",
+        "openx.net",
+        "optimizely.com",
+        "yahoo.com",
+        "1rx.io",
+        "fwmrm.net",
+        "smartadserver.com",
+        "semasio.net",
+        "undertone.com",
+        "tapad.com",
+        "adform.net",
+        "bidr.io",
+        "googleadservices.com",
+        "mfadsrvr.com",
+        "contextweb.com",
+        "360yield.com",
+        "casalemedia.com",
+        "creativecdn.com",
+        "stackadapt.com",
+        "yieldmo.com",
+        "3lift.com",
+        "liadm.com",
+        "lijit.com",
+        "rlcdn.com",
+        "unrulymedia.com",
+        "criteo.com",
+        "imrworldwide.com",
+        "loopme.me",
+        "chartbeat.com",
+        "chartbeat.net",
+        "deepintent.com",
+        "demdex.net",
+        "everesttech.net",
+        "ipredictive.com",
+        "linkedin.com",
+        "outbrain.com",
+        "rfihub.com",
+        "sitescout.com",
+        "tinypass.com",
+        "adentifi.com",
+        "crwdcntrl.net",
+        "googletagmanager.com",
+        "media.net",
+        "quantserve.com",
+        "simpli.fi",
+        "tribalfusion.com",
+        "turn.com",
+        "intentiq.com",
+        "kargo.com",
+        "mathtag.com",
+        "mxptint.net",
+        "pippio.com",
+        "rezync.com",
+        "sharethrough.com",
+        "sonobi.com",
+        "teads.tv",
+        "33across.com",
+        "adkernel.com",
+        "adroll.com",
+        "agkn.com",
+        "appier.net",
+        "blismedia.com",
+        "flashtalking.com",
+        "moatads.com",
+        "postrelease.com",
+        "sascdn.com",
+        "smaato.net",
+        "springserve.com"
+      ],
+      "analytics": [
+        "pubmatic.com",
+        "cxense.com",
+        "cloudflare.com",
+        "openx.net",
+        "optimizely.com",
+        "yahoo.com",
+        "1rx.io",
+        "fwmrm.net",
+        "tapad.com",
+        "adform.net",
+        "scorecardresearch.com",
+        "contextweb.com",
+        "360yield.com",
+        "casalemedia.com",
+        "stackadapt.com",
+        "liadm.com",
+        "lijit.com",
+        "rlcdn.com",
+        "unrulymedia.com",
+        "criteo.com",
+        "imrworldwide.com",
+        "loopme.me",
+        "chartbeat.com",
+        "chartbeat.net",
+        "deepintent.com",
+        "demdex.net",
+        "everesttech.net",
+        "linkedin.com",
+        "outbrain.com",
+        "rfihub.com",
+        "sitescout.com",
+        "tinypass.com",
+        "crwdcntrl.net",
+        "googletagmanager.com",
+        "quantserve.com",
+        "simpli.fi",
+        "intentiq.com",
+        "mathtag.com",
+        "mxptint.net",
+        "teads.tv",
+        "33across.com",
+        "adkernel.com",
+        "appier.net",
+        "blismedia.com",
+        "flashtalking.com",
+        "moatads.com",
+        "postrelease.com",
+        "smaato.net"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\bbc.co.uk.html",
+    "n_paragraphs": 164,
+    "sharing_paragraphs": [
+      {
+        "idx": 7,
+        "text": "Third-Party Services: We also license our brands and content to other companies who produce their own websites, events, products and digital content. These companies are responsible for any personal information they collect about you in this context. Your personal information is not shared by these companies with BBC Studios unless it is a joint activity or you are otherwise informed that it will be shared. For example, if you have opted in to receive branded newsletters from us, your email address will be shared to enable us to send this to you as you have requested.\nContributors: If you are a contributor to our content, the processing of your information is covered by BBC Studios Contributor Privacy Policy, unless expressly indicated otherwise.\nEmployees: Employees, workers and contractors should refer to the BBC People Privacy Notice.\nCandidates: Candidates and applicants for roles at BBC Studios should refer to the BBC Careers Site Privacy Notice."
+      },
+      {
+        "idx": 62,
+        "text": "We sometimes enable our clients to use their own customer data to personalise their ads. They may do this by matching data to their known customers or to look for ‘lookalike’ customers based on similar characteristics such as interests. When we do this, we use specialist technologies to keep data separated and secure, such as hashed identifiers."
+      },
+      {
+        "idx": 65,
+        "text": "Depending on your browser and cookie settings, we share the following data when ads are requested and delivered on our digital services:\nIP address\nCookie IDs or Mobile Ad ID\nPage URL\nDevice manufacturer, model and operating system\nBrowser type and version and preferences"
+      },
+      {
+        "idx": 68,
+        "text": "We also run ads in the podcasts we publish on a variety of different platforms, such as Spotify, Audible and Apple Podcasts. Subject to applicable law, we allow third parties such as our service providers and those of our advertiser clients to directly collect aggregated data or other information that is not reasonably linkable to you personally, in order to measure the performance of the ads and the effectiveness of the campaigns. For example, whether you go on to listen to another podcast after hearing an ad for it within a different podcast."
+      },
+      {
+        "idx": 71,
+        "text": "Information we and our advertising partners use:\nHashed email address (transformed into a unique identifier that can be used to personalise advertising across the internet)\nAge range\nBroad location – e.g. city or country\nAdvertising ID (IDs created by us for sharing with advertising platforms to personalise and measure advertising)\nDevice identifiers, which may include your device’s IP address, user agent, and cookie IDs (see the Cookies Notice for the service you are using to learn more).\nPage URL and referrer URL (i.e. the page that sent you, or referred you, to the page featuring the relevant ad)\nUsage history and interactions (e.g. the ad shown to you, when it was shown, and whether you clicked on it)\nAd Profile (e.g. demographics and interests inferred from your interactions with our services and elsewhere online)\nLog data\nSegmentation data from third parties (e.g. from data brokers and credit reference agencies like Experian)"
+      },
+      {
+        "idx": 78,
+        "text": "I. To conduct market research into our brands and services and to invite you to take part\nWe may use specialist agencies to carry out market research on our behalf. When we do this, the agencies usually just share information with us which does not identify individuals. If this is not the case (for example because you appear in a video or a name is included alongside a comment), then this would be explained to you before you participate."
+      },
+      {
+        "idx": 88,
+        "text": "4. WHEN WE SHARE YOUR INFORMATION\nA. Information shared within the BBC group\nTo improve your experience of our services and brands, and to enable us to cross-promote our services, your information may be shared between companies in the BBC group (including BBC Public Service and BBC Studios companies such as UKTV and Britbox International) for the purposes of research, analysis, marketing and ad-serving. Wherever possible this information will be anonymised or aggregated."
+      },
+      {
+        "idx": 89,
+        "text": "In addition, the different companies within the BBC Studios group and the BBC Public Service provide data processing services to each other. For example, most of our newsletter subscription services are managed by a team in the BBC Studios Distribution UK headquarters on behalf of the group. As explained in section 3 above, the BBC account service is managed by BBC Public Service in the UK. If you are in the UK and register for an account with one of the commercial services run by us, BBCS Public Service will therefore share a copy of your data with us. Read more about data sharing by BBC Public Service."
+      },
+      {
+        "idx": 90,
+        "text": "B. Information shared with our suppliers\nWe use third parties to perform business functions on our behalf, such as sending our newsletters, hosting our online services, providing our customer services and fulfilling product orders and processing payments. Our suppliers must comply with our instructions, and not use your personal information for their own business purposes."
+      },
+      {
+        "idx": 92,
+        "text": "C. Information shared via third party embedded content\nSome of our online services include embedded content from social media platforms. If you allow cookies and similar technologies for social media content, they will receive information about the consumption of content shown from their services. This will be subject to the privacy policy of the relevant platform and your privacy settings with their service."
+      },
+      {
+        "idx": 93,
+        "text": "D. Information shared through cookies and similar technologies\nWe work with third parties who use cookies and similar technologies to provide a variety of services to us, including to: measure and analyse use of and engagement with our services and emails; deliver and personalise our online marketing and third-party advertising on our services. These companies may be independently making decisions about how and why your personal information is processed, meaning they are a separate “Data Controller”. To learn more, please read the Cookies Notice provided for the service you are using."
+      },
+      {
+        "idx": 94,
+        "text": "E. Information shared with other parties\nWhere required or allowed by law, we may disclose your personal information to law enforcement agencies, government/regulatory bodies, internet service providers and content protection organisations without your consent. For example, if you post inappropriate or objectionable content on our services or where we reasonably believe you may be in breach of the law or there is a safety concern, we may report your content and behaviour to relevant parties."
+      },
+      {
+        "idx": 95,
+        "text": "F. Sale or transfer of all or part of our business or assets\nWe reserve the right to transfer your personal information in the event we sell or transfer all or a part of our business or assets so that the buyer can continue to offer you the services. We will make reasonable efforts to provide you with advance notification of the transfer of your information in such circumstances."
+      },
+      {
+        "idx": 96,
+        "text": "5. WHERE WE STORE YOUR INFORMATION\nAs a British company, most of our services are operated from the UK but we have teams across the world, including the USA. As described in the previous section, we may share your information with other companies in the BBC Group or with contracted third-party service providers. These companies may be located in, or use IT equipment located in, a country where the data protection laws are different to the UK. Where this is the case, we will take steps to ensure that your information receives an appropriate level of protection."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "sentence": "Third-Party Services: We also license our brands and content to other companies who produce their own websites, events, products and digital content.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1112,
+        "analytics": 0.0336,
+        "service": 0.2628,
+        "legal": 0.0088,
+        "other": 0.039
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These companies are responsible for any personal information they collect about you in this context.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0223,
+        "service": 0.0298,
+        "legal": 0.0427,
+        "other": 0.044
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your personal information is not shared by these companies with BBC Studios unless it is a joint activity or you are otherwise informed that it will be shared.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 7,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9943,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.0174,
+        "service": 0.0534,
+        "legal": 0.026,
+        "other": 0.0542
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, if you have opted in to receive branded newsletters from us, your email address will be shared to enable us to send this to you as you have requested.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1112,
+        "analytics": 0.061,
+        "service": 0.9598,
+        "legal": 0.0362,
+        "other": 0.116
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Contributors: If you are a contributor to our content, the processing of your information is covered by BBC Studios Contributor Privacy Policy, unless expressly indicated otherwise.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 7,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.0244,
+        "service": 0.1023,
+        "legal": 0.0154,
+        "other": 0.0558
+      },
+      "cues": {
+        "exception": [
+          "unless"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Employees: Employees, workers and contractors should refer to the BBC People Privacy Notice.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 5,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0272,
+        "analytics": 0.023,
+        "service": 0.0336,
+        "legal": 0.0575,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Candidates: Candidates and applicants for roles at BBC Studios should refer to the BBC Careers Site Privacy Notice.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 7,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.061,
+        "analytics": 0.0276,
+        "service": 0.1217,
+        "legal": 0.039,
+        "other": 0.0995
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We sometimes enable our clients to use their own customer data to personalise their ads.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 62,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9073,
+        "analytics": 0.0792,
+        "service": 0.0706,
+        "legal": 0.0185,
+        "other": 0.0489
+      },
+      "cues": {
+        "hedge": [
+          "sometimes"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "They may do this by matching data to their known customers or to look for ‘lookalike’ customers based on similar characteristics such as interests.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 62,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.304,
+        "analytics": 0.1067,
+        "service": 0.0316,
+        "legal": 0.0169,
+        "other": 0.0496
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When we do this, we use specialist technologies to keep data separated and secure, such as hashed identifiers.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 62,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0185,
+        "analytics": 0.0326,
+        "service": 0.0737,
+        "legal": 0.0346,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Depending on your browser and cookie settings, we share the following data when ads are requested and delivered on our digital services:",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 65,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.6628,
+        "analytics": 0.0223,
+        "service": 0.0307,
+        "legal": 0.0223,
+        "other": 0.0357
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also run ads in the podcasts we publish on a variety of different platforms, such as Spotify, Audible and Apple Podcasts.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 68,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.6352,
+        "analytics": 0.0311,
+        "service": 0.0534,
+        "legal": 0.0136,
+        "other": 0.0321
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Subject to applicable law, we allow third parties such as our service providers and those of our advertiser clients to directly collect aggregated data or other information that is not reasonably linkable to you personally, in order to measure the performance of the ads and the effectiveness of the campaigns.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 68,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.3057,
+        "analytics": 0.8679,
+        "service": 0.0901,
+        "legal": 0.0601,
+        "other": 0.0827
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, whether you go on to listen to another podcast after hearing an ad for it within a different podcast.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 68,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.2628,
+        "analytics": 0.0467,
+        "service": 0.2056,
+        "legal": 0.0078,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Information we and our advertising partners use:",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.5201,
+        "analytics": 0.0256,
+        "service": 0.0203,
+        "legal": 0.0244,
+        "other": 0.0293
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Hashed email address (transformed into a unique identifier that can be used to personalise advertising across the internet)",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8615,
+        "analytics": 0.0346,
+        "service": 0.0373,
+        "legal": 0.026,
+        "other": 0.0496
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Advertising ID (IDs created by us for sharing with advertising platforms to personalise and measure advertising)",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9442,
+        "analytics": 0.1294,
+        "service": 0.0967,
+        "legal": 0.0226,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Device identifiers, which may include your device’s IP address, user agent, and cookie IDs (see the Cookies Notice for the service you are using to learn more).",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0272,
+        "service": 0.0415,
+        "legal": 0.0197,
+        "other": 0.0379
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Page URL and referrer URL (i.e. the page that sent you, or referred you, to the page featuring the relevant ad)",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1993,
+        "analytics": 0.0132,
+        "service": 0.0316,
+        "legal": 0.0357,
+        "other": 0.0241
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Usage history and interactions (e.g. the ad shown to you, when it was shown, and whether you clicked on it)",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.4857,
+        "analytics": 0.0396,
+        "service": 0.0415,
+        "legal": 0.0141,
+        "other": 0.028
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Ad Profile (e.g. demographics and interests inferred from your interactions with our services and elsewhere online)",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.2713,
+        "analytics": 0.0276,
+        "service": 0.0203,
+        "legal": 0.0226,
+        "other": 0.0341
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Segmentation data from third parties (e.g. from data brokers and credit reference agencies like Experian)",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 71,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0628,
+        "service": 0.0396,
+        "legal": 0.0496,
+        "other": 0.0357
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To conduct market research into our brands and services and to invite you to take part",
+      "polarity": "Does",
+      "purposes": [
+        "analytics"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 78,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.2408,
+        "analytics": 0.8568,
+        "service": 0.1403,
+        "legal": 0.0542,
+        "other": 0.0927
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may use specialist agencies to carry out market research on our behalf.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 78,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.1413,
+        "analytics": 0.784,
+        "service": 0.061,
+        "legal": 0.0592,
+        "other": 0.1037
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When we do this, the agencies usually just share information with us which does not identify individuals.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 78,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0252,
+        "analytics": 0.0447,
+        "service": 0.0331,
+        "legal": 0.0326,
+        "other": 0.0481
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "hedge": [
+          "usually"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If this is not the case (for example because you appear in a video or a name is included alongside a comment), then this would be explained to you before you participate.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 78,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0467,
+        "analytics": 0.0188,
+        "service": 0.384,
+        "legal": 0.0154,
+        "other": 0.0675
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To improve your experience of our services and brands, and to enable us to cross-promote our services, your information may be shared between companies in the BBC group (including BBC Public Service and BBC Studios companies such as UKTV and Britbox International) for the purposes of research, analysis, marketing and ad-serving.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 88,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9728,
+        "analytics": 0.3612,
+        "service": 0.4192,
+        "legal": 0.0558,
+        "other": 0.0927
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Wherever possible this information will be anonymised or aggregated.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 88,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0298,
+        "analytics": 0.0346,
+        "service": 0.026,
+        "legal": 0.0447,
+        "other": 0.0518
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "In addition, the different companies within the BBC Studios group and the BBC Public Service provide data processing services to each other.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0316,
+        "service": 0.6053,
+        "legal": 0.0213,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, most of our newsletter subscription services are managed by a team in the BBC Studios Distribution UK headquarters on behalf of the group.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.028,
+        "analytics": 0.026,
+        "service": 0.5204,
+        "legal": 0.018,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "As explained in section 3 above, the BBC account service is managed by BBC Public Service in the UK.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 89,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.0164,
+        "service": 0.0408,
+        "legal": 0.0396,
+        "other": 0.0408
+      },
+      "cues": {
+        "exception": [
+          "as explained"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you are in the UK and register for an account with one of the commercial services run by us, BBCS Public Service will therefore share a copy of your data with us.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0233,
+        "analytics": 0.0223,
+        "service": 0.5238,
+        "legal": 0.0183,
+        "other": 0.0592
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Read more about data sharing by BBC Public Service.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 89,
+      "sentence_idx": 4,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0489,
+        "analytics": 0.0233,
+        "service": 0.0213,
+        "legal": 0.0379,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use third parties to perform business functions on our behalf, such as sending our newsletters, hosting our online services, providing our customer services and fulfilling product orders and processing payments.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 90,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.6298,
+        "analytics": 0.4899,
+        "service": 0.974,
+        "legal": 0.0927,
+        "other": 0.153
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Our suppliers must comply with our instructions, and not use your personal information for their own business purposes.",
+      "polarity": "Does Not",
+      "purposes": [],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 90,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9643,
+      "purpose_probs": {
+        "advertising": 0.0206,
+        "analytics": 0.0216,
+        "service": 0.1128,
+        "legal": 0.0341,
+        "other": 0.0402
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "vague": [
+          "business purposes"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Some of our online services include embedded content from social media platforms.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 92,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0185,
+        "service": 0.1312,
+        "legal": 0.0194,
+        "other": 0.0336
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "If you allow cookies and similar technologies for social media content, they will receive information about the consumption of content shown from their services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 92,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0203,
+        "analytics": 0.0206,
+        "service": 0.2095,
+        "legal": 0.018,
+        "other": 0.046
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This will be subject to the privacy policy of the relevant platform and your privacy settings with their service.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 92,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0169,
+        "service": 0.028,
+        "legal": 0.0967,
+        "other": 0.0408
+      },
+      "cues": {
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We work with third parties who use cookies and similar technologies to provide a variety of services to us, including to: measure and analyse use of and engagement with our services and emails; deliver and personalise our online marketing and third-party advertising on our services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 93,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.8418,
+        "analytics": 0.9033,
+        "service": 0.6851,
+        "legal": 0.1052,
+        "other": 0.1082
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These companies may be independently making decisions about how and why your personal information is processed, meaning they are a separate “Data Controller”.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 93,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0194,
+        "analytics": 0.0237,
+        "service": 0.0706,
+        "legal": 0.0331,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To learn more, please read the Cookies Notice provided for the service you are using.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 93,
+      "sentence_idx": 2,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0489,
+        "analytics": 0.0241,
+        "service": 0.0346,
+        "legal": 0.0276,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Where required or allowed by law, we may disclose your personal information to law enforcement agencies, government/regulatory bodies, internet service providers and content protection organisations without your consent.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 94,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0467,
+        "service": 0.1394,
+        "legal": 0.9294,
+        "other": 0.0558
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "without your consent"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, if you post inappropriate or objectionable content on our services or where we reasonably believe you may be in breach of the law or there is a safety concern, we may report your content and behaviour to relevant parties.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 94,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0454,
+        "service": 0.9344,
+        "legal": 0.2147,
+        "other": 0.2173
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We reserve the right to transfer your personal information in the event we sell or transfer all or a part of our business or assets so that the buyer can continue to offer you the services.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 95,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0276,
+        "service": 0.0601,
+        "legal": 0.7892,
+        "other": 0.0489
+      },
+      "cues": {
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We will make reasonable efforts to provide you with advance notification of the transfer of your information in such circumstances.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 95,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0256,
+        "service": 0.0197,
+        "legal": 0.4823,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "As a British company, most of our services are operated from the UK but we have teams across the world, including the USA.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 96,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.02,
+        "analytics": 0.0264,
+        "service": 0.0827,
+        "legal": 0.0447,
+        "other": 0.0316
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "As described in the previous section, we may share your information with other companies in the BBC Group or with contracted third-party service providers.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 96,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.021,
+        "analytics": 0.0206,
+        "service": 0.1277,
+        "legal": 0.0206,
+        "other": 0.0434
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These companies may be located in, or use IT equipment located in, a country where the data protection laws are different to the UK.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 96,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.0194,
+        "service": 0.0357,
+        "legal": 0.2031,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Where this is the case, we will take steps to ensure that your information receives an appropriate level of protection.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 96,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0385,
+        "analytics": 0.0206,
+        "service": 0.0256,
+        "legal": 0.1067,
+        "other": 0.0503
+      },
+      "cues": {},
+      "mentions_sharing": false
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (7 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Depending on your browser and cookie settings, we share the following data when ads are requested and delivered on our digital services:",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 65,
+          "cues": {}
+        },
+        {
+          "sentence": "Information we and our advertising partners use:",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 71,
+          "cues": {}
+        },
+        {
+          "sentence": "Hashed email address (transformed into a unique identifier that can be used to personalise advertising across the internet)",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 71,
+          "cues": {
+            "hedge": [
+              "can"
+            ]
+          }
+        },
+        {
+          "sentence": "Advertising ID (IDs created by us for sharing with advertising platforms to personalise and measure advertising)",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 71,
+          "cues": {}
+        },
+        {
+          "sentence": "To improve your experience of our services and brands, and to enable us to cross-promote our services, your information may be shared between companies in the BBC group (including BBC Public Service and BBC Studios companies such as UKTV and Britbox International) for the purposes of research, analysis, marketing and ad-serving.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 88,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        }
+      ],
+      "n_claims": 7,
+      "other_claims": [
+        {
+          "sentence": "Your personal information is not shared by these companies with BBC Studios unless it is a joint activity or you are otherwise informed that it will be shared.",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 7,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "unless"
+            ]
+          }
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 127,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+            "https://cm.g.doubleclick.net/partnerpixels"
+          ],
+          "cookies": [
+            "IDE"
+          ],
+          "prevalence": 0.415
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 89,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+            "https://a805bedfd789a2dbc760830c74589e7c.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/bg/sN_1sgh4cM0AeAIPmX4hm9W2Az5UXR-OelvmUNfaKwE.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.183
+        },
+        {
+          "domain": "rubiconproject.com",
+          "owner": "Magnite",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 61,
+          "pages": [
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://pixel.rubiconproject.com/exchange/sync.php",
+            "https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html",
+            "https://eus.rubiconproject.com/usync.html"
+          ],
+          "cookies": [
+            "receive-cookie-deprecation",
+            "khaos",
+            "khaos_p"
+          ],
+          "prevalence": 0.108
+        },
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 60,
+          "pages": [
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+            "https://ads.pubmatic.com/AdServer/js/user_sync.html",
+            "https://image8.pubmatic.com/AdServer/ImgSync"
+          ],
+          "cookies": [
+            "KTPCACOOKIE",
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "doubleverify.com",
+          "owner": "DoubleVerify",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 44,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://pub.doubleverify.com/dvtag/29028254/DV1298722/pub.js",
+            "https://pub.doubleverify.com/dvtag/signals/ids/pub.json",
+            "https://pub.doubleverify.com/dvtag/signals/bsc/pub.json"
+          ],
+          "cookies": [],
+          "prevalence": 0.0196
+        }
+      ],
+      "n_trackers": 82,
+      "n_requests": 967
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (4 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Subject to applicable law, we allow third parties such as our service providers and those of our advertiser clients to directly collect aggregated data or other information that is not reasonably linkable to you personally, in order to measure the performance of the ads and the effectiveness of the campaigns.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 68,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "subject to"
+            ]
+          }
+        },
+        {
+          "sentence": "To conduct market research into our brands and services and to invite you to take part",
+          "polarity": "Does",
+          "purposes": [
+            "analytics"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 78,
+          "cues": {}
+        },
+        {
+          "sentence": "We may use specialist agencies to carry out market research on our behalf.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "other"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 78,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "We work with third parties who use cookies and similar technologies to provide a variety of services to us, including to: measure and analyse use of and engagement with our services and emails; deliver and personalise our online marketing and third-party advertising on our services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 93,
+          "cues": {}
+        }
+      ],
+      "n_claims": 4,
+      "other_claims": [
+        {
+          "sentence": "Your personal information is not shared by these companies with BBC Studios unless it is a joint activity or you are otherwise informed that it will be shared.",
+          "polarity": "Does Not",
+          "purposes": [],
+          "certainty": "definite",
+          "has_exception": true,
+          "paragraph_idx": 7,
+          "cues": {
+            "negation": [
+              "not"
+            ],
+            "exception": [
+              "unless"
+            ]
+          }
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "pubmatic.com",
+          "owner": "PubMatic",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 60,
+          "pages": [
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://image6.pubmatic.com/AdServer/UCookieSetPug",
+            "https://ads.pubmatic.com/AdServer/js/user_sync.html",
+            "https://image8.pubmatic.com/AdServer/ImgSync"
+          ],
+          "cookies": [
+            "KTPCACOOKIE",
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80"
+          ],
+          "prevalence": 0.0953
+        },
+        {
+          "domain": "cxense.com",
+          "owner": "Piano Software",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 28,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://cdn.cxense.com/ari.js",
+            "https://cdn.cxense.com/cx.cce.js",
+            "https://cdn.cxense.com/cx.js"
+          ],
+          "cookies": [
+            "gckp"
+          ],
+          "prevalence": 0.00369
+        },
+        {
+          "domain": "cloudflare.com",
+          "owner": "Cloudflare",
+          "categories": [
+            "Analytics",
+            "CDN",
+            "Embedded Content"
+          ],
+          "n_requests": 22,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js",
+            "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular.min.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.256
+        },
+        {
+          "domain": "openx.net",
+          "owner": "OpenX",
+          "categories": [
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Audience Measurement"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://us-u.openx.net/w/1.0/cm",
+            "https://u.openx.net/w/1.0/cm",
+            "https://rtb.openx.net/sync/prebid"
+          ],
+          "cookies": [
+            "i",
+            "pd"
+          ],
+          "prevalence": 0.0883
+        },
+        {
+          "domain": "optimizely.com",
+          "owner": "Optimizely",
+          "categories": [
+            "Action Pixels",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 14,
+          "pages": [
+            "https://www.bbc.com/",
+            "https://www.bbc.com/watch-live-news",
+            "https://www.bbc.com/news"
+          ],
+          "example_urls": [
+            "https://cdn.optimizely.com/datafiles/Au22auYqZXzjcyGBqtzfa.json",
+            "https://cdn.optimizely.com/public/4621041136/s/bbcx_prod.js",
+            "https://cdn.optimizely.com/datafiles/Y67aV8AjKqtntTQvKqk1A.json"
+          ],
+          "cookies": [
+            "https://www.bbc.com_oeu1797040272930r0.7766469300409884$$27302320011$$session_state"
+          ],
+          "prevalence": 0.00673
+        }
+      ],
+      "n_trackers": 48,
+      "n_requests": 346
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 1.2
+}
