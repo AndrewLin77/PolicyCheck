@@ -51,11 +51,15 @@ playwright install chromium
    models (settings in `configs/train.yaml`) and saves each best checkpoint plus
    `meta.json` to `models/<task>/`. Training never reads the test split.
 
-4. Run `notebooks/03_llm_baseline.ipynb`. It scores the same tasks zero-shot with free local
-   LLMs (Qwen2.5-7B-Instruct in 4-bit and Qwen2.5-1.5B-Instruct) by asking a Yes/No question
-   per label, tunes thresholds on validation, and saves validation and test probabilities to
-   `results/baseline/`. It needs a GPU with about 7 GB free and downloads about 18 GB of
-   weights the first time; the full run takes about 20 minutes.
+4. Run `notebooks/03_llm_baseline.ipynb`. It scores the same tasks with free local LLMs
+   (Qwen2.5-7B-Instruct in 4-bit and Qwen2.5-1.5B-Instruct) by asking a Yes/No question per
+   label, both zero-shot and few-shot (a fixed set of up to 12 annotated training examples per
+   task, shown before every text). It tunes thresholds on validation, saves validation and test
+   probabilities to `results/baseline/<model>/` and `results/baseline/<model>-fewshot/`, and
+   draws comparison figures into `results/figures/`. It needs a GPU with about 7 GB free and
+   downloads about 18 GB of weights the first time; the full run takes about an hour at full
+   GPU power (a laptop in a power-saving mode can be 4x slower). `COOLDOWN_SECONDS` pauses
+   between runs to limit heat.
 
 The pipeline loads a trained model with
 `policy_practice.models.predict.Classifier("models/<task>")`.
@@ -86,3 +90,42 @@ If bot protection serves a challenge page (e.g. nytimes.com → DataDome), the c
 marked `"blocked": true` and the script exits non-zero. Don't use these crawls: they show
 the bot wall, not the site. Pick another site. If the policy link isn't found, give it
 with `--policy-url` or a `policy_url` column.
+
+## Tracker Radar lookup
+
+`data/processed/tracker_radar/index_US.json` (in git, 4.5 MB) is a compact index of DuckDuckGo
+Tracker Radar's US domains and their owners. It records the tracker-radar commit it was built
+from. With it, a saved crawl turns into classified trackers:
+
+```python
+from policy_practice.crawler.crawl import CrawlResult
+from policy_practice.trackers.tracker_radar import TrackerRadar, observed_trackers
+
+radar = TrackerRadar("data/processed/tracker_radar/index_US.json")
+summary = observed_trackers(CrawlResult.load("data/crawls/bbc.co.uk.json"), radar)
+summary.by_purpose()   # {"advertising": [doubleclick.net (Google), ...], "analytics": [...]}
+```
+
+- A host matches its own Tracker Radar entry or its nearest parent one
+  (stats.g.doubleclick.net → doubleclick.net).
+- Domains the site's own company owns (bbc.co.uk loading bbci.co.uk) go to `same_owner`,
+  not `trackers`.
+- Third-party domains Tracker Radar doesn't list go to `unclassified` and are left out of
+  verdicts.
+- Tracker Radar categories map to purpose groups in `matching/categories.py`. Infrastructure
+  categories (CDN, Embedded Content, Online Payment, ...) map to nothing on purpose.
+
+To rebuild the index from a newer Tracker Radar (needs Git 2.49+; downloads about 80 MB):
+
+```
+git clone --depth 1 --filter=blob:none --sparse https://github.com/duckduckgo/tracker-radar.git data/raw/tracker_radar/tracker-radar
+cd data/raw/tracker_radar/tracker-radar
+git sparse-checkout set domains/US entities
+git backfill --sparse
+cd ../../../..
+python scripts/build_tracker_index.py
+```
+
+On Windows, `git checkout` of the repo fails, because one file (`com3.edgekey.net.json`) uses a
+reserved device name. The script reads the files from git objects instead, so no checkout is
+needed.

@@ -1,8 +1,9 @@
 {
   "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
   "four_bit": false,
+  "fewshot": false,
   "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
-  "peak_gpu_gib": 3.07,
+  "peak_gpu_gib": 3.39,
   "test_seconds": 219.9,
   "test_prompts": 19477,
   "seconds_per_policy": 5.5,

@@ -16,3 +16,4 @@ models/**
 !**/.gitkeep
 !data/processed/**/
 !data/processed/opp115/splits.json
+!data/processed/tracker_radar/index_US.json

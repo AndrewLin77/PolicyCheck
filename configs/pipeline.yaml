@@ -4,7 +4,7 @@ crawler:
   timeout_ms: 30000
   dwell_ms: 3000          # extra wait on each page for delayed tags, after the network settles
 paths:
-  tracker_radar: data/raw/tracker_radar
+  tracker_radar: data/processed/tracker_radar/index_US.json   # from scripts/build_tracker_index.py
   crawls: data/crawls
   policies: data/policies
   models: models

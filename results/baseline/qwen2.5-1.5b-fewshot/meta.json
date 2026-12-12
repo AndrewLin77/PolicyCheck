@@ -1,0 +1,249 @@
+{
+  "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "four_bit": false,
+  "fewshot": true,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "peak_gpu_gib": 3.39,
+  "test_seconds": 334.1,
+  "test_prompts": 19477,
+  "seconds_per_policy": 8.35,
+  "api_cost_usd": 0.0,
+  "max_text_tokens": 400,
+  "thresholds": {
+    "category": {
+      "First Party Collection/Use": 0.9241418199787566,
+      "Third Party Sharing/Collection": 0.7310585786300049,
+      "User Choice/Control": 0.8175744761936437,
+      "User Access, Edit and Deletion": 0.5621765008857981,
+      "Data Retention": 0.6224593312018546,
+      "Data Security": 0.9525741268224334,
+      "Policy Change": 0.8807970779778823,
+      "Do Not Track": 0.5,
+      "International and Specific Audiences": 0.3775406687981454,
+      "Other": 0.5
+    },
+    "polarity": {
+      "Does Not": 0.9241418199787566
+    },
+    "purpose": {
+      "advertising": 0.8519528019683106,
+      "analytics": 0.9241418199787566,
+      "service": 0.7310585786300049,
+      "legal": 0.2689414213699951,
+      "other": 0.9241418199787566
+    }
+  },
+  "questions": {
+    "category": {
+      "First Party Collection/Use": "Does this text describe how or why the website or company itself collects or uses user information?",
+      "Third Party Sharing/Collection": "Does this text describe user information being shared with, sold to, or collected by third parties (other companies, partners, advertisers, service providers)?",
+      "User Choice/Control": "Does this text describe choices or controls users have over their information, such as opting in or opting out?",
+      "User Access, Edit and Deletion": "Does this text describe whether users can access, edit, correct, or delete their information?",
+      "Data Retention": "Does this text describe how long user information is stored or retained?",
+      "Data Security": "Does this text describe how user information is protected or secured?",
+      "Policy Change": "Does this text describe whether or how users are told about changes to the privacy policy?",
+      "Do Not Track": "Does this text describe whether the website honors Do Not Track signals?",
+      "International and Specific Audiences": "Does this text describe practices for specific groups of users, such as children, Europeans, or California residents?",
+      "Other": "Is this text introductory or generic, contact information, or otherwise not about a specific data practice?"
+    },
+    "polarity": {
+      "Does Not": "Does this text state that the company does NOT collect, use, share, or do something with user information (a negated practice)?"
+    },
+    "purpose": {
+      "advertising": "Is user information shared with or collected by third parties for advertising or marketing?",
+      "analytics": "Is user information shared with or collected by third parties for analytics or research?",
+      "service": "Is user information shared with or collected by third parties to provide, operate, secure, or personalize the service or its features?",
+      "legal": "Is user information shared with third parties for legal requirements (such as law enforcement or court orders) or because of a merger or acquisition?",
+      "other": "Is user information shared with or collected by third parties for some other specific stated purpose?"
+    }
+  },
+  "fewshot_seed": 42,
+  "fewshot_examples": {
+    "category": [
+      {
+        "policy_id": "1206",
+        "segment_id": 15,
+        "text": "Industry standard technologies like Secure Socket Layers (SSL) are used to protect your credit card information, email address, social security number and other information so it cannot be read as it travels on the Internet. Verisign, the leading provider of digital trust services, provides secure payment processing for your online transactions with DCCCD's eConnect. For Verisign's security information please visit their website at http://www.verisign.com/truste."
+      },
+      {
+        "policy_id": "1713",
+        "segment_id": 33,
+        "text": "iv. Certain Continuing Rights Regardless of Opt-Outs. However, even if you exercise your opt-out rights above, we, or our Parent Companies or Affiliates, may continue to contact you for the other purposes described in the \"Use of Information\" Section above, such as for maintenance and administrative purposes."
+      },
+      {
+        "policy_id": "891",
+        "segment_id": 35,
+        "text": "7. Updating and Control of Your Personal Information\nWe offer you choices regarding the collection, use, and sharing of your Personal Information. When you receive promotional communications from us you will have the opportunity to \"opt-out\" by following the unsubscribe instructions provided in the promotional e-mail or newsletter you receive or by editing your preference to receive these communications within the \"Manage My Email\" or similar feature on the individual Sites when you are logged in as a registered user."
+      },
+      {
+        "policy_id": "559",
+        "segment_id": 7,
+        "text": "Information Collected for Measurement and Customization (Cookies)\nThe Library wants to provide our users with the best online experience possible. As such, we use commercial software products to analyze and report on aggregated web metrics data. This data is generally retained indefinitely to support the mission of our Library of Congress web properties."
+      },
+      {
+        "policy_id": "70",
+        "segment_id": 13,
+        "text": "This Policy describes our privacy practices regarding:\nChildren under 13\nInformation Collected Through Our Services\nInformation We May Obtain from Other Sources\nHow We Use the Information We Collect\nHow We Disclose Information and Your Related Opt-Out Choices\nSites to Which We Link\nHow to Correct or Update Your Information\nSecurity, Retention and Storage of Information\nChanges to Our Online Privacy Policy"
+      },
+      {
+        "policy_id": "940",
+        "segment_id": 53,
+        "text": "Do Not Track\nWe do not currently actively respond to \"Do Not Track\" browser signals or mechanisms that indicate a request to disable online tracking of individual users who use our sites and services."
+      },
+      {
+        "policy_id": "1206",
+        "segment_id": 8,
+        "text": "We also use Google's services (Google Analytics, Google's Display Advertising, Google Display Network Impression Reporting, the DoubleClick Campaign Manager Integration, and Google Analytics Demographics and Interest Reporting) to record and review additional information about our users to improve our user experience and services."
+      },
+      {
+        "policy_id": "164",
+        "segment_id": 13,
+        "text": "3. Children\nThis site is not directed at children under the age of 13 and we endeavor not to knowingly collect any Personally Identifiable Information from children under the age of 13. If a parent or guardian believes that this site has collected the Personally Identifiable Information of a child under the age of 13, please contact terms@prometheusgm.com ."
+      },
+      {
+        "policy_id": "82",
+        "segment_id": 44,
+        "text": "Changes to Our Privacy Policy\nWe reserve the right to change this Privacy Policy at any time. Please check this page periodically for changes. Your continued use of the Website following the posting of changes to this Privacy Policy will constitute acceptance of those changes. Information collected prior to the time any change is posted will be used according to the rules and law that applied at the time the information was collected."
+      },
+      {
+        "policy_id": "807",
+        "segment_id": 7,
+        "text": "We implement a variety of security measures enters, submits, or accesses their information to maintain the safety of your personal information."
+      },
+      {
+        "policy_id": "586",
+        "segment_id": 26,
+        "text": "Changing Your Personal Information After Registering Your Caribou Gift Card\nIf any of your personal information changes after you register your Caribou Gift Card you may log into www.cariboucoffee.com and update your personal information."
+      },
+      {
+        "policy_id": "93",
+        "segment_id": 3,
+        "text": "II. WHAT INFORMATION DO WE GATHER-\nPBS collects two types of information from visitors to the Site: (A) Personally Identifiable Information, and (B) Non-personally Identifiable Information (information such as IP Addresses and cookies, which allow for a better use of the Site). Uses of this information are discussed in Section III."
+      }
+    ],
+    "polarity": [
+      {
+        "policy_id": "228",
+        "segment_id": 3,
+        "sentence_id": 3,
+        "text": "You may link your account to certain Third Party Services and to do so, may be required to provide your login information for those services."
+      },
+      {
+        "policy_id": "652",
+        "segment_id": 4,
+        "sentence_id": 3,
+        "text": "Sign up to receive email newsletters from us"
+      },
+      {
+        "policy_id": "862",
+        "segment_id": 3,
+        "sentence_id": 1,
+        "text": "We do not currently collect non-personal information from you, such as your browser type, the URL of the previous website you visited, your ISP or operating system (Non-Personal Information)."
+      },
+      {
+        "policy_id": "940",
+        "segment_id": 44,
+        "sentence_id": 0,
+        "text": "where we believe our sites and services are being used in the commission of a crime, including to report such criminal activity or to exchange information with other companies and organizations for the purposes of fraud protection and risk management, and"
+      },
+      {
+        "policy_id": "82",
+        "segment_id": 1,
+        "sentence_id": 2,
+        "text": "We will not use or share your information with anyone except as described in this Privacy Policy."
+      },
+      {
+        "policy_id": "82",
+        "segment_id": 27,
+        "sentence_id": 0,
+        "text": "Company allows other companies, called third-party ad servers or ad networks, to serve advertisements on the Website."
+      },
+      {
+        "policy_id": "1089",
+        "segment_id": 28,
+        "sentence_id": 2,
+        "text": "We do not knowingly collect any Personal Information from a child under 13."
+      },
+      {
+        "policy_id": "541",
+        "segment_id": 5,
+        "sentence_id": 3,
+        "text": "Our website does not use cookies to collect personally identifiable information."
+      }
+    ],
+    "purpose": [
+      {
+        "policy_id": "640",
+        "segment_id": 22,
+        "sentence_id": 6,
+        "text": "We undertake no obligation or duty to release such information, however, unless we are required to do so under applicable law."
+      },
+      {
+        "policy_id": "26",
+        "segment_id": 39,
+        "sentence_id": 1,
+        "text": "We perform statistical, demographic and marketing analyses of users of the NYT Services, and their subscribing and purchasing patterns, for product development purposes and to generally inform advertisers about the nature of our subscriber base."
+      },
+      {
+        "policy_id": "1034",
+        "segment_id": 25,
+        "sentence_id": 2,
+        "text": "For example, we might show you what content is popular among your connections on the social networking service or give you a glimpse of what your friends are saying about that content."
+      },
+      {
+        "policy_id": "453",
+        "segment_id": 37,
+        "sentence_id": 1,
+        "text": "We work with third party service providers, including but not limited to IBM Coremetrics and Google Analytics, to help us better understand how you use the Barnes & Noble Websites."
+      },
+      {
+        "policy_id": "517",
+        "segment_id": 23,
+        "sentence_id": 3,
+        "text": "Another example is that we may share your health information with an accounting firm or law firm that provides professional advice to us about how to improve our health care services and comply with the law."
+      },
+      {
+        "policy_id": "82",
+        "segment_id": 16,
+        "sentence_id": 1,
+        "text": "If you choose to purchase merchandise, products and/or services on or through features on the Service, we may forward your information to third parties for services such as credit card or other payment processing, order fulfillment, credit pre-authorization, and address verification."
+      },
+      {
+        "policy_id": "746",
+        "segment_id": 22,
+        "sentence_id": 2,
+        "text": "In addition, if any bankruptcy or reorganization proceeding is brought by or against us, such information may be considered an asset of ours and may be sold or transferred to third parties."
+      },
+      {
+        "policy_id": "1261",
+        "segment_id": 3,
+        "sentence_id": 2,
+        "text": "We \"rent\" our opt-in marketing list to outside marketers who have special offers that may be of interest to you."
+      },
+      {
+        "policy_id": "586",
+        "segment_id": 6,
+        "sentence_id": 0,
+        "text": "Except as described in this Privacy Statement, we do not sell, rent, share or disclose the personally identifiable information that you provide to us (which is information that can be used to identify you individually) with any other organization."
+      },
+      {
+        "policy_id": "82",
+        "segment_id": 20,
+        "sentence_id": 0,
+        "text": "In addition, as our business changes, we may buy or sell various assets."
+      },
+      {
+        "policy_id": "1224",
+        "segment_id": 14,
+        "sentence_id": 2,
+        "text": "Tracking pixels redeliver advertising and notifications through 3rd party vendors."
+      },
+      {
+        "policy_id": "1083",
+        "segment_id": 8,
+        "sentence_id": 0,
+        "text": "Please also note that we may share Aggregate Data with third parties for various purposes."
+      }
+    ]
+  }
+}
