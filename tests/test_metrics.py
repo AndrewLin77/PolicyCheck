@@ -32,3 +32,12 @@ def test_flag_precision_ignores_unsure_and_blank():
     rows = [{"a": "correct"}, {"a": "Incorrect"}, {"a": "unsure"}, {"a": ""}, {"a": "correct"}]
     p = flag_precision(rows, "a")
     assert p["precision"] == pytest.approx(2 / 3) and p["unsure"] == 1 and p["n_missing"] == 1
+
+
+def test_weighted_report_reweights_strata():
+    from policy_practice.evaluation.metrics import weighted_report
+    # 2 sampled from a common class (weight 10 each), 2 from a rare one (weight 1 each)
+    r = weighted_report(["a", "a", "b", "b"], ["a", "b", "b", "b"], [10, 10, 1, 1], ["a", "b"])
+    assert r["accuracy"] == pytest.approx(12 / 22)
+    assert r["per_class"]["b"]["precision"] == pytest.approx(2 / 12)
+    assert r["per_class"]["a"]["recall"] == pytest.approx(0.5)

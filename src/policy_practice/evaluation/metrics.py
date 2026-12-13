@@ -54,6 +54,25 @@ def paired_bootstrap(task: str, y, pred_a, pred_b, groups, n: int = 1000, seed: 
             "p_not_better": float((diffs <= 0).mean())}
 
 
+def weighted_report(gold, pred, weights, classes) -> dict:
+    """Accuracy and per-class precision / recall / F1 from a weighted confusion matrix.
+
+    With a stratified sample, weight = (stratum size / sentences sampled from it); the result then
+    estimates the scores over the whole population, not the over-sampled rare classes."""
+    idx = {c: i for i, c in enumerate(classes)}
+    m = np.zeros((len(classes), len(classes)))
+    for g, p, w in zip(gold, pred, weights):
+        m[idx[g], idx[p]] += w
+    out = {"accuracy": float(np.trace(m) / m.sum()) if m.sum() else None, "per_class": {}}
+    for c, i in idx.items():
+        tp, col, row = m[i, i], m[:, i].sum(), m[i, :].sum()
+        p = tp / col if col else None
+        r = tp / row if row else None
+        f = 2 * p * r / (p + r) if p and r else (0.0 if p is not None and r is not None else None)
+        out["per_class"][c] = {"precision": p, "recall": r, "f1": f}
+    return out
+
+
 VERIFY_VALUES = {"correct", "incorrect", "unsure"}
 
 
