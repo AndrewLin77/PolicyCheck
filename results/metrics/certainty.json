@@ -3,38 +3,44 @@
   "annotators": 1,
   "llm_draft": {
     "drafted": 117,
-    "changed_in_review": 0,
-    "changed_ids": []
+    "changed_in_review": 5,
+    "changed_ids": [
+      "s013",
+      "s084",
+      "s095",
+      "s099",
+      "s113"
+    ]
   },
   "n_gold": 117,
-  "share_not_a_claim": 0.22207253886010364,
+  "share_not_a_claim": 0.28585492227979276,
   "certainty_rules": {
-    "accuracy": 0.8862173082900404,
+    "accuracy": 0.8494280393721735,
     "per_class": {
       "definite": {
-        "precision": 1.0,
-        "recall": 0.8936254821648706,
-        "f1": 0.9438249438249439
+        "precision": 0.9344480536769796,
+        "recall": 0.8677248677248678,
+        "f1": 0.8998512896774524
       },
       "hedged": {
         "precision": 0.8197897974878237,
-        "recall": 0.9534883720930232,
-        "f1": 0.8815988973121984
+        "recall": 0.9609375,
+        "f1": 0.8847696776870937
       },
       "vague": {
-        "precision": 0.4747145187601958,
-        "recall": 0.46560000000000007,
-        "f1": 0.470113085621971
+        "precision": 0.5171288743882545,
+        "recall": 0.3533214444939814,
+        "f1": 0.41981194543769046
       }
     }
   },
   "polarity_model": {
-    "accuracy": 0.9966697748767817,
+    "accuracy": 0.9963723427410578,
     "per_class": {
       "does": {
         "precision": 1.0,
-        "recall": 0.9965335551858014,
-        "f1": 0.9982637683172443
+        "recall": 0.9962101114227242,
+        "f1": 0.9981014580801945
       },
       "does not": {
         "precision": 0.921875,
@@ -45,19 +51,19 @@
   },
   "confusion_certainty_unweighted": {
     "definite": {
-      "definite": 32,
+      "definite": 28,
       "hedged": 9,
       "vague": 8
     },
     "hedged": {
       "definite": 0,
       "hedged": 24,
-      "vague": 6
+      "vague": 5
     },
     "vague": {
-      "definite": 0,
+      "definite": 1,
       "hedged": 2,
-      "vague": 12
+      "vague": 13
     }
   }
 }
