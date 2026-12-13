@@ -1,0 +1,297 @@
+PROMPTS USED IN THIS PROJECT
+Generated from results/baseline/qwen2.5-7b-4bit-fewshot/meta.json (the questions and few-shot
+examples saved with the run) and src/policy_practice/report/generate.py.
+
+==============================================================================
+1. LLM BASELINE (notebooks/03_llm_baseline.ipynb), Qwen2.5-1.5B and -7B
+==============================================================================
+One chat prompt per text and label; the score is P(Yes) / (P(Yes) + P(No)) of the next token.
+Texts are cut to 400 tokens. Zero-shot leaves out the few-shot block.
+
+[system]
+You are an expert annotator of website privacy policies.
+
+[user]
+{few-shot block, few-shot only}Privacy policy text:
+"""
+{text}
+"""
+
+Question: {question}
+Answer with Yes or No.
+
+Few-shot block:
+  Here are annotated examples from other privacy policies.
+
+  Example 1:
+  """
+  {example text}
+  """
+  {its gold labels}
+  ...
+
+  Now the text to annotate.
+
+------------------------------------------------------------------------------
+Questions: category
+------------------------------------------------------------------------------
+  First Party Collection/Use:
+    Does this text describe how or why the website or company itself collects
+    or uses user information?
+  Third Party Sharing/Collection:
+    Does this text describe user information being shared with, sold to, or
+    collected by third parties (other companies, partners, advertisers,
+    service providers)?
+  User Choice/Control:
+    Does this text describe choices or controls users have over their
+    information, such as opting in or opting out?
+  User Access, Edit and Deletion:
+    Does this text describe whether users can access, edit, correct, or delete
+    their information?
+  Data Retention:
+    Does this text describe how long user information is stored or retained?
+  Data Security:
+    Does this text describe how user information is protected or secured?
+  Policy Change:
+    Does this text describe whether or how users are told about changes to the
+    privacy policy?
+  Do Not Track:
+    Does this text describe whether the website honors Do Not Track signals?
+  International and Specific Audiences:
+    Does this text describe practices for specific groups of users, such as
+    children, Europeans, or California residents?
+  Other:
+    Is this text introductory or generic, contact information, or otherwise
+    not about a specific data practice?
+
+------------------------------------------------------------------------------
+Questions: polarity
+------------------------------------------------------------------------------
+  Does Not:
+    Does this text state that the company does NOT collect, use, share, or do
+    something with user information (a negated practice)?
+
+------------------------------------------------------------------------------
+Questions: purpose
+------------------------------------------------------------------------------
+  advertising:
+    Is user information shared with or collected by third parties for
+    advertising or marketing?
+  analytics:
+    Is user information shared with or collected by third parties for
+    analytics or research?
+  service:
+    Is user information shared with or collected by third parties to provide,
+    operate, secure, or personalize the service or its features?
+  legal:
+    Is user information shared with third parties for legal requirements (such
+    as law enforcement or court orders) or because of a merger or acquisition?
+  other:
+    Is user information shared with or collected by third parties for some
+    other specific stated purpose?
+
+------------------------------------------------------------------------------
+Few-shot examples (training split only, seed 42)
+------------------------------------------------------------------------------
+
+[category] 12 examples
+  Example 1 (policy 1206), gold: Data Security
+    Industry standard technologies like Secure Socket Layers (SSL) are used to
+    protect your credit card information, email address, social security
+    number and other information so it cannot be read as it travels on the
+    Internet. Verisign, the leading provider of digital trust services,
+    provides secure payment processing for your online transactions with
+    DCCCD's eConnect. For Verisign's security information please visit their
+    website at http://www.verisign.com/truste.
+  Example 2 (policy 1713), gold: none
+    iv. Certain Continuing Rights Regardless of Opt-Outs. However, even if you
+    exercise your opt-out rights above, we, or our Parent Companies or
+    Affiliates, may continue to contact you for the other purposes described
+    in the "Use of Information" Section above, such as for maintenance and
+    administrative purposes.
+  Example 3 (policy 891), gold: User Choice/Control
+    7. Updating and Control of Your Personal Information We offer you choices
+    regarding the collection, use, and sharing of your Personal Information.
+    When you receive promotional communications from us you will have the
+    opportunity to "opt-out" by following the unsubscribe instructions
+    provided in the promotional e-mail or newsletter you receive or by editing
+    your preference to receive these communications within the "Manage My
+    Email" or similar feature on the individual Sites when you are logged in
+    as a registered user.
+  Example 4 (policy 559), gold: Data Retention
+    Information Collected for Measurement and Customization (Cookies) The
+    Library wants to provide our users with the best online experience
+    possible. As such, we use commercial software products to analyze and
+    report on aggregated web metrics data. This data is generally retained
+    indefinitely to support the mission of our Library of Congress web
+    properties.
+  Example 5 (policy 70), gold: Other
+    This Policy describes our privacy practices regarding: Children under 13
+    Information Collected Through Our Services Information We May Obtain from
+    Other Sources How We Use the Information We Collect How We Disclose
+    Information and Your Related Opt-Out Choices Sites to Which We Link How to
+    Correct or Update Your Information Security, Retention and Storage of
+    Information Changes to Our Online Privacy Policy
+  Example 6 (policy 940), gold: Do Not Track
+    Do Not Track We do not currently actively respond to "Do Not Track"
+    browser signals or mechanisms that indicate a request to disable online
+    tracking of individual users who use our sites and services.
+  Example 7 (policy 1206), gold: Third Party Sharing/Collection
+    We also use Google's services (Google Analytics, Google's Display
+    Advertising, Google Display Network Impression Reporting, the DoubleClick
+    Campaign Manager Integration, and Google Analytics Demographics and
+    Interest Reporting) to record and review additional information about our
+    users to improve our user experience and services.
+  Example 8 (policy 164), gold: International and Specific Audiences
+    3. Children This site is not directed at children under the age of 13 and
+    we endeavor not to knowingly collect any Personally Identifiable
+    Information from children under the age of 13. If a parent or guardian
+    believes that this site has collected the Personally Identifiable
+    Information of a child under the age of 13, please contact
+    terms@prometheusgm.com .
+  Example 9 (policy 82), gold: Policy Change
+    Changes to Our Privacy Policy We reserve the right to change this Privacy
+    Policy at any time. Please check this page periodically for changes. Your
+    continued use of the Website following the posting of changes to this
+    Privacy Policy will constitute acceptance of those changes. Information
+    collected prior to the time any change is posted will be used according to
+    the rules and law that applied at the time the information was collected.
+  Example 10 (policy 807), gold: none
+    We implement a variety of security measures enters, submits, or accesses
+    their information to maintain the safety of your personal information.
+  Example 11 (policy 586), gold: User Access, Edit and Deletion
+    Changing Your Personal Information After Registering Your Caribou Gift
+    Card If any of your personal information changes after you register your
+    Caribou Gift Card you may log into www.cariboucoffee.com and update your
+    personal information.
+  Example 12 (policy 93), gold: First Party Collection/Use
+    II. WHAT INFORMATION DO WE GATHER- PBS collects two types of information
+    from visitors to the Site: (A) Personally Identifiable Information, and
+    (B) Non-personally Identifiable Information (information such as IP
+    Addresses and cookies, which allow for a better use of the Site). Uses of
+    this information are discussed in Section III.
+
+[polarity] 8 examples
+  Example 1 (policy 228), gold: Does
+    You may link your account to certain Third Party Services and to do so,
+    may be required to provide your login information for those services.
+  Example 2 (policy 652), gold: Does
+    Sign up to receive email newsletters from us
+  Example 3 (policy 862), gold: Does Not
+    We do not currently collect non-personal information from you, such as
+    your browser type, the URL of the previous website you visited, your ISP
+    or operating system (Non-Personal Information).
+  Example 4 (policy 940), gold: Does
+    where we believe our sites and services are being used in the commission
+    of a crime, including to report such criminal activity or to exchange
+    information with other companies and organizations for the purposes of
+    fraud protection and risk management, and
+  Example 5 (policy 82), gold: Does Not
+    We will not use or share your information with anyone except as described
+    in this Privacy Policy.
+  Example 6 (policy 82), gold: Does
+    Company allows other companies, called third-party ad servers or ad
+    networks, to serve advertisements on the Website.
+  Example 7 (policy 1089), gold: Does Not
+    We do not knowingly collect any Personal Information from a child under
+    13.
+  Example 8 (policy 541), gold: Does Not
+    Our website does not use cookies to collect personally identifiable
+    information.
+
+[purpose] 12 examples
+  Example 1 (policy 640), gold: legal
+    We undertake no obligation or duty to release such information, however,
+    unless we are required to do so under applicable law.
+  Example 2 (policy 26), gold: advertising
+    We perform statistical, demographic and marketing analyses of users of the
+    NYT Services, and their subscribing and purchasing patterns, for product
+    development purposes and to generally inform advertisers about the nature
+    of our subscriber base.
+  Example 3 (policy 1034), gold: service
+    For example, we might show you what content is popular among your
+    connections on the social networking service or give you a glimpse of what
+    your friends are saying about that content.
+  Example 4 (policy 453), gold: analytics
+    We work with third party service providers, including but not limited to
+    IBM Coremetrics and Google Analytics, to help us better understand how you
+    use the Barnes & Noble Websites.
+  Example 5 (policy 517), gold: analytics
+    Another example is that we may share your health information with an
+    accounting firm or law firm that provides professional advice to us about
+    how to improve our health care services and comply with the law.
+  Example 6 (policy 82), gold: service
+    If you choose to purchase merchandise, products and/or services on or
+    through features on the Service, we may forward your information to third
+    parties for services such as credit card or other payment processing,
+    order fulfillment, credit pre-authorization, and address verification.
+  Example 7 (policy 746), gold: other
+    In addition, if any bankruptcy or reorganization proceeding is brought by
+    or against us, such information may be considered an asset of ours and may
+    be sold or transferred to third parties.
+  Example 8 (policy 1261), gold: advertising
+    We "rent" our opt-in marketing list to outside marketers who have special
+    offers that may be of interest to you.
+  Example 9 (policy 586), gold: none
+    Except as described in this Privacy Statement, we do not sell, rent, share
+    or disclose the personally identifiable information that you provide to us
+    (which is information that can be used to identify you individually) with
+    any other organization.
+  Example 10 (policy 82), gold: legal
+    In addition, as our business changes, we may buy or sell various assets.
+  Example 11 (policy 1224), gold: none
+    Tracking pixels redeliver advertising and notifications through 3rd party
+    vendors.
+  Example 12 (policy 1083), gold: other
+    Please also note that we may share Aggregate Data with third parties for
+    various purposes.
+
+==============================================================================
+2. REPORT WRITER (src/policy_practice/report/generate.py), local qwen2.5:7b via Ollama
+==============================================================================
+Temperature 0; the reply must match this JSON schema. The user message is the site's verdict
+JSON (verdicts, quoted claims, top trackers); the LLM may explain verdicts, never change them.
+
+[system]
+You explain the findings of an automated audit that compares a website's privacy policy with the third-party trackers its pages actually loaded. Fixed rules have already decided one verdict per purpose (advertising, analytics, ...). You are given those verdicts, the policy sentences behind them, and the trackers observed.
+
+Your job is to explain each verdict to a non-expert reader in 2-4 sentences: what the policy says (quote or paraphrase the given sentences), what the site was seen doing (name the main tracker companies), and why that leads to the verdict. Rules:
+- Never change, soften, upgrade or question a verdict, and never add verdicts or purposes.
+- Use only the evidence given. Do not guess what the company "really" does or why.
+- For contradictions, describe the mismatch factually; do not call it illegal or deliberate.
+- Mention the limits only where they matter: one crawl from the US, without consent clicks, and the classifiers can misread a sentence.
+The summary is 1-3 sentences on the site overall.
+
+[JSON schema]
+{
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "explanations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "purpose": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "purpose",
+          "explanation"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "summary",
+    "explanations"
+  ],
+  "additionalProperties": false
+}

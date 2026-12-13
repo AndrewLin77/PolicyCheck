@@ -36,7 +36,7 @@ python -m venv .venv
 .venv\Scripts\activate          # Windows
 pip install -r requirements.txt
 pip install -e .
-playwright install chromium
+playwright install chromium     # fallback only: the crawler uses installed Google Chrome
 ```
 
 ## Data prep and training (notebooks)
@@ -258,7 +258,7 @@ are not independent.
 | **PrivBERT (fine-tuned)** | 0.536 [0.51, 0.57] | **0.882** [0.85, 0.91] | **0.588** [0.56, 0.62] | **0.12** |
 | Qwen2.5-7B few-shot | **0.556** [0.51, 0.59] | 0.857 [0.81, 0.90] | 0.517 [0.49, 0.54] | 19.2 |
 | Qwen2.5-7B zero-shot | 0.491 [0.46, 0.53] | 0.776 [0.73, 0.82] | 0.439 [0.40, 0.47] | 26.9 |
-| Qwen2.5-1.5B few-shot | 0.502 [0.47, 0.54] | 0.614 [0.56, 0.67] | 0.394 [0.36, 0.42] | 8.4 |
+| Qwen2.5-1.5B few-shot | 0.502 [0.47, 0.54] | 0.614 [0.56, 0.66] | 0.394 [0.36, 0.42] | 8.4 |
 | Qwen2.5-1.5B zero-shot | 0.491 [0.44, 0.55] | 0.855 [0.81, 0.90] | 0.434 [0.40, 0.47] | 5.5 |
 
 - The 7B few-shot model's lead on category (+0.02) is not significant: in a paired bootstrap
@@ -273,3 +273,68 @@ are not independent.
 - The 1.5B few-shot model's polarity collapse on validation holds on test (0.61): it copies
   the 50/50 balance of its examples.
 - PrivBERT is about 160× faster than the 7B few-shot model on the same GPU.
+
+## Tracker evidence
+
+A tracker that loaded shows only that the browser contacted it. `trackers/evidence.py` reads the
+saved crawl and gives each tracker the strongest of four levels:
+
+| Level | What the crawl shows |
+|---|---|
+| `identifier` | a request carried a user-ID parameter (`uid=`, `puid=`, `user_id=`, ...; a real value of 12+ characters with a digit, not a `${UID}` placeholder) or went to a cookie-sync endpoint (`/usersync`, `/setuid`, `/match`) |
+| `persistent_cookie` | it set a third-party cookie that lives 30+ days (known non-identifying cookies such as `__cf_bm` excluded) |
+| `page_url` | a request carried the URL of the page being read |
+| `loaded` | none of the above |
+
+Only parameter and cookie names are kept, never values. The levels appear in each verdict
+(`evidence`), in the reports ("Data seen" column) and in the `evidence` column of the flag sheet.
+They never change a verdict. On 49 of the 58 analyzable sites at least one tracker received a
+user ID; the three privacy-focused controls loaded no trackers.
+
+## Hand-label evaluation
+
+```bash
+python scripts/make_label_sheet.py              # sample 117 sentences (already done; refuses to overwrite)
+python scripts/evaluate.py --certainty --flags  # scores vs. the hand labels; rerun freely
+```
+
+See `data/labels/LABELING.md` for the label definitions.
+
+**Sentence labels** (`data/labels/certainty_labels.csv`): 117 policy sentences from the crawled
+policies, stratified on rule certainty × model polarity (25 per cell, at most 3 per site, seed
+354), each weighted by its stratum's size so scores estimate all claims. The labels were drafted
+by an LLM (Claude) and reviewed by the annotator, who changed 5 of 117; the untouched draft is
+`certainty_labels_claude_draft.csv`, and `--certainty` reports the change count.
+
+| Weighted, 117 sentences | Accuracy | Per-class F1 |
+|---|---|---|
+| PrivBERT polarity | 0.996 | Does 0.998, Does Not 0.959 (precision 0.92, recall 1.00) |
+| Certainty rules | 0.849 | definite 0.90, hedged 0.88, vague 0.42 |
+
+29% of sentences (weighted) in sharing paragraphs are not data-practice claims at all.
+
+**Flags** (`data/labels/flag_verification.csv`): all 16 contradiction and likely-contradiction
+flags were checked against the full policy. **Precision 0/16** (95% upper bound 21%). Failure
+types: narrow data scope (6), opt-out conditionals (3), "Do Not Sell" form names (2), legal
+definitions or sale-only denials (2), missed scope words such as "other" (2), wrong subject (1).
+15 of the 16 flags involve trackers that received user IDs.
+
+## Prompts
+
+`prompts.txt` holds every prompt: the LLM baseline's system message, prompt template, yes/no
+question per label and few-shot examples with their gold labels, and the report writer's system
+prompt and JSON schema.
+
+## Sources and requirements
+
+Code written for this project. External resources:
+
+- PrivBERT: https://huggingface.co/mukund/privbert
+- OPP-115: https://usableprivacy.org/data
+- DuckDuckGo Tracker Radar: https://github.com/duckduckgo/tracker-radar
+- Qwen2.5: https://huggingface.co/Qwen (baseline via transformers; reports via https://ollama.com, `qwen2.5:7b`)
+
+Tested with Python 3.12, PyTorch 2.14 (CUDA 13.2), transformers 5.22, accelerate 1.16,
+bitsandbytes 0.50, Playwright 1.66 with Google Chrome, beautifulsoup4 4.15, tldextract 5.4,
+scikit-learn 1.9, numpy 2.5, PyYAML 6.0, pytest 9.2, on an NVIDIA RTX 5070 Ti Laptop GPU.
+`pytest` runs 88 tests.
