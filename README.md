@@ -225,8 +225,46 @@ names a different verdict, covers a purpose with no verdict, or accuses the site
 "illegal", "deliberately", ...) is discarded and the rule's own
 reason is used instead. If the LLM is unavailable, every report falls back to that wording and says so.
 
+The crawler drives the installed Google Chrome (`crawler.browser_channel: chrome`). Windows Smart
+App Control blocks Playwright's own unsigned `chrome-headless-shell.exe` ("spawn UNKNOWN"), and
+the crawler falls back to that bundled browser only if Chrome is not installed.
+
 Policy pages are rendered with the crawl's desktop browser identity. Playwright's default
 "HeadlessChrome" user agent got policy pages blocked on sites whose homepage loaded fine. The
 renderer also scrolls to the bottom and opens collapsed sections in the main content before
 saving. A saved policy page that is a bot-protection page, or has under 100 words of text, gives
 status `no_policy` instead of verdicts.
+
+## Test-set evaluation (run once)
+
+```bash
+python scripts/evaluate.py          # OPP-115 test split; refuses to run a second time
+python scripts/evaluate.py --flags  # flag precision + Cohen's kappa only; rerun freely
+python scripts/plot_metrics.py      # results/figures/test_macro_f1.png
+```
+
+The test split was evaluated once, on Dec 12, 2026 (`results/metrics/test_run.json`). Every
+threshold was tuned on validation. The LLM test scores come from notebook 03 and are only read
+here. 95% intervals resample whole test policies (1,000 times), because sentences of one policy
+are not independent.
+
+| Test macro F1 [95% interval] | Category | Polarity | Purpose | s / policy |
+|---|---|---|---|---|
+| **PrivBERT (fine-tuned)** | 0.536 [0.51, 0.57] | **0.882** [0.85, 0.91] | **0.588** [0.56, 0.62] | **0.12** |
+| Qwen2.5-7B few-shot | **0.556** [0.51, 0.59] | 0.857 [0.81, 0.90] | 0.517 [0.49, 0.54] | 19.2 |
+| Qwen2.5-7B zero-shot | 0.491 [0.46, 0.53] | 0.776 [0.73, 0.82] | 0.439 [0.40, 0.47] | 26.9 |
+| Qwen2.5-1.5B few-shot | 0.502 [0.47, 0.54] | 0.614 [0.56, 0.67] | 0.394 [0.36, 0.42] | 8.4 |
+| Qwen2.5-1.5B zero-shot | 0.491 [0.44, 0.55] | 0.855 [0.81, 0.90] | 0.434 [0.40, 0.47] | 5.5 |
+
+- The 7B few-shot model's lead on category (+0.02) is not significant: in a paired bootstrap
+  it beats PrivBERT in only 79% of resamples, and the interval of the difference is
+  [−0.03, +0.06]. The lead comes from rare labels: Do Not Track has 4 test examples, and
+  PrivBERT scores 0 on it.
+- On the category the pipeline depends on, Third Party Sharing/Collection, PrivBERT is clearly
+  better: F1 0.82 against 0.68.
+- PrivBERT is significantly better on purpose (+0.07 to +0.19 over every LLM).
+- Polarity is close for the best LLMs (−0.03, not significant). "Does Not" is the class that
+  matters for contradictions: PrivBERT 0.78 against 0.73 for the 7B few-shot.
+- The 1.5B few-shot model's polarity collapse on validation holds on test (0.61): it copies
+  the 50/50 balance of its examples.
+- PrivBERT is about 160× faster than the 7B few-shot model on the same GPU.

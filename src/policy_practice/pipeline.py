@@ -121,7 +121,8 @@ class Pipeline:
         c = self.cfg["crawler"]
         crawl = crawl_site(url, n_internal=c["internal_pages"], headless=c["headless"],
                            timeout_ms=c["timeout_ms"], dwell_ms=c.get("dwell_ms", 3000),
-                           policy_dir=str(self.policies), policy_url=policy_url)
+                           policy_dir=str(self.policies), policy_url=policy_url,
+                           channel=c.get("browser_channel", "chrome"))
         crawl.save(str(self.crawls))
         return crawl
 

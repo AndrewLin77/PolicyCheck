@@ -100,8 +100,10 @@ def save_policy(url: str, out_dir: str, name: str | None = None, browser=None,
     if browser is None:
         from playwright.sync_api import sync_playwright
 
+        from policy_practice.crawler.crawl import launch_browser  # here: crawl imports this module
+
         with sync_playwright() as p:
-            b = p.chromium.launch(headless=True)
+            b = launch_browser(p, headless=True)
             try:
                 html = _render(b, url, timeout_ms)
             finally:

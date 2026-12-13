@@ -1,0 +1,86 @@
+system,task,label,f1,support
+privbert,category,First Party Collection/Use,0.8886,396
+privbert,category,Third Party Sharing/Collection,0.8235,289
+privbert,category,User Choice/Control,0.7273,100
+privbert,category,"User Access, Edit and Deletion",0.6222,52
+privbert,category,Data Retention,0.3836,20
+privbert,category,Data Security,0.5818,32
+privbert,category,Policy Change,0.7671,34
+privbert,category,Do Not Track,0.0,4
+privbert,category,International and Specific Audiences,0.3091,44
+privbert,category,Other,0.2527,95
+qwen2.5-1.5b,category,First Party Collection/Use,0.7,396
+qwen2.5-1.5b,category,Third Party Sharing/Collection,0.5235,289
+qwen2.5-1.5b,category,User Choice/Control,0.5646,100
+qwen2.5-1.5b,category,"User Access, Edit and Deletion",0.6667,52
+qwen2.5-1.5b,category,Data Retention,0.325,20
+qwen2.5-1.5b,category,Data Security,0.5135,32
+qwen2.5-1.5b,category,Policy Change,0.7317,34
+qwen2.5-1.5b,category,Do Not Track,0.3333,4
+qwen2.5-1.5b,category,International and Specific Audiences,0.4242,44
+qwen2.5-1.5b,category,Other,0.1311,95
+qwen2.5-1.5b-fewshot,category,First Party Collection/Use,0.6854,396
+qwen2.5-1.5b-fewshot,category,Third Party Sharing/Collection,0.5873,289
+qwen2.5-1.5b-fewshot,category,User Choice/Control,0.5236,100
+qwen2.5-1.5b-fewshot,category,"User Access, Edit and Deletion",0.6308,52
+qwen2.5-1.5b-fewshot,category,Data Retention,0.4444,20
+qwen2.5-1.5b-fewshot,category,Data Security,0.4651,32
+qwen2.5-1.5b-fewshot,category,Policy Change,0.7143,34
+qwen2.5-1.5b-fewshot,category,Do Not Track,0.4211,4
+qwen2.5-1.5b-fewshot,category,International and Specific Audiences,0.4317,44
+qwen2.5-1.5b-fewshot,category,Other,0.1164,95
+qwen2.5-7b-4bit,category,First Party Collection/Use,0.7985,396
+qwen2.5-7b-4bit,category,Third Party Sharing/Collection,0.6115,289
+qwen2.5-7b-4bit,category,User Choice/Control,0.5502,100
+qwen2.5-7b-4bit,category,"User Access, Edit and Deletion",0.5542,52
+qwen2.5-7b-4bit,category,Data Retention,0.4737,20
+qwen2.5-7b-4bit,category,Data Security,0.5205,32
+qwen2.5-7b-4bit,category,Policy Change,0.7368,34
+qwen2.5-7b-4bit,category,Do Not Track,0.0,4
+qwen2.5-7b-4bit,category,International and Specific Audiences,0.4651,44
+qwen2.5-7b-4bit,category,Other,0.1952,95
+qwen2.5-7b-4bit-fewshot,category,First Party Collection/Use,0.8211,396
+qwen2.5-7b-4bit-fewshot,category,Third Party Sharing/Collection,0.6803,289
+qwen2.5-7b-4bit-fewshot,category,User Choice/Control,0.5382,100
+qwen2.5-7b-4bit-fewshot,category,"User Access, Edit and Deletion",0.7544,52
+qwen2.5-7b-4bit-fewshot,category,Data Retention,0.3529,20
+qwen2.5-7b-4bit-fewshot,category,Data Security,0.5,32
+qwen2.5-7b-4bit-fewshot,category,Policy Change,0.7463,34
+qwen2.5-7b-4bit-fewshot,category,Do Not Track,0.5714,4
+qwen2.5-7b-4bit-fewshot,category,International and Specific Audiences,0.4512,44
+qwen2.5-7b-4bit-fewshot,category,Other,0.1449,95
+privbert,polarity,Does,0.9815,1290
+privbert,polarity,Does Not,0.7834,92
+qwen2.5-1.5b,polarity,Does,0.9798,1290
+qwen2.5-1.5b,polarity,Does Not,0.7292,92
+qwen2.5-1.5b-fewshot,polarity,Does,0.9659,1290
+qwen2.5-1.5b-fewshot,polarity,Does Not,0.2623,92
+qwen2.5-7b-4bit,polarity,Does,0.9743,1290
+qwen2.5-7b-4bit,polarity,Does Not,0.5786,92
+qwen2.5-7b-4bit-fewshot,polarity,Does,0.981,1290
+qwen2.5-7b-4bit-fewshot,polarity,Does Not,0.7322,92
+privbert,purpose,advertising,0.7828,181
+privbert,purpose,analytics,0.5472,74
+privbert,purpose,service,0.6904,234
+privbert,purpose,legal,0.8532,97
+privbert,purpose,other,0.0672,39
+qwen2.5-1.5b,purpose,advertising,0.5892,181
+qwen2.5-1.5b,purpose,analytics,0.439,74
+qwen2.5-1.5b,purpose,service,0.4061,234
+qwen2.5-1.5b,purpose,legal,0.6919,97
+qwen2.5-1.5b,purpose,other,0.0444,39
+qwen2.5-1.5b-fewshot,purpose,advertising,0.6557,181
+qwen2.5-1.5b-fewshot,purpose,analytics,0.1446,74
+qwen2.5-1.5b-fewshot,purpose,service,0.4058,234
+qwen2.5-1.5b-fewshot,purpose,legal,0.7126,97
+qwen2.5-1.5b-fewshot,purpose,other,0.0533,39
+qwen2.5-7b-4bit,purpose,advertising,0.6419,181
+qwen2.5-7b-4bit,purpose,analytics,0.3774,74
+qwen2.5-7b-4bit,purpose,service,0.4094,234
+qwen2.5-7b-4bit,purpose,legal,0.7086,97
+qwen2.5-7b-4bit,purpose,other,0.0561,39
+qwen2.5-7b-4bit-fewshot,purpose,advertising,0.7046,181
+qwen2.5-7b-4bit-fewshot,purpose,analytics,0.6014,74
+qwen2.5-7b-4bit-fewshot,purpose,service,0.4358,234
+qwen2.5-7b-4bit-fewshot,purpose,legal,0.8159,97
+qwen2.5-7b-4bit-fewshot,purpose,other,0.0256,39

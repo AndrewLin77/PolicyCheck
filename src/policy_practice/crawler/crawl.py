@@ -122,9 +122,25 @@ def _normalize(url: str) -> str:
     return urlunsplit((p.scheme, p.netloc.lower(), path, p.query, ""))
 
 
+DEFAULT_CHANNEL = "chrome"
+
+
+def launch_browser(playwright, headless: bool = True, channel: str | None = DEFAULT_CHANNEL):
+    """Launch Chromium. channel="chrome" drives the installed Google Chrome, which is signed by
+    Google: Windows Smart App Control blocks Playwright's own unsigned chrome-headless-shell.exe
+    ("spawn UNKNOWN"). Falls back to Playwright's bundled browser if that channel is not installed
+    or channel is None."""
+    if channel:
+        try:
+            return playwright.chromium.launch(channel=channel, headless=headless)
+        except Exception:
+            pass
+    return playwright.chromium.launch(headless=headless)
+
+
 def crawl_site(url: str, n_internal: int = 3, headless: bool = True, timeout_ms: int = 30000,
                dwell_ms: int = 3000, policy_dir: str | None = None,
-               policy_url: str | None = None) -> CrawlResult:
+               policy_url: str | None = None, channel: str | None = DEFAULT_CHANNEL) -> CrawlResult:
     """Crawl one site in a fresh browser and log its third-party traffic.
 
     Visits the homepage, then up to n_internal same-site pages linked from it. On each page
@@ -148,7 +164,7 @@ def crawl_site(url: str, n_internal: int = 3, headless: bool = True, timeout_ms:
     page_idx = [0]
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=headless)
+        browser = launch_browser(p, headless=headless, channel=channel)
         try:
             result.user_agent = _desktop_user_agent(browser.version)
             context = browser.new_context(

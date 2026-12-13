@@ -111,8 +111,10 @@ def _serve(routes: dict[str, tuple[str, str, dict]]):
 def _chromium_available() -> bool:
     try:
         from playwright.sync_api import sync_playwright
+
+        from policy_practice.crawler.crawl import launch_browser
         with sync_playwright() as p:
-            p.chromium.launch().close()
+            launch_browser(p).close()
         return True
     except Exception:
         return False

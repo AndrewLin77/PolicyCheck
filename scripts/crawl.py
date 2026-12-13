@@ -70,6 +70,7 @@ def main():
                 dwell_ms=ccfg.get("dwell_ms", 3000),
                 policy_dir=paths["policies"],
                 policy_url=policy_url,
+                channel=ccfg.get("browser_channel", "chrome"),
             )
         except Exception as e:  # keep going through the site list
             print(f"    FAILED: {e}")
@@ -97,9 +98,11 @@ def main():
 def refetch_policies(jobs, paths, ccfg) -> int:
     """Re-save each crawled site's policy; update policy_url / policy_path in its crawl file."""
     from playwright.sync_api import sync_playwright
+
+    from policy_practice.crawler.crawl import launch_browser
     bad = []
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=ccfg["headless"])
+        browser = launch_browser(p, headless=ccfg["headless"], channel=ccfg.get("browser_channel", "chrome"))
         for i, (url, policy_url) in enumerate(jobs, 1):
             site = registrable_domain(url if "://" in url else "https://" + url)
             crawl_path = Path(paths["crawls"]) / f"{site}.json"

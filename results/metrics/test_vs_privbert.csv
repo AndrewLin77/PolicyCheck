@@ -1,0 +1,13 @@
+system,task,diff,low,high,p_not_better
+qwen2.5-1.5b,category,-0.0442,-0.1011,0.0157,0.917
+qwen2.5-1.5b-fewshot,category,-0.0336,-0.0768,0.003,0.964
+qwen2.5-7b-4bit,category,-0.045,-0.0713,-0.0202,0.999
+qwen2.5-7b-4bit-fewshot,category,0.0205,-0.0328,0.0627,0.21
+qwen2.5-1.5b,polarity,-0.028,-0.0585,0.004,0.951
+qwen2.5-1.5b-fewshot,polarity,-0.2684,-0.3146,-0.2216,1.0
+qwen2.5-7b-4bit,polarity,-0.106,-0.1586,-0.0513,1.0
+qwen2.5-7b-4bit-fewshot,polarity,-0.0259,-0.0634,0.0096,0.926
+qwen2.5-1.5b,purpose,-0.154,-0.2004,-0.1111,1.0
+qwen2.5-1.5b-fewshot,purpose,-0.1937,-0.2353,-0.1564,1.0
+qwen2.5-7b-4bit,purpose,-0.1495,-0.1911,-0.1091,1.0
+qwen2.5-7b-4bit-fewshot,purpose,-0.0715,-0.1116,-0.0338,1.0

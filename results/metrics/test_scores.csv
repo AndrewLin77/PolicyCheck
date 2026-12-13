@@ -1,0 +1,16 @@
+system,task,macro_f1,ci_low,ci_high,n
+privbert,category,0.5356,0.5056,0.5698,1375
+qwen2.5-1.5b,category,0.4914,0.4376,0.5474,1375
+qwen2.5-1.5b-fewshot,category,0.502,0.4657,0.535,1375
+qwen2.5-7b-4bit,category,0.4906,0.4581,0.5257,1375
+qwen2.5-7b-4bit-fewshot,category,0.5561,0.51,0.592,1375
+privbert,polarity,0.8825,0.845,0.9144,1382
+qwen2.5-1.5b,polarity,0.8545,0.8082,0.9002,1382
+qwen2.5-1.5b-fewshot,polarity,0.6141,0.564,0.6649,1382
+qwen2.5-7b-4bit,polarity,0.7764,0.7293,0.8194,1382
+qwen2.5-7b-4bit-fewshot,polarity,0.8566,0.8104,0.8956,1382
+privbert,purpose,0.5882,0.5577,0.6212,869
+qwen2.5-1.5b,purpose,0.4341,0.4008,0.4677,869
+qwen2.5-1.5b-fewshot,purpose,0.3944,0.3645,0.4209,869
+qwen2.5-7b-4bit,purpose,0.4387,0.4,0.4725,869
+qwen2.5-7b-4bit-fewshot,purpose,0.5167,0.4868,0.5441,869

@@ -1,0 +1,58 @@
+{
+  "n_flags": 15,
+  "by_verdict": {
+    "contradiction": {
+      "annotator_a": {
+        "precision": null,
+        "n_judged": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "unsure": 0,
+        "n_missing": 2
+      },
+      "annotator_b": {
+        "precision": null,
+        "n_judged": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "unsure": 0,
+        "n_missing": 2
+      }
+    },
+    "likely_contradiction": {
+      "annotator_a": {
+        "precision": null,
+        "n_judged": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "unsure": 0,
+        "n_missing": 13
+      },
+      "annotator_b": {
+        "precision": null,
+        "n_judged": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "unsure": 0,
+        "n_missing": 13
+      }
+    }
+  },
+  "annotator_a": {
+    "precision": null,
+    "n_judged": 0,
+    "correct": 0,
+    "incorrect": 0,
+    "unsure": 0,
+    "n_missing": 15
+  },
+  "annotator_b": {
+    "precision": null,
+    "n_judged": 0,
+    "correct": 0,
+    "incorrect": 0,
+    "unsure": 0,
+    "n_missing": 15
+  },
+  "n_both_annotated": 0
+}

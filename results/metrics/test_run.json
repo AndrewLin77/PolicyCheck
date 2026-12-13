@@ -1,0 +1,14 @@
+{
+  "when": "2026-12-13T03:13:01+00:00",
+  "runs": [
+    "2026-12-13T03:13:01+00:00"
+  ],
+  "systems": [
+    "privbert",
+    "qwen2.5-1.5b",
+    "qwen2.5-1.5b-fewshot",
+    "qwen2.5-7b-4bit",
+    "qwen2.5-7b-4bit-fewshot"
+  ],
+  "bootstrap_resamples": 1000
+}

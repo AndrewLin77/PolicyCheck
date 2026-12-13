@@ -2,6 +2,7 @@ crawler:
   internal_pages: 3
   headless: true
   timeout_ms: 30000
+  browser_channel: chrome   # installed Google Chrome (Smart App Control blocks Playwright's own); null = bundled
   dwell_ms: 3000          # extra wait on each page for delayed tags, after the network settles
 paths:
   tracker_radar: data/processed/tracker_radar/index_US.json   # from scripts/build_tracker_index.py

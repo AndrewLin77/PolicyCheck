@@ -1,0 +1,6 @@
+system,seconds_total,seconds_per_policy
+privbert,4.7,0.12
+qwen2.5-1.5b,219.9,5.5
+qwen2.5-1.5b-fewshot,334.1,8.35
+qwen2.5-7b-4bit,1073.9,26.85
+qwen2.5-7b-4bit-fewshot,768.1,19.2
