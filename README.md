@@ -184,8 +184,8 @@ makes it `undisclosed`.
 
 `run_all_sites.py` reads `data/labels/sites.csv` (a `url` column, plus an optional `policy_url`
 column) and writes `results/summary.csv`. It appends every contradiction or likely
-contradiction to `data/labels/flag_verification.csv`. Each annotator fills in their own column
-(`annotator_a` / `annotator_b`: correct, incorrect or unsure) without looking at the other's.
+contradiction to `data/labels/flag_verification.csv`, where one annotator fills in `check`
+(correct, incorrect or unsure).
 Rerunning only adds new flags and never changes annotations already there.
 
 ## Site list and reports
@@ -200,12 +200,17 @@ Round 1 (36 sites) is a broad mix. Round 2 (32 sites) adds news, media and recip
 chosen to make flags likely, especially independent recipe blogs: they run heavy ad networks
 but often use template policies with flat denials. Round 2 is therefore not a sample for
 estimating how common contradictions are. Use it for flag precision, and report the rounds
-separately. Round 2 crawl: 31 of 32 ok (thehill.com blocked; gamespot's policy page renders empty).
+separately. Round 2 crawl: 31 of 32 ok (thehill.com blocked at first; gamespot's policy page renders empty).
 
-Results of the round 1 crawl: 25 sites ok, 6 blocked by bot protection (nytimes, quora,
-stackoverflow, zillow, etsy, accuweather), and 5 with no usable policy (imdb, bestbuy, ebay,
-ikea, which loaded nothing, and target, whose policy page is unavailable). Shopping sites
-block automated browsers most. The failed sites stay in the list so the block rate is reported.
+Results of the round 1 crawl (Playwright's bundled browser, Dec 11–12): 25 sites ok, 6 blocked
+by bot protection (nytimes, quora, stackoverflow, zillow, etsy, accuweather), and 5 with no
+usable policy (imdb, bestbuy, ebay, ikea, which loaded nothing, and target, whose policy page is
+unavailable). Shopping sites block automated browsers most. The pipeline recrawls blocked sites,
+and on Dec 13 the recrawl with installed Chrome got past 5 of the 7 blocks (round 1 and 2):
+nytimes, etsy and accuweather are now ok, zillow and thehill load but their policy pages are
+empty (no_policy), and quora and stackoverflow stay blocked. All 68 sites: 58 ok, 2 blocked,
+8 no_policy. Those 5 sites were crawled with a different browser on a different day; say so
+when reporting. The failed sites stay in the list so the block rate is reported.
 
 ```bash
 python scripts/crawl.py --sites data/labels/sites.csv   # ~1 min per site; skips sites already crawled
@@ -239,7 +244,7 @@ status `no_policy` instead of verdicts.
 
 ```bash
 python scripts/evaluate.py          # OPP-115 test split; refuses to run a second time
-python scripts/evaluate.py --flags  # flag precision + Cohen's kappa only; rerun freely
+python scripts/evaluate.py --flags  # flag precision only; rerun freely
 python scripts/plot_metrics.py      # results/figures/test_macro_f1.png
 ```
 

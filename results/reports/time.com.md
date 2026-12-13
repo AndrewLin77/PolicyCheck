@@ -15,7 +15,7 @@ Time.com's privacy policy states it does not share personal information for adve
 
 *Likely contradiction: the policy denies sharing for this purpose, but the denial is hedged or has an exception.*
 
-The policy states it will not share personal information for advertising purposes if you opt-out. However, 111 advertising trackers from companies like Google and Media.net were observed on the site. This suggests a contradiction between the policy's stance and actual practices.
+The policy states it will not share personal information for advertising purposes if you opt-out, but the presence of 111 advertising trackers from companies like Google and Media.net indicates that these practices are still occurring. This mismatch leads to a likely contradiction.
 
 **What the policy says**
 
@@ -24,20 +24,22 @@ The policy states it will not share personal information for advertising purpose
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 221 | `https://ad.doubleclick.net/favicon.ico` |
-| media.net | Media.net Advertising | 200 | `https://warp.media.net/js/tags/clientag.js` |
-| pubmatic.com | PubMatic | 139 | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
-| rubiconproject.com | Magnite | 127 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| googlesyndication.com | Google | 113 | `https://b04ac2de6db290220a75aa2fd6aeee33.safeframe.googlesyndication.com/safefra` |
-| *…106 more* | | | |
+Of these trackers, 76 received a user ID, 22 set a long-lived cookie, 3 received the page URL, 10 only loaded (of 111). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 221 | user ID (`google_hm`, `ppid`); 104 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://ad.doubleclick.net/favicon.ico` |
+| media.net | Media.net Advertising | 200 | user ID (`uid`, `google_gid`); 6 ID-sync requests; long-lived cookie (`visitor-id`, `data-ris`); page URL | `https://warp.media.net/js/tags/clientag.js` |
+| pubmatic.com | PubMatic | 139 | user ID (`piggybackCookie`, `google_gid`); 31 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
+| rubiconproject.com | Magnite | 127 | user ID (`google_gid`); 68 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| googlesyndication.com | Google | 113 | page URL | `https://b04ac2de6db290220a75aa2fd6aeee33.safeframe.googlesyndication.com/safefra` |
+| *…106 more* | | | | |
 
 ## Analytics: Likely contradiction
 
 *Likely contradiction: the policy denies sharing for this purpose, but the denial is hedged or has an exception.*
 
-The policy similarly states it will not share personal information for analytics purposes if you opt-out, but 62 trackers from companies like OpenX were found. This indicates a mismatch between the stated privacy protections and observed activities.
+Similarly, while the policy denies sharing for analytics purposes, 62 analytics trackers from companies such as OpenX and Index Exchange were observed. This discrepancy also results in a likely contradiction with their stated privacy practices.
 
 **What the policy says**
 
@@ -46,14 +48,16 @@ The policy similarly states it will not share personal information for analytics
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 139 | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
-| openx.net | OpenX | 75 | `https://rtb.openx.net/esp` |
-| ml314.com | Bombora | 41 | `https://ml314.com/tag.aspx` |
-| 1rx.io | RhythmOne | 38 | `https://sync.1rx.io/usersync2/rmpssp` |
-| casalemedia.com | Index Exchange | 37 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| *…57 more* | | | |
+Of these trackers, 42 received a user ID, 12 set a long-lived cookie, 1 received the page URL, 7 only loaded (of 62). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 139 | user ID (`piggybackCookie`, `google_gid`); 31 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
+| openx.net | OpenX | 75 | user ID (`ttd_puid`, `nuid`); 4 ID-sync requests; long-lived cookie (`i`); page URL | `https://rtb.openx.net/esp` |
+| ml314.com | Bombora | 41 | long-lived cookie (`pi`); page URL | `https://ml314.com/tag.aspx` |
+| 1rx.io | RhythmOne | 38 | user ID (`google_gid`); 38 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| casalemedia.com | Index Exchange | 37 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| *…57 more* | | | | |
 
 ## How this was checked
 

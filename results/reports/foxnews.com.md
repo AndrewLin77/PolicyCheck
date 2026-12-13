@@ -38,14 +38,16 @@ The policy states that 'Other parties that support the Company Services, for exa
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 119 | `https://hbopenbid.pubmatic.com/translator` |
-| doubleclick.net | Google | 102 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 101 | `https://b5cc9eb09b6e0d07025f75f8d7e6b90b.safeframe.googlesyndication.com/safefra` |
-| google.com | Google | 68 | `https://contributor.google.com/scripts/74d5734e337a2798/loader.js` |
-| casalemedia.com | Index Exchange | 66 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| *…91 more* | | | |
+Of these trackers, 66 received a user ID, 17 set a long-lived cookie, 3 received the page URL, 10 only loaded (of 96). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 119 | user ID (`piggybackCookie`, `partnerUID`); 20 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| doubleclick.net | Google | 102 | user ID (`google_hm`, `ppid`); 48 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 101 | loaded only | `https://b5cc9eb09b6e0d07025f75f8d7e6b90b.safeframe.googlesyndication.com/safefra` |
+| google.com | Google | 68 | user ID (`auid`); long-lived cookie (`_GRECAPTCHA`); page URL | `https://contributor.google.com/scripts/74d5734e337a2798/loader.js` |
+| casalemedia.com | Index Exchange | 66 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`); page URL | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| *…91 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -66,14 +68,16 @@ The policy mentions sharing information 'to analyze and understand your use of t
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 119 | `https://hbopenbid.pubmatic.com/translator` |
-| casalemedia.com | Index Exchange | 66 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| taboola.com | Taboola | 56 | `https://cdn.taboola.com/libtrc/foxcorp1-foxnews/loader.js` |
-| criteo.com | Criteo | 49 | `https://gum.criteo.com/syncframe` |
-| openx.net | OpenX | 26 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| *…53 more* | | | |
+Of these trackers, 39 received a user ID, 11 set a long-lived cookie, 2 received the page URL, 6 only loaded (of 58). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 119 | user ID (`piggybackCookie`, `partnerUID`); 20 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| casalemedia.com | Index Exchange | 66 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`); page URL | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| taboola.com | Taboola | 56 | user ID (`google_gid`, `uid`); 7 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://cdn.taboola.com/libtrc/foxcorp1-foxnews/loader.js` |
+| criteo.com | Criteo | 49 | user ID (`google_gid`); 22 ID-sync requests; long-lived cookie (`uid`, `cto_bundle`); page URL | `https://gum.criteo.com/syncframe` |
+| openx.net | OpenX | 26 | user ID (`nuid`); long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| *…53 more* | | | | |
 
 ## How this was checked
 

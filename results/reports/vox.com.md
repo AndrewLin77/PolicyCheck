@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.voxmedia.com/legal/privacy-no
 
 ## Summary
 
-Vox.com's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. The site uses multiple advertising networks like Google and Magnite, as well as analytics services such as PubMatic and OpenX, consistent with the disclosed practices.
+Vox.com's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. This indicates consistent behavior with their stated practices.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Vox.com's privacy policy clearly states that it shares data for advertising and 
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-Vox.com's policy explicitly mentions sharing data for advertising purposes, including using pixel tags to track user interactions and serve targeted ads. The site loads trackers from major players like Google (DoubleClick) and Magnite (RubiconProject), aligning with the disclosed practices.
+The policy explicitly mentions sharing Usage Data to target ads both on and off the Services (23 claims). The site loads numerous trackers from companies like Google, Magnite, and Smartadserver, which are commonly used for advertising. This aligns with the policy's disclosure.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ Vox.com's policy explicitly mentions sharing data for advertising purposes, incl
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 327 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| rubiconproject.com | Magnite | 205 | `https://micro.rubiconproject.com/prebid/dynamic/7470.js` |
-| smartadserver.com | Smartadserver | 196 | `https://ssb-global.smartadserver.com/api/bid` |
-| googlesyndication.com | Google | 173 | `https://e10a531c9b4e899201d1fb50869f93a5.safeframe.googlesyndication.com/safefra` |
-| pubmatic.com | PubMatic | 158 | `https://hbopenbid.pubmatic.com/translator` |
-| *…121 more* | | | |
+Of these trackers, 86 received a user ID, 25 set a long-lived cookie, 2 received the page URL, 13 only loaded (of 126). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 327 | user ID (`auid`, `google_hm`); 143 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| rubiconproject.com | Magnite | 205 | user ID (`google_gid`, `uid`); 106 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://micro.rubiconproject.com/prebid/dynamic/7470.js` |
+| smartadserver.com | Smartadserver | 196 | user ID (`partneruserid`); 28 ID-sync requests; long-lived cookie (`pid`, `TestIfCookieP`) | `https://ssb-global.smartadserver.com/api/bid` |
+| googlesyndication.com | Google | 173 | loaded only | `https://e10a531c9b4e899201d1fb50869f93a5.safeframe.googlesyndication.com/safefra` |
+| pubmatic.com | PubMatic | 158 | user ID (`piggybackCookie`, `google_gid`); 36 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_148`) | `https://hbopenbid.pubmatic.com/translator` |
+| *…121 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy also discloses sharing data for analytics purposes, such as diagnosing server issues and improving services. Vox.com uses trackers from companies like PubMatic and OpenX to gather this information, matching the stated intentions.
+The policy states that third parties may collect information on behalf of Vox.com for analytics purposes (3 claims). The site uses trackers from companies such as PubMatic, OpenX, and Index Exchange, which are typically used for analytics. This matches the disclosed practices.
 
 **What the policy says**
 
@@ -66,14 +68,16 @@ The policy also discloses sharing data for analytics purposes, such as diagnosin
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 158 | `https://hbopenbid.pubmatic.com/translator` |
-| openx.net | OpenX | 84 | `https://u.openx.net/w/1.0/cm` |
-| casalemedia.com | Index Exchange | 78 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| 33across.com | 33Across | 65 | `https://cdn-ima.33across.com/ima.js` |
-| 1rx.io | RhythmOne | 63 | `https://sync.1rx.io/usersync2/rmpssp` |
-| *…69 more* | | | |
+Of these trackers, 47 received a user ID, 16 set a long-lived cookie, 1 received the page URL, 10 only loaded (of 74). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 158 | user ID (`piggybackCookie`, `google_gid`); 36 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_148`) | `https://hbopenbid.pubmatic.com/translator` |
+| openx.net | OpenX | 84 | user ID (`ttd_puid`, `nuid`); 8 ID-sync requests; long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| casalemedia.com | Index Exchange | 78 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`); page URL | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| 33across.com | 33Across | 65 | user ID (`external_user_id`); 17 ID-sync requests; long-lived cookie (`33x_ps`) | `https://cdn-ima.33across.com/ima.js` |
+| 1rx.io | RhythmOne | 63 | 63 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| *…69 more* | | | | |
 
 ## How this was checked
 

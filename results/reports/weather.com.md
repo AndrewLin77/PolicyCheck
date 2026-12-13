@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://weather.com/privacy/privacy-polic
 
 ## Summary
 
-The weather.com website consistently discloses and implements tracking for both advertising and analytics purposes, as detailed in its privacy policy. For advertising, the site shares data with companies like Google and Magnite to deliver targeted ads based on your location. For analytics, it uses tools from PubMatic and Taboola to measure how users interact with the site, improving its services. This aligns with the company's stated practices.
+The weather.com website consistently discloses and implements tracking for both advertising and analytics purposes, as detailed in its privacy policy. For advertising, the site shares data with companies like Google and Magnite to deliver targeted ads based on your location and interests. For analytics, it uses tools from PubMatic and Taboola to measure how users interact with the site, improving its services accordingly.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ The weather.com website consistently discloses and implements tracking for both 
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The weather.com policy states that they share data for advertising purposes, such as showing location-based ads through partners like Google and Magnite. The site indeed loads trackers from these companies, confirming this practice.
+The policy states that weather.com shares data for advertising purposes, such as showing location-based ads. The site loads trackers from companies like Google and Magnite, which align with this purpose.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The weather.com policy states that they share data for advertising purposes, suc
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| googlesyndication.com | Google | 456 | `https://pagead2.googlesyndication.com/pagead/js/rum.js` |
-| doubleclick.net | Google | 347 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| rubiconproject.com | Magnite | 283 | `https://micro.rubiconproject.com/prebid/dynamic/10738.js` |
-| doubleverify.com | DoubleVerify | 248 | `https://pub.doubleverify.com/dvtag/29468306/DV1203452/pub.js` |
-| pubmatic.com | PubMatic | 200 | `https://hbopenbid.pubmatic.com/translator` |
-| *…129 more* | | | |
+Of these trackers, 97 received a user ID, 22 set a long-lived cookie, 1 received the page URL, 14 only loaded (of 134). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| googlesyndication.com | Google | 456 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/rum.js` |
+| doubleclick.net | Google | 347 | user ID (`google_hm`, `google_gid`); 125 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| rubiconproject.com | Magnite | 283 | user ID (`uid`, `google_gid`); 116 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://micro.rubiconproject.com/prebid/dynamic/10738.js` |
+| doubleverify.com | DoubleVerify | 248 | user ID (`uid`, `dvp_tuid`); page URL | `https://pub.doubleverify.com/dvtag/29468306/DV1203452/pub.js` |
+| pubmatic.com | PubMatic | 200 | user ID (`piggybackCookie`, `google_gid`); 48 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| *…129 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-Weather.com mentions using functional technology cookies to improve its services by analyzing user behavior. This is supported by the presence of analytics tools from PubMatic and Taboola on the pages visited.
+Weather.com's privacy policy mentions using cookies to analyze user behavior on the site. It indeed loads trackers from companies like PubMatic and Taboola, consistent with its stated practices for improving services through data analysis.
 
 **What the policy says**
 
@@ -66,14 +68,16 @@ Weather.com mentions using functional technology cookies to improve its services
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 200 | `https://hbopenbid.pubmatic.com/translator` |
-| taboola.com | Taboola | 184 | `https://c2.taboola.com/nr/theweatherchannel/newsroom.js` |
-| flashtalking.com | Mediaocean | 172 | `https://servedby.flashtalking.com/imp/8/274469;10127445;201;js;AdobeAdCloud;Nov2` |
-| 1rx.io | RhythmOne | 113 | `https://sync.1rx.io/usersync2/rmpssp` |
-| openx.net | OpenX | 113 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| *…75 more* | | | |
+Of these trackers, 55 received a user ID, 13 set a long-lived cookie, 1 received the page URL, 11 only loaded (of 80). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 200 | user ID (`piggybackCookie`, `google_gid`); 48 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| taboola.com | Taboola | 184 | user ID (`google_gid`, `uid`); 11 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://c2.taboola.com/nr/theweatherchannel/newsroom.js` |
+| flashtalking.com | Mediaocean | 172 | long-lived cookie (`flashtalkingad1`, `_D9J`); page URL | `https://servedby.flashtalking.com/imp/8/274469;10127445;201;js;AdobeAdCloud;Nov2` |
+| 1rx.io | RhythmOne | 113 | user ID (`userid`, `google_gid`); 82 ID-sync requests; long-lived cookie (`_rxuuid`); page URL | `https://sync.1rx.io/usersync2/rmpssp` |
+| openx.net | OpenX | 113 | user ID (`ttd_puid`, `nuid`); 6 ID-sync requests; long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| *…75 more* | | | | |
 
 ## How this was checked
 

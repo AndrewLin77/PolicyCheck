@@ -38,14 +38,16 @@ The policy states that data is shared for advertising purposes, such as serving 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 113 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| adsafeprotected.com | Integral Ad Science | 68 | `https://cdn.adsafeprotected.com/iasPET.1.js` |
-| googlesyndication.com | Google | 66 | `https://7f6f32aee33456eb807b784c61fca97a.safeframe.googlesyndication.com/safefra` |
-| google.com | Google | 40 | `https://accounts.google.com/gsi/client` |
-| facebook.com | Facebook | 30 | `https://www.facebook.com/tr/` |
-| *…48 more* | | | |
+Of these trackers, 24 received a user ID, 14 set a long-lived cookie, 6 received the page URL, 9 only loaded (of 53). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 113 | user ID (`ppid`, `eo_id_str`); 37 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| adsafeprotected.com | Integral Ad Science | 68 | page URL | `https://cdn.adsafeprotected.com/iasPET.1.js` |
+| googlesyndication.com | Google | 66 | loaded only | `https://7f6f32aee33456eb807b784c61fca97a.safeframe.googlesyndication.com/safefra` |
+| google.com | Google | 40 | user ID (`client_id`); long-lived cookie (`_GRECAPTCHA`); page URL | `https://accounts.google.com/gsi/client` |
+| facebook.com | Facebook | 30 | user ID (`fbp`); long-lived cookie (`fr`); page URL | `https://www.facebook.com/tr/` |
+| *…48 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -69,14 +71,16 @@ The policy mentions sharing data with content measurement companies to learn abo
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| facebook.com | Facebook | 30 | `https://www.facebook.com/tr/` |
-| skimresources.com | Skimbit | 28 | `https://s.skimresources.com/js/74968X1525073.skimlinks.js` |
-| ensighten.com | Ensighten | 20 | `https://nexus.ensighten.com/hearst/mag/Bootstrap.js` |
-| stackadapt.com | Collective Roll | 18 | `https://tags.srv.stackadapt.com/events.js` |
-| casalemedia.com | Index Exchange | 10 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| *…31 more* | | | |
+Of these trackers, 15 received a user ID, 9 set a long-lived cookie, 4 received the page URL, 8 only loaded (of 36). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| facebook.com | Facebook | 30 | user ID (`fbp`); long-lived cookie (`fr`); page URL | `https://www.facebook.com/tr/` |
+| skimresources.com | Skimbit | 28 | loaded only | `https://s.skimresources.com/js/74968X1525073.skimlinks.js` |
+| ensighten.com | Ensighten | 20 | page URL | `https://nexus.ensighten.com/hearst/mag/Bootstrap.js` |
+| stackadapt.com | Collective Roll | 18 | user ID (`uid`); long-lived cookie (`sa-user-id`, `sa-user-id-v2`); page URL | `https://tags.srv.stackadapt.com/events.js` |
+| casalemedia.com | Index Exchange | 10 | user ID (`external_user_id`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| *…31 more* | | | | |
 
 ## How this was checked
 

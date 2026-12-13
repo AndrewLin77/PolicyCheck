@@ -1,24 +1,3870 @@
 {
   "site": "accuweather.com",
   "url": "https://www.accuweather.com",
-  "status": "blocked",
+  "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:54+00:00",
-  "policy_url": null,
+  "generated_at": "2026-12-13T10:49:51+00:00",
+  "policy_url": "https://www.accuweather.com/en/privacy",
   "crawl": {
-    "started_at": "2026-12-12T04:49:54+00:00",
+    "started_at": "2026-12-13T10:49:51+00:00",
     "final_url": "https://www.accuweather.com/",
     "pages_visited": [
-      "https://www.accuweather.com/"
+      "https://www.accuweather.com/",
+      "https://www.accuweather.com/pwa",
+      "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+      "https://business.accuweather.com/products/weather-data-integrations/"
     ],
-    "n_requests_total": 1,
-    "n_third_party_requests": 0,
-    "n_cookies": 0,
-    "errors": [
-      "BLOCKED: homepage returned HTTP 403 or a bot-protection challenge; observations are not the real site",
-      "only 0 internal links found",
-      "no privacy policy link found"
+    "n_requests_total": 383,
+    "n_third_party_requests": 187,
+    "n_cookies": 70,
+    "errors": []
+  },
+  "trackers": {
+    "site": "accuweather.com",
+    "site_owner": "Accuweather",
+    "trackers": [
+      {
+        "domain": "ketchcdn.com",
+        "owner": "Ketch",
+        "owner_id": "Ketch Kloud, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00583,
+        "fingerprinting": 1,
+        "n_requests": 19,
+        "hosts": [
+          "global.ketchcdn.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://www.accuweather.com/pwa",
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://global.ketchcdn.com/web/v3/config/accuweather/website_smart_tag/boot.js",
+          "https://global.ketchcdn.com/web/v3/ip",
+          "https://global.ketchcdn.com/web/v3/config/accuweather/website_smart_tag/production/default/en-US/config.json"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 15,
+        "hosts": [
+          "securepubads.g.doubleclick.net",
+          "cm.g.doubleclick.net",
+          "ad.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://www.accuweather.com/pwa",
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+        ],
+        "resource_types": [
+          "script",
+          "other",
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+          "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+        ],
+        "cookies": [
+          "IDE"
+        ],
+        "id_params": [
+          "ppid",
+          "eo_id_str",
+          "auid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "IDE"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 14,
+        "hosts": [
+          "f5f91300a10c5d7d3144a424021075ed.safeframe.googlesyndication.com",
+          "pagead2.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/pwa",
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+        ],
+        "resource_types": [
+          "document",
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://f5f91300a10c5d7d3144a424021075ed.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+          "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+          "https://pagead2.googlesyndication.com/pagead/gen_204"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "clarity.ms",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0977,
+        "fingerprinting": 3,
+        "n_requests": 12,
+        "hosts": [
+          "www.clarity.ms",
+          "scripts.clarity.ms",
+          "t.clarity.ms",
+          "c.clarity.ms"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.clarity.ms/tag/vii05afarg",
+          "https://scripts.clarity.ms/0.8.84-beta/clarity.js",
+          "https://t.clarity.ms/collect"
+        ],
+        "cookies": [
+          "CLID",
+          "SM",
+          "MUID",
+          "MR",
+          "ANONCHK"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "CLID",
+          "MUID"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 9,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtag/js",
+          "https://www.googletagmanager.com/gtm.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "linkedin.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0844,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "px.ads.linkedin.com",
+          "www.linkedin.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://px.ads.linkedin.com/wa/",
+          "https://px.ads.linkedin.com/collect",
+          "https://www.linkedin.com/px/li_sync"
+        ],
+        "cookies": [
+          "li_sugr",
+          "lidc",
+          "bcookie",
+          "__cf_bm",
+          "UserMatchHistory",
+          "AnalyticsSyncHistory",
+          "bscookie"
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "li_sugr",
+          "bcookie",
+          "UserMatchHistory",
+          "AnalyticsSyncHistory",
+          "bscookie"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "hubspot.com",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0144,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "js.hubspot.com",
+          "cta-service-cms2.hubspot.com",
+          "track.hubspot.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://js.hubspot.com/web-interactives-embed.js",
+          "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/embed/combinedConfigs",
+          "https://track.hubspot.com/__ptq.gif"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "parsely.com",
+        "owner": "Parsely",
+        "owner_id": "Parsely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00856,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "cdn.parsely.com",
+          "p1.parsely.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://cdn.parsely.com/keys/accuweather.com/p.js",
+          "https://p1.parsely.com/plogger/",
+          "https://cdn.parsely.com/keys/business.accuweather.com/p.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "adtrafficquality.google",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.106,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google"
+        ],
+        "pages": [
+          "https://www.accuweather.com/pwa"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ep1.adtrafficquality.google/getconfig/sodar",
+          "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+          "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "hs-scripts.com",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "CDN",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0146,
+        "fingerprinting": 0,
+        "n_requests": 4,
+        "hosts": [
+          "js.hs-scripts.com",
+          "js-na1.hs-scripts.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://js.hs-scripts.com/50525569.js",
+          "https://js-na1.hs-scripts.com/50525569.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "hscollectedforms.net",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00626,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "js.hscollectedforms.net",
+          "forms.hscollectedforms.net"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://js.hscollectedforms.net/collectedforms.js",
+          "https://forms.hscollectedforms.net/collected-forms/v1/config/json"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "ketchjs.com",
+        "owner": "Ketch",
+        "owner_id": "Ketch Kloud, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00579,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "cdn.ketchjs.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://www.accuweather.com/pwa",
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch-sdk.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "liadm.com",
+        "owner": "LiveIntent",
+        "owner_id": "LiveIntent Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0762,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "b-code.liadm.com",
+          "rp.liadm.com",
+          "idx.liadm.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://b-code.liadm.com/lc2.js",
+          "https://rp.liadm.com/j",
+          "https://idx.liadm.com/idex/unknown/72731"
+        ],
+        "cookies": [
+          "lidid"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "lidid"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "wp.com",
+        "owner": "Automattic",
+        "owner_id": "Automattic, Inc.",
+        "categories": [
+          "Analytics",
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0219,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "stats.wp.com",
+          "pixel.wp.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://stats.wp.com/e-202650.js",
+          "https://pixel.wp.com/g.gif"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "connatix.com",
+        "owner": "Connatix",
+        "owner_id": "Connatix",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0129,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "img.connatix.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://img.connatix.com/913f9cd0-a23a-419e-b503-d5fc99277ce1/1_th.jpg",
+          "https://img.connatix.com/7368da51-6ddf-45ab-98f6-999d935025a4/1_th.jpg",
+          "https://img.connatix.com/9ca44deb-5e56-4be7-b7b1-78a669086521/1_th.jpg"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 3,
+        "hosts": [
+          "www.google.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/pwa",
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "document",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google.com/recaptcha/api2/aframe",
+          "https://www.google.com/ccm/collect"
+        ],
+        "cookies": [],
+        "id_params": [
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "rapidedge.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0232,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "metrics.rapidedge.io"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://www.accuweather.com/pwa"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://metrics.rapidedge.io/gamera.js",
+          "https://metrics.rapidedge.io/gamera/ingest"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://www.accuweather.com/pwa"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/p",
+          "https://sb.scorecardresearch.com/p2"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "UID",
+          "XID"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css2"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "hs-analytics.net",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.015,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "js.hs-analytics.net"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://js.hs-analytics.net/analytics/1797158700000/50525569.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "hs-banner.com",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0148,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "js.hs-banner.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://js.hs-banner.com/v2/50525569/banner.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "hsforms.com",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [
+          "Analytics",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0119,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "perf-na1.hsforms.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://perf-na1.hsforms.com/embed/v3/counters.gif"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "hsforms.net",
+        "owner": "HubSpot",
+        "owner_id": "HubSpot, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00342,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "js.hsforms.net"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://js.hsforms.net/forms/embed/v2.js"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "licdn.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Analytics",
+          "Audience Measurement",
+          "CDN"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0323,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "snap.licdn.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://snap.licdn.com/li.lms-analytics/insight.min.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "reddit.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0329,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "alb.reddit.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://alb.reddit.com/rp"
+        ],
+        "cookies": [
+          "rbu"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "rbu"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "redditstatic.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.031,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "www.redditstatic.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+          "https://business.accuweather.com/products/weather-data-integrations/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.redditstatic.com/ads/pixel.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "vimeo.com",
+        "owner": "Vimeo",
+        "owner_id": "Vimeo, LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.00893,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "player.vimeo.com",
+          "vimeo.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://player.vimeo.com/api/player.js",
+          "https://vimeo.com/api/oembed.json"
+        ],
+        "cookies": [
+          "__cf_bm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "c.bing.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://c.bing.com/c.gif"
+        ],
+        "cookies": [
+          "MUID",
+          "MR",
+          "SRM_B"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "MUID",
+          "SRM_B"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/g/collect"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "p-n.io",
+        "owner": "Pushly",
+        "owner_id": "Pushly",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00371,
+        "fingerprinting": 3,
+        "n_requests": 1,
+        "hosts": [
+          "cdn.p-n.io"
+        ],
+        "pages": [
+          "https://www.accuweather.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.p-n.io/pushly-sdk.min.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "us-west-2.amazonaws.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.00186,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "8ewbqrvqz6.execute-api.us-west-2.amazonaws.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://8ewbqrvqz6.execute-api.us-west-2.amazonaws.com/tm"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "usbrowserspeed.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00979,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "a.usbrowserspeed.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://a.usbrowserspeed.com/cs"
+        ],
+        "cookies": [
+          "tuid"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "tuid"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "awxcdn.com",
+        "owner": "Accuweather",
+        "owner_id": "Accuweather, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 36,
+        "hosts": [
+          "www.awxcdn.com"
+        ],
+        "pages": [
+          "https://www.accuweather.com/",
+          "https://www.accuweather.com/pwa"
+        ],
+        "resource_types": [
+          "stylesheet",
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://www.awxcdn.com/adc-assets/bundles/8249.4ba8cf7a23b2c0fcd52c.css",
+          "https://www.awxcdn.com/adc-assets/bundles/5503.a4758b14fa2316978f44.css",
+          "https://www.awxcdn.com/adc-assets/bundles/legacy-header.502c3828b226e1065d91.css"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      }
+    ],
+    "unclassified": {
+      "amazonaws.com": 1
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "doubleclick.net",
+        "googlesyndication.com",
+        "googletagmanager.com",
+        "linkedin.com",
+        "hubspot.com",
+        "parsely.com",
+        "hs-scripts.com",
+        "liadm.com",
+        "google.com",
+        "hs-analytics.net",
+        "reddit.com",
+        "redditstatic.com",
+        "bing.com",
+        "google-analytics.com"
+      ],
+      "analytics": [
+        "googletagmanager.com",
+        "linkedin.com",
+        "hubspot.com",
+        "parsely.com",
+        "hs-scripts.com",
+        "liadm.com",
+        "wp.com",
+        "scorecardresearch.com",
+        "hs-analytics.net",
+        "hsforms.com",
+        "licdn.com",
+        "reddit.com",
+        "redditstatic.com",
+        "google-analytics.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\accuweather.com.html",
+    "n_paragraphs": 151,
+    "sharing_paragraphs": [
+      {
+        "idx": 9,
+        "text": "“Providers,” refers to non-AccuWeather entities such as, but not limited to, service providers, advertisers, vendors, data collection services and other third parties. These Providers may also collect or receive information about You."
+      },
+      {
+        "idx": 17,
+        "text": "Cookies. Cookies are files with small amounts of data, which may include an anonymous unique identifier. If You are accessing an AccuWeather Site through a browser, including a browser on a mobile device, cookies may be sent to the browser and stored in the device’s memory. This identifies the device the next time it accesses an AccuWeather Site through a browser. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if You do not permit the device to accept cookies, Your experience may not be optimal when You return to an AccuWeather Site because We may not recognize the device. We use both “session cookies” or “persistent cookies.” Session cookies are temporary and expire once You close Your browser or once Your session ends. Persistent cookies remain on Your device for much longer or until You or Your browser erase them. Persistent cookies have varying durations that are dependent on their expiration date. Cookies help Us improve the AccuWeather Site by providing Us with information about which parts of the AccuWeather Site are most popular, enabling Us to analyze technical and navigational information about the AccuWeather Site, and helping Us to detect and prevent fraud. We also use cookies and other data collection tools to help improve Your experience with the AccuWeather Site. These tools use cookies to collect standard Internet log information and visitor behavior information in an anonymous form. The information generated by the cookie about your use of the AccuWeather Site (including IP address and geolocation) is transmitted to our data collection tool Providers. This information is then used by Us to evaluate visitors’ use of the AccuWeather Site and to compile statistical reports on website activity for Us. You can learn more about how We use cookies here."
+      },
+      {
+        "idx": 21,
+        "text": "Weather observations, videos and other information You choose to upload or submit to Us. You may have the opportunity to submit information about Yourself and your surroundings, such as weather-related data You observe, as well as your present precise geolocation or another location of interest. You also may be able to post or submit photos, videos, graphics, information, comments, and other content to an AccuWeather Site, including through the AccuWeather Site’s chat functionality. When you submit this information, it becomes the property of AccuWeather, and you accept responsibility for its accuracy, appropriateness and legality. It may be distributed and become publicly available. It may be viewed, read, collected, or used by others, outside of Our control, including any geo-location, tags, or other metadata in the submission."
+      },
+      {
+        "idx": 26,
+        "text": "As we believe to be necessary or appropriate: (i) under applicable law; (ii) to comply with legal process; (iii) to respond to requests from public and government authorities; (iv) to enforce this Privacy Policy and Our Terms of Use; (v) to protect Our operations or those of any of Our affiliates; (vi) to protect Our rights, privacy, safety or property, and/or that of Our affiliates, You, or others; and (vii) to allow Us to pursue available remedies or limit the damages that We may sustain."
+      },
+      {
+        "idx": 28,
+        "text": "4. HOW DO WE SHARE THIS INFORMATION?\nWe may disclose information to Our affiliated companies."
+      },
+      {
+        "idx": 29,
+        "text": "We also may disclose information to unaffiliated third-party Providers. We deliver valuable information to You on AccuWeather Sites free of charge or at low rates. We can accomplish this by working with Providers, who may receive or collect your PII to provide services to us or for their own purposes. You can find a list of these Providers here. We update this list from time to time, so You should review it from time to time. You also should visit the sites of these Providers and review their privacy terms and disclosures."
+      },
+      {
+        "idx": 30,
+        "text": "These unaffiliated third-party Providers may:\nProvide services to Us, such as website hosting and moderating, mobile application hosting, data analysis, payment processing, order fulfillment, infrastructure provision, IT services, providing chat functionalities, customer service, e-mail and direct mail delivery services, credit card processing, auditing services and other services. We need to provide certain information in order to enable them to provide those services to Us. For example, We may use Providers to administer the process for You to make submissions of videos to AccuWeather Sites and/or to host or store such submissions for Us.\nServe advertisements when You visit AccuWeather Sites and Other Websites. Providers may use information about Your visits to AccuWeather Sites and other web sites in order to provide advertisements about goods and services they believe may be of interest to You. AccuWeather Sites may be designed to utilize Online Behavioral Advertising (OBA). This means that certain information regarding Your internet viewing behaviors or practices, over periods of time and perhaps involving websites or applications which are not AccuWeather Sites, may be used for the purpose of choosing advertising to display to You. If You would like more information about this practice and to know Your choices about not having this information used by these companies, see https://www.aboutads.info/choices or https://networkadvertising.org/​managing/opt_out.asp or https://choice.live.com/​AdvertisementChoice or https://youronlinechoices.eu/."
+      },
+      {
+        "idx": 32,
+        "text": "We also may disclose PII we collect if We think it is necessary under applicable law or to comply with legal process, such as a court order or subpoena. This may include laws outside your country of residence."
+      },
+      {
+        "idx": 33,
+        "text": "We may also disclose PII as we believe to be necessary or appropriate:\nto comply with legal process\nto respond to requests from public and government authorities, including public and government authorities outside your country of residence\nto support external auditing, compliance and corporate governance functions\nto protect Our rights, privacy, safety, or property or Yours or to pursue available remedies or limit damages We may sustain\nto a third party in the event of a reorganization, merger, sale, joint venture, assignment, transfer, or other disposition of all or any portion of Our business, assets, or stock (including in connection with a bankruptcy or similar proceeding)."
+      },
+      {
+        "idx": 34,
+        "text": "Disclosures of Login Information\nPayment. We use a Provider platform to process Your payments. We do not collect Your financial information for payment. We disclose the required account credentials to Our Provider to bill You and for You to make a payment. The Provider is under contract that restricts their use only for billing and payment.\nEmail Address. We do not sell or share Your email address to third parties for marketing campaigns and promotional advertisements that are not for AccuWeather products and services."
+      },
+      {
+        "idx": 46,
+        "text": "Consumer Rights\nRight to Know You have the right to request that We disclose what PII We collect, use, disclose, sell or share. Specifically, You may request that We disclose to You the following:\nThe categories of PII We have collected about You.\nThe categories of sources from which the PII is collected.\nThe business or commercial purpose for collecting, selling or sharing PII.\nThe categories of third parties with whom We disclose PII.\nThe specific pieces of PII We have collected about You."
+      },
+      {
+        "idx": 62,
+        "text": "postal address, unique personal identifier, online identifier, Internet Protocol address, email"
+      },
+      {
+        "idx": 65,
+        "text": "courts, governmental / regulatory authorities to enforce our rights; protect our property or protect"
+      },
+      {
+        "idx": 68,
+        "text": "governmental request or other legal or regulatory process; or to pursue available remedies or limit"
+      },
+      {
+        "idx": 69,
+        "text": "damages we may sustain. • Third parties as part of a corporate transaction, such as a"
+      },
+      {
+        "idx": 70,
+        "text": "divestiture, merger, consolidation, or asset sale, or in the unlikely event of bankruptcy."
+      },
+      {
+        "idx": 77,
+        "text": "contextual advertising We and our advertising Providers believe will be most relevant to You •"
+      },
+      {
+        "idx": 85,
+        "text": "and government authorities; (iv) to enforce this Privacy Policy and Our Terms of Use; (v) to protect"
+      },
+      {
+        "idx": 113,
+        "text": "Precise geolocation (only on Our mobile applications)\nYes\n• Service providers. • Law enforcement, courts, governmental / regulatory authorities to enforce our rights; protect our property or protect the rights, property or safety of others; as needed to support external auditing, compliance and corporate governance functions; respond to a subpoena, regulation, binding order, legal process, governmental request or other legal or regulatory process; or to pursue available remedies or limit damages we may sustain. • Third parties as part of a corporate transaction, such as a divestiture, merger, consolidation, or asset sale, or in the unlikely event of bankruptcy."
+      },
+      {
+        "idx": 118,
+        "text": "Third-party payment processing service providers."
+      },
+      {
+        "idx": 119,
+        "text": "• Shared to service providers to create, secure, and maintain Your account; authenticate sign‑ins; detect/prevent fraud and abuse; and comply with law. • Account credentials shared to service providers for payment purposes. We do not collect Your financial information for payment."
+      },
+      {
+        "idx": 124,
+        "text": "9. COLORADO, CONNECTICUT, VIRGINIA AND UTAH RESIDENTS\nThe categories of PII We process about You is set forth in the section entitled “What Information Do We Collect?”. The purposes for processing such PII are set forth in the section entitled “How Do We Use This Information?”. We disclose the PII we process about You with the third parties set forth in the section entitled “How Do We Share This Information?”."
+      },
+      {
+        "idx": 130,
+        "text": "We process Your PII for the purposes of targeted advertising, and under Colorado and Connecticut laws, Our processing may qualify as a “sale”. We share Your Internet activity, such as your Internet Protocol (“IP”) address, information on Your interaction with the AccuWeather Sites, device information, geolocation data, and cookie data with Our third-party analytics and digital advertising service providers. To opt-out of such sharing of information with Our third-party analytics and digital advertising service providers on Our websites, please click the “Do Not Sell or Share My Personal Information” link located at the footer of Our websites. To opt-out of the sharing of information with Our third-party analytics and digital advertising service providers on Our mobile applications, please go to Settings > Privacy Settings and toggle the button that states “Do Not Sell or Share My Personal Information”."
+      },
+      {
+        "idx": 138,
+        "text": "Fulfillment of Legal Obligations. We may use Your information to comply with Our legal obligations. To comply with regulations, laws or any authority requests, We may disclose Your information to authorities or other officials or otherwise process Your information pursuant to legal obligations We are subject to (e.g., retain certain information according to tax or commercial laws, respond to Your requests to exercise Your rights under Data Protection Laws).\nLogin Information: We use Your Login Information to create and administer Your account and provide the features You request. We keep the AccuWeather Sites secure, prevent fraud and abuse, and perform analytics to improve Our services."
+      },
+      {
+        "idx": 139,
+        "text": "We disclose the PII we process about You with the third parties set forth in the section entitled “How Do We Share This Information”."
+      }
     ]
   },
-  "seconds": 5.2
+  "claims": [
+    {
+      "sentence": "“Providers,” refers to non-AccuWeather entities such as, but not limited to, service providers, advertisers, vendors, data collection services and other third parties.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.1321,
+        "analytics": 0.0628,
+        "service": 0.2295,
+        "legal": 0.0128,
+        "other": 0.0216
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These Providers may also collect or receive information about You.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 9,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0293,
+        "analytics": 0.0264,
+        "service": 0.0518,
+        "legal": 0.023,
+        "other": 0.039
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Cookies are files with small amounts of data, which may include an anonymous unique identifier.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0011,
+      "purpose_probs": {
+        "advertising": 0.0307,
+        "analytics": 0.0284,
+        "service": 0.0839,
+        "legal": 0.0174,
+        "other": 0.0396
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If You are accessing an AccuWeather Site through a browser, including a browser on a mobile device, cookies may be sent to the browser and stored in the device’s memory.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.023,
+        "service": 0.0804,
+        "legal": 0.028,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This identifies the device the next time it accesses an AccuWeather Site through a browser.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0213,
+        "service": 0.0675,
+        "legal": 0.0284,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0021,
+      "purpose_probs": {
+        "advertising": 0.0302,
+        "analytics": 0.0194,
+        "service": 0.0759,
+        "legal": 0.0293,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "However, if You do not permit the device to accept cookies, Your experience may not be optimal when You return to an AccuWeather Site because We may not recognize the device.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0307,
+        "service": 0.2822,
+        "legal": 0.0145,
+        "other": 0.0619
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use both “session cookies” or “persistent cookies.” Session cookies are temporary and expire once You close Your browser or once Your session ends.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 5,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0307,
+        "analytics": 0.0307,
+        "service": 0.1052,
+        "legal": 0.0169,
+        "other": 0.0336
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Persistent cookies remain on Your device for much longer or until You or Your browser erase them.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0307,
+        "analytics": 0.0248,
+        "service": 0.0379,
+        "legal": 0.0373,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Persistent cookies have varying durations that are dependent on their expiration date.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0276,
+        "service": 0.0447,
+        "legal": 0.0268,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Cookies help Us improve the AccuWeather Site by providing Us with information about which parts of the AccuWeather Site are most popular, enabling Us to analyze technical and navigational information about the AccuWeather Site, and helping Us to detect and prevent fraud.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 8,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0876,
+        "analytics": 0.8408,
+        "service": 0.6671,
+        "legal": 0.1209,
+        "other": 0.116
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also use cookies and other data collection tools to help improve Your experience with the AccuWeather Site.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 9,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0601,
+        "analytics": 0.7786,
+        "service": 0.2767,
+        "legal": 0.0357,
+        "other": 0.1128
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These tools use cookies to collect standard Internet log information and visitor behavior information in an anonymous form.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 10,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0237,
+        "analytics": 0.22,
+        "service": 0.0592,
+        "legal": 0.0316,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The information generated by the cookie about your use of the AccuWeather Site (including IP address and geolocation) is transmitted to our data collection tool Providers.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 11,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0169,
+        "analytics": 0.0385,
+        "service": 0.0647,
+        "legal": 0.0307,
+        "other": 0.0496
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This information is then used by Us to evaluate visitors’ use of the AccuWeather Site and to compile statistical reports on website activity for Us.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 12,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0995,
+        "analytics": 0.8775,
+        "service": 0.2436,
+        "legal": 0.094,
+        "other": 0.1209
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You can learn more about how We use cookies here.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 13,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.0362,
+        "service": 0.0396,
+        "legal": 0.0174,
+        "other": 0.0489
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Weather observations, videos and other information You choose to upload or submit to Us.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0223,
+        "analytics": 0.0326,
+        "service": 0.2886,
+        "legal": 0.0183,
+        "other": 0.0542
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You may have the opportunity to submit information about Yourself and your surroundings, such as weather-related data You observe, as well as your present precise geolocation or another location of interest.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0159,
+        "analytics": 0.0402,
+        "service": 0.1461,
+        "legal": 0.0272,
+        "other": 0.0619
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You also may be able to post or submit photos, videos, graphics, information, comments, and other content to an AccuWeather Site, including through the AccuWeather Site’s chat functionality.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0481,
+        "analytics": 0.0542,
+        "service": 0.9425,
+        "legal": 0.0415,
+        "other": 0.0815
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "When you submit this information, it becomes the property of AccuWeather, and you accept responsibility for its accuracy, appropriateness and legality.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0188,
+        "analytics": 0.0326,
+        "service": 0.0804,
+        "legal": 0.0503,
+        "other": 0.0619
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "It may be distributed and become publicly available.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.023,
+        "service": 0.0385,
+        "legal": 0.0534,
+        "other": 0.0481
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "It may be viewed, read, collected, or used by others, outside of Our control, including any geo-location, tags, or other metadata in the submission.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 21,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.018,
+        "analytics": 0.0248,
+        "service": 0.0447,
+        "legal": 0.0628,
+        "other": 0.0511
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "As we believe to be necessary or appropriate: (i) under applicable law; (ii) to comply with legal process; (iii) to respond to requests from public and government authorities; (iv) to enforce this Privacy Policy and Our Terms of Use; (v) to protect Our operations or those of any of Our affiliates; (vi) to protect Our rights, privacy, safety or property, and/or that of Our affiliates, You, or others; and (vii) to allow Us to pursue available remedies or limit the damages that We may sustain.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 26,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.094,
+        "analytics": 0.0759,
+        "service": 0.8539,
+        "legal": 0.939,
+        "other": 0.0781
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "HOW DO WE SHARE THIS INFORMATION?",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0244,
+        "service": 0.0496,
+        "legal": 0.0268,
+        "other": 0.0526
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may disclose information to Our affiliated companies.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0191,
+        "service": 0.0272,
+        "legal": 0.0373,
+        "other": 0.0434
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also may disclose information to unaffiliated third-party Providers.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0357,
+        "analytics": 0.0248,
+        "service": 0.0368,
+        "legal": 0.0223,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We deliver valuable information to You on AccuWeather Sites free of charge or at low rates.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.5185,
+        "analytics": 0.0307,
+        "service": 0.0351,
+        "legal": 0.0169,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We can accomplish this by working with Providers, who may receive or collect your PII to provide services to us or for their own purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0427,
+        "service": 0.9208,
+        "legal": 0.0351,
+        "other": 0.0901
+      },
+      "cues": {
+        "hedge": [
+          "can",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can find a list of these Providers here.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0019,
+      "purpose_probs": {
+        "advertising": 0.055,
+        "analytics": 0.0256,
+        "service": 0.026,
+        "legal": 0.0298,
+        "other": 0.0336
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We update this list from time to time, so You should review it from time to time.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.0276,
+        "service": 0.0307,
+        "legal": 0.0792,
+        "other": 0.0379
+      },
+      "cues": {
+        "hedge": [
+          "from time to time"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "You also should visit the sites of these Providers and review their privacy terms and disclosures.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 5,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0197,
+        "analytics": 0.0289,
+        "service": 0.0357,
+        "legal": 0.0914,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "These unaffiliated third-party Providers may:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0467,
+        "analytics": 0.0213,
+        "service": 0.0496,
+        "legal": 0.0216,
+        "other": 0.0272
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Provide services to Us, such as website hosting and moderating, mobile application hosting, data analysis, payment processing, order fulfillment, infrastructure provision, IT services, providing chat functionalities, customer service, e-mail and direct mail delivery services, credit card processing, auditing services and other services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.654,
+        "analytics": 0.661,
+        "service": 0.9732,
+        "legal": 0.1451,
+        "other": 0.1801
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We need to provide certain information in order to enable them to provide those services to Us.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0341,
+        "analytics": 0.0289,
+        "service": 0.8749,
+        "legal": 0.0326,
+        "other": 0.0685
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, We may use Providers to administer the process for You to make submissions of videos to AccuWeather Sites and/or to host or store such submissions for Us.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.116,
+        "analytics": 0.1541,
+        "service": 0.9744,
+        "legal": 0.0489,
+        "other": 0.1375
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Serve advertisements when You visit AccuWeather Sites and Other Websites.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.514,
+        "analytics": 0.0268,
+        "service": 0.0244,
+        "legal": 0.0188,
+        "other": 0.0321
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Providers may use information about Your visits to AccuWeather Sites and other web sites in order to provide advertisements about goods and services they believe may be of interest to You.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9173,
+        "analytics": 0.0427,
+        "service": 0.0481,
+        "legal": 0.0368,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "AccuWeather Sites may be designed to utilize Online Behavioral Advertising (OBA).",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.4978,
+        "analytics": 0.0252,
+        "service": 0.021,
+        "legal": 0.0241,
+        "other": 0.0368
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This means that certain information regarding Your internet viewing behaviors or practices, over periods of time and perhaps involving websites or applications which are not AccuWeather Sites, may be used for the purpose of choosing advertising to display to You.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 7,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.9208,
+        "analytics": 0.0341,
+        "service": 0.0804,
+        "legal": 0.0373,
+        "other": 0.0511
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ],
+        "vague": [
+          "certain information"
+        ],
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If You would like more information about this practice and to know Your choices about not having this information used by these companies, see https://www.aboutads.info/choices or https://networkadvertising.org/​managing/opt_out.asp or https://choice.live.com/​AdvertisementChoice or https://youronlinechoices.eu/.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 8,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.2524,
+        "analytics": 0.0233,
+        "service": 0.0346,
+        "legal": 0.0268,
+        "other": 0.0276
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We also may disclose PII we collect if We think it is necessary under applicable law or to comply with legal process, such as a court order or subpoena.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0489,
+        "analytics": 0.0434,
+        "service": 0.1451,
+        "legal": 0.9284,
+        "other": 0.0534
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This may include laws outside your country of residence.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 32,
+      "sentence_idx": 1,
+      "polarity_prob": 0.002,
+      "purpose_probs": {
+        "advertising": 0.0268,
+        "analytics": 0.0191,
+        "service": 0.0316,
+        "legal": 0.2422,
+        "other": 0.0336
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may also disclose PII as we believe to be necessary or appropriate:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0185,
+        "analytics": 0.0164,
+        "service": 0.0503,
+        "legal": 0.2069,
+        "other": 0.046
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "to comply with legal process",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0015,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0351,
+        "service": 0.0619,
+        "legal": 0.849,
+        "other": 0.0408
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "to respond to requests from public and government authorities, including public and government authorities outside your country of residence",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0402,
+        "analytics": 0.0316,
+        "service": 0.0619,
+        "legal": 0.8311,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "to support external auditing, compliance and corporate governance functions",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0534,
+        "analytics": 0.094,
+        "service": 0.852,
+        "legal": 0.7892,
+        "other": 0.0804
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "to protect Our rights, privacy, safety, or property or Yours or to pursue available remedies or limit damages We may sustain",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0316,
+        "service": 0.8529,
+        "legal": 0.7621,
+        "other": 0.0995
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "to a third party in the event of a reorganization, merger, sale, joint venture, assignment, transfer, or other disposition of all or any portion of Our business, assets, or stock (including in connection with a bankruptcy or similar proceeding).",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 33,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0647,
+        "analytics": 0.0601,
+        "service": 0.0601,
+        "legal": 0.9381,
+        "other": 0.0737
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use a Provider platform to process Your payments.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 34,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0256,
+        "analytics": 0.0268,
+        "service": 0.6834,
+        "legal": 0.0206,
+        "other": 0.0467
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not collect Your financial information for payment.",
+      "polarity": "Does Not",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 34,
+      "sentence_idx": 1,
+      "polarity_prob": 0.9929,
+      "purpose_probs": {
+        "advertising": 0.0252,
+        "analytics": 0.0159,
+        "service": 0.2323,
+        "legal": 0.0194,
+        "other": 0.0474
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We disclose the required account credentials to Our Provider to bill You and for You to make a payment.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 34,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0592,
+        "analytics": 0.0481,
+        "service": 0.9474,
+        "legal": 0.0351,
+        "other": 0.1128
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The Provider is under contract that restricts their use only for billing and payment.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 34,
+      "sentence_idx": 3,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0298,
+        "analytics": 0.0276,
+        "service": 0.8418,
+        "legal": 0.0252,
+        "other": 0.0804
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not sell or share Your email address to third parties for marketing campaigns and promotional advertisements that are not for AccuWeather products and services.",
+      "polarity": "Does Not",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 34,
+      "sentence_idx": 4,
+      "polarity_prob": 0.9944,
+      "purpose_probs": {
+        "advertising": 0.8991,
+        "analytics": 0.0357,
+        "service": 0.0496,
+        "legal": 0.0341,
+        "other": 0.0447
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Right to Know You have the right to request that We disclose what PII We collect, use, disclose, sell or share.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0174,
+        "service": 0.0237,
+        "legal": 0.1037,
+        "other": 0.0434
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Specifically, You may request that We disclose to You the following:",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0583,
+        "analytics": 0.018,
+        "service": 0.0351,
+        "legal": 0.0373,
+        "other": 0.0336
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The categories of PII We have collected about You.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.046,
+        "analytics": 0.0268,
+        "service": 0.0216,
+        "legal": 0.0351,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The categories of sources from which the PII is collected.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0368,
+        "analytics": 0.0326,
+        "service": 0.0216,
+        "legal": 0.039,
+        "other": 0.0415
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The business or commercial purpose for collecting, selling or sharing PII.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0575,
+        "analytics": 0.0183,
+        "service": 0.0169,
+        "legal": 0.0781,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The categories of third parties with whom We disclose PII.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 5,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.044,
+        "analytics": 0.0219,
+        "service": 0.0252,
+        "legal": 0.0316,
+        "other": 0.0402
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The specific pieces of PII We have collected about You.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 46,
+      "sentence_idx": 6,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0408,
+        "analytics": 0.0252,
+        "service": 0.023,
+        "legal": 0.0385,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "postal address, unique personal identifier, online identifier, Internet Protocol address, email",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 62,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0017,
+      "purpose_probs": {
+        "advertising": 0.0346,
+        "analytics": 0.0197,
+        "service": 0.0474,
+        "legal": 0.0901,
+        "other": 0.0336
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "courts, governmental / regulatory authorities to enforce our rights; protect our property or protect",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 65,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0567,
+        "analytics": 0.0542,
+        "service": 0.6225,
+        "legal": 0.9442,
+        "other": 0.0666
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "governmental request or other legal or regulatory process; or to pursue available remedies or limit",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 68,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0447,
+        "analytics": 0.0434,
+        "service": 0.2886,
+        "legal": 0.9381,
+        "other": 0.0619
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "damages we may sustain.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 69,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0141,
+        "service": 0.0575,
+        "legal": 0.1192,
+        "other": 0.055
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "divestiture, merger, consolidation, or asset sale, or in the unlikely event of bankruptcy.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 70,
+      "sentence_idx": 0,
+      "polarity_prob": 0.001,
+      "purpose_probs": {
+        "advertising": 0.0503,
+        "analytics": 0.0526,
+        "service": 0.0706,
+        "legal": 0.9315,
+        "other": 0.0685
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "contextual advertising We and our advertising Providers believe will be most relevant to You •",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 77,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.8783,
+        "analytics": 0.0298,
+        "service": 0.046,
+        "legal": 0.0434,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "and government authorities; (iv) to enforce this Privacy Policy and Our Terms of Use; (v) to protect",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 85,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0695,
+        "analytics": 0.0737,
+        "service": 0.7491,
+        "legal": 0.9482,
+        "other": 0.0748
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "• Law enforcement, courts, governmental / regulatory authorities to enforce our rights; protect our property or protect the rights, property or safety of others; as needed to support external auditing, compliance and corporate governance functions; respond to a subpoena, regulation, binding order, legal process, governmental request or other legal or regulatory process; or to pursue available remedies or limit damages we may sustain.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 113,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0792,
+        "analytics": 0.0839,
+        "service": 0.7705,
+        "legal": 0.9533,
+        "other": 0.077
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "as needed"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "• Third parties as part of a corporate transaction, such as a divestiture, merger, consolidation, or asset sale, or in the unlikely event of bankruptcy.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 113,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0619,
+        "service": 0.0716,
+        "legal": 0.9325,
+        "other": 0.0628
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Third-party payment processing service providers.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 118,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0012,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.0233,
+        "service": 0.2728,
+        "legal": 0.0268,
+        "other": 0.0272
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "• Shared to service providers to create, secure, and maintain Your account; authenticate sign‑ins; detect/prevent fraud and abuse; and comply with law.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 119,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1082,
+        "analytics": 0.151,
+        "service": 0.9669,
+        "legal": 0.6165,
+        "other": 0.1052
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "• Account credentials shared to service providers for payment purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 119,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.028,
+        "service": 0.8529,
+        "legal": 0.0316,
+        "other": 0.0592
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We do not collect Your financial information for payment.",
+      "polarity": "Does Not",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 119,
+      "sentence_idx": 2,
+      "polarity_prob": 0.9928,
+      "purpose_probs": {
+        "advertising": 0.0252,
+        "analytics": 0.0164,
+        "service": 0.2309,
+        "legal": 0.0194,
+        "other": 0.0474
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The categories of PII We process about You is set forth in the section entitled “What Information Do We Collect?”.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 124,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0481,
+        "analytics": 0.0256,
+        "service": 0.023,
+        "legal": 0.0321,
+        "other": 0.0368
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The purposes for processing such PII are set forth in the section entitled “How Do We Use This Information?”.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 124,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0427,
+        "analytics": 0.0233,
+        "service": 0.0276,
+        "legal": 0.0316,
+        "other": 0.0385
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We disclose the PII we process about You with the third parties set forth in the section entitled “How Do We Share This Information?”.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 124,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0336,
+        "analytics": 0.0185,
+        "service": 0.0368,
+        "legal": 0.0341,
+        "other": 0.0408
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We process Your PII for the purposes of targeted advertising, and under Colorado and Connecticut laws, Our processing may qualify as a “sale”.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 130,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4192,
+        "analytics": 0.0154,
+        "service": 0.0233,
+        "legal": 0.0489,
+        "other": 0.0427
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We share Your Internet activity, such as your Internet Protocol (“IP”) address, information on Your interaction with the AccuWeather Sites, device information, geolocation data, and cookie data with Our third-party analytics and digital advertising service providers.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 130,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.4235,
+        "analytics": 0.3942,
+        "service": 0.0748,
+        "legal": 0.0159,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To opt-out of such sharing of information with Our third-party analytics and digital advertising service providers on Our websites, please click the “Do Not Sell or Share My Personal Information” link located at the footer of Our websites.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 130,
+      "sentence_idx": 2,
+      "polarity_prob": 0.44,
+      "purpose_probs": {
+        "advertising": 0.3951,
+        "analytics": 0.0216,
+        "service": 0.0311,
+        "legal": 0.021,
+        "other": 0.0252
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "To opt-out of the sharing of information with Our third-party analytics and digital advertising service providers on Our mobile applications, please go to Settings > Privacy Settings and toggle the button that states “Do Not Sell or Share My Personal Information”.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 130,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0863,
+      "purpose_probs": {
+        "advertising": 0.3149,
+        "analytics": 0.0272,
+        "service": 0.0385,
+        "legal": 0.0159,
+        "other": 0.0252
+      },
+      "cues": {
+        "negation": [
+          "not"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Fulfillment of Legal Obligations.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 138,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0206,
+        "analytics": 0.02,
+        "service": 0.2705,
+        "legal": 0.6433,
+        "other": 0.0357
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "We may use Your information to comply with Our legal obligations.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 138,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0351,
+        "analytics": 0.0311,
+        "service": 0.0851,
+        "legal": 0.8661,
+        "other": 0.0434
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "To comply with regulations, laws or any authority requests, We may disclose Your information to authorities or other officials or otherwise process Your information pursuant to legal obligations We are subject to (e.g., retain certain information according to tax or commercial laws, respond to Your requests to exercise Your rights under Data Protection Laws).",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "vague",
+      "has_exception": true,
+      "paragraph_idx": 138,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0901,
+        "analytics": 0.0914,
+        "service": 0.6984,
+        "legal": 0.9649,
+        "other": 0.0839
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ],
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Login Information: We use Your Login Information to create and administer Your account and provide the features You request.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 138,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0542,
+        "analytics": 0.0511,
+        "service": 0.9458,
+        "legal": 0.039,
+        "other": 0.0792
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We keep the AccuWeather Sites secure, prevent fraud and abuse, and perform analytics to improve Our services.",
+      "polarity": "Does",
+      "purposes": [
+        "analytics",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 138,
+      "sentence_idx": 4,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0914,
+        "analytics": 0.8459,
+        "service": 0.5969,
+        "legal": 0.0876,
+        "other": 0.0953
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We disclose the PII we process about You with the third parties set forth in the section entitled “How Do We Share This Information”.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 139,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0321,
+        "analytics": 0.018,
+        "service": 0.0373,
+        "legal": 0.0346,
+        "other": 0.0421
+      },
+      "cues": {},
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "likely_contradiction",
+      "reason": "The policy denies sharing for advertising, but the denial is weakened (the policy discloses this purpose elsewhere), and 14 advertising trackers were observed.",
+      "claims": [
+        {
+          "sentence": "We do not sell or share Your email address to third parties for marketing campaigns and promotional advertisements that are not for AccuWeather products and services.",
+          "polarity": "Does Not",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 34,
+          "cues": {
+            "negation": [
+              "not"
+            ]
+          }
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [
+        {
+          "sentence": "Provide services to Us, such as website hosting and moderating, mobile application hosting, data analysis, payment processing, order fulfillment, infrastructure provision, IT services, providing chat functionalities, customer service, e-mail and direct mail delivery services, credit card processing, auditing services and other services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 30,
+          "cues": {}
+        },
+        {
+          "sentence": "Serve advertisements when You visit AccuWeather Sites and Other Websites.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 30,
+          "cues": {}
+        },
+        {
+          "sentence": "Providers may use information about Your visits to AccuWeather Sites and other web sites in order to provide advertisements about goods and services they believe may be of interest to You.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 30,
+          "cues": {
+            "hedge": [
+              "may",
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "AccuWeather Sites may be designed to utilize Online Behavioral Advertising (OBA).",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "hedged",
+          "has_exception": false,
+          "paragraph_idx": 30,
+          "cues": {
+            "hedge": [
+              "may"
+            ]
+          }
+        },
+        {
+          "sentence": "contextual advertising We and our advertising Providers believe will be most relevant to You •",
+          "polarity": "Does",
+          "purposes": [
+            "advertising"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 77,
+          "cues": {}
+        }
+      ],
+      "trackers": [
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://www.accuweather.com/",
+            "https://www.accuweather.com/pwa",
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+          ],
+          "example_urls": [
+            "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612080101/pubads_impl.js",
+            "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt"
+          ],
+          "cookies": [
+            "IDE"
+          ],
+          "prevalence": 0.415,
+          "evidence": "identifier",
+          "id_params": [
+            "ppid",
+            "eo_id_str",
+            "auid"
+          ],
+          "n_sync_requests": 1,
+          "persistent_cookies": [
+            "IDE"
+          ],
+          "sends_page_url": true
+        },
+        {
+          "domain": "googlesyndication.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 14,
+          "pages": [
+            "https://www.accuweather.com/pwa",
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/"
+          ],
+          "example_urls": [
+            "https://f5f91300a10c5d7d3144a424021075ed.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+            "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+            "https://pagead2.googlesyndication.com/pagead/gen_204"
+          ],
+          "cookies": [],
+          "prevalence": 0.183,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 9,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/gtm.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
+        },
+        {
+          "domain": "linkedin.com",
+          "owner": "Microsoft",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Embedded Content",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 7,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://px.ads.linkedin.com/wa/",
+            "https://px.ads.linkedin.com/collect",
+            "https://www.linkedin.com/px/li_sync"
+          ],
+          "cookies": [
+            "li_sugr",
+            "lidc",
+            "bcookie"
+          ],
+          "prevalence": 0.0844,
+          "evidence": "identifier",
+          "id_params": [],
+          "n_sync_requests": 1,
+          "persistent_cookies": [
+            "li_sugr",
+            "bcookie",
+            "UserMatchHistory"
+          ],
+          "sends_page_url": true
+        },
+        {
+          "domain": "hubspot.com",
+          "owner": "HubSpot",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Embedded Content",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 6,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://js.hubspot.com/web-interactives-embed.js",
+            "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/embed/combinedConfigs",
+            "https://track.hubspot.com/__ptq.gif"
+          ],
+          "cookies": [
+            "__cf_bm"
+          ],
+          "prevalence": 0.0144,
+          "evidence": "page_url",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": true
+        }
+      ],
+      "n_trackers": 14,
+      "n_requests": 76,
+      "evidence": {
+        "identifier": 3,
+        "persistent_cookie": 3,
+        "page_url": 3,
+        "loaded": 5
+      }
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (3 claims), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Cookies help Us improve the AccuWeather Site by providing Us with information about which parts of the AccuWeather Site are most popular, enabling Us to analyze technical and navigational information about the AccuWeather Site, and helping Us to detect and prevent fraud.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {}
+        },
+        {
+          "sentence": "We also use cookies and other data collection tools to help improve Your experience with the AccuWeather Site.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service",
+            "other"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 17,
+          "cues": {}
+        },
+        {
+          "sentence": "We keep the AccuWeather Sites secure, prevent fraud and abuse, and perform analytics to improve Our services.",
+          "polarity": "Does",
+          "purposes": [
+            "analytics",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 138,
+          "cues": {}
+        }
+      ],
+      "n_claims": 3,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 9,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.googletagmanager.com/gtm.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
+        },
+        {
+          "domain": "linkedin.com",
+          "owner": "Microsoft",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Embedded Content",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 7,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://px.ads.linkedin.com/wa/",
+            "https://px.ads.linkedin.com/collect",
+            "https://www.linkedin.com/px/li_sync"
+          ],
+          "cookies": [
+            "li_sugr",
+            "lidc",
+            "bcookie"
+          ],
+          "prevalence": 0.0844,
+          "evidence": "identifier",
+          "id_params": [],
+          "n_sync_requests": 1,
+          "persistent_cookies": [
+            "li_sugr",
+            "bcookie",
+            "UserMatchHistory"
+          ],
+          "sends_page_url": true
+        },
+        {
+          "domain": "hubspot.com",
+          "owner": "HubSpot",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Embedded Content",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 6,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://js.hubspot.com/web-interactives-embed.js",
+            "https://cta-service-cms2.hubspot.com/web-interactives/public/v1/embed/combinedConfigs",
+            "https://track.hubspot.com/__ptq.gif"
+          ],
+          "cookies": [
+            "__cf_bm"
+          ],
+          "prevalence": 0.0144,
+          "evidence": "page_url",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": true
+        },
+        {
+          "domain": "parsely.com",
+          "owner": "Parsely",
+          "categories": [
+            "Action Pixels",
+            "Ad Motivated Tracking",
+            "Analytics",
+            "Audience Measurement",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 6,
+          "pages": [
+            "https://www.accuweather.com/",
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://cdn.parsely.com/keys/accuweather.com/p.js",
+            "https://p1.parsely.com/plogger/",
+            "https://cdn.parsely.com/keys/business.accuweather.com/p.js"
+          ],
+          "cookies": [],
+          "prevalence": 0.00856,
+          "evidence": "page_url",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": true
+        },
+        {
+          "domain": "hs-scripts.com",
+          "owner": "HubSpot",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "CDN",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://business.accuweather.com/products/site-specific-alerts-warnings/",
+            "https://business.accuweather.com/products/weather-data-integrations/"
+          ],
+          "example_urls": [
+            "https://js.hs-scripts.com/50525569.js",
+            "https://js-na1.hs-scripts.com/50525569.js"
+          ],
+          "cookies": [
+            "__cf_bm"
+          ],
+          "prevalence": 0.0146,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
+        }
+      ],
+      "n_trackers": 14,
+      "n_requests": 54,
+      "evidence": {
+        "identifier": 1,
+        "persistent_cookie": 3,
+        "page_url": 3,
+        "loaded": 7
+      }
+    }
+  ],
+  "counts": {
+    "likely_contradiction": 1,
+    "consistent": 1
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 26.3
 }

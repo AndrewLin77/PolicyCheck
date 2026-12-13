@@ -18,6 +18,8 @@ reason. If the LLM is not available or fails, the rule's reason is used, so a re
 import json
 import re
 
+from policy_practice.trackers import evidence
+
 DEFAULT_PROVIDER = "ollama"
 DEFAULT_MODELS = {"ollama": "qwen2.5:7b", "anthropic": "claude-sonnet-5-5"}
 OLLAMA_URL = "http://localhost:11434/api/chat"
@@ -203,13 +205,18 @@ def write_report(result: dict, use_llm: bool = True, provider: str = DEFAULT_PRO
             if v["n_claims"] > len(v["claims"]):
                 lines += [f"*…and {v['n_claims'] - len(v['claims'])} more.*", ""]
         if v["trackers"]:
-            lines += ["**What the site loaded**", "", "| Domain | Company | Requests | Example |", "|---|---|---|---|"]
+            lines += ["**What the site loaded**", ""]
+            if v.get("evidence"):
+                lines += [f"Of these trackers, {evidence.describe(v['evidence'])}. Loading alone shows "
+                          "only that the browser contacted the company; a user ID, a long-lived cookie or the "
+                          "page URL shows that data about the visit reached it.", ""]
+            lines += ["| Domain | Company | Requests | Data seen | Example |", "|---|---|---|---|---|"]
             for tr in v["trackers"]:
                 ex = (tr.get("example_urls") or [""])[0]
                 lines.append(f"| {tr['domain']} | {tr.get('owner') or '?'} | {tr.get('n_requests', '')} | "
-                             f"{'`' + ex[:80] + '`' if ex else ''} |")
+                             f"{_seen(tr)} | {'`' + ex[:80] + '`' if ex else ''} |")
             if v["n_trackers"] > len(v["trackers"]):
-                lines.append(f"| *…{v['n_trackers'] - len(v['trackers'])} more* | | | |")
+                lines.append(f"| *…{v['n_trackers'] - len(v['trackers'])} more* | | | | |")
             lines.append("")
 
     lines += ["## How this was checked", "",
@@ -229,3 +236,17 @@ def write_report(result: dict, use_llm: bool = True, provider: str = DEFAULT_PRO
 def generate_report(site: str, verdicts: list[dict], **kwargs) -> str:
     """Kept for the original stub's signature: a report from verdicts alone."""
     return write_report({"site": site, "status": "ok", "verdicts": verdicts}, **kwargs)
+
+
+def _seen(tr: dict) -> str:
+    """What the crawl saw this tracker receive, for the report table."""
+    seen = []
+    if tr.get("id_params"):
+        seen.append("user ID (" + ", ".join(f"`{p}`" for p in tr["id_params"][:2]) + ")")
+    if tr.get("n_sync_requests"):
+        seen.append(f"{tr['n_sync_requests']} ID-sync requests")
+    if tr.get("persistent_cookies"):
+        seen.append("long-lived cookie (" + ", ".join(f"`{c}`" for c in tr["persistent_cookies"][:2]) + ")")
+    if tr.get("sends_page_url"):
+        seen.append("page URL")
+    return "; ".join(seen) if seen else ("loaded only" if "evidence" in tr else "")

@@ -3,7 +3,7 @@
   "url": "https://signal.org",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:51+00:00",
+  "generated_at": "2026-12-13T10:49:47+00:00",
   "policy_url": "https://signal.org/legal/",
   "crawl": {
     "started_at": "2026-12-12T03:00:17+00:00",
@@ -46,7 +46,12 @@
           "https://avatars.githubusercontent.com/jimio",
           "https://avatars.githubusercontent.com/katherine-signal"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "same_owner": [],
@@ -240,5 +245,5 @@
       }
     }
   },
-  "seconds": 0.3
+  "seconds": 0.2
 }

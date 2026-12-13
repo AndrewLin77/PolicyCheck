@@ -15,7 +15,7 @@ BudgetBytes.com clearly states in its privacy policy that it shares data for adv
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy states that third-party cookies are used for advertising purposes, which is consistent with the presence of trackers from AdThrive and Google. These companies, such as AdThrive and Google, frequently place tags to monitor interactions and target ads.
+The policy states that third-party cookies are used for advertising purposes, and the site loads trackers from AdThrive, Google, and other companies. This matches the observed trackers, leading to a consistent verdict.
 
 **What the policy says**
 
@@ -30,20 +30,22 @@ The policy states that third-party cookies are used for advertising purposes, wh
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| adthrive.com | AdThrive | 23 | `https://ads.adthrive.com/sites/55cb7b5d4bc841bd0c4e9b78/ads.min.js` |
-| doubleclick.net | Google | 6 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| google.com | Google | 6 | `https://www.google.com/rmkt/collect/10792806586/` |
-| id5-sync.com | ID5 | 4 | `https://id5-sync.com/api/config/prebid` |
-| googletagmanager.com | Google | 3 | `https://www.googletagmanager.com/gtm.js` |
-| *…11 more* | | | |
+Of these trackers, 3 received a user ID, 9 set a long-lived cookie, 4 only loaded (of 16). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| adthrive.com | AdThrive | 23 | long-lived cookie (`adthrive_rnf`); page URL | `https://ads.adthrive.com/sites/55cb7b5d4bc841bd0c4e9b78/ads.min.js` |
+| doubleclick.net | Google | 6 | user ID (`auid`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| google.com | Google | 6 | user ID (`auid`); page URL | `https://www.google.com/rmkt/collect/10792806586/` |
+| id5-sync.com | ID5 | 4 | long-lived cookie (`id5`) | `https://id5-sync.com/api/config/prebid` |
+| googletagmanager.com | Google | 3 | loaded only | `https://www.googletagmanager.com/gtm.js` |
+| *…11 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy mentions using Google Analytics for analytics, which aligns with the observed trackers from Cloudflare and comScore. While other services like LiveIntent are also present, they do not contradict the stated purpose of using Google Analytics for tracking website usage.
+The privacy policy mentions using Google Analytics for analytics, which aligns with the presence of Cloudflare, comScore, and Google-related trackers on the site. Thus, the verdict is consistent.
 
 **What the policy says**
 
@@ -52,14 +54,16 @@ The policy mentions using Google Analytics for analytics, which aligns with the 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| cloudflare.com | Cloudflare | 21 | `https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js` |
-| scorecardresearch.com | comScore | 4 | `https://sb.scorecardresearch.com/cs/6035453/beacon.js` |
-| googletagmanager.com | Google | 3 | `https://www.googletagmanager.com/gtm.js` |
-| liadm.com | LiveIntent | 2 | `https://idx.liadm.com/idex/unknown/any` |
-| 33across.com | 33Across | 1 | `https://lexicon.33across.com/v1/envelope` |
-| *…6 more* | | | |
+Of these trackers, 6 set a long-lived cookie, 5 only loaded (of 11). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| cloudflare.com | Cloudflare | 21 | loaded only | `https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js` |
+| scorecardresearch.com | comScore | 4 | long-lived cookie (`UID`, `XID`); page URL | `https://sb.scorecardresearch.com/cs/6035453/beacon.js` |
+| googletagmanager.com | Google | 3 | loaded only | `https://www.googletagmanager.com/gtm.js` |
+| liadm.com | LiveIntent | 2 | long-lived cookie (`lidid`); page URL | `https://idx.liadm.com/idex/unknown/any` |
+| 33across.com | 33Across | 1 | loaded only | `https://lexicon.33across.com/v1/envelope` |
+| *…6 more* | | | | |
 
 ## How this was checked
 

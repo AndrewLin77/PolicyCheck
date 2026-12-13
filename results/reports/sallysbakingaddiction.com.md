@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://sallysbakingaddiction.com/privacy
 
 ## Summary
 
-Sally's Baking Addiction's privacy policy mentions sharing information with third parties for analytics and advertising, but the details are vague. The site loads multiple trackers from companies like Cloudflare, comScore, Google, AdThrive, and ID5, which suggests it is engaging in both analytics and targeted advertising activities, consistent with the policy statements.
+Sally's Baking Addiction's privacy policy mentions sharing information with third parties for analytics and advertising, but the details are vague. The site loads multiple trackers from companies like Cloudflare, comScore, Google, and AdThrive, which suggests it is engaging in both analytics and targeted advertising activities, consistent with the policy statements.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Sally's Baking Addiction's privacy policy mentions sharing information with thir
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The privacy policy states that third parties may use cookies to collect information about users when they visit the site. However, the policy does not specify which companies are involved or how this data is used. The site loads trackers from Cloudflare, comScore, Google, and others, indicating it likely uses analytics services without clear disclosure.
+The privacy policy states that third parties may use cookies to collect information about users when they visit the site. However, the policy does not specify which companies are involved or how this data is used. The site loads trackers from Cloudflare, comScore, Google, and others, indicating it likely uses analytics services but the exact details cannot be verified.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The privacy policy states that third parties may use cookies to collect informat
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| cloudflare.com | Cloudflare | 21 | `https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js` |
-| scorecardresearch.com | comScore | 4 | `https://sb.scorecardresearch.com/cs/6035453/beacon.js` |
-| googletagmanager.com | Google | 3 | `https://www.googletagmanager.com/gtag/js` |
-| liadm.com | LiveIntent | 2 | `https://idx.liadm.com/idex/unknown/any` |
-| criteo.com | Criteo | 1 | `https://gum.criteo.com/sid/json` |
-| *…6 more* | | | |
+Of these trackers, 6 set a long-lived cookie, 1 received the page URL, 4 only loaded (of 11). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| cloudflare.com | Cloudflare | 21 | loaded only | `https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js` |
+| scorecardresearch.com | comScore | 4 | long-lived cookie (`UID`, `XID`); page URL | `https://sb.scorecardresearch.com/cs/6035453/beacon.js` |
+| googletagmanager.com | Google | 3 | loaded only | `https://www.googletagmanager.com/gtag/js` |
+| liadm.com | LiveIntent | 2 | long-lived cookie (`lidid`); page URL | `https://idx.liadm.com/idex/unknown/any` |
+| criteo.com | Criteo | 1 | long-lived cookie (`cto_bundle`, `uid`); page URL | `https://gum.criteo.com/sid/json` |
+| *…6 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy explicitly mentions that the site serves ads through third parties for marketing purposes. It also notes potential tracking by affiliate programs. The site indeed loads numerous trackers from companies like AdThrive, ID5, and Google, which aligns with the stated purpose of sharing data for advertising.
+The policy clearly states that third parties serve ads on the site and may use this information for interest-based advertising. The site indeed loads trackers from companies like AdThrive, ID5, Google, and The Trade Desk, which are commonly used in targeted advertising. This aligns with the policy's disclosure.
 
 **What the policy says**
 
@@ -69,14 +71,16 @@ The policy explicitly mentions that the site serves ads through third parties fo
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| adthrive.com | AdThrive | 21 | `https://ads.adthrive.com/sites/566aefa94856897050ee7303/ads.min.js` |
-| id5-sync.com | ID5 | 4 | `https://id5-sync.com/api/config/prebid` |
-| doubleclick.net | Google | 3 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googletagmanager.com | Google | 3 | `https://www.googletagmanager.com/gtag/js` |
-| adsrvr.org | The Trade Desk | 2 | `https://match.adsrvr.org/track/rid` |
-| *…10 more* | | | |
+Of these trackers, 1 received a user ID, 9 set a long-lived cookie, 1 received the page URL, 4 only loaded (of 15). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| adthrive.com | AdThrive | 21 | long-lived cookie (`adthrive_rnf`); page URL | `https://ads.adthrive.com/sites/566aefa94856897050ee7303/ads.min.js` |
+| id5-sync.com | ID5 | 4 | long-lived cookie (`id5`) | `https://id5-sync.com/api/config/prebid` |
+| doubleclick.net | Google | 3 | loaded only | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googletagmanager.com | Google | 3 | loaded only | `https://www.googletagmanager.com/gtag/js` |
+| adsrvr.org | The Trade Desk | 2 | 2 ID-sync requests; long-lived cookie (`TDID`) | `https://match.adsrvr.org/track/rid` |
+| *…10 more* | | | | |
 
 ## How this was checked
 

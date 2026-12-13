@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.ign.com/privacy-policy) · 4 
 
 ## Summary
 
-The privacy policy for ign.com is vague about analytics, only mentioning the use of cookies and sharing with Ziff Davis Companies. However, the site loads numerous trackers from various companies like PubMatic, OpenX, and RhythmOne, making it unverifiable whether these are used for analytics purposes.
+ign.com's privacy policy mentions sharing data for analytics and advertising purposes, but it does not provide specific details that can be verified. The site loads numerous trackers from companies like PubMatic, OpenX, and Google, which align with the stated purposes of analytics and advertising.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ The privacy policy for ign.com is vague about analytics, only mentioning the use
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The policy states that cookies may be used, but does not specify for analytics. The site loads many trackers from companies like PubMatic and OpenX, which suggests analytics tracking is likely occurring, but this cannot be confirmed due to the vague policy.
+The policy states that cookies are used for learning more about how they use them, but it does not specify analytics. The site loads many trackers from companies like PubMatic, OpenX, and RhythmOne, which suggests analytics tracking is happening despite the vague policy.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy states that cookies may be used, but does not specify for analytics. 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 116 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| openx.net | OpenX | 54 | `https://u.openx.net/w/1.0/cm` |
-| 1rx.io | RhythmOne | 30 | `https://sync.1rx.io/usersync2/rmpssp` |
-| 33across.com | 33Across | 30 | `https://ssc-cms.33across.com/ps/` |
-| casalemedia.com | Index Exchange | 28 | `https://ssum-sec.casalemedia.com/usermatch` |
-| *…54 more* | | | |
+Of these trackers, 38 received a user ID, 12 set a long-lived cookie, 2 received the page URL, 7 only loaded (of 59). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 116 | user ID (`piggybackCookie`, `google_gid`); 31 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| openx.net | OpenX | 54 | user ID (`ttd_puid`, `nuid`); 4 ID-sync requests; long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| 1rx.io | RhythmOne | 30 | 30 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| 33across.com | 33Across | 30 | user ID (`external_user_id`); 12 ID-sync requests; long-lived cookie (`33x_ps`) | `https://ssc-cms.33across.com/ps/` |
+| casalemedia.com | Index Exchange | 28 | user ID (`external_user_id`, `puid`); long-lived cookie (`CMID`, `CMPS`) | `https://ssum-sec.casalemedia.com/usermatch` |
+| *…54 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy clearly mentions sharing data for advertising purposes with Ziff Davis Companies and third parties. The site indeed loads numerous trackers from companies like Google and Magnite, consistent with these disclosures.
+The policy clearly states that data can be shared for targeted advertising purposes, and this matches the numerous trackers from Google, Magnite, and PubMatic observed on the site. This leads to a consistent verdict as the policy aligns with the actual tracking activities.
 
 **What the policy says**
 
@@ -74,14 +76,16 @@ The policy clearly mentions sharing data for advertising purposes with Ziff Davi
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 181 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| rubiconproject.com | Magnite | 156 | `https://pixel.rubiconproject.com/token` |
-| pubmatic.com | PubMatic | 116 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| googlesyndication.com | Google | 81 | `https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js` |
-| google.com | Google | 64 | `https://fundingchoicesmessages.google.com/i/5691` |
-| *…98 more* | | | |
+Of these trackers, 70 received a user ID, 20 set a long-lived cookie, 3 received the page URL, 10 only loaded (of 103). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 181 | user ID (`google_hm`, `eo_id_str`); 101 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| rubiconproject.com | Magnite | 156 | user ID (`uid`, `google_gid`); 102 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://pixel.rubiconproject.com/token` |
+| pubmatic.com | PubMatic | 116 | user ID (`piggybackCookie`, `google_gid`); 31 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| googlesyndication.com | Google | 81 | loaded only | `https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js` |
+| google.com | Google | 64 | user ID (`auid`); page URL | `https://fundingchoicesmessages.google.com/i/5691` |
+| *…98 more* | | | | |
 
 ## How this was checked
 

@@ -15,7 +15,7 @@ WebMD's privacy policy clearly states that it shares information for advertising
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-WebMD's policy mentions sharing personal information to deliver targeted advertising through third parties such as Google and PubMatic. The site indeed loads trackers from these companies, confirming the use of advertising-related services.
+WebMD's policy mentions sharing personal information to deliver targeted advertising through third parties such as Google and PubMatic. The site loads numerous trackers from these companies, confirming the use of these services for advertising.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ WebMD's policy mentions sharing personal information to deliver targeted adverti
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 161 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| pubmatic.com | PubMatic | 134 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| googlesyndication.com | Google | 121 | `https://0432ed373fbb9b8598be456801b44f20.safeframe.googlesyndication.com/safefra` |
-| rubiconproject.com | Magnite | 111 | `https://pixel.rubiconproject.com/exchange/sync.php` |
-| 2mdn.net | Google | 83 | `https://s0.2mdn.net/simgad/16474711601143563631` |
-| *…100 more* | | | |
+Of these trackers, 69 received a user ID, 19 set a long-lived cookie, 1 received the page URL, 16 only loaded (of 105). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 161 | user ID (`auid`, `ppid`); 79 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| pubmatic.com | PubMatic | 134 | user ID (`piggybackCookie`, `partnerUID`); 26 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| googlesyndication.com | Google | 121 | loaded only | `https://0432ed373fbb9b8598be456801b44f20.safeframe.googlesyndication.com/safefra` |
+| rubiconproject.com | Magnite | 111 | user ID (`google_gid`); 79 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://pixel.rubiconproject.com/exchange/sync.php` |
+| 2mdn.net | Google | 83 | loaded only | `https://s0.2mdn.net/simgad/16474711601143563631` |
+| *…100 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy discloses that WebMD works with service providers for analytics purposes, including PulsePoint and Adobe. The observed trackers from companies like PubMatic and Adobe align with this stated practice.
+The policy discloses that WebMD works with service providers like PulsePoint Inc. for analytics purposes, including market research and measurement. This is supported by the presence of trackers from companies such as PubMatic, Adobe, and OpenX on the site.
 
 **What the policy says**
 
@@ -69,14 +71,16 @@ The policy discloses that WebMD works with service providers for analytics purpo
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 134 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| adobedtm.com | Adobe | 60 | `https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/launch-3931f206f4f7.min.js` |
-| contextweb.com | Pulsepoint | 56 | `https://bh.contextweb.com/cp` |
-| 1rx.io | RhythmOne | 44 | `https://sync.1rx.io/usersync2/rmpssp` |
-| openx.net | OpenX | 41 | `https://u.openx.net/w/1.0/cm` |
-| *…55 more* | | | |
+Of these trackers, 37 received a user ID, 12 set a long-lived cookie, 1 received the page URL, 10 only loaded (of 60). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 134 | user ID (`piggybackCookie`, `partnerUID`); 26 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| adobedtm.com | Adobe | 60 | loaded only | `https://assets.adobedtm.com/2c8c1e17b98c/27339f98909a/launch-3931f206f4f7.min.js` |
+| contextweb.com | Pulsepoint | 56 | long-lived cookie (`V`, `VP`); page URL | `https://bh.contextweb.com/cp` |
+| 1rx.io | RhythmOne | 44 | user ID (`google_gid`); 44 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| openx.net | OpenX | 41 | user ID (`ttd_puid`, `nuid`); 4 ID-sync requests; long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| *…55 more* | | | | |
 
 ## How this was checked
 

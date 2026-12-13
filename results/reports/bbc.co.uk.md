@@ -38,14 +38,16 @@ The policy states that data is shared for advertising purposes, including hashed
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 127 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 89 | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
-| rubiconproject.com | Magnite | 61 | `https://pixel.rubiconproject.com/exchange/sync.php` |
-| pubmatic.com | PubMatic | 60 | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
-| doubleverify.com | DoubleVerify | 44 | `https://pub.doubleverify.com/dvtag/29028254/DV1298722/pub.js` |
-| *…77 more* | | | |
+Of these trackers, 52 received a user ID, 20 set a long-lived cookie, 1 received the page URL, 9 only loaded (of 82). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 127 | user ID (`auid`, `google_hm`); 84 ID-sync requests; long-lived cookie (`IDE`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 89 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
+| rubiconproject.com | Magnite | 61 | user ID (`google_gid`); 37 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://pixel.rubiconproject.com/exchange/sync.php` |
+| pubmatic.com | PubMatic | 60 | user ID (`piggybackCookie`, `google_gid`); 20 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
+| doubleverify.com | DoubleVerify | 44 | user ID (`uid`, `dvp_tuid`); page URL | `https://pub.doubleverify.com/dvtag/29028254/DV1298722/pub.js` |
+| *…77 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -69,14 +71,16 @@ The policy mentions using third parties to measure the performance of ads and co
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 60 | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
-| cxense.com | Piano Software | 28 | `https://cdn.cxense.com/ari.js` |
-| cloudflare.com | Cloudflare | 22 | `https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js` |
-| openx.net | OpenX | 15 | `https://us-u.openx.net/w/1.0/cm` |
-| optimizely.com | Optimizely | 14 | `https://cdn.optimizely.com/datafiles/Au22auYqZXzjcyGBqtzfa.json` |
-| *…43 more* | | | |
+Of these trackers, 27 received a user ID, 14 set a long-lived cookie, 1 received the page URL, 6 only loaded (of 48). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 60 | user ID (`piggybackCookie`, `google_gid`); 20 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
+| cxense.com | Piano Software | 28 | long-lived cookie (`gckp`); page URL | `https://cdn.cxense.com/ari.js` |
+| cloudflare.com | Cloudflare | 22 | loaded only | `https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js` |
+| openx.net | OpenX | 15 | user ID (`ttd_puid`); 4 ID-sync requests; long-lived cookie (`i`) | `https://us-u.openx.net/w/1.0/cm` |
+| optimizely.com | Optimizely | 14 | long-lived cookie (`https://www.bbc.com_oeu1797040272930r0.7766469300409884$$27302320011$$session_state`) | `https://cdn.optimizely.com/datafiles/Au22auYqZXzjcyGBqtzfa.json` |
+| *…43 more* | | | | |
 
 ## How this was checked
 

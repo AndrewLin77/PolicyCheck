@@ -1,6 +1,6 @@
-site,status,n_trackers,n_claims,advertising,analytics,warnings
+﻿site,status,n_trackers,n_claims,advertising,analytics,warnings
 bbc.co.uk,ok,144,49,consistent,consistent,
-nytimes.com,blocked,0,0,,,
+nytimes.com,ok,119,112,consistent,consistent,
 cnn.com,ok,11,44,consistent,consistent,
 foxnews.com,ok,170,78,consistent,consistent,
 theguardian.com,ok,146,75,consistent,consistent,
@@ -17,8 +17,8 @@ merriam-webster.com,ok,302,78,likely_contradiction,consistent,
 reddit.com,ok,6,51,consistent,consistent,
 quora.com,blocked,0,0,,,
 stackoverflow.com,blocked,0,0,,,
-zillow.com,blocked,0,0,,,
-etsy.com,blocked,0,0,,,
+zillow.com,no_policy,43,0,,,the saved policy page has only 13 words of text; it did not render or is not the policy: give one with --policy-url
+etsy.com,ok,26,36,consistent,consistent,
 target.com,no_policy,57,0,,,the saved policy page has only 17 words of text; it did not render or is not the policy: give one with --policy-url
 bestbuy.com,no_policy,0,0,,,no privacy policy saved for this site; give one with --policy-url
 apple.com,ok,0,29,,,
@@ -32,14 +32,14 @@ usatoday.com,ok,252,60,consistent,consistent,
 huffpost.com,ok,311,70,consistent,consistent,
 people.com,ok,199,75,consistent,consistent,
 cnet.com,ok,229,30,consistent,unverifiable,
-accuweather.com,blocked,0,0,,,
+accuweather.com,ok,33,86,likely_contradiction,consistent,
 ebay.com,no_policy,0,0,,,no privacy policy saved for this site; give one with --policy-url
 ikea.com,no_policy,0,0,,,no privacy policy saved for this site; give one with --policy-url
 nbcnews.com,ok,143,51,consistent,consistent,
 cbsnews.com,ok,335,41,consistent,unverifiable,
 apnews.com,ok,276,121,likely_contradiction,likely_contradiction,
 politico.com,ok,202,51,consistent,likely_contradiction,
-thehill.com,blocked,0,0,,,
+thehill.com,no_policy,245,0,,,the saved policy page has only 16 words of text; it did not render or is not the policy: give one with --policy-url
 newsweek.com,ok,66,37,consistent,unverifiable,
 nypost.com,ok,287,7,consistent,unverifiable,
 independent.co.uk,ok,276,41,consistent,unverifiable,

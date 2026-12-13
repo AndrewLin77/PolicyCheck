@@ -24,20 +24,22 @@ The privacy policy states that opting out does not suppress sponsorships on NPR.
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 209 | `https://hbopenbid.pubmatic.com/translator` |
-| doubleclick.net | Google | 153 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| rubiconproject.com | Magnite | 129 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| googlesyndication.com | Google | 99 | `https://0d09c36e0b2faa791a8b00dc2908f801.safeframe.googlesyndication.com/safefra` |
-| technoratimedia.com | Synacor | 56 | `https://ad-cdn.technoratimedia.com/html/usersync.html` |
-| *…100 more* | | | |
+Of these trackers, 70 received a user ID, 16 set a long-lived cookie, 5 received the page URL, 14 only loaded (of 105). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 209 | user ID (`piggybackCookie`, `partnerUID`); 58 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_377`) | `https://hbopenbid.pubmatic.com/translator` |
+| doubleclick.net | Google | 153 | user ID (`google_hm`, `eo_id_str`); 99 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| rubiconproject.com | Magnite | 129 | user ID (`google_gid`); 92 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| googlesyndication.com | Google | 99 | loaded only | `https://0d09c36e0b2faa791a8b00dc2908f801.safeframe.googlesyndication.com/safefra` |
+| technoratimedia.com | Synacor | 56 | user ID (`uid`, `nuid`); 53 ID-sync requests; long-lived cookie (`tads_uid`, `tads_uid_cd`) | `https://ad-cdn.technoratimedia.com/html/usersync.html` |
+| *…100 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-NPR.org’s policy discloses using third-party web analytics services like Google Analytics, which are confirmed by the observed trackers from companies like PubMatic, RhythmOne, and OpenX. This matches the stated purpose in its policy, leading to a consistent verdict.
+NPR.org’s policy discloses using third-party analytics services like Google Analytics, which are confirmed by the observed trackers from companies such as PubMatic, RhythmOne, and OpenX. This matches the stated purpose in its policy, leading to a consistent verdict.
 
 **What the policy says**
 
@@ -60,14 +62,16 @@ NPR.org’s policy discloses using third-party web analytics services like Googl
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 209 | `https://hbopenbid.pubmatic.com/translator` |
-| 1rx.io | RhythmOne | 48 | `https://sync.1rx.io/usersync2/rmpssp` |
-| openx.net | OpenX | 45 | `https://u.openx.net/w/1.0/cm` |
-| 33across.com | 33Across | 44 | `https://ssc-cms.33across.com/ps/` |
-| 360yield.com | Improve Digital | 37 | `https://dsp.360yield.com/dsp_match/275` |
-| *…59 more* | | | |
+Of these trackers, 39 received a user ID, 10 set a long-lived cookie, 3 received the page URL, 12 only loaded (of 64). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 209 | user ID (`piggybackCookie`, `partnerUID`); 58 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_377`) | `https://hbopenbid.pubmatic.com/translator` |
+| 1rx.io | RhythmOne | 48 | user ID (`google_gid`); 48 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| openx.net | OpenX | 45 | user ID (`ttd_puid`, `nuid`); 3 ID-sync requests; long-lived cookie (`i`); page URL | `https://u.openx.net/w/1.0/cm` |
+| 33across.com | 33Across | 44 | user ID (`external_user_id`); 18 ID-sync requests; long-lived cookie (`33x_ps`) | `https://ssc-cms.33across.com/ps/` |
+| 360yield.com | Improve Digital | 37 | user ID (`userId`, `google_gid`); 37 ID-sync requests; long-lived cookie (`tuuid`, `umeh`) | `https://dsp.360yield.com/dsp_match/275` |
+| *…59 more* | | | | |
 
 ## How this was checked
 

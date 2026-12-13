@@ -17,6 +17,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from policy_practice.crawler.domains import hostname, registrable_domain
+from policy_practice.trackers import evidence
 from policy_practice.matching.categories import RADAR_TO_PURPOSE
 
 DEFAULT_INDEX = "index_US.json"
@@ -112,6 +113,12 @@ class ObservedTracker:
     resource_types: list[str] = field(default_factory=list)
     example_urls: list[str] = field(default_factory=list)   # up to 3, query strings dropped
     cookies: list[str] = field(default_factory=list)        # names of third-party cookies it set
+    # Evidence that data about the visitor reached it (see trackers/evidence.py)
+    id_params: list[str] = field(default_factory=list)      # names of user-ID query parameters sent
+    n_sync_requests: int = 0                                # requests to cookie-sync endpoints
+    persistent_cookies: list[str] = field(default_factory=list)  # cookies living >= 30 days
+    sends_page_url: bool = False                            # a request carried the page's URL
+    evidence: str = "loaded"                                # strongest of evidence.LEVELS
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -154,6 +161,7 @@ def observed_trackers(crawl, radar: TrackerRadar) -> TrackerSummary:
     site_owners = {radar.owner_of(d) for d in [c["site"], *c.get("first_party_domains", [])]} - {None}
     site_owner = next(iter(sorted(site_owners)), None)
 
+    first_party = {c["site"], *c.get("first_party_domains", [])}
     found: dict[str, ObservedTracker] = {}
     unclassified: dict[str, int] = defaultdict(int)
     for r in c.get("third_party_requests", []):
@@ -176,6 +184,11 @@ def observed_trackers(crawl, radar: TrackerRadar) -> TrackerSummary:
         _add(t.resource_types, r["resource_type"])
         if len(t.example_urls) < 3:
             _add(t.example_urls, r["url"].split("?", 1)[0])
+        sig = evidence.request_signals(r["url"], first_party)
+        for name in sig["id_params"]:
+            _add(t.id_params, name)
+        t.n_sync_requests += sig["sync"]
+        t.sends_page_url |= sig["page_url"]
 
     for ck in c.get("cookies", []):
         if not ck.get("third_party"):
@@ -183,6 +196,10 @@ def observed_trackers(crawl, radar: TrackerRadar) -> TrackerSummary:
         info = radar.lookup(ck["domain"].lstrip("."))
         if info is not None and info.domain in found:
             _add(found[info.domain].cookies, ck["name"])
+            if evidence.is_persistent(ck, c.get("started_at")):
+                _add(found[info.domain].persistent_cookies, ck["name"])
+    for t in found.values():
+        t.evidence = evidence.level(t.id_params, t.n_sync_requests, t.persistent_cookies, t.sends_page_url)
 
     ranked = sorted(found.values(), key=lambda t: (-t.n_requests, t.domain))
     same = [t for t in ranked if t.owner_id and t.owner_id in site_owners]

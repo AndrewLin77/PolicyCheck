@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.merriam-webster.com/privacy-p
 
 ## Summary
 
-Merriam-Webster's privacy policy states it does not use Puku for advertising without consent, but the site still loads numerous advertising trackers from companies like Magnite and Google. This leads to a likely contradiction verdict. The analytics purpose is consistent as the policy discloses using data from services like Google Analytics Demographics and Interest reports, which matches the observed trackers from various analytics providers such as PubMatic and RhythmOne. Overall, the site appears to be more focused on analytics than strictly adhering to its advertising privacy claims.
+Merriam-Webster's privacy policy states it does not use Puku for online behavioral advertising, but the site still loads numerous trackers from companies like Magnite and PubMatic. This leads to a likely contradiction verdict under advertising purposes. For analytics, the policy is consistent with the observed trackers from companies such as OpenX and RhythmOne, leading to a clear disclosure of data sharing for this purpose.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Merriam-Webster's privacy policy states it does not use Puku for advertising wit
 
 *Likely contradiction: the policy denies sharing for this purpose, but the denial is hedged or has an exception.*
 
-The policy states that they do not use Puku for advertising without consent or online behavioral advertising. However, the site loaded over 123 different advertising trackers from companies like Magnite and Google, which contradicts this claim.
+The site's privacy policy states it does not use Puku for online behavioral advertising. However, the site loads over 123 trackers from companies like Magnite and PubMatic, which are primarily used for advertising. This mismatch leads to a likely contradiction verdict.
 
 **What the policy says**
 
@@ -24,20 +24,22 @@ The policy states that they do not use Puku for advertising without consent or o
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| rubiconproject.com | Magnite | 239 | `https://pixel.rubiconproject.com/exchange/sync.php` |
-| pubmatic.com | PubMatic | 229 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| doubleclick.net | Google | 216 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| adsrvr.org | The Trade Desk | 162 | `https://match.adsrvr.org/track/rid` |
-| googlesyndication.com | Google | 149 | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
-| *…118 more* | | | |
+Of these trackers, 81 received a user ID, 25 set a long-lived cookie, 2 received the page URL, 15 only loaded (of 123). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| rubiconproject.com | Magnite | 239 | user ID (`google_gid`, `puid`); 131 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://pixel.rubiconproject.com/exchange/sync.php` |
+| pubmatic.com | PubMatic | 229 | user ID (`piggybackCookie`, `google_gid`); 84 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| doubleclick.net | Google | 216 | user ID (`google_hm`, `ppid`); 120 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| adsrvr.org | The Trade Desk | 162 | user ID (`ttd_puid`, `TTD_PUID`); 62 ID-sync requests; long-lived cookie (`TDID`, `TDCPM`); page URL | `https://match.adsrvr.org/track/rid` |
+| googlesyndication.com | Google | 149 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
+| *…118 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy discloses using data provided by Google Analytics Demographics and Interest reports for developing services based on user demographics. This is consistent with the observed trackers from analytics providers such as PubMatic and RhythmOne, indicating that the site does engage in analytics tracking.
+The policy discloses that data is shared with Google Analytics Demographics and Interest reports for developing services based on user demographics and behavior. The site indeed loads trackers from companies like OpenX and RhythmOne, which aligns with the stated purpose of analytics.
 
 **What the policy says**
 
@@ -46,14 +48,16 @@ The policy discloses using data provided by Google Analytics Demographics and In
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 229 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| 1rx.io | RhythmOne | 100 | `https://sync.1rx.io/usersync2/rmpssp` |
-| openx.net | OpenX | 87 | `https://u.openx.net/w/1.0/cm` |
-| flashtalking.com | Mediaocean | 85 | `https://secure.flashtalking.com/oba/icon/consumer-privacy-logo-16.png` |
-| 33across.com | 33Across | 68 | `https://lexicon.33across.com/v1/envelope` |
-| *…70 more* | | | |
+Of these trackers, 48 received a user ID, 16 set a long-lived cookie, 1 received the page URL, 10 only loaded (of 75). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 229 | user ID (`piggybackCookie`, `google_gid`); 84 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| 1rx.io | RhythmOne | 100 | 97 ID-sync requests; long-lived cookie (`_rxuuid`); page URL | `https://sync.1rx.io/usersync2/rmpssp` |
+| openx.net | OpenX | 87 | user ID (`ttd_puid`, `nuid`); 5 ID-sync requests; long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| flashtalking.com | Mediaocean | 85 | long-lived cookie (`_D9J`, `flashtalkingad1`); page URL | `https://secure.flashtalking.com/oba/icon/consumer-privacy-logo-16.png` |
+| 33across.com | 33Across | 68 | user ID (`external_user_id`, `uid`); 19 ID-sync requests; long-lived cookie (`33x_ps`) | `https://lexicon.33across.com/v1/envelope` |
+| *…70 more* | | | | |
 
 ## How this was checked
 

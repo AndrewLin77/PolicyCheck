@@ -15,7 +15,7 @@ Newsweek.com's privacy policy mentions sharing information for analytics and adv
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The privacy policy states that information may be shared 'for analytic purposes' but does not specify any particular tools or services. However, the site loads numerous trackers from companies like LiveIntent and Bombora, which are not mentioned in the policy. This leads to a verdict of 'unverifiable,' as the vague claims cannot be checked against the observed trackers.
+The privacy policy states that information may be shared 'for analytic purposes' but does not specify any particular services. However, the site loads numerous trackers from companies like LiveIntent and Bombora, which are not mentioned in the policy. This leads to a verdict of 'unverifiable,' as the vague claims cannot be checked against the observed trackers.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The privacy policy states that information may be shared 'for analytic purposes'
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| liadm.com | LiveIntent | 48 | `https://b-code.liadm.com/a-08dr.min.js` |
-| ml314.com | Bombora | 20 | `https://ml314.com/tag.aspx` |
-| onesignal.com | OneSignal | 16 | `https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js` |
-| cxense.com | Piano Software | 13 | `https://cdn.cxense.com/cx.cce.js` |
-| scorecardresearch.com | comScore | 13 | `https://sb.scorecardresearch.com/cs/6972086/beacon.js` |
-| *…22 more* | | | |
+Of these trackers, 14 received a user ID, 6 set a long-lived cookie, 7 only loaded (of 27). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| liadm.com | LiveIntent | 48 | user ID (`bidder_uuid`); 5 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-08dr.min.js` |
+| ml314.com | Bombora | 20 | long-lived cookie (`pi`); page URL | `https://ml314.com/tag.aspx` |
+| onesignal.com | OneSignal | 16 | 4 ID-sync requests | `https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js` |
+| cxense.com | Piano Software | 13 | long-lived cookie (`gckp`); page URL | `https://cdn.cxense.com/cx.cce.js` |
+| scorecardresearch.com | comScore | 13 | long-lived cookie (`UID`, `XID`); page URL | `https://sb.scorecardresearch.com/cs/6972086/beacon.js` |
+| *…22 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy clearly states that personal information is shared for advertising purposes and mentions collaboration with partners like Google and The Trade Desk. This matches the actual trackers loaded, such as those from Google (48 requests) and The Trade Desk (22 requests). Therefore, the verdict is 'consistent,' indicating a match between the disclosed practices and observed activities.
+The policy clearly states that personal information is shared for advertising purposes and mentions collaboration with partners like Google and The Trade Desk. This matches the actual trackers loaded, such as those from Google (48 requests) and The Trade Desk (22 requests). Therefore, the verdict is 'consistent,' indicating a match between the policy and observed practices.
 
 **What the policy says**
 
@@ -74,14 +76,16 @@ The policy clearly states that personal information is shared for advertising pu
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| liadm.com | LiveIntent | 48 | `https://b-code.liadm.com/a-08dr.min.js` |
-| google.com | Google | 24 | `https://analytics.google.com/g/collect` |
-| doubleclick.net | Google | 23 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| adsrvr.org | The Trade Desk | 22 | `https://openads-cdn.adsrvr.org/openadsjs/build/v1.9.0/newsweek/openads-20260820T` |
-| ml314.com | Bombora | 20 | `https://ml314.com/tag.aspx` |
-| *…40 more* | | | |
+Of these trackers, 25 received a user ID, 7 set a long-lived cookie, 1 received the page URL, 12 only loaded (of 45). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| liadm.com | LiveIntent | 48 | user ID (`bidder_uuid`); 5 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-08dr.min.js` |
+| google.com | Google | 24 | user ID (`client_id`); page URL | `https://analytics.google.com/g/collect` |
+| doubleclick.net | Google | 23 | user ID (`ppid`, `eo_id_str`); 4 ID-sync requests; long-lived cookie (`IDE`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| adsrvr.org | The Trade Desk | 22 | user ID (`uid`, `TTD_PUID`); 12 ID-sync requests; long-lived cookie (`TDID`, `uids`) | `https://openads-cdn.adsrvr.org/openadsjs/build/v1.9.0/newsweek/openads-20260820T` |
+| ml314.com | Bombora | 20 | long-lived cookie (`pi`); page URL | `https://ml314.com/tag.aspx` |
+| *…40 more* | | | | |
 
 ## How this was checked
 

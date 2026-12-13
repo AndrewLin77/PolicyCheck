@@ -15,7 +15,7 @@ Slate.com's privacy policy clearly states that it shares user information for ad
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy states that Slate.com shares personal information with service providers for advertising purposes (e.g., IP address, email hashes). The site loads trackers from Google, Taboola, and other companies, which aligns with this disclosure.
+The policy states that Slate.com shares user information with service providers for advertising purposes, such as Google and Taboola. The site indeed loads multiple trackers from these companies, including DoubleClick.net and Google, confirming the policy's disclosure.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy states that Slate.com shares personal information with service provid
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 122 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| taboola.com | Taboola | 122 | `https://cdn.taboola.com/libtrc/slate1-network/loader.js` |
-| google.com | Google | 88 | `https://fundingchoicesmessages.google.com/i/91898098` |
-| pubmatic.com | PubMatic | 87 | `https://hbopenbid.pubmatic.com/translator` |
-| rubiconproject.com | Magnite | 65 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| *…89 more* | | | |
+Of these trackers, 64 received a user ID, 18 set a long-lived cookie, 12 only loaded (of 94). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 122 | user ID (`google_hm`, `ppid`); 67 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| taboola.com | Taboola | 122 | user ID (`google_gid`, `uid`); 9 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://cdn.taboola.com/libtrc/slate1-network/loader.js` |
+| google.com | Google | 88 | user ID (`auid`); long-lived cookie (`_GRECAPTCHA`); page URL | `https://fundingchoicesmessages.google.com/i/91898098` |
+| pubmatic.com | PubMatic | 87 | user ID (`piggybackCookie`, `google_gid`); 16 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| rubiconproject.com | Magnite | 65 | user ID (`google_gid`); 31 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| *…89 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-Slate.com mentions using analytics services to measure traffic and provide related services. The site indeed uses trackers like those from Taboola, PubMatic, and Cloudflare for these purposes, as stated in the policy.
+Slate.com mentions using analytics services to understand user interactions, which aligns with the presence of trackers like Taboola and Amplitude. The site loads various tracking technologies from these companies, supporting the policy’s claims.
 
 **What the policy says**
 
@@ -66,14 +68,16 @@ Slate.com mentions using analytics services to measure traffic and provide relat
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| taboola.com | Taboola | 122 | `https://cdn.taboola.com/libtrc/slate1-network/loader.js` |
-| pubmatic.com | PubMatic | 87 | `https://hbopenbid.pubmatic.com/translator` |
-| cloudflare.com | Cloudflare | 55 | `https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js` |
-| amplitude.com | Amplitude | 43 | `https://cdn.amplitude.com/libs/analytics-browser-gtm-wrapper-2.36.2.min.js.br` |
-| reddit.com | Reddit | 43 | `https://alb.reddit.com/rp` |
-| *…55 more* | | | |
+Of these trackers, 35 received a user ID, 12 set a long-lived cookie, 13 only loaded (of 60). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| taboola.com | Taboola | 122 | user ID (`google_gid`, `uid`); 9 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://cdn.taboola.com/libtrc/slate1-network/loader.js` |
+| pubmatic.com | PubMatic | 87 | user ID (`piggybackCookie`, `google_gid`); 16 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| cloudflare.com | Cloudflare | 55 | loaded only | `https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js` |
+| amplitude.com | Amplitude | 43 | loaded only | `https://cdn.amplitude.com/libs/analytics-browser-gtm-wrapper-2.36.2.min.js.br` |
+| reddit.com | Reddit | 43 | long-lived cookie (`rbu`) | `https://alb.reddit.com/rp` |
+| *…55 more* | | | | |
 
 ## How this was checked
 

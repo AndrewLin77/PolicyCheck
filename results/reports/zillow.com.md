@@ -1,5 +1,5 @@
 # Privacy policy vs. practice: zillow.com
 
-Crawled 2026-12-12 · 1 pages visited
+Crawled 2026-12-13 · [privacy policy](https://www.zillow.com/corporate/zg-privacy-notice/) · 4 pages visited
 
-**No verdicts.** Bot protection served a challenge page instead of the site, so what it loads is unknown.
+**No verdicts.** No privacy policy could be found, so there is nothing to compare against.

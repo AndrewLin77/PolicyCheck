@@ -15,7 +15,7 @@ Pinchofyum.com's privacy policy explicitly states that it does not share persona
 
 *Contradiction: the policy definitely says it does not share data for this purpose, yet the site loads such trackers.*
 
-The policy clearly states 'We will not share your email address with any third parties' and similar denials, but the site loaded 53 analytics trackers from companies like PubMatic, OpenX, and Verizon Media. This contradiction indicates a mismatch between the stated privacy practices and actual data handling.
+The policy clearly states 'We will not share your email address with any third parties' and similar denials, but the site loaded 53 analytics trackers from companies like PubMatic, OpenX, and Verizon Media. This contradiction indicates a mismatch between what the policy promises and what actually happens.
 
 **What the policy says**
 
@@ -33,20 +33,22 @@ The policy clearly states 'We will not share your email address with any third p
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 39 | `https://hbopenbid.pubmatic.com/translator` |
-| openx.net | OpenX | 24 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| casalemedia.com | Index Exchange | 18 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| yahoo.com | Verizon Media | 18 | `https://ups.analytics.yahoo.com/ups/58404/fed` |
-| criteo.com | Criteo | 17 | `https://gum.criteo.com/sid/json` |
-| *…48 more* | | | |
+Of these trackers, 33 received a user ID, 14 set a long-lived cookie, 1 received the page URL, 5 only loaded (of 53). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 39 | user ID (`piggybackCookie`, `google_gid`); 14 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| openx.net | OpenX | 24 | user ID (`ttd_puid`); 3 ID-sync requests; long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| casalemedia.com | Index Exchange | 18 | user ID (`external_user_id`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| yahoo.com | Verizon Media | 18 | user ID (`puid`, `uid`); 4 ID-sync requests; long-lived cookie (`A3`, `uids`); page URL | `https://ups.analytics.yahoo.com/ups/58404/fed` |
+| criteo.com | Criteo | 17 | 13 ID-sync requests; long-lived cookie (`uid`, `cto_bundle`); page URL | `https://gum.criteo.com/sid/json` |
+| *…48 more* | | | | |
 
 ## Advertising: Likely contradiction
 
 *Likely contradiction: the policy denies sharing for this purpose, but the denial is hedged or has an exception.*
 
-While the policy denies sharing for advertising purposes with similar denials as above, the presence of 90 advertising trackers from companies such as Google and AdThrive suggests that the site is likely engaging in activities contrary to its stated privacy practices. This leads to a likely contradiction verdict.
+While the policy denies sharing for advertising purposes, it is weakened by disclosures elsewhere on the site. Additionally, 90 advertising trackers from companies such as Google and AdThrive were observed, leading to a likely contradiction verdict.
 
 **What the policy says**
 
@@ -64,14 +66,16 @@ While the policy denies sharing for advertising purposes with similar denials as
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 121 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| adthrive.com | AdThrive | 119 | `https://ads.adthrive.com/sites/5531445f4f3ba0833a7842a4/ads.min.js` |
-| rubiconproject.com | Magnite | 85 | `https://pixel.rubiconproject.com/token` |
-| googlesyndication.com | Google | 71 | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
-| pubmatic.com | PubMatic | 39 | `https://hbopenbid.pubmatic.com/translator` |
-| *…85 more* | | | |
+Of these trackers, 58 received a user ID, 22 set a long-lived cookie, 2 received the page URL, 8 only loaded (of 90). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 121 | user ID (`google_hm`, `ppid`); 75 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| adthrive.com | AdThrive | 119 | user ID (`uid`); 18 ID-sync requests; long-lived cookie (`adthrive_rnf`, `adt_i`); page URL | `https://ads.adthrive.com/sites/5531445f4f3ba0833a7842a4/ads.min.js` |
+| rubiconproject.com | Magnite | 85 | user ID (`google_gid`, `nuid`); 39 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://pixel.rubiconproject.com/token` |
+| googlesyndication.com | Google | 71 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
+| pubmatic.com | PubMatic | 39 | user ID (`piggybackCookie`, `google_gid`); 14 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| *…85 more* | | | | |
 
 ## How this was checked
 

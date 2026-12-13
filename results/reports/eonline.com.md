@@ -24,14 +24,16 @@ The privacy policy states that disclosure to Affiliates is not considered sharin
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| taboola.com | Taboola | 302 | `https://c2.taboola.com/nr/eonline-eonline/newsroom.js` |
-| doubleclick.net | Google | 172 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 96 | `https://pagead2.googlesyndication.com/ccm/collect` |
-| tribalfusion.com | Exponential Interactive | 93 | `https://a4.tribalfusion.com/tags/rubiconusbidder/rubiconus/tags.js` |
-| adobedtm.com | Adobe | 79 | `https://assets.adobedtm.com/launch-ENfb0d8c9c83a248f186134c5888716f23.min.js` |
-| *…106 more* | | | |
+Of these trackers, 67 received a user ID, 22 set a long-lived cookie, 4 received the page URL, 18 only loaded (of 111). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| taboola.com | Taboola | 302 | user ID (`google_gid`, `uid`); 46 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://c2.taboola.com/nr/eonline-eonline/newsroom.js` |
+| doubleclick.net | Google | 172 | user ID (`auid`, `google_hm`); 108 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 96 | page URL | `https://pagead2.googlesyndication.com/ccm/collect` |
+| tribalfusion.com | Exponential Interactive | 93 | user ID (`userId`, `cm_user_id`); long-lived cookie (`ANON_ID`); page URL | `https://a4.tribalfusion.com/tags/rubiconusbidder/rubiconus/tags.js` |
+| adobedtm.com | Adobe | 79 | loaded only | `https://assets.adobedtm.com/launch-ENfb0d8c9c83a248f186134c5888716f23.min.js` |
+| *…106 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -46,14 +48,16 @@ The policy clearly discloses sharing data with analytics providers such as Niels
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| taboola.com | Taboola | 302 | `https://c2.taboola.com/nr/eonline-eonline/newsroom.js` |
-| adobedtm.com | Adobe | 79 | `https://assets.adobedtm.com/launch-ENfb0d8c9c83a248f186134c5888716f23.min.js` |
-| pubmatic.com | PubMatic | 74 | `https://hbopenbid.pubmatic.com/translator` |
-| imrworldwide.com | The Nielsen Company | 59 | `https://cdn-gl.imrworldwide.com/conf/P7B7DDF6C-EBA7-42BE-BEF2-232D0A48C49A.js` |
-| casalemedia.com | Index Exchange | 52 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| *…65 more* | | | |
+Of these trackers, 39 received a user ID, 14 set a long-lived cookie, 2 received the page URL, 15 only loaded (of 70). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| taboola.com | Taboola | 302 | user ID (`google_gid`, `uid`); 46 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://c2.taboola.com/nr/eonline-eonline/newsroom.js` |
+| adobedtm.com | Adobe | 79 | loaded only | `https://assets.adobedtm.com/launch-ENfb0d8c9c83a248f186134c5888716f23.min.js` |
+| pubmatic.com | PubMatic | 74 | user ID (`piggybackCookie`, `partnerUID`); 12 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| imrworldwide.com | The Nielsen Company | 59 | long-lived cookie (`IMRID`); page URL | `https://cdn-gl.imrworldwide.com/conf/P7B7DDF6C-EBA7-42BE-BEF2-232D0A48C49A.js` |
+| casalemedia.com | Index Exchange | 52 | user ID (`external_user_id`, `userID`); long-lived cookie (`CMID`, `CMPS`); page URL | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| *…65 more* | | | | |
 
 ## How this was checked
 

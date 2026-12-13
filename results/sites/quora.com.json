@@ -3,10 +3,10 @@
   "url": "https://www.quora.com",
   "status": "blocked",
   "warnings": [],
-  "generated_at": "2026-12-12T04:48:18+00:00",
+  "generated_at": "2026-12-13T10:46:51+00:00",
   "policy_url": "https://www.quora.com/about/privacy",
   "crawl": {
-    "started_at": "2026-12-12T04:48:18+00:00",
+    "started_at": "2026-12-13T10:46:51+00:00",
     "final_url": "https://www.quora.com/",
     "pages_visited": [
       "https://www.quora.com/",
@@ -14,12 +14,12 @@
       "https://careers.quora.com/",
       "https://help.quora.com/hc/en-us/requests/new"
     ],
-    "n_requests_total": 142,
-    "n_third_party_requests": 69,
+    "n_requests_total": 146,
+    "n_third_party_requests": 71,
     "n_cookies": 21,
     "errors": [
       "BLOCKED: homepage returned HTTP 200 or a bot-protection challenge; observations are not the real site"
     ]
   },
-  "seconds": 49.2
+  "seconds": 48.8
 }

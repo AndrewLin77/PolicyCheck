@@ -1,58 +1,35 @@
 {
-  "n_flags": 15,
+  "n_flags": 16,
+  "annotators": 1,
+  "overall": {
+    "precision": 0.0,
+    "n_judged": 16,
+    "unsure": 0,
+    "incorrect": 16,
+    "correct": 0,
+    "n_missing": 0
+  },
   "by_verdict": {
     "contradiction": {
-      "annotator_a": {
-        "precision": null,
-        "n_judged": 0,
-        "correct": 0,
-        "incorrect": 0,
-        "unsure": 0,
-        "n_missing": 2
-      },
-      "annotator_b": {
-        "precision": null,
-        "n_judged": 0,
-        "correct": 0,
-        "incorrect": 0,
-        "unsure": 0,
-        "n_missing": 2
-      }
+      "precision": 0.0,
+      "n_judged": 2,
+      "unsure": 0,
+      "incorrect": 2,
+      "correct": 0,
+      "n_missing": 0
     },
     "likely_contradiction": {
-      "annotator_a": {
-        "precision": null,
-        "n_judged": 0,
-        "correct": 0,
-        "incorrect": 0,
-        "unsure": 0,
-        "n_missing": 13
-      },
-      "annotator_b": {
-        "precision": null,
-        "n_judged": 0,
-        "correct": 0,
-        "incorrect": 0,
-        "unsure": 0,
-        "n_missing": 13
-      }
+      "precision": 0.0,
+      "n_judged": 14,
+      "unsure": 0,
+      "incorrect": 14,
+      "correct": 0,
+      "n_missing": 0
     }
   },
-  "annotator_a": {
-    "precision": null,
-    "n_judged": 0,
-    "correct": 0,
-    "incorrect": 0,
-    "unsure": 0,
-    "n_missing": 15
-  },
-  "annotator_b": {
-    "precision": null,
-    "n_judged": 0,
-    "correct": 0,
-    "incorrect": 0,
-    "unsure": 0,
-    "n_missing": 15
-  },
-  "n_both_annotated": 0
+  "with_identifier_evidence": {
+    "flags": 15,
+    "correct_flags": 0,
+    "correct_flags_total": 0
+  }
 }

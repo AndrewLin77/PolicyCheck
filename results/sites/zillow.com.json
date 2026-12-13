@@ -1,24 +1,1848 @@
 {
   "site": "zillow.com",
   "url": "https://www.zillow.com",
-  "status": "blocked",
-  "warnings": [],
-  "generated_at": "2026-12-12T04:49:29+00:00",
-  "policy_url": null,
+  "status": "no_policy",
+  "warnings": [
+    "the saved policy page has only 13 words of text; it did not render or is not the policy: give one with --policy-url"
+  ],
+  "generated_at": "2026-12-13T10:48:03+00:00",
+  "policy_url": "https://www.zillow.com/corporate/zg-privacy-notice/",
   "crawl": {
-    "started_at": "2026-12-12T04:49:29+00:00",
+    "started_at": "2026-12-13T10:48:03+00:00",
     "final_url": "https://www.zillow.com/",
     "pages_visited": [
-      "https://www.zillow.com/"
+      "https://www.zillow.com/",
+      "https://www.zillow.com/homes/for_sale",
+      "https://www.zillow.com/sell",
+      "https://www.zillow.com/homeloans/"
     ],
-    "n_requests_total": 31,
-    "n_third_party_requests": 15,
-    "n_cookies": 3,
-    "errors": [
-      "BLOCKED: homepage returned HTTP 403 or a bot-protection challenge; observations are not the real site",
-      "only 0 internal links found",
-      "no privacy policy link found"
-    ]
+    "n_requests_total": 584,
+    "n_third_party_requests": 460,
+    "n_cookies": 64,
+    "errors": []
   },
-  "seconds": 14.0
+  "trackers": {
+    "site": "zillow.com",
+    "site_owner": "Zillow Group",
+    "trackers": [
+      {
+        "domain": "px-cloud.net",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [
+          "Fraud Prevention"
+        ],
+        "purposes": [],
+        "prevalence": 0.00646,
+        "fingerprinting": 3,
+        "n_requests": 31,
+        "hosts": [
+          "ift.px-cloud.net",
+          "collector-pxhyx10rg3.px-cloud.net",
+          "client.px-cloud.net",
+          "fst-ec.px-cloud.net",
+          "dvp.px-cloud.net"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/sell",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "ping"
+        ],
+        "example_urls": [
+          "https://ift.px-cloud.net/ns",
+          "https://collector-pxhyx10rg3.px-cloud.net/api/v2/collector",
+          "https://client.px-cloud.net/PXHYx10rg3/main.min.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 30,
+        "hosts": [
+          "accounts.google.com",
+          "google.com",
+          "www.google.com",
+          "adservice.google.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "stylesheet",
+          "xhr",
+          "other",
+          "fetch",
+          "image"
+        ],
+        "example_urls": [
+          "https://accounts.google.com/gsi/client",
+          "https://accounts.google.com/gsi/style",
+          "https://accounts.google.com/gsi/status"
+        ],
+        "cookies": [],
+        "id_params": [
+          "client_id",
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 23,
+        "hosts": [
+          "ad.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "4704202.fls.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script",
+          "document",
+          "image"
+        ],
+        "example_urls": [
+          "https://ad.doubleclick.net/ccm/s/collect",
+          "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/946526103/",
+          "https://ad.doubleclick.net/activity;src=4704202;type=unive0;cat=zillo0;rcb=1;ord=9393237959266;npa=0;auiddc=1788656638.1797158885;u3=undefined;u2=undefined;u1=undefined;u5=6fe7fc8fb3204cd5b86e7feed654459b;u4=1023313694.1797158884;u6=undefined;u7=undefined;u8=undefined;u9=undefined;u10=undefined;u11=undefined;u12=undefined;u13=undefined;u14=undefined;u15=undefined;gdid=dZmI0Zj;uaa=x86;uab=64;uafvl=Google%2520Chrome%3B159.0.8154.58%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.58;uamb=0;uam=;uap=Windows;uapv=10.0;uaw=0;pscdl=noapi;frm=0;gpp=DBABzw~1YNN~BVVqAAAAAAJQ.QA;gpp_sid=7;_tu=KFA;gtm=45fe6c91v9190373370z86577274za20gzb6577274zd6577274xeaxf1;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tag_exp=115616986~115938466~115938469~119404697~120213116~120385423~123322203~124706729~124706737~124932870;epver=2;dc_random=1797158885_QX_S9uxAudysDU5LSSXgg1vf1AqrL4XmeQ;~oref=https%3A%2F%2Fwww.zillow.com%2F"
+        ],
+        "cookies": [
+          "IDE"
+        ],
+        "id_params": [
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "IDE"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "tiktok.com",
+        "owner": "ByteDance",
+        "owner_id": "ByteDance Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0594,
+        "fingerprinting": 1,
+        "n_requests": 16,
+        "hosts": [
+          "analytics.tiktok.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "ping"
+        ],
+        "example_urls": [
+          "https://analytics.tiktok.com/i18n/pixel/events.js",
+          "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+          "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js"
+        ],
+        "cookies": [
+          "_ttp"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_ttp"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "optimizely.com",
+        "owner": "Optimizely",
+        "owner_id": "Optimizely, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00673,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "tapi.optimizely.com",
+          "cdn3.optimizely.com",
+          "a1719570453.cdn.optimizely.com",
+          "logx.optimizely.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "xhr",
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://tapi.optimizely.com/api/targeting/1719570453/22609570152/oeu1797158917824r0.6943690559562886",
+          "https://cdn3.optimizely.com/js/geo4.js",
+          "https://a1719570453.cdn.optimizely.com/client_storage/a1719570453.html"
+        ],
+        "cookies": [
+          "https://www.zillow.com_oeu1797158917824r0.6943690559562886$$a1719570453$$session_state"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "https://www.zillow.com_oeu1797158917824r0.6943690559562886$$a1719570453$$session_state"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "pinterest.com",
+        "owner": "Pinterest",
+        "owner_id": "Pinterest, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Social - Share"
+        ],
+        "purposes": [],
+        "prevalence": 0.0529,
+        "fingerprinting": 1,
+        "n_requests": 12,
+        "hosts": [
+          "ct.pinterest.com",
+          "a6.pinterest.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "xhr",
+          "fetch",
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://ct.pinterest.com/user/",
+          "https://ct.pinterest.com/v3/",
+          "https://ct.pinterest.com/static/ct/token_create.js"
+        ],
+        "cookies": [
+          "_pinterest_ct_ua"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_pinterest_ct_ua"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "amazon-adsystem.com",
+        "owner": "Amazon.com",
+        "owner_id": "Amazon Technologies, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0992,
+        "fingerprinting": 3,
+        "n_requests": 11,
+        "hosts": [
+          "c.amazon-adsystem.com",
+          "s.amazon-adsystem.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://c.amazon-adsystem.com/aat/amzn.js",
+          "https://s.amazon-adsystem.com/iu3",
+          "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json"
+        ],
+        "cookies": [
+          "ad-id",
+          "ad-privacy"
+        ],
+        "id_params": [
+          "uuid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ad-id"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "knotch.it",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000625,
+        "fingerprinting": 0,
+        "n_requests": 10,
+        "hosts": [
+          "units.knotch.it",
+          "frontdoor.knotch.it"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "xhr",
+          "ping",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://units.knotch.it/url-map/f2e564fe-917a-42e1-9ea7-9a95a68ae9b5.json",
+          "https://frontdoor.knotch.it/ingress"
+        ],
+        "cookies": [
+          "visitor_id",
+          "optout"
+        ],
+        "id_params": [
+          "cs_visitor_id"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "visitor_id",
+          "optout"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "fonts.googleapis.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.343,
+        "fingerprinting": 0,
+        "n_requests": 8,
+        "hosts": [
+          "fonts.googleapis.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/sell",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://fonts.googleapis.com/css",
+          "https://fonts.googleapis.com/css2"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/gtag/js",
+          "https://www.googletagmanager.com/ns.html"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "knotch-cdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000673,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "www.knotch-cdn.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://www.knotch-cdn.com/ktag/latest/ktag.min.js",
+          "https://www.knotch-cdn.com/unit/latest/knotch.min.js",
+          "https://www.knotch-cdn.com/unit/latest/index.html"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "snapchat.com",
+        "owner": "Snap",
+        "owner_id": "Snap Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0179,
+        "fingerprinting": 1,
+        "n_requests": 8,
+        "hosts": [
+          "tr.snapchat.com",
+          "tr6.snapchat.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homes/for_sale"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "image",
+          "ping"
+        ],
+        "example_urls": [
+          "https://tr.snapchat.com/config/com/efd79a2e-954c-4330-a6c2-56493f31ff29.js",
+          "https://tr.snapchat.com/cm/i",
+          "https://tr.snapchat.com/p"
+        ],
+        "cookies": [
+          "sc_at"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "sc_at"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "fullstory.com",
+        "owner": "FullStory",
+        "owner_id": "FullStory",
+        "categories": [
+          "Analytics",
+          "Session Replay"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00432,
+        "fingerprinting": 2,
+        "n_requests": 7,
+        "hosts": [
+          "edge.fullstory.com",
+          "rs.fullstory.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://edge.fullstory.com/s/fs.js",
+          "https://edge.fullstory.com/s/settings/o-21MVN0-na1/v1/web",
+          "https://rs.fullstory.com/rec/page"
+        ],
+        "cookies": [],
+        "id_params": [
+          "UserId"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "scorecardresearch.com",
+        "owner": "comScore",
+        "owner_id": "comScore, Inc",
+        "categories": [
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.0539,
+        "fingerprinting": 1,
+        "n_requests": 7,
+        "hosts": [
+          "sb.scorecardresearch.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://sb.scorecardresearch.com/cs/6036206/beacon.js",
+          "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+          "https://sb.scorecardresearch.com/b"
+        ],
+        "cookies": [
+          "UID",
+          "XID"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "UID",
+          "XID"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "bat.bing.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "image"
+        ],
+        "example_urls": [
+          "https://bat.bing.com/bat.js",
+          "https://bat.bing.com/p/action/4017789.js",
+          "https://bat.bing.com/action/0"
+        ],
+        "cookies": [
+          "MUID",
+          "MR"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "MUID"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "crcldu.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00356,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "crcldu.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/sell",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "document",
+          "script"
+        ],
+        "example_urls": [
+          "https://crcldu.com/bd/sync.html",
+          "https://crcldu.com/bd/auditor.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 3,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "datagrail.io",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00133,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "api.consentjs.datagrail.io"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://api.consentjs.datagrail.io/7e84c9ce-057e-4c91-87ef-56e6d4914637/602fb175-a643-427f-93db-f38892a934ec/consent-loader.js",
+          "https://api.consentjs.datagrail.io/consent/7e84c9ce-057e-4c91-87ef-56e6d4914637/141da20c-a2b2-4b2f-b24a-b225d295f9b4/consent.js",
+          "https://api.consentjs.datagrail.io/7e84c9ce-057e-4c91-87ef-56e6d4914637/gpp-usnat.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "googleadservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0607,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "www.googleadservices.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "fetch",
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googleadservices.com/pagead/conversion/946526103/",
+          "https://www.googleadservices.com/ccm/conversion/946526103/",
+          "https://www.googleadservices.com/pagead/conversion.js"
+        ],
+        "cookies": [],
+        "id_params": [
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "gstatic.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "CDN",
+          "Embedded Content"
+        ],
+        "purposes": [],
+        "prevalence": 0.355,
+        "fingerprinting": 3,
+        "n_requests": 6,
+        "hosts": [
+          "fonts.gstatic.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/sell",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "font"
+        ],
+        "example_urls": [
+          "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "ispot.tv",
+        "owner": "iSpot.tv",
+        "owner_id": "iSpot.tv",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00257,
+        "fingerprinting": 0,
+        "n_requests": 6,
+        "hosts": [
+          "pt.ispot.tv"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pt.ispot.tv/v2/TC-2215-1.gif"
+        ],
+        "cookies": [
+          "pt"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "pt"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "qualtrics.com",
+        "owner": "Silver Lake",
+        "owner_id": "Silver Lake Technology Management, L.L.C.",
+        "categories": [
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00878,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "zncw5avjorhv76cwp-zillow.siteintercept.qualtrics.com",
+          "siteintercept.qualtrics.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://zncw5avjorhv76cwp-zillow.siteintercept.qualtrics.com/SIE/",
+          "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js",
+          "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php"
+        ],
+        "cookies": [
+          "__cf_bm",
+          "_cfuvid"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "split.io",
+        "owner": "Split Software",
+        "owner_id": "Split Software, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000329,
+        "fingerprinting": 1,
+        "n_requests": 6,
+        "hosts": [
+          "sdk.split.io",
+          "auth.split.io"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://sdk.split.io/api/memberships/6fe7fc8f-b320-4cd5-b86e-7feed654459b",
+          "https://sdk.split.io/api/splitChanges",
+          "https://auth.split.io/api/v2/auth"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "amplitude.com",
+        "owner": "Amplitude",
+        "owner_id": "Amplitude",
+        "categories": [
+          "Analytics"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00885,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "cdn.amplitude.com",
+          "sr-client-cfg.amplitude.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://cdn.amplitude.com/script/3e959b7807049fcbc696a82cfc7249b2.js",
+          "https://cdn.amplitude.com/script/3e959b7807049fcbc696a82cfc7249b2.async.js",
+          "https://cdn.amplitude.com/libs/plugin-session-replay-browser-1.32.1-min.js.gz"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "facebook.net",
+        "owner": "Facebook",
+        "owner_id": "Facebook, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.181,
+        "fingerprinting": 2,
+        "n_requests": 5,
+        "hosts": [
+          "connect.facebook.net"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://connect.facebook.net/en_US/fbevents.js",
+          "https://connect.facebook.net/signals/config/547145892064117",
+          "https://connect.facebook.net/signals/config/969739746392104"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "js.adsrvr.org",
+          "insight.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://js.adsrvr.org/up_loader.1.1.0.js",
+          "https://insight.adsrvr.org/track/realtimeconversion"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "edoinc.com",
+        "owner": "Entertainment Data oracle, Inc.",
+        "owner_id": "Entertainment Data oracle, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 8.92e-05,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "lighthouse.edoinc.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "ping"
+        ],
+        "example_urls": [
+          "https://lighthouse.edoinc.com/dinghy.js",
+          "https://lighthouse.edoinc.com/dinghy.gif"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "facebook.com",
+        "owner": "Facebook",
+        "owner_id": "Facebook, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.166,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.facebook.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://www.facebook.com/tr/"
+        ],
+        "cookies": [
+          "fr"
+        ],
+        "id_params": [
+          "fbp"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "fr"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "google-analytics.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.293,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.google-analytics.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.google-analytics.com/analytics.js",
+          "https://www.google-analytics.com/collect"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "pinimg.com",
+        "owner": "Pinterest",
+        "owner_id": "Pinterest, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Social - Share"
+        ],
+        "purposes": [],
+        "prevalence": 0.0275,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "s.pinimg.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.pinimg.com/ct/core.js",
+          "https://s.pinimg.com/ct/lib/main.b8630089.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "px-client.net",
+        "owner": "Human Security",
+        "owner_id": "Human Security, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00362,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "collector-pxhyx10rg3.px-client.net"
+        ],
+        "pages": [
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/sell",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "xhr"
+        ],
+        "example_urls": [
+          "https://collector-pxhyx10rg3.px-client.net/b/g"
+        ],
+        "cookies": [],
+        "id_params": [
+          "uuid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "googlesyndication.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.183,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "pagead2.googlesyndication.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "kargo.com",
+        "owner": "Kargo",
+        "owner_id": "Kargo Global, Inc.",
+        "categories": [
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0358,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "kds-pixel.kargo.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://kds-pixel.kargo.com/api/v1/track"
+        ],
+        "cookies": [
+          "ktcid"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ktcid"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "knotch.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.000604,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "configs.knotch.com",
+          "carddealer.knotch.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://configs.knotch.com/v2/64b6afda-9efe-4bd0-8bd2-b19a89a570b8",
+          "https://carddealer.knotch.com/cards"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "on.aws",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0369,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "9g-ac6a647e3798428284c03f22dad79a04.ecs.us-east-1.on.aws",
+          "7r-3c0d146726ae4cb698a4c85f7b2ff5f9.ecs.us-west-2.on.aws"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://9g-ac6a647e3798428284c03f22dad79a04.ecs.us-east-1.on.aws/events",
+          "https://7r-3c0d146726ae4cb698a4c85f7b2ff5f9.ecs.us-west-2.on.aws/events"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "pubnub.com",
+        "owner": "PubNub",
+        "owner_id": "PubNub",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 5.49e-05,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "cdn.pubnub.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://cdn.pubnub.com/sdk/javascript/pubnub.7.5.0.min.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "reddit.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0329,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pixel-config.reddit.com",
+          "alb.reddit.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "xhr",
+          "fetch"
+        ],
+        "example_urls": [
+          "https://pixel-config.reddit.com/pixels/a2_eb6hulyj70r7/config",
+          "https://alb.reddit.com/rp"
+        ],
+        "cookies": [
+          "rbu"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "rbu"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "sc-static.net",
+        "owner": "Snap",
+        "owner_id": "Snap Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0183,
+        "fingerprinting": 2,
+        "n_requests": 2,
+        "hosts": [
+          "sc-static.net"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://sc-static.net/scevent.min.js"
+        ],
+        "cookies": [
+          "X-AB"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/push",
+          "https://pixel.tapad.com/idsync/ex/push/check"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "arttrk.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00368,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "arttrk.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://arttrk.com/pixel/"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "datadoghq-browser-agent.com",
+        "owner": "Datadog",
+        "owner_id": "Datadog, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0105,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "www.datadoghq-browser-agent.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.datadoghq-browser-agent.com/us1/v5/datadog-rum.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "redditstatic.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.031,
+        "fingerprinting": 2,
+        "n_requests": 1,
+        "hosts": [
+          "www.redditstatic.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.redditstatic.com/ads/pixel.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "sentry.io",
+        "owner": "Functional Software",
+        "owner_id": "Functional Software, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0194,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "o168728.ingest.sentry.io"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://o168728.ingest.sentry.io/api/4505313524383744/envelope/"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "tiktokw.us",
+        "owner": "ByteDance",
+        "owner_id": "ByteDance Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0499,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "analytics-ipv6.tiktokw.us"
+        ],
+        "pages": [
+          "https://www.zillow.com/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "zillowstatic.com",
+        "owner": "Zillow Group",
+        "owner_id": "Zillow Group, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 102,
+        "hosts": [
+          "www.zillowstatic.com",
+          "photos.zillowstatic.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/sell",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "font",
+          "image",
+          "script",
+          "other",
+          "stylesheet"
+        ],
+        "example_urls": [
+          "https://www.zillowstatic.com/s3/constellation-website/public/shared/fonts/object-sans/LATEST/object-sans-heavy.woff2",
+          "https://www.zillowstatic.com/s3/constellation-website/public/shared/fonts/inter/LATEST/inter-variable.woff2",
+          "https://www.zillowstatic.com/s3/pfs/static/z-logo-default-visual-refresh.svg"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "zg-api.com",
+        "owner": "Zillow Group",
+        "owner_id": "Zillow Group, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 36,
+        "hosts": [
+          "cdn.zg-api.com",
+          "e.zg-api.com",
+          "rum.zg-api.com",
+          "cs.zg-api.com",
+          "gtm-z.zg-api.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/",
+          "https://www.zillow.com/homes/for_sale",
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "ping"
+        ],
+        "example_urls": [
+          "https://cdn.zg-api.com/a/z/js/v1/analytics.js",
+          "https://e.zg-api.com/metrics/rum/",
+          "https://rum.zg-api.com/metrics/rum"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "zillowgroup.com",
+        "owner": "Zillow Group",
+        "owner_id": "Zillow Group, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 21,
+        "hosts": [
+          "delivery.digitalassets.zillowgroup.com",
+          "delivery.digitallibrary.zillowgroup.com"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://delivery.digitalassets.zillowgroup.com/api/public/content/SZ_STUDIO_B2CPA_LA_Edeani_2024_Colonial_Ext_Porch_0500_rgb_768x360",
+          "https://delivery.digitallibrary.zillowgroup.com/public/SZ_STUDIO_B2CPA_LA_Edeani_2024_Colonial_Ext_Porch_0500_rgb_1_jpg_Original.jpg/t/c_w_8736,c_h_4095,c_x_0,c_y_1382,c_whu_pixel/fl_keep_metadata/",
+          "https://delivery.digitallibrary.zillowgroup.com/public/BAUsersMilestones-Desktop_Updated_png_CMS_Extra_Large.auto"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "zillow.net",
+        "owner": "Zillow Group",
+        "owner_id": "Zillow Group, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "analytics-zg-api.test.zillow.net"
+        ],
+        "pages": [
+          "https://www.zillow.com/homeloans/"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://analytics-zg-api.test.zillow.net/metrics/rum/"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      }
+    ],
+    "unclassified": {
+      "zillowhomeloans.com": 3,
+      "zg-int.net": 2
+    },
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "google.com",
+        "doubleclick.net",
+        "optimizely.com",
+        "amazon-adsystem.com",
+        "googletagmanager.com",
+        "snapchat.com",
+        "bing.com",
+        "googleadservices.com",
+        "ispot.tv",
+        "facebook.net",
+        "adsrvr.org",
+        "facebook.com",
+        "google-analytics.com",
+        "googlesyndication.com",
+        "kargo.com",
+        "reddit.com",
+        "sc-static.net",
+        "tapad.com",
+        "redditstatic.com"
+      ],
+      "analytics": [
+        "optimizely.com",
+        "googletagmanager.com",
+        "fullstory.com",
+        "scorecardresearch.com",
+        "ispot.tv",
+        "qualtrics.com",
+        "amplitude.com",
+        "facebook.net",
+        "facebook.com",
+        "google-analytics.com",
+        "reddit.com",
+        "sc-static.net",
+        "tapad.com",
+        "redditstatic.com"
+      ]
+    }
+  },
+  "seconds": 63.1
 }

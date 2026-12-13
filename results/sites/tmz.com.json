@@ -3,7 +3,7 @@
   "url": "https://www.tmz.com",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:50:28+00:00",
+  "generated_at": "2026-12-13T10:52:03+00:00",
   "policy_url": "https://www.tmz.com/privacy",
   "crawl": {
     "started_at": "2026-12-12T04:29:41+00:00",
@@ -74,7 +74,23 @@
           "audit_p",
           "audit",
           "uids"
-        ]
+        ],
+        "id_params": [
+          "google_gid",
+          "puid",
+          "tpid_tdid",
+          "uid",
+          "nuid"
+        ],
+        "n_sync_requests": 108,
+        "persistent_cookies": [
+          "khaos",
+          "khaos_p",
+          "audit_p",
+          "audit"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "doubleclick.net",
@@ -121,7 +137,22 @@
         "cookies": [
           "IDE",
           "APC"
-        ]
+        ],
+        "id_params": [
+          "google_hm",
+          "auid",
+          "ppid",
+          "google_gid",
+          "ttd_tdid",
+          "eo_id_str"
+        ],
+        "n_sync_requests": 82,
+        "persistent_cookies": [
+          "IDE",
+          "APC"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "pubmatic.com",
@@ -221,7 +252,61 @@
           "SPugT",
           "ipc",
           "KRTBCOOKIE_699"
-        ]
+        ],
+        "id_params": [
+          "piggybackCookie",
+          "google_gid",
+          "partnerUID",
+          "nuid"
+        ],
+        "n_sync_requests": 25,
+        "persistent_cookies": [
+          "KADUSERCOOKIE",
+          "KRTBCOOKIE_80",
+          "KRTBCOOKIE_148",
+          "KRTBCOOKIE_452",
+          "KRTBCOOKIE_377",
+          "DPSync4",
+          "KRTBCOOKIE_860",
+          "KRTBCOOKIE_279",
+          "KRTBCOOKIE_32",
+          "KRTBCOOKIE_188",
+          "KRTBCOOKIE_218",
+          "KRTBCOOKIE_18",
+          "KRTBCOOKIE_22",
+          "KRTBCOOKIE_964",
+          "KRTBCOOKIE_1323",
+          "KRTBCOOKIE_52",
+          "KRTBCOOKIE_1278",
+          "KRTBCOOKIE_632",
+          "KRTBCOOKIE_466",
+          "KRTBCOOKIE_153",
+          "KRTBCOOKIE_57",
+          "KRTBCOOKIE_391",
+          "KRTBCOOKIE_27",
+          "KRTBCOOKIE_740",
+          "KRTBCOOKIE_945",
+          "KRTBCOOKIE_1571",
+          "KRTBCOOKIE_1481",
+          "KRTBCOOKIE_469",
+          "KRTBCOOKIE_1253",
+          "KRTBCOOKIE_1003",
+          "KRTBCOOKIE_1097",
+          "PugT",
+          "KRTBCOOKIE_1493",
+          "KRTBCOOKIE_1469",
+          "KRTBCOOKIE_1515",
+          "KRTBCOOKIE_1527",
+          "KRTBCOOKIE_1531",
+          "KRTBCOOKIE_1500",
+          "SyncRTB4",
+          "chkChromeAb67Sec",
+          "KRTBCOOKIE_904",
+          "SPugT",
+          "KRTBCOOKIE_699"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "googlesyndication.com",
@@ -263,7 +348,12 @@
           "https://21e33ce41d78de5a4c4ca50a6748be72.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
           "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "connatix.com",
@@ -304,7 +394,16 @@
         ],
         "cookies": [
           "cnx_userId"
-        ]
+        ],
+        "id_params": [
+          "UserId",
+          "uid",
+          "puid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "google.com",
@@ -347,7 +446,16 @@
         ],
         "cookies": [
           "_GRECAPTCHA"
-        ]
+        ],
+        "id_params": [
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_GRECAPTCHA"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "taboola.com",
@@ -399,7 +507,19 @@
           "t_gid",
           "t_pt_gid",
           "taboola_vmp"
-        ]
+        ],
+        "id_params": [
+          "google_gid",
+          "uid"
+        ],
+        "n_sync_requests": 45,
+        "persistent_cookies": [
+          "t_gid",
+          "t_pt_gid",
+          "taboola_vmp"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "flashtalking.com",
@@ -447,7 +567,15 @@
         "cookies": [
           "flashtalkingad1",
           "_D9J"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "flashtalkingad1",
+          "_D9J"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "technoratimedia.com",
@@ -510,7 +638,26 @@
           "tads_uidp_109",
           "tads_uidp_61",
           "tads_uidp_44"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "nuid"
+        ],
+        "n_sync_requests": 71,
+        "persistent_cookies": [
+          "tads_uid",
+          "tads_uid_cd",
+          "tads_zora",
+          "tads_uidp_98",
+          "tads_uidp_7",
+          "tads_uidp_62",
+          "tads_uidp_50",
+          "tads_uidp_49",
+          "tads_uidp_61",
+          "tads_uidp_44"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "tiktokcdn-us.com",
@@ -545,7 +692,12 @@
           "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/webmssdk/2.0.0.569/webmssdk.js",
           "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok_4d_playback/static/js/route-manifest-main.ef6be1f2.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "openx.net",
@@ -592,7 +744,17 @@
         "cookies": [
           "i",
           "pd"
-        ]
+        ],
+        "id_params": [
+          "ttd_puid",
+          "nuid"
+        ],
+        "n_sync_requests": 5,
+        "persistent_cookies": [
+          "i"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "onetag-sys.com",
@@ -620,7 +782,17 @@
         ],
         "cookies": [
           "OTP"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 70,
+        "persistent_cookies": [
+          "OTP"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "adsafeprotected.com",
@@ -659,7 +831,12 @@
           "https://jsconfig.adsafeprotected.com/jsconfig/amtjs",
           "https://static.adsafeprotected.com/sca.17.6.4.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "3lift.com",
@@ -699,7 +876,17 @@
         "cookies": [
           "sync",
           "tluid"
-        ]
+        ],
+        "id_params": [
+          "xuid"
+        ],
+        "n_sync_requests": 21,
+        "persistent_cookies": [
+          "sync",
+          "tluid"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "megaphone.fm",
@@ -729,7 +916,12 @@
           "https://playlist.megaphone.fm/assets/application-01a0356a5f7ea72e60f24cb6ff7bb878bef1e71a1aa5ec959ec2e5c1d1d44a1d.css",
           "https://playlist.megaphone.fm/assets/encore-59a3b04184f6a109aa09d73bd6bf0d141ff70bb8e4ec387a2c51c809b051f7d6.css"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "adnxs.com",
@@ -773,7 +965,21 @@
           "uids",
           "icu",
           "anj"
-        ]
+        ],
+        "id_params": [
+          "ttd_tdid",
+          "uid"
+        ],
+        "n_sync_requests": 51,
+        "persistent_cookies": [
+          "XANDR_PANID",
+          "uuid2",
+          "uids",
+          "icu",
+          "anj"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "jetpackdigital.com",
@@ -803,7 +1009,12 @@
           "https://ads.jetpackdigital.com/lib/gzip/jquery-1.7.2.min.js",
           "https://ads.jetpackdigital.com/lineitems/77416/0/jpdli.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "amazon-adsystem.com",
@@ -850,7 +1061,14 @@
         "cookies": [
           "ad-id",
           "ad-privacy"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ad-id"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "twitter.com",
@@ -893,7 +1111,12 @@
         ],
         "cookies": [
           "__cf_bm"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "twimg.com",
@@ -929,7 +1152,12 @@
           "https://abs-0.twimg.com/emoji/v2/svg/1f6a8.svg",
           "https://pbs.twimg.com/profile_images/1985406954198454272/cvh7odtS_normal.png"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "seedtag.com",
@@ -968,7 +1196,21 @@
           "st_par",
           "st_cs",
           "st_csd"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "nuid",
+          "google_gid"
+        ],
+        "n_sync_requests": 31,
+        "persistent_cookies": [
+          "st_uid",
+          "st_par",
+          "st_cs",
+          "st_csd"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "1rx.io",
@@ -1007,7 +1249,16 @@
         ],
         "cookies": [
           "_rxuuid"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 51,
+        "persistent_cookies": [
+          "_rxuuid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "criteo.com",
@@ -1057,7 +1308,17 @@
         "cookies": [
           "uid",
           "cto_bundle"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 28,
+        "persistent_cookies": [
+          "uid",
+          "cto_bundle"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "adsrvr.org",
@@ -1100,7 +1361,22 @@
         "cookies": [
           "TDID",
           "TDCPM"
-        ]
+        ],
+        "id_params": [
+          "ttd_tdid",
+          "google_gid",
+          "TTD_PUID",
+          "ttd_puid",
+          "puid",
+          "tdid"
+        ],
+        "n_sync_requests": 33,
+        "persistent_cookies": [
+          "TDID",
+          "TDCPM"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "bidswitch.net",
@@ -1140,7 +1416,19 @@
           "tuuid",
           "c",
           "tuuid_lu"
-        ]
+        ],
+        "id_params": [
+          "user_id",
+          "cr_user_id"
+        ],
+        "n_sync_requests": 45,
+        "persistent_cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "casalemedia.com",
@@ -1189,7 +1477,22 @@
           "CMID",
           "CMPS",
           "CMPRO"
-        ]
+        ],
+        "id_params": [
+          "external_user_id",
+          "google_gid",
+          "userId",
+          "userID",
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "yellowblue.io",
@@ -1223,7 +1526,18 @@
         ],
         "cookies": [
           "wrvUserID"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "puid",
+          "google_gid"
+        ],
+        "n_sync_requests": 4,
+        "persistent_cookies": [
+          "wrvUserID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "cdninstagram.com",
@@ -1254,7 +1568,12 @@
           "https://static.cdninstagram.com/rsrc.php/v5/y-/l/0,cross/8daLLmc-rGL.css",
           "https://static.cdninstagram.com/rsrc.php/v5/yA/l/0,cross/dE5hPKUVP1_.css"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "a-mo.net",
@@ -1309,7 +1628,19 @@
           "p_sv3_14",
           "_sv3_8",
           "p_sv3_8"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 28,
+        "persistent_cookies": [
+          "amuid2",
+          "sd_amuid2",
+          "pamuid2",
+          "psd_amuid2"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "yahoo.com",
@@ -1355,7 +1686,20 @@
           "A3",
           "uids",
           "IDSYNC"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "ssp_user_id",
+          "google_gid"
+        ],
+        "n_sync_requests": 7,
+        "persistent_cookies": [
+          "A3",
+          "uids",
+          "IDSYNC"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "dotomi.com",
@@ -1407,7 +1751,19 @@
           "DotomiUser",
           "receive-cookie-deprecation",
           "UP"
-        ]
+        ],
+        "id_params": [
+          "nuid",
+          "google_gid",
+          "userid"
+        ],
+        "n_sync_requests": 36,
+        "persistent_cookies": [
+          "DotomiUser",
+          "UP"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "krushmedia.com",
@@ -1436,7 +1792,14 @@
         "cookies": [
           "krm_usr",
           "krm_r"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "quantcount.com",
@@ -1467,7 +1830,12 @@
           "https://pixel.quantcount.com/pixel/p-9fYuixa7g_Hm2.gif",
           "https://content.quantcount.com/adchoices/img/adc.png"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "criteo.net",
@@ -1508,7 +1876,12 @@
           "https://static.criteo.net/flash/icon/privacy_small.svg",
           "https://static.criteo.net/flash/icon/adchoices_en.svg"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "smartadserver.com",
@@ -1556,7 +1929,20 @@
           "TestIfCookieP",
           "pbw",
           "csync"
-        ]
+        ],
+        "id_params": [
+          "partneruserid",
+          "google_gid"
+        ],
+        "n_sync_requests": 24,
+        "persistent_cookies": [
+          "pid",
+          "TestIfCookieP",
+          "pbw",
+          "csync"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "media.net",
@@ -1622,7 +2008,34 @@
           "data-c",
           "data-c-ts",
           "uids"
-        ]
+        ],
+        "id_params": [
+          "google_gid",
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "visitor-id",
+          "data-ris",
+          "data-sy",
+          "data-pbs",
+          "usp_status",
+          "data-cl",
+          "data-di",
+          "data-p",
+          "data-mf",
+          "data-ze",
+          "data-rym",
+          "data-ilm",
+          "data-rbh",
+          "data-co",
+          "data-bs",
+          "data-c",
+          "data-c-ts",
+          "uids"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "gumgum.com",
@@ -1657,7 +2070,16 @@
         ],
         "cookies": [
           "vst"
-        ]
+        ],
+        "id_params": [
+          "nuid"
+        ],
+        "n_sync_requests": 32,
+        "persistent_cookies": [
+          "vst"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "33across.com",
@@ -1701,7 +2123,16 @@
         "cookies": [
           "__cf_bm",
           "33x_ps"
-        ]
+        ],
+        "id_params": [
+          "external_user_id"
+        ],
+        "n_sync_requests": 11,
+        "persistent_cookies": [
+          "33x_ps"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "fwmrm.net",
@@ -1757,7 +2188,35 @@
           "dsp_29",
           "dsp_69",
           "dsp_70"
-        ]
+        ],
+        "id_params": [
+          "dspuid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_uid",
+          "dsp_64",
+          "dsp_22",
+          "dsp_4",
+          "dsp_97",
+          "dsp_20",
+          "dsp_43",
+          "dsp_79",
+          "dsp_55",
+          "dsp_71",
+          "dsp_48",
+          "dsp_94",
+          "dsp_30",
+          "dsp_3",
+          "dsp_60",
+          "dsp_34",
+          "dsp_80",
+          "dsp_29",
+          "dsp_69",
+          "dsp_70"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "googletagmanager.com",
@@ -1796,7 +2255,12 @@
           "https://www.googletagmanager.com/gtm.js",
           "https://www.googletagmanager.com/td"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "id5-sync.com",
@@ -1836,7 +2300,17 @@
         "cookies": [
           "id5",
           "3pi"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "id5",
+          "3pi"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "minutemedia-prebid.com",
@@ -1865,7 +2339,17 @@
         ],
         "cookies": [
           "wrvUserID"
-        ]
+        ],
+        "id_params": [
+          "puid",
+          "uid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "wrvUserID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "unrulymedia.com",
@@ -1903,7 +2387,14 @@
         ],
         "cookies": [
           "_rxuuid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 27,
+        "persistent_cookies": [
+          "_rxuuid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "tiktokv.us",
@@ -1930,7 +2421,12 @@
           "https://mon16-normal-useast5.tiktokv.us/monitor_web/settings/browser-settings",
           "https://mon16-normal-useast5.tiktokv.us/monitor_browser/collect/batch/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "ad-score.com",
@@ -1959,7 +2455,12 @@
           "https://js.ad-score.com/score.min.js",
           "https://data.ad-score.com/data/cors"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "adtrafficquality.google",
@@ -1991,7 +2492,12 @@
           "https://ep2.adtrafficquality.google/sodar/sodar2.js",
           "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "iqm.com",
@@ -2029,7 +2535,23 @@
           "adx",
           "telaria",
           "pubmatic"
-        ]
+        ],
+        "id_params": [
+          "google_gid",
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "equativ",
+          "mnet",
+          "roqad",
+          "indexch",
+          "adx",
+          "telaria",
+          "pubmatic"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "contextweb.com",
@@ -2072,7 +2594,18 @@
           "pb_rtb_ev",
           "pb_rtb_ev_part",
           "ccpa"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "V",
+          "VP",
+          "pb_rtb_ev",
+          "pb_rtb_ev_part",
+          "ccpa"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "quantserve.com",
@@ -2116,7 +2649,15 @@
         "cookies": [
           "mc",
           "sp"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "mc",
+          "sp"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "ingage.tech",
@@ -2151,7 +2692,16 @@
           "instUid",
           "instPixels",
           "cf_clearance"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 11,
+        "persistent_cookies": [
+          "instUid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "liadm.com",
@@ -2196,7 +2746,18 @@
         "cookies": [
           "_li_ss",
           "lidid"
-        ]
+        ],
+        "id_params": [
+          "bidder_uuid",
+          "previous_uuid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "_li_ss",
+          "lidid"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "tiktokw.us",
@@ -2224,7 +2785,12 @@
         ],
         "cookies": [
           "msToken"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "ketchcdn.com",
@@ -2254,7 +2820,12 @@
           "https://global.ketchcdn.com/web/v3/ip",
           "https://global.ketchcdn.com/web/v3/config/tmz/tmz_web/production/us_general/en/config.json"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "pmbmonetize.live",
@@ -2290,7 +2861,12 @@
           "xeadiu",
           "s-399",
           "s-92"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 18,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rlcdn.com",
@@ -2333,7 +2909,18 @@
         "cookies": [
           "rlas3",
           "pxrc"
-        ]
+        ],
+        "id_params": [
+          "partner_uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 9,
+        "persistent_cookies": [
+          "rlas3",
+          "pxrc"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "adform.net",
@@ -2373,7 +2960,14 @@
         ],
         "cookies": [
           "uid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "lijit.com",
@@ -2415,7 +3009,17 @@
         ],
         "cookies": [
           "ljt_reader"
-        ]
+        ],
+        "id_params": [
+          "3pid",
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ljt_reader"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "360yield.com",
@@ -2459,7 +3063,21 @@
           "um",
           "umeh",
           "tuuid_lu"
-        ]
+        ],
+        "id_params": [
+          "external_user_id",
+          "userId",
+          "google_gid"
+        ],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "tuuid",
+          "um",
+          "umeh",
+          "tuuid_lu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ad.gt",
@@ -2493,7 +3111,20 @@
         "cookies": [
           "au_id",
           "au_3p_check"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "tdid",
+          "auid",
+          "impr_uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 10,
+        "persistent_cookies": [
+          "au_id"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "bidr.io",
@@ -2530,7 +3161,14 @@
         "cookies": [
           "bito",
           "bitoIsSecure"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "bito"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "fox.com",
@@ -2559,7 +3197,12 @@
           "https://strike.fox.com/static/tmz/display/ver/app.v264.2.js",
           "https://strike.fox.com/static/configs/tmz/video/videoConfig.json"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "inmobi.com",
@@ -2591,7 +3234,18 @@
           "TEST-COOKIE",
           "iid",
           "idsp_c"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 16,
+        "persistent_cookies": [
+          "TEST-COOKIE",
+          "iid",
+          "idsp_c"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "stackadapt.com",
@@ -2631,7 +3285,16 @@
           "sa-user-id",
           "sa-user-id-v2",
           "sa-user-id-v4"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 16,
+        "persistent_cookies": [
+          "sa-user-id",
+          "sa-user-id-v2",
+          "sa-user-id-v4"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "tapad.com",
@@ -2673,7 +3336,19 @@
           "TapAd_TS",
           "TapAd_DID",
           "TapAd_3WAY_SYNCS"
-        ]
+        ],
+        "id_params": [
+          "partner_device_id",
+          "ttd_puid"
+        ],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "foxnews.com",
@@ -2702,7 +3377,12 @@
           "https://static.foxnews.com/static/orion/scripts/core/utils/geo.js",
           "https://static.foxnews.com/static/strike/scripts/libs/lodash.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "mfadsrvr.com",
@@ -2741,7 +3421,19 @@
           "c",
           "tuuid_lu",
           "ssh"
-        ]
+        ],
+        "id_params": [
+          "ssp_user_id"
+        ],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu",
+          "ssh"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "postrelease.com",
@@ -2779,7 +3471,16 @@
           "visitor",
           "status",
           "ver"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "visitor",
+          "status",
+          "ver"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "sonobi.com",
@@ -2836,7 +3537,35 @@
           "__uin_rh",
           "__uir_bw",
           "__uin_bw"
-        ]
+        ],
+        "id_params": [
+          "nuid",
+          "uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "__uis",
+          "__uin_cx",
+          "__uir_kr",
+          "__uin_kr",
+          "__uir_bs",
+          "__uin_bs",
+          "__uir_st",
+          "__uin_st",
+          "__uir_zt",
+          "__uin_zt",
+          "__uir_td",
+          "__uin_td",
+          "__uir_if",
+          "__uin_if",
+          "__uir_rh",
+          "__uin_rh",
+          "__uir_bw",
+          "__uin_bw"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "truoptik.com",
@@ -2873,7 +3602,15 @@
         "cookies": [
           "to_version_s",
           "to_master_s"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 15,
+        "persistent_cookies": [
+          "to_version_s",
+          "to_master_s"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "everesttech.net",
@@ -2911,7 +3648,16 @@
         ],
         "cookies": [
           "everest_g_v2"
-        ]
+        ],
+        "id_params": [
+          "d_uuid"
+        ],
+        "n_sync_requests": 12,
+        "persistent_cookies": [
+          "everest_g_v2"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "loopme.me",
@@ -2951,7 +3697,17 @@
         ],
         "cookies": [
           "viewer_token"
-        ]
+        ],
+        "id_params": [
+          "google_gid",
+          "uid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "viewer_token"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "opera.com",
@@ -2981,7 +3737,16 @@
         ],
         "cookies": [
           "OAU"
-        ]
+        ],
+        "id_params": [
+          "userId"
+        ],
+        "n_sync_requests": 14,
+        "persistent_cookies": [
+          "OAU"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "tiktok.com",
@@ -3013,7 +3778,17 @@
           "ttwid",
           "tt_chain_token",
           "msToken"
-        ]
+        ],
+        "id_params": [
+          "device_id"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ttwid",
+          "tt_chain_token"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "tremorhub.com",
@@ -3053,7 +3828,18 @@
           "tv_UIBW",
           "tv_UIDF",
           "tvssa"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 14,
+        "persistent_cookies": [
+          "tvid",
+          "tv_UIIQ",
+          "tv_UICR",
+          "tv_UIBW",
+          "tv_UIDF"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "yieldmo.com",
@@ -3093,7 +3879,18 @@
         "cookies": [
           "yieldmo_id",
           "re_sync"
-        ]
+        ],
+        "id_params": [
+          "userid",
+          "tdid"
+        ],
+        "n_sync_requests": 8,
+        "persistent_cookies": [
+          "yieldmo_id",
+          "re_sync"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "gstatic.com",
@@ -3127,7 +3924,12 @@
           "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclSds18Q.woff2",
           "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu.woff2"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "outbrain.com",
@@ -3166,7 +3968,17 @@
         ],
         "cookies": [
           "obuid"
-        ]
+        ],
+        "id_params": [
+          "puid",
+          "uid"
+        ],
+        "n_sync_requests": 13,
+        "persistent_cookies": [
+          "obuid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "semasio.net",
@@ -3200,7 +4012,16 @@
         ],
         "cookies": [
           "SEUNCY"
-        ]
+        ],
+        "id_params": [
+          "sExtCookieId"
+        ],
+        "n_sync_requests": 9,
+        "persistent_cookies": [
+          "SEUNCY"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "zipthelake.com",
@@ -3229,7 +4050,12 @@
           "https://zipthelake.com/static/js/6eca94dddf/9538257833a5a4a0ae5d22938ae9908b6fbd.js",
           "https://zipthelake.com/jwnf2famspzu_ec5on6o2650c0m9yrml81tn28939q"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "chartbeat.com",
@@ -3267,7 +4093,12 @@
           "https://static.chartbeat.com/js/chartbeat_mab.js",
           "https://mab.chartbeat.com/mab_strategy/headline_testing/get_strategy/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "rfihub.com",
@@ -3308,7 +4139,18 @@
           "euds",
           "rud",
           "eud"
-        ]
+        ],
+        "id_params": [
+          "userid",
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "rud",
+          "eud"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "sitescout.com",
@@ -3345,7 +4187,15 @@
         "cookies": [
           "ssi",
           "_ssuma"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 12,
+        "persistent_cookies": [
+          "ssi",
+          "_ssuma"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "turn.com",
@@ -3382,7 +4232,14 @@
         ],
         "cookies": [
           "uid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "creativecdn.com",
@@ -3418,7 +4275,15 @@
         "cookies": [
           "g",
           "ts"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "g",
+          "ts"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "ipredictive.com",
@@ -3452,7 +4317,17 @@
         ],
         "cookies": [
           "cu"
-        ]
+        ],
+        "id_params": [
+          "userId",
+          "google_gid"
+        ],
+        "n_sync_requests": 11,
+        "persistent_cookies": [
+          "cu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "servenobid.com",
@@ -3483,7 +4358,14 @@
           "pid_353",
           "pid_310",
           "SESSION_ID"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 5,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "spotifycdn.com",
@@ -3511,7 +4393,12 @@
           "https://megaphone-images.spotifycdn.com/podcasts/faa61b8e-7bd2-11f1-b9d6-af16859ad7f2/image/063ec78a6e0e6bcc473e351e704330f2.jpg",
           "https://megaphone-images.spotifycdn.com/podcasts/6e0b810a-f215-11f1-b183-b7166c6e2acf/image/9b0bd461ee0e2e15e832d5689e5f548f.jpg"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "admanmedia.com",
@@ -3540,7 +4427,14 @@
         "cookies": [
           "admtr",
           "ac_r"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "confiant-integrations.net",
@@ -3568,7 +4462,12 @@
           "https://cdn.confiant-integrations.net/gptprebidnative/202611121858/wrap.js",
           "https://cdn.confiant-integrations.net/33CYnLkVKFSMCUwC1MMcR-L4HeU/video/config.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "deepintent.com",
@@ -3607,7 +4506,15 @@
         "cookies": [
           "CDIUSER",
           "CDIPARTNERS"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 10,
+        "persistent_cookies": [
+          "CDIUSER",
+          "CDIPARTNERS"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "kargo.com",
@@ -3644,7 +4551,14 @@
         ],
         "cookies": [
           "ktcid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ktcid"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "thrtle.com",
@@ -3682,7 +4596,17 @@
         "cookies": [
           "mc",
           "sc"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 9,
+        "persistent_cookies": [
+          "mc",
+          "sc"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "youtube-nocookie.com",
@@ -3719,7 +4643,12 @@
           "https://www.youtube-nocookie.com/s/player/6ec13a02/www-player.css",
           "https://www.youtube-nocookie.com/s/_/ytembeds/_/ss/k=ytembeds.base.MH0AQNE8KmI.L.W.O/am=AAAAAAABAOA/d=1/br=1/rs=AGKMywELj-42Z1vDEkdilrqEN-7YFLN53Q/m=root,base"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "clarium.io",
@@ -3745,7 +4674,12 @@
         "example_urls": [
           "https://protected-by.clarium.io/pixel"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "demdex.net",
@@ -3784,7 +4718,14 @@
         "cookies": [
           "demdex",
           "dpm"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "demdex"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "imasdk.googleapis.com",
@@ -3816,7 +4757,12 @@
           "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
           "https://imasdk.googleapis.com/js/core/bridge3.802.1_en.html"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "mathtag.com",
@@ -3853,7 +4799,16 @@
         "cookies": [
           "uuid",
           "mt_mop"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 9,
+        "persistent_cookies": [
+          "uuid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "scorecardresearch.com",
@@ -3890,7 +4845,15 @@
         "cookies": [
           "UID",
           "XID"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "UID",
+          "XID"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "adkernel.com",
@@ -3930,7 +4893,17 @@
           "SSPZ",
           "DSP2F_104",
           "ADK_EX_11"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 7,
+        "persistent_cookies": [
+          "ADKUID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ftstatic.com",
@@ -3958,7 +4931,12 @@
           "https://agen-assets.ftstatic.com/display/7892523/6535880.json",
           "https://agen-assets.ftstatic.com/display/7892533/6535885.json"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "jsdelivr.net",
@@ -3987,7 +4965,12 @@
           "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js",
           "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/MotionPathPlugin.min.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "mountain.com",
@@ -4020,7 +5003,14 @@
         ],
         "cookies": [
           "guid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "guid"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "2mdn.net",
@@ -4053,7 +5043,12 @@
           "https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.5.1_min.js",
           "https://s0.2mdn.net/instream/video/client.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "agkn.com",
@@ -4087,7 +5082,18 @@
         "cookies": [
           "ab",
           "u"
-        ]
+        ],
+        "id_params": [
+          "puid",
+          "tdid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ab",
+          "u"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "copper6.com",
@@ -4116,7 +5122,14 @@
         "cookies": [
           "copr_key",
           "copr_red"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "disqus.com",
@@ -4150,7 +5163,14 @@
         ],
         "cookies": [
           "zeta-ssp-user-id"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "zeta-ssp-user-id"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "imrworldwide.com",
@@ -4192,7 +5212,14 @@
         ],
         "cookies": [
           "IMRID"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "IMRID"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "plusoneads.com",
@@ -4225,7 +5252,14 @@
           "rxs_p_krushmedia",
           "rxs_b_adaptmx",
           "rxid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 7,
+        "persistent_cookies": [
+          "rxid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "simpli.fi",
@@ -4261,7 +5295,16 @@
         ],
         "cookies": [
           "suid"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 5,
+        "persistent_cookies": [
+          "suid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "temu.com",
@@ -4289,7 +5332,16 @@
           "https://www.temu.com/api/adx/cm/pixel-index",
           "https://www.temu.com/api/adx/cm/pixel-opera"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "cm_user_id",
+          "adx_uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "indexww.com",
@@ -4323,7 +5375,12 @@
           "https://js-sec.indexww.com/ht/htw-pixel.gif",
           "https://js-sec.indexww.com/um/ixmatch.html"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "rezync.com",
@@ -4354,7 +5411,15 @@
         "cookies": [
           "zync-uuid",
           "sd-session-id"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 3,
+        "persistent_cookies": [
+          "zync-uuid",
+          "sd-session-id"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "richaudience.com",
@@ -4383,7 +5448,17 @@
         "cookies": [
           "pdid",
           "avcid-bsx-uid"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 6,
+        "persistent_cookies": [
+          "pdid",
+          "avcid-bsx-uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "sharethrough.com",
@@ -4415,7 +5490,14 @@
           "https://match.sharethrough.com/universal/v1",
           "https://match.sharethrough.com/sync/v1"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "source_user_id"
+        ],
+        "n_sync_requests": 6,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "smaato.net",
@@ -4457,7 +5539,12 @@
           "SCM1126",
           "SCMv",
           "SCMt"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "smilewanted.com",
@@ -4484,7 +5571,15 @@
         "cookies": [
           "sw_marker",
           "sw_user_params_infos"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 6,
+        "persistent_cookies": [
+          "sw_marker",
+          "sw_user_params_infos"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ampproject.org",
@@ -4514,7 +5609,12 @@
           "https://cdn.ampproject.org/rtv/012607210106000/v0/amp-ad-exit-0.1.mjs",
           "https://cdn.ampproject.org/rtv/012607210106000/v0/amp-analytics-0.1.mjs"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "aniview.com",
@@ -4547,7 +5647,14 @@
           "1_C_212",
           "aniC",
           "1_C_5"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 4,
+        "persistent_cookies": [
+          "aniC"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "braze.com",
@@ -4574,7 +5681,12 @@
           "https://sdk.iad-07.braze.com/api/v3/dust/config",
           "https://dust2.iad-07.braze.com/sse"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "crwdcntrl.net",
@@ -4614,7 +5726,15 @@
         "cookies": [
           "_cc_dc",
           "_cc_id"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 4,
+        "persistent_cookies": [
+          "_cc_dc",
+          "_cc_id"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "fonts.googleapis.com",
@@ -4643,7 +5763,12 @@
           "https://fonts.googleapis.com/css",
           "https://fonts.googleapis.com/css2"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "formstack.com",
@@ -4671,7 +5796,12 @@
           "https://static.formstack.com/forms/forms-renderer/builds/public/form_327fe82793.js",
           "https://static.formstack.com/forms/forms-renderer/builds/public/phoneValidation.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "linkedin.com",
@@ -4713,7 +5843,17 @@
           "bcookie",
           "lidc",
           "__cf_bm"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 5,
+        "persistent_cookies": [
+          "li_sugr",
+          "bcookie"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "tribalfusion.com",
@@ -4748,7 +5888,16 @@
         ],
         "cookies": [
           "ANON_ID"
-        ]
+        ],
+        "id_params": [
+          "cm_user_id"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "ANON_ID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "trustedstack.com",
@@ -4773,7 +5922,14 @@
         ],
         "cookies": [
           "visitor-id"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "visitor-id"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "vistarsagency.com",
@@ -4801,7 +5957,16 @@
           "DSP2F_140",
           "ADKUID",
           "SSPZ"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 5,
+        "persistent_cookies": [
+          "ADKUID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "a-mx.com",
@@ -4831,7 +5996,19 @@
           "amuid2_p",
           "amdt_t",
           "amdt_t_p"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "activemetering.com",
@@ -4855,7 +6032,12 @@
         "example_urls": [
           "https://track.activemetering.com/pixel/v1/all/pixel.gif"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "acuityplatform.com",
@@ -4891,7 +6073,17 @@
         "cookies": [
           "auid",
           "aum"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "auid",
+          "aum"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "atp.fox",
@@ -4917,7 +6109,12 @@
         "example_urls": [
           "https://prod.pyxis.atp.fox/pyxis/submit"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "bfmio.com",
@@ -4955,7 +6152,18 @@
           "__io_cid",
           "__191_cid",
           "__bfio_sync"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 4,
+        "persistent_cookies": [
+          "__106_cid",
+          "__io_cid",
+          "__191_cid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "chartbeat.net",
@@ -4989,7 +6197,12 @@
         "example_urls": [
           "https://ping.chartbeat.net/ping"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "ck-ie.com",
@@ -5018,7 +6231,12 @@
         ],
         "cookies": [
           "CID"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "cognitivlabs.com",
@@ -5045,7 +6263,17 @@
         "cookies": [
           "UID",
           "ss"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "UID",
+          "ss"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "dt.fox",
@@ -5071,7 +6299,12 @@
         "example_urls": [
           "https://prod.idgraph.dt.fox/api/v2/item"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "google-analytics.com",
@@ -5105,7 +6338,12 @@
         "example_urls": [
           "https://www.google-analytics.com/analytics.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "googletagservices.com",
@@ -5141,7 +6379,12 @@
         "example_urls": [
           "https://www.googletagservices.com/tag/js/gpt.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "hadronid.net",
@@ -5167,7 +6410,12 @@
           "https://cdn.hadronid.net/hadron.js",
           "https://uid2.hadronid.net/v1/hadron.json"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "ketchjs.com",
@@ -5193,7 +6441,12 @@
         "example_urls": [
           "https://cdn.ketchjs.com/ketchtag/stable/v2.12/ketch-sdk.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "mediagotechnology.com",
@@ -5222,7 +6475,14 @@
         ],
         "cookies": [
           "__mguid_"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "__mguid_"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "mxptint.net",
@@ -5261,7 +6521,14 @@
         ],
         "cookies": [
           "mxpim"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "mxpim"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "outcomes.net",
@@ -5287,7 +6554,12 @@
         "example_urls": [
           "https://prebid.outcomes.net/api/prebid/v1/assessment/async"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "pippio.com",
@@ -5320,7 +6592,17 @@
           "nnls",
           "did",
           "pxrc"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 4,
+        "persistent_cookies": [
+          "didts",
+          "nnls",
+          "did",
+          "pxrc"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "strike.fox",
@@ -5346,7 +6628,12 @@
         "example_urls": [
           "https://api.strike.fox/ctx/v1/tags"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "tynt.com",
@@ -5384,7 +6671,15 @@
         "cookies": [
           "uid",
           "pids"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "uid",
+          "pids"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "x.com",
@@ -5410,7 +6705,12 @@
         ],
         "cookies": [
           "__cf_bm"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "adentifi.com",
@@ -5444,7 +6744,14 @@
         ],
         "cookies": [
           "adtheorent[cuid]"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "adtheorent[cuid]"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "adgrx.com",
@@ -5482,7 +6789,14 @@
           "ADGRX_UID",
           "ADGRX_CM_PUBMATIC_BRIDGED",
           "ADGRX_CM_RUBICON_BRIDGED"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 3,
+        "persistent_cookies": [
+          "ADGRX_UID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "advolve.io",
@@ -5509,7 +6823,16 @@
         ],
         "cookies": [
           "x"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 3,
+        "persistent_cookies": [
+          "x"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "amxrtb.com",
@@ -5532,7 +6855,12 @@
         "example_urls": [
           "https://a.amxrtb.com/js/cframe.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "appier.net",
@@ -5571,7 +6899,17 @@
         "cookies": [
           "_auid",
           "_gu"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_auid",
+          "_gu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "bidtheatre.com",
@@ -5600,7 +6938,12 @@
         "cookies": [
           "__ktpct",
           "__kuid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 3,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "blismedia.com",
@@ -5639,7 +6982,14 @@
         ],
         "cookies": [
           "b"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 3,
+        "persistent_cookies": [
+          "b"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "cadent.com",
@@ -5668,7 +7018,15 @@
         "cookies": [
           "uid",
           "new_app"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "uid",
+          "new_app"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "cootlogix.com",
@@ -5695,7 +7053,16 @@
         ],
         "cookies": [
           "vdz_sync"
-        ]
+        ],
+        "id_params": [
+          "userId"
+        ],
+        "n_sync_requests": 3,
+        "persistent_cookies": [
+          "vdz_sync"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "exelator.com",
@@ -5732,7 +7099,15 @@
         "cookies": [
           "EE",
           "ud"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "EE",
+          "ud"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "instagram.com",
@@ -5770,7 +7145,14 @@
         ],
         "cookies": [
           "mid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "mid"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "onaudience.com",
@@ -5799,7 +7181,14 @@
           "done_redirects297",
           "done_redirects293",
           "done_redirects271"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "cookie"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "rbstsystems.live",
@@ -5822,7 +7211,12 @@
         "example_urls": [
           "https://sync.rbstsystems.live/psync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 3,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "storygize.net",
@@ -5858,7 +7252,14 @@
         ],
         "cookies": [
           "U"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "U"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "teads.tv",
@@ -5896,7 +7297,17 @@
         ],
         "cookies": [
           "tt_viewer"
-        ]
+        ],
+        "id_params": [
+          "uid",
+          "google_gid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "tt_viewer"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "usevi.net",
@@ -5924,7 +7335,15 @@
         "cookies": [
           "cuid",
           "cts"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "cuid",
+          "cts"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "adition.com",
@@ -5954,7 +7373,12 @@
         "example_urls": [
           "https://dsp-cookie.adfarm1.adition.com/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "admixer.net",
@@ -5984,7 +7408,14 @@
         ],
         "cookies": [
           "am-uid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "am-uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "adroll.com",
@@ -6017,7 +7448,15 @@
           "__adroll",
           "receive-cookie-deprecation",
           "__adroll_shared"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "__adroll",
+          "__adroll_shared"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "adscale.de",
@@ -6047,7 +7486,14 @@
         ],
         "cookies": [
           "uu"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "uu"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "appnerve.net",
@@ -6073,7 +7519,16 @@
         ],
         "cookies": [
           "bidexchange_uid"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "bidexchange_uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "avads.net",
@@ -6099,7 +7554,14 @@
         "cookies": [
           "av-mid",
           "av-tp-bsw"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "av-mid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "betweendigital.com",
@@ -6132,7 +7594,17 @@
           "tuuid",
           "ss",
           "ut"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "dc",
+          "tuuid",
+          "ss",
+          "ut"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "bidgx.com",
@@ -6157,7 +7629,14 @@
           "https://srv.bidgx.com/sync",
           "https://track.bidgx.com/sync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "bing.com",
@@ -6191,7 +7670,14 @@
         "cookies": [
           "MUID",
           "MR"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "MUID"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "cloudflare.com",
@@ -6221,7 +7707,12 @@
         "example_urls": [
           "https://cdnjs.cloudflare.com/ajax/libs/webfont/1.6.28/webfontloader.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "company-target.com",
@@ -6261,7 +7752,15 @@
         "cookies": [
           "tuuid",
           "tuuid_lu"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "tuuid",
+          "tuuid_lu"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "creative-serving.com",
@@ -6295,7 +7794,16 @@
           "tuuid",
           "c",
           "tuuid_lu"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "tuuid",
+          "c",
+          "tuuid_lu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ctnsnet.com",
@@ -6328,7 +7836,14 @@
         ],
         "cookies": [
           "cid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "cid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "eskimi.com",
@@ -6355,7 +7870,14 @@
         ],
         "cookies": [
           "__eDId"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "__eDId"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "eu-1-id5-sync.com",
@@ -6380,7 +7902,12 @@
           "https://lbs.eu-1-id5-sync.com/lbs/v1",
           "https://lb.eu-1-id5-sync.com/lb/v1"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "hybrid.ai",
@@ -6413,7 +7940,14 @@
         ],
         "cookies": [
           "vid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "vid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "intentiq.com",
@@ -6450,7 +7984,17 @@
           "intentIQCDate",
           "intentIQ",
           "IQPData"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "IQver",
+          "intentIQCDate",
+          "intentIQ",
+          "IQPData"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "iqzonertb.live",
@@ -6476,7 +8020,12 @@
         "cookies": [
           "xeiqid",
           "s-527"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "mediago.io",
@@ -6502,7 +8051,14 @@
         ],
         "cookies": [
           "__mguid_"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "__mguid_"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "mediavine.com",
@@ -6538,7 +8094,12 @@
           "criteo",
           "am_tokens",
           "am_tokens_invalidate-verizon-pushes"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "mgid.com",
@@ -6574,7 +8135,15 @@
         "cookies": [
           "muidn",
           "mg_sync"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "muidn",
+          "mg_sync"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ml314.com",
@@ -6610,7 +8179,14 @@
         ],
         "cookies": [
           "pi"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "pi"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "omnitagjs.com",
@@ -6641,7 +8217,14 @@
           "https://visitor-33across.omnitagjs.com/visitor/bsync",
           "https://visitor.omnitagjs.com/visitor/sync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "pinklion.io",
@@ -6667,7 +8250,14 @@
         "cookies": [
           "pili_key",
           "pili_red"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "resetdigital.co",
@@ -6695,7 +8285,14 @@
         ],
         "cookies": [
           "ckbk"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "ckbk"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rqtrk.eu",
@@ -6727,7 +8324,14 @@
         ],
         "cookies": [
           "browser_id"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rtbwise.com",
@@ -6756,7 +8360,19 @@
           "novasig",
           "novaexp",
           "novasyncts"
-        ]
+        ],
+        "id_params": [
+          "userID"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "novauid",
+          "novasig",
+          "novaexp",
+          "novasyncts"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "s3xified.com",
@@ -6784,7 +8400,14 @@
         ],
         "cookies": [
           "admRtbUidCkey34334Ssp245"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "admRtbUidCkey34334Ssp245"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "sportradarserving.com",
@@ -6814,7 +8437,18 @@
           "zuuid_lu",
           "zuuid_k",
           "zuuid_k_lu"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "zuuid",
+          "c",
+          "zuuid_lu",
+          "zuuid_k",
+          "zuuid_k_lu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "springserve.com",
@@ -6843,7 +8477,14 @@
         "example_urls": [
           "https://sync.springserve.com/usersync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uuid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "syncingbridge.com",
@@ -6875,7 +8516,14 @@
           "gdpr",
           "ids",
           "did"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "trustarc.com",
@@ -6902,7 +8550,12 @@
           "https://choices.trustarc.com/get",
           "https://choices.trustarc.com/cap"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "voisetech.com",
@@ -6928,7 +8581,16 @@
         "cookies": [
           "ADK_EX_1215",
           "ADKUID"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "ADKUID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "w55c.net",
@@ -6961,7 +8623,15 @@
         "cookies": [
           "wfivefivec",
           "matchopenx"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "wfivefivec",
+          "matchopenx"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ymmobi.com",
@@ -6988,7 +8658,14 @@
         ],
         "cookies": [
           "ym_user_cookie"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "ym_user_cookie"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "youtube.com",
@@ -7024,7 +8701,17 @@
           "VISITOR_INFO1_LIVE",
           "VISITOR_PRIVACY_METADATA",
           "__Secure-ROLLOUT_TOKEN"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "__Secure-YNID",
+          "VISITOR_INFO1_LIVE",
+          "VISITOR_PRIVACY_METADATA",
+          "__Secure-ROLLOUT_TOKEN"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "zeotap.com",
@@ -7047,7 +8734,12 @@
         "example_urls": [
           "https://mwzeom.zeotap.com/mw"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "zergnet.com",
@@ -7073,7 +8765,12 @@
         ],
         "cookies": [
           "seen_crc"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "4dex.io",
@@ -7098,7 +8795,16 @@
         ],
         "cookies": [
           "uids"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "uids"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "addthis.com",
@@ -7132,7 +8838,14 @@
         "example_urls": [
           "https://su.addthis.com/red/usync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "adex-rtb.com",
@@ -7155,7 +8868,14 @@
         "example_urls": [
           "https://tracker.adex-rtb.com/sync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "adserv-us.com",
@@ -7180,7 +8900,16 @@
         ],
         "cookies": [
           "__Host-ob-bb4e9c959996bf88e2d4cb0cf9815283"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "__Host-ob-bb4e9c959996bf88e2d4cb0cf9815283"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "adstanding.com",
@@ -7210,7 +8939,14 @@
         ],
         "cookies": [
           "_adstanding_id"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_adstanding_id"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "adtech.ink",
@@ -7235,7 +8971,12 @@
         ],
         "cookies": [
           "xeadth"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "advertising.com",
@@ -7263,7 +9004,14 @@
         "example_urls": [
           "https://pixel.advertising.com/ups/55973/sync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "axis-marketplace.com",
@@ -7286,7 +9034,12 @@
         "example_urls": [
           "https://cookiesync.axis-marketplace.com/krshm"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "brand-display.com",
@@ -7311,7 +9064,14 @@
         ],
         "cookies": [
           "_knxq_"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_knxq_"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "bttrack.com",
@@ -7345,7 +9105,14 @@
         ],
         "cookies": [
           "GLOBALID"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "GLOBALID"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "claritas.com",
@@ -7368,7 +9135,14 @@
         "example_urls": [
           "https://media-net-cookie-sync.claritas.com/collect"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "visitor_id"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "clickagy.com",
@@ -7403,7 +9177,15 @@
         "cookies": [
           "cb",
           "chs"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "cb",
+          "chs"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "clmbtech.com",
@@ -7426,7 +9208,12 @@
         "example_urls": [
           "https://ade.clmbtech.com/uid/sync.htm"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "cloudflareinsights.com",
@@ -7449,7 +9236,12 @@
         "example_urls": [
           "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "connexity.net",
@@ -7481,7 +9273,12 @@
         "example_urls": [
           "https://pxl.connexity.net/c/cse"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "de17a.com",
@@ -7504,7 +9301,12 @@
         "example_urls": [
           "https://d5p.de17a.com/getuid/pubmatic"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "digitalaudience.io",
@@ -7527,7 +9329,14 @@
         "example_urls": [
           "https://target.digitalaudience.io/bakery/sync/g"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ex.co",
@@ -7552,7 +9361,16 @@
         ],
         "cookies": [
           "uids"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "uids"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "example.com",
@@ -7575,7 +9393,12 @@
         "example_urls": [
           "https://example.com/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "exchbid.com",
@@ -7600,7 +9423,14 @@
         ],
         "cookies": [
           "__mguid_"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "__mguid_"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "getpublica.com",
@@ -7625,7 +9455,14 @@
         ],
         "cookies": [
           "p_uid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "p_uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "gnetwork.me",
@@ -7648,7 +9485,12 @@
         "example_urls": [
           "https://gixel.gnetwork.me/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "groovinads.com",
@@ -7673,7 +9515,12 @@
         ],
         "cookies": [
           "GRV_openx"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "iprom.net",
@@ -7696,7 +9543,12 @@
         "example_urls": [
           "https://core.iprom.net/cookiesync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "iqzone.com",
@@ -7719,7 +9571,14 @@
         "example_urls": [
           "https://cs.iqzone.com/570908b7e92df631fee32098aa272f7b.gif"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "jnn-pa.googleapis.com",
@@ -7745,7 +9604,12 @@
         "example_urls": [
           "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "lkqd.net",
@@ -7776,7 +9640,12 @@
         "example_urls": [
           "https://cs.lkqd.net/cs"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "loudecho.ai",
@@ -7801,7 +9670,12 @@
         ],
         "cookies": [
           "__cf_bm"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "marphezis.com",
@@ -7826,7 +9700,14 @@
         ],
         "cookies": [
           "bcu"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "bcu"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "mdhv.io",
@@ -7849,7 +9730,12 @@
         "example_urls": [
           "https://jelly.mdhv.io/v4/pixie"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "media6degrees.com",
@@ -7883,7 +9769,15 @@
         "cookies": [
           "clid",
           "acs"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "clid",
+          "acs"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "mobilefuse.com",
@@ -7908,7 +9802,14 @@
         ],
         "cookies": [
           "mfuid"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "mookie1.com",
@@ -7941,7 +9842,12 @@
         "example_urls": [
           "https://odr.mookie1.com/t/v2/sync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "nextmillmedia.com",
@@ -7968,7 +9874,16 @@
           "nm_syncedBidders",
           "nm_lastSync",
           "nm_rubicon"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "nm_rubicon"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "nrich.ai",
@@ -7993,7 +9908,14 @@
         ],
         "cookies": [
           "_nauid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "_nauid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ottadvisors.com",
@@ -8019,7 +9941,14 @@
         "cookies": [
           "otad_key",
           "otad_red"
-        ]
+        ],
+        "id_params": [
+          "puid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "p7cloud.net",
@@ -8042,7 +9971,14 @@
         "example_urls": [
           "https://sync.p7cloud.net/p.png"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "UID"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "pacvue.com",
@@ -8067,7 +10003,14 @@
         ],
         "cookies": [
           "prism_dsp_uid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "prism_dsp_uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "pinterest.com",
@@ -8094,7 +10037,14 @@
         "example_urls": [
           "https://ct.pinterest.com/cookiesync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "presage.io",
@@ -8119,7 +10069,14 @@
         ],
         "cookies": [
           "presage-ssp"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "presage-ssp"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "primis.tech",
@@ -8144,7 +10101,12 @@
         ],
         "cookies": [
           "csuuid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "pro-market.net",
@@ -8176,7 +10138,14 @@
         ],
         "cookies": [
           "anProfile"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "anProfile"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "programmaticx.ai",
@@ -8201,7 +10170,16 @@
         ],
         "cookies": [
           "vdz_sync"
-        ]
+        ],
+        "id_params": [
+          "userId"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "vdz_sync"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "revcontent.com",
@@ -8236,7 +10214,17 @@
         "cookies": [
           "v1_151",
           "v2_151"
-        ]
+        ],
+        "id_params": [
+          "bidder_uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "v1_151",
+          "v2_151"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rtb-oveeo.com",
@@ -8261,7 +10249,14 @@
         ],
         "cookies": [
           "lluid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "lluid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rtb-stellormedia.com",
@@ -8286,7 +10281,14 @@
         ],
         "cookies": [
           "lluid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "lluid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rtb.mx",
@@ -8314,7 +10316,19 @@
           "amuid2_p",
           "amdt_t",
           "amdt_t_p"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "amuid2",
+          "amuid2_p",
+          "amdt_t",
+          "amdt_t_p"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "rtbscale.com",
@@ -8339,7 +10353,14 @@
         ],
         "cookies": [
           "OAU"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "OAU"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "sascdn.com",
@@ -8366,7 +10387,12 @@
         "example_urls": [
           "https://ced-ns.sascdn.com/diff/js/modules/cmp.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "serverbid.com",
@@ -8391,7 +10417,12 @@
         ],
         "cookies": [
           "CONSUMABLEID"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "smartytech.io",
@@ -8416,7 +10447,16 @@
         ],
         "cookies": [
           "uid"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "stickyadstv.com",
@@ -8446,7 +10486,12 @@
         "example_urls": [
           "https://ads.stickyadstv.com/user-matching"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "streamrail.com",
@@ -8469,7 +10514,12 @@
         "example_urls": [
           "https://sdk.streamrail.com/cs-config/cs.html"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "streamtheworld.com",
@@ -8495,7 +10545,14 @@
         "cookies": [
           "idsync-bee-uid-s",
           "98ef4fb143edeb370e6413f21de2650a"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "t13.io",
@@ -8520,7 +10577,16 @@
         ],
         "cookies": [
           "uids"
-        ]
+        ],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "uids"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "taptapnetworks.com",
@@ -8545,7 +10611,12 @@
         ],
         "cookies": [
           "SONATA_ID"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "the-ozone-project.com",
@@ -8570,7 +10641,14 @@
         ],
         "cookies": [
           "ozone_uid"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "ozone_uid"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "tingot.com",
@@ -8595,7 +10673,14 @@
         ],
         "cookies": [
           "bfa_id"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "bfa_id"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "travelaudience.com",
@@ -8620,7 +10705,16 @@
         ],
         "cookies": [
           "_tracker"
-        ]
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_tracker"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "treasuredata.com",
@@ -8652,7 +10746,14 @@
         ],
         "cookies": [
           "_td_global"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "_td_global"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "truste.com",
@@ -8677,7 +10778,12 @@
         "example_urls": [
           "https://choices.truste.com/ca"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "undertone.com",
@@ -8705,7 +10811,14 @@
         "example_urls": [
           "https://usr.undertone.com/userPixel/sync"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [
+          "uid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "identifier"
       },
       {
         "domain": "ytimg.com",
@@ -8731,7 +10844,12 @@
         "example_urls": [
           "https://i.ytimg.com/vi/e9HXmMnUEdE/maxresdefault.jpg"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "same_owner": [],
@@ -10863,7 +12981,20 @@
             "khaos_p",
             "receive-cookie-deprecation"
           ],
-          "prevalence": 0.108
+          "prevalence": 0.108,
+          "evidence": "identifier",
+          "id_params": [
+            "google_gid",
+            "puid",
+            "tpid_tdid"
+          ],
+          "n_sync_requests": 108,
+          "persistent_cookies": [
+            "khaos",
+            "khaos_p",
+            "audit_p"
+          ],
+          "sends_page_url": true
         },
         {
           "domain": "doubleclick.net",
@@ -10887,7 +13018,19 @@
             "IDE",
             "APC"
           ],
-          "prevalence": 0.415
+          "prevalence": 0.415,
+          "evidence": "identifier",
+          "id_params": [
+            "google_hm",
+            "auid",
+            "ppid"
+          ],
+          "n_sync_requests": 82,
+          "persistent_cookies": [
+            "IDE",
+            "APC"
+          ],
+          "sends_page_url": true
         },
         {
           "domain": "pubmatic.com",
@@ -10916,7 +13059,20 @@
             "KADUSERCOOKIE",
             "KRTBCOOKIE_80"
           ],
-          "prevalence": 0.0953
+          "prevalence": 0.0953,
+          "evidence": "identifier",
+          "id_params": [
+            "piggybackCookie",
+            "google_gid",
+            "partnerUID"
+          ],
+          "n_sync_requests": 25,
+          "persistent_cookies": [
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80",
+            "KRTBCOOKIE_148"
+          ],
+          "sends_page_url": false
         },
         {
           "domain": "googlesyndication.com",
@@ -10937,7 +13093,12 @@
             "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js"
           ],
           "cookies": [],
-          "prevalence": 0.183
+          "prevalence": 0.183,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "google.com",
@@ -10962,11 +13123,26 @@
           "cookies": [
             "_GRECAPTCHA"
           ],
-          "prevalence": 0.419
+          "prevalence": 0.419,
+          "evidence": "identifier",
+          "id_params": [
+            "auid"
+          ],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "_GRECAPTCHA"
+          ],
+          "sends_page_url": true
         }
       ],
       "n_trackers": 125,
-      "n_requests": 2650
+      "n_requests": 2650,
+      "evidence": {
+        "identifier": 81,
+        "persistent_cookie": 25,
+        "page_url": 4,
+        "loaded": 15
+      }
     },
     {
       "purpose": "analytics",
@@ -11047,7 +13223,20 @@
             "KADUSERCOOKIE",
             "KRTBCOOKIE_80"
           ],
-          "prevalence": 0.0953
+          "prevalence": 0.0953,
+          "evidence": "identifier",
+          "id_params": [
+            "piggybackCookie",
+            "google_gid",
+            "partnerUID"
+          ],
+          "n_sync_requests": 25,
+          "persistent_cookies": [
+            "KADUSERCOOKIE",
+            "KRTBCOOKIE_80",
+            "KRTBCOOKIE_148"
+          ],
+          "sends_page_url": false
         },
         {
           "domain": "taboola.com",
@@ -11074,7 +13263,19 @@
             "t_gid",
             "t_pt_gid"
           ],
-          "prevalence": 0.0275
+          "prevalence": 0.0275,
+          "evidence": "identifier",
+          "id_params": [
+            "google_gid",
+            "uid"
+          ],
+          "n_sync_requests": 45,
+          "persistent_cookies": [
+            "t_gid",
+            "t_pt_gid",
+            "taboola_vmp"
+          ],
+          "sends_page_url": false
         },
         {
           "domain": "flashtalking.com",
@@ -11103,7 +13304,15 @@
             "flashtalkingad1",
             "_D9J"
           ],
-          "prevalence": 0.00893
+          "prevalence": 0.00893,
+          "evidence": "persistent_cookie",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "flashtalkingad1",
+            "_D9J"
+          ],
+          "sends_page_url": true
         },
         {
           "domain": "openx.net",
@@ -11129,7 +13338,17 @@
             "i",
             "pd"
           ],
-          "prevalence": 0.0883
+          "prevalence": 0.0883,
+          "evidence": "identifier",
+          "id_params": [
+            "ttd_puid",
+            "nuid"
+          ],
+          "n_sync_requests": 5,
+          "persistent_cookies": [
+            "i"
+          ],
+          "sends_page_url": false
         },
         {
           "domain": "twitter.com",
@@ -11157,11 +13376,22 @@
           "cookies": [
             "__cf_bm"
           ],
-          "prevalence": 0.0338
+          "prevalence": 0.0338,
+          "evidence": "page_url",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": true
         }
       ],
       "n_trackers": 73,
-      "n_requests": 1254
+      "n_requests": 1254,
+      "evidence": {
+        "identifier": 45,
+        "persistent_cookie": 15,
+        "page_url": 2,
+        "loaded": 11
+      }
     }
   ],
   "counts": {
@@ -11201,5 +13431,5 @@
       }
     }
   },
-  "seconds": 1.2
+  "seconds": 0.7
 }

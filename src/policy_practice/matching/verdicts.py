@@ -34,6 +34,8 @@ import re
 from dataclasses import asdict, is_dataclass
 from enum import Enum
 
+from policy_practice.trackers import evidence
+
 
 class Verdict(str, Enum):
     CONTRADICTION = "contradiction"          # Does Not + definite, matching tracker observed
@@ -135,6 +137,8 @@ def _decide(purpose: str, claims: list[dict], observed: list[dict]) -> dict:
         "trackers": [_evidence(t) for t in ranked[:MAX_TRACKERS]],
         "n_trackers": len(observed),
         "n_requests": sum(t.get("n_requests", 0) for t in observed),
+        # How strongly the crawl shows data reaching these trackers (does not change the verdict).
+        "evidence": evidence.summarize(observed),
     }
 
 
@@ -165,9 +169,10 @@ def _quote(c: dict) -> dict:
 
 
 def _evidence(t: dict) -> dict:
-    keys = ["domain", "owner", "categories", "n_requests", "pages", "example_urls", "cookies", "prevalence"]
+    keys = ["domain", "owner", "categories", "n_requests", "pages", "example_urls", "cookies", "prevalence",
+            "evidence", "id_params", "n_sync_requests", "persistent_cookies", "sends_page_url"]
     out = {k: t[k] for k in keys if k in t}
-    for k in ("pages", "example_urls", "cookies"):
+    for k in ("pages", "example_urls", "cookies", "id_params", "persistent_cookies"):
         if k in out:
             out[k] = out[k][:3]
     return out

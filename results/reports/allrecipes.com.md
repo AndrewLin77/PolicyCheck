@@ -38,20 +38,22 @@ The policy states that personal information is shared for advertising purposes, 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 129 | `https://hbopenbid.pubmatic.com/translator` |
-| doubleclick.net | Google | 126 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 91 | `https://dfa26a8bdb8a0525d0e00f84ce49ddd7.safeframe.googlesyndication.com/safefra` |
-| google.com | Google | 77 | `https://fundingchoicesmessages.google.com/i/21743608948` |
-| liadm.com | LiveIntent | 62 | `https://b-code.liadm.com/a-01b5.min.js` |
-| *…94 more* | | | |
+Of these trackers, 67 received a user ID, 14 set a long-lived cookie, 3 received the page URL, 15 only loaded (of 99). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 129 | user ID (`partnerUID`, `piggybackCookie`); 32 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_148`) | `https://hbopenbid.pubmatic.com/translator` |
+| doubleclick.net | Google | 126 | user ID (`google_hm`, `ppid`); 68 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 91 | loaded only | `https://dfa26a8bdb8a0525d0e00f84ce49ddd7.safeframe.googlesyndication.com/safefra` |
+| google.com | Google | 77 | user ID (`auid`); page URL | `https://fundingchoicesmessages.google.com/i/21743608948` |
+| liadm.com | LiveIntent | 62 | user ID (`bidder_uuid`); 5 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-01b5.min.js` |
+| *…94 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy mentions sharing information for analytics purposes, including vendors who engage in such activities. The site uses trackers from various companies like PubMatic, LiveIntent, and Index Exchange, which align with this purpose as stated in the policy.
+The policy mentions sharing information for analytics purposes, including vendors who engage in such activities. The site indeed loads trackers from companies like PubMatic, LiveIntent, and Index Exchange, which are typically used for analytics. This aligns with the stated purpose.
 
 **What the policy says**
 
@@ -63,14 +65,16 @@ The policy mentions sharing information for analytics purposes, including vendor
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 129 | `https://hbopenbid.pubmatic.com/translator` |
-| liadm.com | LiveIntent | 62 | `https://b-code.liadm.com/a-01b5.min.js` |
-| casalemedia.com | Index Exchange | 33 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| openx.net | OpenX | 26 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| 1rx.io | RhythmOne | 25 | `https://sync.1rx.io/usersync2/rmpssp` |
-| *…58 more* | | | |
+Of these trackers, 39 received a user ID, 11 set a long-lived cookie, 2 received the page URL, 11 only loaded (of 63). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 129 | user ID (`partnerUID`, `piggybackCookie`); 32 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_148`) | `https://hbopenbid.pubmatic.com/translator` |
+| liadm.com | LiveIntent | 62 | user ID (`bidder_uuid`); 5 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-01b5.min.js` |
+| casalemedia.com | Index Exchange | 33 | user ID (`external_user_id`, `userId`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| openx.net | OpenX | 26 | user ID (`ttd_puid`, `google_gid`); 2 ID-sync requests; long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| 1rx.io | RhythmOne | 25 | user ID (`google_gid`); 25 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| *…58 more* | | | | |
 
 ## How this was checked
 

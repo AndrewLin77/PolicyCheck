@@ -38,14 +38,16 @@ The policy states that personal information is shared for advertising purposes (
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 197 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 120 | `https://dc8bf92c58a0404008a0bf0b8713400c.safeframe.googlesyndication.com/safefra` |
-| pubmatic.com | PubMatic | 105 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| amazon-adsystem.com | Amazon.com | 94 | `https://c.amazon-adsystem.com/aax2/apstag.js` |
-| rubiconproject.com | Magnite | 75 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| *…104 more* | | | |
+Of these trackers, 77 received a user ID, 14 set a long-lived cookie, 3 received the page URL, 15 only loaded (of 109). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 197 | user ID (`google_hm`, `ppid`); 92 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 120 | long-lived cookie (`__eoi`) | `https://dc8bf92c58a0404008a0bf0b8713400c.safeframe.googlesyndication.com/safefra` |
+| pubmatic.com | PubMatic | 105 | user ID (`partnerUID`, `piggybackCookie`); 29 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_148`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| amazon-adsystem.com | Amazon.com | 94 | user ID (`uid`, `dvp_tuid`); long-lived cookie (`ad-id`) | `https://c.amazon-adsystem.com/aax2/apstag.js` |
+| rubiconproject.com | Magnite | 75 | user ID (`google_gid`); 36 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| *…104 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -63,14 +65,16 @@ While the policy mentions analytics as one of several services provided by third
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 105 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| liadm.com | LiveIntent | 55 | `https://b-code.liadm.com/a-01bi.min.js` |
-| flashtalking.com | Mediaocean | 45 | `https://servedby.flashtalking.com/imp/8/339843;11385968;201;js;PeopleInc;PeopleD` |
-| openx.net | OpenX | 42 | `https://rtb.openx.net/esp` |
-| casalemedia.com | Index Exchange | 41 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| *…60 more* | | | |
+Of these trackers, 42 received a user ID, 11 set a long-lived cookie, 2 received the page URL, 10 only loaded (of 65). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 105 | user ID (`partnerUID`, `piggybackCookie`); 29 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_148`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| liadm.com | LiveIntent | 55 | user ID (`bidder_uuid`); 5 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-01bi.min.js` |
+| flashtalking.com | Mediaocean | 45 | long-lived cookie (`flashtalkingad1`); page URL | `https://servedby.flashtalking.com/imp/8/339843;11385968;201;js;PeopleInc;PeopleD` |
+| openx.net | OpenX | 42 | user ID (`ttd_puid`, `nuid`); 1 ID-sync requests; long-lived cookie (`i`); page URL | `https://rtb.openx.net/esp` |
+| casalemedia.com | Index Exchange | 41 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| *…60 more* | | | | |
 
 ## How this was checked
 

@@ -124,13 +124,13 @@ def test_flags_are_appended_without_touching_annotations(tmp_path):
     path = tmp_path / "flags.csv"
     assert mod.append_flags(path, mod.flag_rows(result)) == 1
 
-    rows = list(csv.DictReader(open(path, encoding="utf-8")))
-    rows[0]["annotator_a"] = "correct"
-    with open(path, "w", newline="", encoding="utf-8") as f:
+    rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
+    rows[0]["check"] = "correct"
+    with open(path, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=mod.FLAG_COLUMNS)
         w.writeheader()
         w.writerows(rows)
 
     assert mod.append_flags(path, mod.flag_rows(result)) == 0
-    rows = list(csv.DictReader(open(path, encoding="utf-8")))
-    assert len(rows) == 1 and rows[0]["annotator_a"] == "correct"
+    rows = list(csv.DictReader(open(path, encoding="utf-8-sig")))
+    assert len(rows) == 1 and rows[0]["check"] == "correct"

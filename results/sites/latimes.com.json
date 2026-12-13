@@ -3,7 +3,7 @@
   "url": "https://www.latimes.com",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:50:20+00:00",
+  "generated_at": "2026-12-13T10:51:56+00:00",
   "policy_url": "https://www.latimes.com/privacy-policy",
   "crawl": {
     "started_at": "2026-12-12T04:19:04+00:00",
@@ -52,7 +52,12 @@
           "https://ca-times.brightspotcdn.com/resource/0000016e-6bb5-d505-abef-fbb7e4420000/styleguide/Core.min.458508da42bde1f912074a50559ff1d5.gz.js",
           "https://ca-times.brightspotcdn.com/dims4/default/21db9e0/2147483647/strip/true/crop/4227x2818+82+0/resize/840x560!/format/webp/quality/75/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "californiatimes.com",
@@ -82,7 +87,12 @@
           "https://activate.platform.californiatimes.com/caltimes/latimes/serverComponent.php",
           "https://activate.platform.californiatimes.com/privacy/v1/b/b.rnc"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
       },
       {
         "domain": "confiant-integrations.net",
@@ -109,7 +119,12 @@
           "https://cdn.confiant-integrations.net/GfBGK_P3Adzw1hvTTkQjebew6Z4/gpt_and_prebid/config.js",
           "https://cdn.confiant-integrations.net/gptprebidnative/202611121858/wrap.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "speedcurve.com",
@@ -135,7 +150,12 @@
         "example_urls": [
           "https://cdn.speedcurve.com/js/lux.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "same_owner": [],
@@ -2775,5 +2795,5 @@
       }
     }
   },
-  "seconds": 0.9
+  "seconds": 1.3
 }

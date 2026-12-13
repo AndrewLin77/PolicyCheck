@@ -24,14 +24,16 @@ The policy denies sharing for analytics (1 definite denial), but 35 analytics tr
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| flashtalking.com | Mediaocean | 69 | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.` |
-| deepintent.com | DeepIntent | 22 | `https://cdn.deepintent.com/adchoices/di-adchoices_white.png` |
-| pubmatic.com | PubMatic | 20 | `https://hbopenbid.pubmatic.com/translator` |
-| liadm.com | LiveIntent | 16 | `https://idx.liadm.com/idex/unknown/any` |
-| googletagmanager.com | Google | 13 | `https://www.googletagmanager.com/gtag/js` |
-| *…30 more* | | | |
+Of these trackers, 18 received a user ID, 11 set a long-lived cookie, 1 received the page URL, 5 only loaded (of 35). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| flashtalking.com | Mediaocean | 69 | long-lived cookie (`flashtalkingad1`) | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.` |
+| deepintent.com | DeepIntent | 22 | 13 ID-sync requests; long-lived cookie (`CDIUSER`, `CDIPARTNERS`); page URL | `https://cdn.deepintent.com/adchoices/di-adchoices_white.png` |
+| pubmatic.com | PubMatic | 20 | user ID (`piggybackCookie`, `google_gid`); 2 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `chkChromeAb67Sec`) | `https://hbopenbid.pubmatic.com/translator` |
+| liadm.com | LiveIntent | 16 | user ID (`bidder_uuid`); long-lived cookie (`lidid`, `_li_ss`); page URL | `https://idx.liadm.com/idex/unknown/any` |
+| googletagmanager.com | Google | 13 | loaded only | `https://www.googletagmanager.com/gtag/js` |
+| *…30 more* | | | | |
 
 ## Advertising: Likely contradiction
 
@@ -52,14 +54,16 @@ While the policy denies sharing data for advertising, it does so with some excep
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| adthrive.com | AdThrive | 99 | `https://ads.adthrive.com/sites/5c62da580a04d93936608c49/ads.min.js` |
-| googlesyndication.com | Google | 83 | `https://pagead2.googlesyndication.com/pagead/ping` |
-| doubleclick.net | Google | 71 | `https://stats.g.doubleclick.net/g/collect` |
-| flashtalking.com | Mediaocean | 69 | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.` |
-| doubleverify.com | DoubleVerify | 39 | `https://cdn.doubleverify.com/dvtp_src.js` |
-| *…53 more* | | | |
+Of these trackers, 35 received a user ID, 14 set a long-lived cookie, 2 received the page URL, 7 only loaded (of 58). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| adthrive.com | AdThrive | 99 | user ID (`uid`); 4 ID-sync requests; long-lived cookie (`adthrive_rnf`, `uids`); page URL | `https://ads.adthrive.com/sites/5c62da580a04d93936608c49/ads.min.js` |
+| googlesyndication.com | Google | 83 | loaded only | `https://pagead2.googlesyndication.com/pagead/ping` |
+| doubleclick.net | Google | 71 | user ID (`ppid`, `google_hm`); 25 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://stats.g.doubleclick.net/g/collect` |
+| flashtalking.com | Mediaocean | 69 | long-lived cookie (`flashtalkingad1`) | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/11290546-ftInsert.` |
+| doubleverify.com | DoubleVerify | 39 | user ID (`uid`, `dvp_tuid`); page URL | `https://cdn.doubleverify.com/dvtp_src.js` |
+| *…53 more* | | | | |
 
 ## How this was checked
 

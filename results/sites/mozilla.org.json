@@ -5,7 +5,7 @@
   "warnings": [
     "policy text has only 7 paragraphs: check that the saved page is the full policy"
   ],
-  "generated_at": "2026-12-12T04:49:50+00:00",
+  "generated_at": "2026-12-13T10:49:47+00:00",
   "policy_url": "https://www.mozilla.org/en-US/privacy/websites/",
   "crawl": {
     "started_at": "2026-12-12T02:59:56+00:00",
@@ -59,7 +59,12 @@
           "https://www.googletagmanager.com/gtm.js",
           "https://www.googletagmanager.com/gtag/js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "stripe.com",
@@ -93,7 +98,14 @@
         ],
         "cookies": [
           "m"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "m"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "stripe.network",
@@ -122,7 +134,12 @@
           "https://m.stripe.network/inner.html",
           "https://m.stripe.network/out-4.5.45.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "google-analytics.com",
@@ -153,7 +170,12 @@
         "example_urls": [
           "https://www.google-analytics.com/g/collect"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "same_owner": [
@@ -189,7 +211,12 @@
           "https://www.firefox.com/en-US/blog/come-back-to-firefox/",
           "https://www.firefox.com/media/css/flare.14d3fb97181b.css"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "unclassified": {},
@@ -759,7 +786,12 @@
             "https://www.googletagmanager.com/gtag/js"
           ],
           "cookies": [],
-          "prevalence": 0.548
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "google-analytics.com",
@@ -778,11 +810,22 @@
             "https://www.google-analytics.com/g/collect"
           ],
           "cookies": [],
-          "prevalence": 0.293
+          "prevalence": 0.293,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         }
       ],
       "n_trackers": 2,
-      "n_requests": 6
+      "n_requests": 6,
+      "evidence": {
+        "identifier": 0,
+        "persistent_cookie": 0,
+        "page_url": 0,
+        "loaded": 2
+      }
     },
     {
       "purpose": "analytics",
@@ -855,7 +898,12 @@
             "https://www.googletagmanager.com/gtag/js"
           ],
           "cookies": [],
-          "prevalence": 0.548
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "google-analytics.com",
@@ -874,11 +922,22 @@
             "https://www.google-analytics.com/g/collect"
           ],
           "cookies": [],
-          "prevalence": 0.293
+          "prevalence": 0.293,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         }
       ],
       "n_trackers": 2,
-      "n_requests": 6
+      "n_requests": 6,
+      "evidence": {
+        "identifier": 0,
+        "persistent_cookie": 0,
+        "page_url": 0,
+        "loaded": 2
+      }
     }
   ],
   "counts": {
@@ -918,5 +977,5 @@
       }
     }
   },
-  "seconds": 0.2
+  "seconds": 0.1
 }

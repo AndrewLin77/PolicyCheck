@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://pmc.com/privacy-policy) · 4 page
 
 ## Summary
 
-Variety.com's privacy policy is vague about analytics, making it unverifiable. The site loads numerous trackers from companies like Cloudflare and PubMatic, which suggests they are likely collecting data for analytics purposes.
+Variety.com's privacy policy is vague about analytics, making it unverifiable. The site loads numerous trackers from companies like Cloudflare and PubMatic, which suggests they are likely collecting data for analytics purposes despite the lack of clear statements in the policy.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Variety.com's privacy policy is vague about analytics, making it unverifiable. T
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The policy states that the information collected depends on specific services used and how you interact with the site. However, it does not provide clear details about analytics tracking. The site loads 82 trackers from various companies such as Cloudflare, PubMatic, and Piano Software, which indicates extensive data collection for analytics purposes. Since the policy is vague, this makes the analytics sharing unverifiable.
+The privacy policy at Variety.com mentions that information may be collected and used for unspecified services. However, it does not provide specific details or guarantees about data collection for analytics purposes. The site loads many trackers from companies like Cloudflare and PubMatic, indicating extensive tracking activity, which makes the policy's vague statements unverifiable.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy states that the information collected depends on specific services us
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| cloudflare.com | Cloudflare | 330 | `https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js` |
-| pubmatic.com | PubMatic | 304 | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
-| tinypass.com | Piano Software | 220 | `https://cdn.tinypass.com/api/tinypass.min.js` |
-| 33across.com | 33Across | 112 | `https://lexicon.33across.com/v1/envelope` |
-| 1rx.io | RhythmOne | 108 | `https://sync.1rx.io/usersync2/rmpssp` |
-| *…77 more* | | | |
+Of these trackers, 48 received a user ID, 15 set a long-lived cookie, 3 received the page URL, 16 only loaded (of 82). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| cloudflare.com | Cloudflare | 330 | loaded only | `https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js` |
+| pubmatic.com | PubMatic | 304 | user ID (`piggybackCookie`, `google_gid`); 117 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
+| tinypass.com | Piano Software | 220 | page URL | `https://cdn.tinypass.com/api/tinypass.min.js` |
+| 33across.com | 33Across | 112 | user ID (`external_user_id`, `uid`); 24 ID-sync requests; long-lived cookie (`33x_ps`) | `https://lexicon.33across.com/v1/envelope` |
+| 1rx.io | RhythmOne | 108 | user ID (`google_gid`); 108 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| *…77 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy mentions that information may be shared with third parties for services like subscription fulfillment, order processing, and marketing. It also states that information about your interests can be disclosed to other marketers. The site loads 132 trackers from companies such as Magnite, PubMatic, Google, and Smartadserver, which aligns with the policy's disclosure of sharing data for advertising purposes.
+The policy states that Variety.com may share information with third parties for various services, including advertising. The site indeed loads numerous trackers from companies like Magnite and Google, consistent with this purpose. This matches the observed trackers, leading to a consistent verdict.
 
 **What the policy says**
 
@@ -74,14 +76,16 @@ The policy mentions that information may be shared with third parties for servic
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| rubiconproject.com | Magnite | 457 | `https://prebid-server.rubiconproject.com/cookie_sync` |
-| pubmatic.com | PubMatic | 304 | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
-| tinypass.com | Piano Software | 220 | `https://cdn.tinypass.com/api/tinypass.min.js` |
-| doubleclick.net | Google | 219 | `https://stats.g.doubleclick.net/g/collect` |
-| smartadserver.com | Smartadserver | 142 | `https://ssbsync-us.smartadserver.com/api/sync` |
-| *…127 more* | | | |
+Of these trackers, 92 received a user ID, 21 set a long-lived cookie, 5 received the page URL, 14 only loaded (of 132). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| rubiconproject.com | Magnite | 457 | user ID (`uid`, `google_gid`); 307 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://prebid-server.rubiconproject.com/cookie_sync` |
+| pubmatic.com | PubMatic | 304 | user ID (`piggybackCookie`, `google_gid`); 117 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
+| tinypass.com | Piano Software | 220 | page URL | `https://cdn.tinypass.com/api/tinypass.min.js` |
+| doubleclick.net | Google | 219 | user ID (`google_hm`, `ppid`); 160 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://stats.g.doubleclick.net/g/collect` |
+| smartadserver.com | Smartadserver | 142 | user ID (`partneruserid`, `google_gid`); 68 ID-sync requests; long-lived cookie (`pid`, `TestIfCookieP`) | `https://ssbsync-us.smartadserver.com/api/sync` |
+| *…127 more* | | | | |
 
 ## How this was checked
 

@@ -15,7 +15,7 @@ Minimalist Baker's privacy policy mentions sharing data with third parties for a
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The policy states that data is shared with AdThrive, Google, and other partners for analytics purposes. However, it only provides vague information about these sharing practices, making it impossible to verify which specific trackers are being used. The site loads 49 different trackers from companies like Mediaocean, PubMatic, and OpenX, indicating that the actual tracking activities exceed what is disclosed in the policy.
+The policy states that data is shared with AdThrive, Google, and other partners for analytics. However, it only provides vague information about these sharing practices, making it impossible to verify which specific trackers are being used. The site loads 49 different trackers from companies like Mediaocean, PubMatic, and OpenX, indicating that the actual tracking activities exceed what is disclosed in the policy.
 
 **What the policy says**
 
@@ -33,14 +33,16 @@ The policy states that data is shared with AdThrive, Google, and other partners 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| flashtalking.com | Mediaocean | 72 | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.` |
-| pubmatic.com | PubMatic | 58 | `https://hbopenbid.pubmatic.com/translator` |
-| openx.net | OpenX | 34 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| casalemedia.com | Index Exchange | 32 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| contextweb.com | Pulsepoint | 27 | `https://bh.contextweb.com/bh/rtset` |
-| *…44 more* | | | |
+Of these trackers, 32 received a user ID, 13 set a long-lived cookie, 4 only loaded (of 49). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| flashtalking.com | Mediaocean | 72 | long-lived cookie (`flashtalkingad1`, `_D9J`) | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.` |
+| pubmatic.com | PubMatic | 58 | user ID (`piggybackCookie`, `google_gid`); 12 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| openx.net | OpenX | 34 | user ID (`ttd_puid`); 3 ID-sync requests; long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| casalemedia.com | Index Exchange | 32 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| contextweb.com | Pulsepoint | 27 | user ID (`google_gid`); long-lived cookie (`V`, `VP`); page URL | `https://bh.contextweb.com/bh/rtset` |
+| *…44 more* | | | | |
 
 ## Advertising: Consistent
 
@@ -64,14 +66,16 @@ The policy clearly states that data is shared for advertising purposes with AdTh
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 121 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| adthrive.com | AdThrive | 116 | `https://ads.adthrive.com/sites/5316a872208f222c05b9a55c/ads.min.js` |
-| googlesyndication.com | Google | 109 | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
-| flashtalking.com | Mediaocean | 72 | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.` |
-| rubiconproject.com | Magnite | 69 | `https://pixel.rubiconproject.com/token` |
-| *…77 more* | | | |
+Of these trackers, 55 received a user ID, 20 set a long-lived cookie, 1 received the page URL, 6 only loaded (of 82). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 121 | user ID (`google_hm`, `ppid`); 66 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| adthrive.com | AdThrive | 116 | user ID (`uid`); 7 ID-sync requests; long-lived cookie (`adthrive_rnf`, `adt_i`); page URL | `https://ads.adthrive.com/sites/5316a872208f222c05b9a55c/ads.min.js` |
+| googlesyndication.com | Google | 109 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
+| flashtalking.com | Mediaocean | 72 | long-lived cookie (`flashtalkingad1`, `_D9J`) | `https://cdn.flashtalking.com/armada/tags/placement-ft-inserts/10603072-ftInsert.` |
+| rubiconproject.com | Magnite | 69 | user ID (`google_gid`); 26 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://pixel.rubiconproject.com/token` |
+| *…77 more* | | | | |
 
 ## How this was checked
 

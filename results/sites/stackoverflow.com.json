@@ -3,10 +3,10 @@
   "url": "https://stackoverflow.com",
   "status": "blocked",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:07+00:00",
+  "generated_at": "2026-12-13T10:47:40+00:00",
   "policy_url": "https://stackoverflow.com/legal/privacy-policy",
   "crawl": {
-    "started_at": "2026-12-12T04:49:07+00:00",
+    "started_at": "2026-12-13T10:47:40+00:00",
     "final_url": "https://stackoverflow.com/questions",
     "pages_visited": [
       "https://stackoverflow.com/questions",
@@ -14,12 +14,12 @@
       "https://stackoverflow.com/tour",
       "https://stackoverflow.com/ai-assist"
     ],
-    "n_requests_total": 450,
-    "n_third_party_requests": 295,
-    "n_cookies": 88,
+    "n_requests_total": 439,
+    "n_third_party_requests": 280,
+    "n_cookies": 99,
     "errors": [
       "BLOCKED: homepage returned HTTP 403 or a bot-protection challenge; observations are not the real site"
     ]
   },
-  "seconds": 22.1
+  "seconds": 23.0
 }

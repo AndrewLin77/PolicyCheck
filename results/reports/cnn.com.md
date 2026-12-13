@@ -38,12 +38,14 @@ CNN's privacy policy explicitly mentions working with advertising partners like 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| google.com | Google | 15 | `https://accounts.google.com/gsi/client` |
-| googlesyndication.com | Google | 5 | `https://pagead2.googlesyndication.com/getconfig/sodar` |
-| optimizely.com | Optimizely | 4 | `https://cdn.optimizely.com/public/125375509/s/landingprod.js` |
-| doubleclick.net | Google | 1 | `https://pubads.g.doubleclick.net/adsid/integrator.json` |
+Of these trackers, 1 received a user ID, 3 only loaded (of 4). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| google.com | Google | 15 | user ID (`client_id`) | `https://accounts.google.com/gsi/client` |
+| googlesyndication.com | Google | 5 | loaded only | `https://pagead2.googlesyndication.com/getconfig/sodar` |
+| optimizely.com | Optimizely | 4 | loaded only | `https://cdn.optimizely.com/public/125375509/s/landingprod.js` |
+| doubleclick.net | Google | 1 | loaded only | `https://pubads.g.doubleclick.net/adsid/integrator.json` |
 
 ## Analytics: Consistent
 
@@ -64,9 +66,11 @@ The policy states that CNN uses third-party services like Google Analytics and N
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| optimizely.com | Optimizely | 4 | `https://cdn.optimizely.com/public/125375509/s/landingprod.js` |
+Of these trackers, 1 only loaded (of 1). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| optimizely.com | Optimizely | 4 | loaded only | `https://cdn.optimizely.com/public/125375509/s/landingprod.js` |
 
 ## How this was checked
 

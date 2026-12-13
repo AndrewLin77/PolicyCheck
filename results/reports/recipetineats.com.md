@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.recipetineats.com/nagi-recipe
 
 ## Summary
 
-Recipetineats.com has an undisclosed analytics tracking issue. The site loads numerous trackers from companies like PubMatic, OpenX, and LiveIntent for analytics purposes, but the privacy policy does not mention any sharing related to analytics.
+Recipetineats.com has an undisclosed analytics tracking issue. The site loads numerous trackers from companies like PubMatic, OpenX, and LiveIntent for analytics purposes, but the privacy policy does not mention any such data collection.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,24 +15,26 @@ Recipetineats.com has an undisclosed analytics tracking issue. The site loads nu
 
 *Undisclosed: the site loads trackers for this purpose, but the policy says nothing about it.*
 
-The website's privacy policy does not disclose any information about tracking for analytics. However, it loads 51 trackers from companies such as PubMatic, OpenX, and LiveIntent, which are commonly used for analytics. This mismatch leads to the 'undisclosed' verdict.
+The website's privacy policy does not disclose any information about tracking visitors for analytics. However, it loads 51 trackers from companies like PubMatic and OpenX, which suggests they are collecting data on user behavior without clear disclosure.
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 68 | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
-| openx.net | OpenX | 18 | `https://us-u.openx.net/w/1.0/cm` |
-| liadm.com | LiveIntent | 16 | `https://idx.liadm.com/idex/unknown/any` |
-| 33across.com | 33Across | 15 | `https://lexicon.33across.com/v1/envelope` |
-| tapad.com | Tapad | 15 | `https://pixel.tapad.com/idsync/ex/receive` |
-| *…46 more* | | | |
+Of these trackers, 28 received a user ID, 15 set a long-lived cookie, 1 received the page URL, 7 only loaded (of 51). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 68 | user ID (`piggybackCookie`, `google_gid`); 26 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
+| openx.net | OpenX | 18 | user ID (`ttd_puid`); 2 ID-sync requests; long-lived cookie (`i`) | `https://us-u.openx.net/w/1.0/cm` |
+| liadm.com | LiveIntent | 16 | user ID (`bidder_uuid`); long-lived cookie (`lidid`, `_li_ss`); page URL | `https://idx.liadm.com/idex/unknown/any` |
+| 33across.com | 33Across | 15 | user ID (`external_user_id`); 5 ID-sync requests; long-lived cookie (`33x_ps`) | `https://lexicon.33across.com/v1/envelope` |
+| tapad.com | Tapad | 15 | user ID (`partner_device_id`, `ttd_puid`); 13 ID-sync requests; long-lived cookie (`TapAd_TS`, `TapAd_DID`); page URL | `https://pixel.tapad.com/idsync/ex/receive` |
+| *…46 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The privacy policy states that third-party companies can serve ads and collect anonymous information, which aligns with the presence of 79 trackers from companies like Google, Integral Ad Science, and AdThrive. This matches the observed trackers, leading to a 'consistent' verdict.
+The policy states that third-party companies can serve ads and collect anonymous information for advertising. This is consistent with the 79 trackers from companies like Google and Integral Ad Science being loaded on the site, indicating that the site does share data for advertising purposes as stated.
 
 **What the policy says**
 
@@ -41,14 +43,16 @@ The privacy policy states that third-party companies can serve ads and collect a
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| adsafeprotected.com | Integral Ad Science | 135 | `https://unified.adsafeprotected.com/v2/2752737/93888651` |
-| doubleclick.net | Google | 132 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 105 | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
-| adthrive.com | AdThrive | 83 | `https://ads.adthrive.com/sites/55cb7e3b4bc841bd0c4ea577/ads.min.js` |
-| pubmatic.com | PubMatic | 68 | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
-| *…74 more* | | | |
+Of these trackers, 46 received a user ID, 22 set a long-lived cookie, 2 received the page URL, 9 only loaded (of 79). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| adsafeprotected.com | Integral Ad Science | 135 | page URL | `https://unified.adsafeprotected.com/v2/2752737/93888651` |
+| doubleclick.net | Google | 132 | user ID (`google_hm`, `ppid`); 75 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 105 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
+| adthrive.com | AdThrive | 83 | user ID (`uid`); 4 ID-sync requests; long-lived cookie (`adthrive_rnf`, `adt_i`); page URL | `https://ads.adthrive.com/sites/55cb7e3b4bc841bd0c4ea577/ads.min.js` |
+| pubmatic.com | PubMatic | 68 | user ID (`piggybackCookie`, `google_gid`); 26 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image6.pubmatic.com/AdServer/UCookieSetPug` |
+| *…74 more* | | | | |
 
 ## How this was checked
 

@@ -1,24 +1,2513 @@
 {
   "site": "etsy.com",
   "url": "https://www.etsy.com",
-  "status": "blocked",
+  "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:43+00:00",
-  "policy_url": null,
+  "generated_at": "2026-12-13T10:49:06+00:00",
+  "policy_url": "https://www.etsy.com/legal/privacy/",
   "crawl": {
-    "started_at": "2026-12-12T04:49:43+00:00",
+    "started_at": "2026-12-13T10:49:06+00:00",
     "final_url": "https://www.etsy.com/",
     "pages_visited": [
-      "https://www.etsy.com/"
+      "https://www.etsy.com/",
+      "https://www.etsy.com/c/accessories?ref=catnav-1",
+      "https://www.etsy.com/featured/hub/gifts?ref=gift_global_nav",
+      "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
     ],
-    "n_requests_total": 7,
-    "n_third_party_requests": 6,
-    "n_cookies": 2,
-    "errors": [
-      "BLOCKED: homepage returned HTTP 403 or a bot-protection challenge; observations are not the real site",
-      "only 0 internal links found",
-      "no privacy policy link found"
+    "n_requests_total": 451,
+    "n_third_party_requests": 282,
+    "n_cookies": 52,
+    "errors": []
+  },
+  "trackers": {
+    "site": "etsy.com",
+    "site_owner": "Etsy",
+    "trackers": [
+      {
+        "domain": "google.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "CDN",
+          "Online Payment"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.419,
+        "fingerprinting": 3,
+        "n_requests": 21,
+        "hosts": [
+          "accounts.google.com",
+          "www.google.com",
+          "google.com",
+          "analytics.google.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "stylesheet",
+          "xhr",
+          "other",
+          "image"
+        ],
+        "example_urls": [
+          "https://accounts.google.com/gsi/client",
+          "https://www.google.com/ccm/collect",
+          "https://accounts.google.com/gsi/style"
+        ],
+        "cookies": [],
+        "id_params": [
+          "auid",
+          "client_id"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "bing.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Embedded Content"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.135,
+        "fingerprinting": 2,
+        "n_requests": 15,
+        "hosts": [
+          "bat.bing.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "image",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://bat.bing.com/bat.js",
+          "https://bat.bing.com/p/action/4020083.js",
+          "https://bat.bing.com/p/insights/t/4020083"
+        ],
+        "cookies": [
+          "MR",
+          "MUID"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "MUID"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "adsrvr.org",
+        "owner": "The Trade Desk",
+        "owner_id": "The Trade Desk Inc",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.133,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "js.adsrvr.org",
+          "insight.adsrvr.org",
+          "match.adsrvr.org"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://js.adsrvr.org/up_loader.1.1.0.js",
+          "https://insight.adsrvr.org/track/cei",
+          "https://match.adsrvr.org/track/cei"
+        ],
+        "cookies": [
+          "TDID",
+          "TDCPM"
+        ],
+        "id_params": [
+          "ttd_tdid",
+          "google_gid"
+        ],
+        "n_sync_requests": 6,
+        "persistent_cookies": [
+          "TDID",
+          "TDCPM"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "applovin.com",
+        "owner": "AppLovin",
+        "owner_id": "AppLovin Corporation",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0123,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "res4.applovin.com",
+          "b.applovin.com",
+          "re.applovin.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/c/accessories?ref=catnav-1",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "fetch",
+          "ping",
+          "image"
+        ],
+        "example_urls": [
+          "https://res4.applovin.com/p/l/loader.iife.js",
+          "https://res4.applovin.com/p/104/b/bs.c9e1074f5b3f9fc8ea15d152add07294-1.iife.js",
+          "https://res4.applovin.com/p/104/hs/hs.iife.js"
+        ],
+        "cookies": [
+          "axcrt"
+        ],
+        "id_params": [
+          "google_gid"
+        ],
+        "n_sync_requests": 1,
+        "persistent_cookies": [
+          "axcrt"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "captcha-delivery.com",
+        "owner": "DataDome",
+        "owner_id": "DataDome",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00495,
+        "fingerprinting": 3,
+        "n_requests": 14,
+        "hosts": [
+          "ct.captcha-delivery.com",
+          "geo.captcha-delivery.com",
+          "static.captcha-delivery.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/c/accessories?ref=catnav-1",
+          "https://www.etsy.com/featured/hub/gifts?ref=gift_global_nav"
+        ],
+        "resource_types": [
+          "script",
+          "document",
+          "stylesheet",
+          "image",
+          "font"
+        ],
+        "example_urls": [
+          "https://ct.captcha-delivery.com/c.js",
+          "https://geo.captcha-delivery.com/captcha/",
+          "https://ct.captcha-delivery.com/7c441e2595c63d37.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "pinterest.com",
+        "owner": "Pinterest",
+        "owner_id": "Pinterest, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Social - Share"
+        ],
+        "purposes": [],
+        "prevalence": 0.0529,
+        "fingerprinting": 1,
+        "n_requests": 14,
+        "hosts": [
+          "ct.pinterest.com",
+          "a6.pinterest.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "xhr",
+          "fetch",
+          "script",
+          "document"
+        ],
+        "example_urls": [
+          "https://ct.pinterest.com/user/",
+          "https://ct.pinterest.com/v3/",
+          "https://ct.pinterest.com/static/ct/token_create.js"
+        ],
+        "cookies": [
+          "_pinterest_ct_ua"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_pinterest_ct_ua"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "tiktok.com",
+        "owner": "ByteDance",
+        "owner_id": "ByteDance Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0594,
+        "fingerprinting": 1,
+        "n_requests": 10,
+        "hosts": [
+          "analytics.tiktok.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "ping"
+        ],
+        "example_urls": [
+          "https://analytics.tiktok.com/i18n/pixel/events.js",
+          "https://analytics.tiktok.com/i18n/pixel/static/main.MWMwZGVhOGMzMQ.js",
+          "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js"
+        ],
+        "cookies": [
+          "_ttp"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_ttp"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "doubleclick.net",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.415,
+        "fingerprinting": 3,
+        "n_requests": 8,
+        "hosts": [
+          "ad.doubleclick.net",
+          "stats.g.doubleclick.net",
+          "googleads.g.doubleclick.net",
+          "cm.g.doubleclick.net"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "fetch",
+          "ping",
+          "script",
+          "image",
+          "document"
+        ],
+        "example_urls": [
+          "https://ad.doubleclick.net/ccm/s/collect",
+          "https://stats.g.doubleclick.net/g/collect",
+          "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/658194373/"
+        ],
+        "cookies": [
+          "IDE"
+        ],
+        "id_params": [
+          "auid",
+          "google_hm",
+          "ttd_tdid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "IDE"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "googletagmanager.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Tag Manager",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.548,
+        "fingerprinting": 2,
+        "n_requests": 8,
+        "hosts": [
+          "www.googletagmanager.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://www.googletagmanager.com/gtm.js",
+          "https://www.googletagmanager.com/gtag/destination",
+          "https://www.googletagmanager.com/gtag/js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "qualtrics.com",
+        "owner": "Silver Lake",
+        "owner_id": "Silver Lake Technology Management, L.L.C.",
+        "categories": [
+          "Analytics",
+          "Audience Measurement",
+          "Embedded Content",
+          "Session Replay",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "analytics"
+        ],
+        "prevalence": 0.00878,
+        "fingerprinting": 2,
+        "n_requests": 6,
+        "hosts": [
+          "zn9qqgp5dwqp1x5zv-etsy.siteintercept.qualtrics.com",
+          "siteintercept.qualtrics.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "xhr"
+        ],
+        "example_urls": [
+          "https://zn9qqgp5dwqp1x5zv-etsy.siteintercept.qualtrics.com/WRSiteInterceptEngine/",
+          "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js",
+          "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php"
+        ],
+        "cookies": [
+          "__cf_bm",
+          "_cfuvid"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "page_url"
+      },
+      {
+        "domain": "facebook.com",
+        "owner": "Facebook",
+        "owner_id": "Facebook, Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Fraud",
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Federated Login",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.166,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.facebook.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://www.facebook.com/tr"
+        ],
+        "cookies": [
+          "fr"
+        ],
+        "id_params": [
+          "fbp"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "fr"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "googleadservices.com",
+        "owner": "Google",
+        "owner_id": "Google LLC",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0607,
+        "fingerprinting": 1,
+        "n_requests": 4,
+        "hosts": [
+          "www.googleadservices.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "fetch"
+        ],
+        "example_urls": [
+          "https://www.googleadservices.com/pagead/conversion/658194373/",
+          "https://www.googleadservices.com/ccm/conversion/658194373/"
+        ],
+        "cookies": [],
+        "id_params": [
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": true,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "pinimg.com",
+        "owner": "Pinterest",
+        "owner_id": "Pinterest, Inc.",
+        "categories": [
+          "CDN",
+          "Embedded Content",
+          "Social - Share"
+        ],
+        "purposes": [],
+        "prevalence": 0.0275,
+        "fingerprinting": 2,
+        "n_requests": 4,
+        "hosts": [
+          "s.pinimg.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.pinimg.com/ct/core.js",
+          "https://s.pinimg.com/ct/lib/main.b8630089.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "adnxs.com",
+        "owner": "Microsoft",
+        "owner_id": "Microsoft Corporation",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.125,
+        "fingerprinting": 1,
+        "n_requests": 3,
+        "hosts": [
+          "ib.adnxs.com",
+          "secure.adnxs.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://ib.adnxs.com/getuid",
+          "https://ib.adnxs.com/bounce",
+          "https://secure.adnxs.com/getuid"
+        ],
+        "cookies": [
+          "XANDR_PANID",
+          "uuid2"
+        ],
+        "id_params": [
+          "ttd_tdid"
+        ],
+        "n_sync_requests": 2,
+        "persistent_cookies": [
+          "XANDR_PANID",
+          "uuid2"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "tapad.com",
+        "owner": "Tapad",
+        "owner_id": "Tapad, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0854,
+        "fingerprinting": 0,
+        "n_requests": 3,
+        "hosts": [
+          "pixel.tapad.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.tapad.com/idsync/ex/receive",
+          "https://pixel.tapad.com/idsync/ex/receive/check"
+        ],
+        "cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ],
+        "id_params": [
+          "partner_device_id"
+        ],
+        "n_sync_requests": 3,
+        "persistent_cookies": [
+          "TapAd_TS",
+          "TapAd_DID",
+          "TapAd_3WAY_SYNCS"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "transcend-cdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [
+          "CDN"
+        ],
+        "purposes": [],
+        "prevalence": 0.00447,
+        "fingerprinting": 2,
+        "n_requests": 3,
+        "hosts": [
+          "transcend-cdn.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script",
+          "other"
+        ],
+        "example_urls": [
+          "https://transcend-cdn.com/cm/ac71e058-41b7-4026-b482-3d9b8e31a6d0/airgap.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "axon.ai",
+        "owner": "Axon Enterprise",
+        "owner_id": "Axon Enterprise, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.00502,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "s.axon.ai"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://s.axon.ai/pixel.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "btncdn.com",
+        "owner": null,
+        "owner_id": null,
+        "categories": [],
+        "purposes": [],
+        "prevalence": 5.49e-05,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "web.btncdn.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "script"
+        ],
+        "example_urls": [
+          "https://web.btncdn.com/v1/button.js"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      },
+      {
+        "domain": "casalemedia.com",
+        "owner": "Index Exchange",
+        "owner_id": "Index Exchange, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0976,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "dsum-sec.casalemedia.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://dsum-sec.casalemedia.com/rum"
+        ],
+        "cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ],
+        "id_params": [
+          "external_user_id"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "CMID",
+          "CMPS",
+          "CMPRO"
+        ],
+        "sends_page_url": false,
+        "evidence": "identifier"
+      },
+      {
+        "domain": "demdex.net",
+        "owner": "Adobe",
+        "owner_id": "Adobe Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0689,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "dpm.demdex.net"
+        ],
+        "pages": [
+          "https://www.etsy.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://dpm.demdex.net/ibs:dpid=903&dpuuid=34993344-6ac0-45ed-aa83-2e7be0920798&gdpr=0&gdpr_consent=&redir=https%3A%2F%2Fmatch.adsrvr.org%2Ftrack%2Fcmf%2Fgeneric%3Fttd_pid%3Daam",
+          "https://dpm.demdex.net/demconf.jpg"
+        ],
+        "cookies": [
+          "demdex",
+          "dpm"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "demdex"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "ispot.tv",
+        "owner": "iSpot.tv",
+        "owner_id": "iSpot.tv",
+        "categories": [
+          "Advertising",
+          "Analytics",
+          "Audience Measurement"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.00257,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "pt.ispot.tv"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://pt.ispot.tv/v2/TC-3512-1.gif"
+        ],
+        "cookies": [
+          "pt"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "pt"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "reddit.com",
+        "owner": "Reddit",
+        "owner_id": "Reddit Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising",
+          "Analytics",
+          "Audience Measurement",
+          "Badge",
+          "Embedded Content",
+          "Social - Comment",
+          "Social - Share",
+          "Social Network",
+          "Third-Party Analytics Marketing"
+        ],
+        "purposes": [
+          "advertising",
+          "analytics"
+        ],
+        "prevalence": 0.0329,
+        "fingerprinting": 0,
+        "n_requests": 2,
+        "hosts": [
+          "alb.reddit.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://alb.reddit.com/rp.gif"
+        ],
+        "cookies": [
+          "rbu"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "rbu"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "snapchat.com",
+        "owner": "Snap",
+        "owner_id": "Snap Inc.",
+        "categories": [
+          "Action Pixels",
+          "Ad Motivated Tracking",
+          "Social Network"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.0179,
+        "fingerprinting": 1,
+        "n_requests": 2,
+        "hosts": [
+          "tr.snapchat.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://tr.snapchat.com/p"
+        ],
+        "cookies": [
+          "sc_at"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "sc_at"
+        ],
+        "sends_page_url": true,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "trkn.us",
+        "owner": "Claritas",
+        "owner_id": "Claritas LLC",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0098,
+        "fingerprinting": 3,
+        "n_requests": 2,
+        "hosts": [
+          "trkn.us"
+        ],
+        "pages": [
+          "https://www.etsy.com/"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://trkn.us/pixel/conv/ppt=8398;g=homepage;gid=34719;ord=1797158883"
+        ],
+        "cookies": [
+          "barometric[cuid]"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "barometric[cuid]"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "rubiconproject.com",
+        "owner": "Magnite",
+        "owner_id": "Magnite, Inc.",
+        "categories": [
+          "Ad Motivated Tracking",
+          "Advertising"
+        ],
+        "purposes": [
+          "advertising"
+        ],
+        "prevalence": 0.108,
+        "fingerprinting": 1,
+        "n_requests": 1,
+        "hosts": [
+          "pixel.rubiconproject.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/"
+        ],
+        "resource_types": [
+          "document"
+        ],
+        "example_urls": [
+          "https://pixel.rubiconproject.com/tap.php"
+        ],
+        "cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit"
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "audit_p",
+          "khaos",
+          "khaos_p",
+          "audit"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
+      },
+      {
+        "domain": "tiktokw.us",
+        "owner": "ByteDance",
+        "owner_id": "ByteDance Ltd.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0499,
+        "fingerprinting": 0,
+        "n_requests": 1,
+        "hosts": [
+          "analytics-ipv6.tiktokw.us"
+        ],
+        "pages": [
+          "https://www.etsy.com/"
+        ],
+        "resource_types": [
+          "ping"
+        ],
+        "example_urls": [
+          "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      }
+    ],
+    "same_owner": [
+      {
+        "domain": "etsystatic.com",
+        "owner": "Etsy",
+        "owner_id": "Etsy, Inc.",
+        "categories": [],
+        "purposes": [],
+        "prevalence": 0.0,
+        "fingerprinting": 0,
+        "n_requests": 119,
+        "hosts": [
+          "i.etsystatic.com"
+        ],
+        "pages": [
+          "https://www.etsy.com/",
+          "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+        ],
+        "resource_types": [
+          "image"
+        ],
+        "example_urls": [
+          "https://i.etsystatic.com/ij/5c68c6/8999254258/ij_600x600.8999254258_2lvrykid.png",
+          "https://i.etsystatic.com/ij/768b49/9011123728/ij_600x600.9011123728_82f1i7g8.jpg",
+          "https://i.etsystatic.com/ij/fcbb07/8876279819/ij_600x600.8876279819_fywy8qqs.png"
+        ],
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
+      }
+    ],
+    "unclassified": {},
+    "radar_source": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "by_purpose": {
+      "advertising": [
+        "google.com",
+        "bing.com",
+        "adsrvr.org",
+        "doubleclick.net",
+        "googletagmanager.com",
+        "facebook.com",
+        "googleadservices.com",
+        "adnxs.com",
+        "tapad.com",
+        "casalemedia.com",
+        "demdex.net",
+        "ispot.tv",
+        "reddit.com",
+        "snapchat.com",
+        "rubiconproject.com"
+      ],
+      "analytics": [
+        "googletagmanager.com",
+        "qualtrics.com",
+        "facebook.com",
+        "tapad.com",
+        "casalemedia.com",
+        "demdex.net",
+        "ispot.tv",
+        "reddit.com"
+      ]
+    }
+  },
+  "policy": {
+    "path": "data\\policies\\etsy.com.html",
+    "n_paragraphs": 55,
+    "sharing_paragraphs": [
+      {
+        "idx": 14,
+        "text": "3. How We Share Your Information\nWe share your data with third parties where necessary to provide the Services, comply with our legal obligations, or for purposes set out in this Privacy Policy, including:"
+      },
+      {
+        "idx": 15,
+        "text": "Publicly Displayed Information: By using the Services, certain information about you will be publicly displayed on the Site and Apps, such as Buyer Public Profile Information and Seller Public Profile Information (as defined in Section 2). Buyers and Sellers can choose to make certain information and activities private through their account or Public Profile settings. We will also display other information connected with your use of the Services, including the date you joined, information relating to items you review (including the content of the reviews), photos or videos of items you purchased, your Favorites and Collections, followers, those you follow, comments you post in our community spaces, and information you decide to share via social networks. Your reviews of shops or items you’ve purchased may also be shared on other platforms and indexed by search engines, including Google."
+      },
+      {
+        "idx": 16,
+        "text": "For certain Sellers, some additional information may be publicly displayed. For example, your business name, shop location, or business registration number associated with your account (which you may modify and update in your account settings) may be publicly displayed."
+      },
+      {
+        "idx": 17,
+        "text": "Etsy Group Companies: We may share some of the information that we collect, such as Buyer Account Information, Seller Account Information, Seller Verification Information, Service Usage Information, Device and Browser Information, and Cookie Information, with or among our corporate affiliates, which include Etsy, Inc., Etsy Ireland UC, Etsy Payments Ireland Limited, Etsy Gifting LLC, Etsy UK, Ltd., other Etsy entities, that help us conduct business around the world (together, the “Etsy Group Companies”). The information shared among the Etsy Group Companies may be used for the purposes described in this Privacy Policy and generally to operate our business, including for ID verification purposes, transaction monitoring, fraud prevention, payment processing, marketing, the issuing of, and use of, gift cards as a payment method, legal and regulatory compliance, customer support, business development, user account administration, and IT, technical, and engineering support."
+      },
+      {
+        "idx": 18,
+        "text": "Sellers: We may share information about your use of the Services to Sellers, for example, if you are a frequent purchaser or a new Buyer, so they can provide you with better service and so we can improve our Site and Apps. When you make a purchase, we share your contact information with the relevant Seller to enable them to carry out their own processing activities, such as fulfilling your order, as described in our Seller Policy."
+      },
+      {
+        "idx": 19,
+        "text": "Linked Third-Party Websites or Services: Some Members may choose to connect to Etsy or register an Etsy account using an external third-party application, such as Facebook or Google. Connecting your Etsy account to third-party applications or services is optional. If you choose to connect your account to a third-party application, the providers of those services or products may receive information about you that Etsy, you, or others share with them."
+      },
+      {
+        "idx": 20,
+        "text": "You can choose to link your payment processing or bank account to facilitate paying for purchases (or to receive payment and disbursements, in the case of Sellers in select markets) through a third-party service available through the Site or Etsy App. When you register with these third-party partners, we will tell you what information is collected and what information the third party will share with Etsy."
+      },
+      {
+        "idx": 22,
+        "text": "Business Partners: Etsy works closely with a number of business partners, such as our delivery, shipping, and payment partners, that help us provide the Services in accordance with our Terms of Use. When one of these companies assists us in facilitating your transaction, we or they may need to share information related to the transaction in order to complete your order, monitor activity on the Sites and Apps, such as transaction activity, or to resolve post purchase support or transaction related issues, such as refunds or disputes."
+      },
+      {
+        "idx": 25,
+        "text": "Professional Advisors, Industry Partners, Authorities, Regulators, and other Entities: We share your information described in Section 2 with our advisors, consultants, regulators and tax authorities, law enforcement, government agencies, civil litigants, industry partners (for example, trade groups), and other entities as reasonably necessary to:\ncomply with applicable law or regulations, court orders, subpoenas, legal process, or government requests;\ndetect, investigate, prevent, or address actual or suspected fraud, violations of Etsy’s Terms of Use, and other illegal activity or security and technical issues; and/or\nprotect the rights, property and safety of our Members, Etsy and the Etsy Group Companies, or others, including to prevent death or imminent bodily harm."
+      },
+      {
+        "idx": 27,
+        "text": "Business Reorganization: In some cases, Etsy may choose to reorganize its business. In these types of transactions (such as a sale, merger, liquidation, receivership, or transfer of all or substantially all of Etsy’s assets), Member information is typically one of the business assets that is transferred. If Etsy intends to transfer information about you, Etsy will notify you by email or by putting a notice on the Site and the Apps."
+      },
+      {
+        "idx": 28,
+        "text": "Community Services: We engage third parties to assist in providing Community Services, which includes the Etsy Forums and Teams, and need to share certain information about you for these purposes. This may include, for example, Buyer Public Profile Information and Seller Public Profile Information, the date that you registered on Etsy, as well as your language and regional settings on the Site. For more information, see our Community Policy."
+      },
+      {
+        "idx": 29,
+        "text": "Suppliers: Etsy engages third-party companies and individuals (such as research companies, analytics services, and security providers) to help us operate, provide, and advertise the Services. We share your information with these third parties to perform these tasks on our behalf as described in this policy."
+      },
+      {
+        "idx": 30,
+        "text": "In addition, Etsy also engages third-party service providers and suppliers who provide fraud, security, and similar services. We may share your information as described in this policy with these service providers and suppliers to improve their services, and our own, in order to keep our marketplace safe and secure. Certain fraud and security vendors may also facilitate the sharing of data between similar companies (e.g., retail companies) for purposes such as fraud prevention and security."
+      },
+      {
+        "idx": 37,
+        "text": "We use Google reCAPTCHA Enterprise and Mastercard’s Ekata (Mastercard’s identity verification product) in connection with our Services to help prevent spam, fraud, and abuse. reCAPTCHA Enterprise collects hardware and software information, such as device and application data, and sends it to Google for purposes of providing, maintaining, and improving reCAPTCHA Enterprise and for general security purposes. Your use of reCAPTCHA Enterprise is subject to Google’s Privacy Policy and Terms of Use. Mastercard’s use of your information to provide us fraud prevention solutions is subject to the Ekata Privacy Policy."
+      }
     ]
   },
-  "seconds": 4.4
+  "claims": [
+    {
+      "sentence": "We share your data with third parties where necessary to provide the Services, comply with our legal obligations, or for purposes set out in this Privacy Policy, including:",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 14,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0726,
+        "analytics": 0.0781,
+        "service": 0.9208,
+        "legal": 0.83,
+        "other": 0.0967
+      },
+      "cues": {
+        "hedge": [
+          "where necessary"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Publicly Displayed Information: By using the Services, certain information about you will be publicly displayed on the Site and Apps, such as Buyer Public Profile Information and Seller Public Profile Information (as defined in Section 2).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0373,
+        "analytics": 0.0159,
+        "service": 0.2214,
+        "legal": 0.015,
+        "other": 0.0421
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Buyers and Sellers can choose to make certain information and activities private through their account or Public Profile settings.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0379,
+        "analytics": 0.0226,
+        "service": 0.7311,
+        "legal": 0.0226,
+        "other": 0.0496
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ],
+        "hedge": [
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We will also display other information connected with your use of the Services, including the date you joined, information relating to items you review (including the content of the reviews), photos or videos of items you purchased, your Favorites and Collections, followers, those you follow, comments you post in our community spaces, and information you decide to share via social networks.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0628,
+        "analytics": 0.1052,
+        "service": 0.9185,
+        "legal": 0.018,
+        "other": 0.0781
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your reviews of shops or items you’ve purchased may also be shared on other platforms and indexed by search engines, including Google.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 15,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0213,
+        "analytics": 0.0284,
+        "service": 0.1871,
+        "legal": 0.0206,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For certain Sellers, some additional information may be publicly displayed.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0496,
+        "analytics": 0.0183,
+        "service": 0.0326,
+        "legal": 0.026,
+        "other": 0.0385
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For example, your business name, shop location, or business registration number associated with your account (which you may modify and update in your account settings) may be publicly displayed.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 16,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0511,
+        "analytics": 0.0164,
+        "service": 0.6049,
+        "legal": 0.0185,
+        "other": 0.0385
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Etsy Group Companies: We may share some of the information that we collect, such as Buyer Account Information, Seller Account Information, Seller Verification Information, Service Usage Information, Device and Browser Information, and Cookie Information, with or among our corporate affiliates, which include Etsy, Inc., Etsy Ireland UC, Etsy Payments Ireland Limited, Etsy Gifting LLC, Etsy UK, Ltd., other Etsy entities, that help us conduct business around the world (together, the “Etsy Group Companies”).",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0362,
+        "analytics": 0.0341,
+        "service": 0.3407,
+        "legal": 0.021,
+        "other": 0.0302
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "The information shared among the Etsy Group Companies may be used for the purposes described in this Privacy Policy and generally to operate our business, including for ID verification purposes, transaction monitoring, fraud prevention, payment processing, marketing, the issuing of, and use of, gift cards as a payment method, legal and regulatory compliance, customer support, business development, user account administration, and IT, technical, and engineering support.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 17,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.3549,
+        "analytics": 0.4506,
+        "service": 0.9826,
+        "legal": 0.216,
+        "other": 0.1711
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "generally"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Sellers: We may share information about your use of the Services to Sellers, for example, if you are a frequent purchaser or a new Buyer, so they can provide you with better service and so we can improve our Site and Apps.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 18,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0888,
+        "analytics": 0.68,
+        "service": 0.8888,
+        "legal": 0.0385,
+        "other": 0.1422
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "can",
+          "can"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you make a purchase, we share your contact information with the relevant Seller to enable them to carry out their own processing activities, such as fulfilling your order, as described in our Seller Policy.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 18,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0792,
+        "analytics": 0.0695,
+        "service": 0.9654,
+        "legal": 0.0526,
+        "other": 0.1023
+      },
+      "cues": {
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Linked Third-Party Websites or Services: Some Members may choose to connect to Etsy or register an Etsy account using an external third-party application, such as Facebook or Google.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0226,
+        "analytics": 0.0203,
+        "service": 0.6549,
+        "legal": 0.028,
+        "other": 0.0447
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Connecting your Etsy account to third-party applications or services is optional.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0268,
+        "analytics": 0.0159,
+        "service": 0.1357,
+        "legal": 0.0203,
+        "other": 0.0373
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If you choose to connect your account to a third-party application, the providers of those services or products may receive information about you that Etsy, you, or others share with them.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 19,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0191,
+        "analytics": 0.0164,
+        "service": 0.2323,
+        "legal": 0.0233,
+        "other": 0.0421
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "You can choose to link your payment processing or bank account to facilitate paying for purchases (or to receive payment and disbursements, in the case of Sellers in select markets) through a third-party service available through the Site or Etsy App.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0592,
+        "analytics": 0.0385,
+        "service": 0.9482,
+        "legal": 0.0454,
+        "other": 0.0888
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When you register with these third-party partners, we will tell you what information is collected and what information the third party will share with Etsy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 20,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0248,
+        "analytics": 0.0197,
+        "service": 0.116,
+        "legal": 0.0188,
+        "other": 0.0396
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Business Partners: Etsy works closely with a number of business partners, such as our delivery, shipping, and payment partners, that help us provide the Services in accordance with our Terms of Use.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0695,
+        "analytics": 0.0503,
+        "service": 0.9315,
+        "legal": 0.0268,
+        "other": 0.0695
+      },
+      "cues": {
+        "vague": [
+          "business partners"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "When one of these companies assists us in facilitating your transaction, we or they may need to share information related to the transaction in order to complete your order, monitor activity on the Sites and Apps, such as transaction activity, or to resolve post purchase support or transaction related issues, such as refunds or disputes.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 22,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.1422,
+        "analytics": 0.1733,
+        "service": 0.982,
+        "legal": 0.094,
+        "other": 0.1551
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Professional Advisors, Industry Partners, Authorities, Regulators, and other Entities: We share your information described in Section 2 with our advisors, consultants, regulators and tax authorities, law enforcement, government agencies, civil litigants, industry partners (for example, trade groups), and other entities as reasonably necessary to:",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0759,
+        "analytics": 0.0839,
+        "service": 0.4542,
+        "legal": 0.9654,
+        "other": 0.0737
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "comply with applicable law or regulations, court orders, subpoenas, legal process, or government requests;",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0558,
+        "analytics": 0.0447,
+        "service": 0.1082,
+        "legal": 0.8991,
+        "other": 0.044
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "detect, investigate, prevent, or address actual or suspected fraud, violations of Etsy’s Terms of Use, and other illegal activity or security and technical issues; and/or",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0726,
+        "analytics": 0.0967,
+        "service": 0.9196,
+        "legal": 0.7535,
+        "other": 0.0804
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "protect the rights, property and safety of our Members, Etsy and the Etsy Group Companies, or others, including to prevent death or imminent bodily harm.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "legal",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 25,
+      "sentence_idx": 3,
+      "polarity_prob": 0.0008,
+      "purpose_probs": {
+        "advertising": 0.0241,
+        "analytics": 0.0326,
+        "service": 0.9284,
+        "legal": 0.3208,
+        "other": 0.1582
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Business Reorganization: In some cases, Etsy may choose to reorganize its business.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0421,
+        "analytics": 0.0379,
+        "service": 0.0496,
+        "legal": 0.8783,
+        "other": 0.061
+      },
+      "cues": {
+        "hedge": [
+          "may",
+          "in some cases"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "In these types of transactions (such as a sale, merger, liquidation, receivership, or transfer of all or substantially all of Etsy’s assets), Member information is typically one of the business assets that is transferred.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0518,
+        "analytics": 0.0511,
+        "service": 0.0575,
+        "legal": 0.9196,
+        "other": 0.061
+      },
+      "cues": {
+        "hedge": [
+          "typically"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "If Etsy intends to transfer information about you, Etsy will notify you by email or by putting a notice on the Site and the Apps.",
+      "polarity": "Does",
+      "purposes": [
+        "legal"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 27,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0289,
+        "analytics": 0.0194,
+        "service": 0.0284,
+        "legal": 0.4651,
+        "other": 0.0454
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Community Services: We engage third parties to assist in providing Community Services, which includes the Etsy Forums and Teams, and need to share certain information about you for these purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "vague",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0637,
+        "analytics": 0.077,
+        "service": 0.9643,
+        "legal": 0.0396,
+        "other": 0.1067
+      },
+      "cues": {
+        "vague": [
+          "certain information"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "This may include, for example, Buyer Public Profile Information and Seller Public Profile Information, the date that you registered on Etsy, as well as your language and regional settings on the Site.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0474,
+        "analytics": 0.0252,
+        "service": 0.596,
+        "legal": 0.0164,
+        "other": 0.0373
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "For more information, see our Community Policy.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 28,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0021,
+      "purpose_probs": {
+        "advertising": 0.026,
+        "analytics": 0.0206,
+        "service": 0.044,
+        "legal": 0.0427,
+        "other": 0.0481
+      },
+      "cues": {},
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Suppliers: Etsy engages third-party companies and individuals (such as research companies, analytics services, and security providers) to help us operate, provide, and advertise the Services.",
+      "polarity": "Does",
+      "purposes": [
+        "advertising",
+        "analytics",
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 29,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.5289,
+        "analytics": 0.8948,
+        "service": 0.5395,
+        "legal": 0.0914,
+        "other": 0.0815
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We share your information with these third parties to perform these tasks on our behalf as described in this policy.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 29,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0244,
+        "analytics": 0.023,
+        "service": 0.7432,
+        "legal": 0.0336,
+        "other": 0.0558
+      },
+      "cues": {
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "In addition, Etsy also engages third-party service providers and suppliers who provide fraud, security, and similar services.",
+      "polarity": "Does",
+      "purposes": [
+        "service"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0311,
+        "analytics": 0.1321,
+        "service": 0.8948,
+        "legal": 0.0601,
+        "other": 0.0815
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We may share your information as described in this policy with these service providers and suppliers to improve their services, and our own, in order to keep our marketplace safe and secure.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": true,
+      "paragraph_idx": 30,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0264,
+        "analytics": 0.1321,
+        "service": 0.9458,
+        "legal": 0.0503,
+        "other": 0.1277
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ],
+        "exception": [
+          "as described in"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Certain fraud and security vendors may also facilitate the sharing of data between similar companies (e.g., retail companies) for purposes such as fraud prevention and security.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "hedged",
+      "has_exception": false,
+      "paragraph_idx": 30,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0005,
+      "purpose_probs": {
+        "advertising": 0.0264,
+        "analytics": 0.1242,
+        "service": 0.9526,
+        "legal": 0.1551,
+        "other": 0.1678
+      },
+      "cues": {
+        "hedge": [
+          "may"
+        ]
+      },
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "We use Google reCAPTCHA Enterprise and Mastercard’s Ekata (Mastercard’s identity verification product) in connection with our Services to help prevent spam, fraud, and abuse. reCAPTCHA Enterprise collects hardware and software information, such as device and application data, and sends it to Google for purposes of providing, maintaining, and improving reCAPTCHA Enterprise and for general security purposes.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": false,
+      "paragraph_idx": 37,
+      "sentence_idx": 0,
+      "polarity_prob": 0.0006,
+      "purpose_probs": {
+        "advertising": 0.0326,
+        "analytics": 0.3208,
+        "service": 0.9137,
+        "legal": 0.0526,
+        "other": 0.116
+      },
+      "cues": {},
+      "mentions_sharing": true
+    },
+    {
+      "sentence": "Your use of reCAPTCHA Enterprise is subject to Google’s Privacy Policy and Terms of Use.",
+      "polarity": "Does",
+      "purposes": [],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 37,
+      "sentence_idx": 1,
+      "polarity_prob": 0.0009,
+      "purpose_probs": {
+        "advertising": 0.0256,
+        "analytics": 0.0216,
+        "service": 0.0408,
+        "legal": 0.0503,
+        "other": 0.0447
+      },
+      "cues": {
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": false
+    },
+    {
+      "sentence": "Mastercard’s use of your information to provide us fraud prevention solutions is subject to the Ekata Privacy Policy.",
+      "polarity": "Does",
+      "purposes": [
+        "service",
+        "other"
+      ],
+      "certainty": "definite",
+      "has_exception": true,
+      "paragraph_idx": 37,
+      "sentence_idx": 2,
+      "polarity_prob": 0.0007,
+      "purpose_probs": {
+        "advertising": 0.0124,
+        "analytics": 0.0402,
+        "service": 0.2553,
+        "legal": 0.0759,
+        "other": 0.1294
+      },
+      "cues": {
+        "exception": [
+          "subject to"
+        ]
+      },
+      "mentions_sharing": true
+    }
+  ],
+  "verdicts": [
+    {
+      "purpose": "advertising",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for advertising (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Suppliers: Etsy engages third-party companies and individuals (such as research companies, analytics services, and security providers) to help us operate, provide, and advertise the Services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 29,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "google.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "CDN",
+            "Online Payment"
+          ],
+          "n_requests": 21,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://accounts.google.com/gsi/client",
+            "https://www.google.com/ccm/collect",
+            "https://accounts.google.com/gsi/style"
+          ],
+          "cookies": [],
+          "prevalence": 0.419,
+          "evidence": "identifier",
+          "id_params": [
+            "auid",
+            "client_id"
+          ],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": true
+        },
+        {
+          "domain": "bing.com",
+          "owner": "Microsoft",
+          "categories": [
+            "Action Pixels",
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Embedded Content"
+          ],
+          "n_requests": 15,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://bat.bing.com/bat.js",
+            "https://bat.bing.com/p/action/4020083.js",
+            "https://bat.bing.com/p/insights/t/4020083"
+          ],
+          "cookies": [
+            "MR",
+            "MUID"
+          ],
+          "prevalence": 0.135,
+          "evidence": "persistent_cookie",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "MUID"
+          ],
+          "sends_page_url": true
+        },
+        {
+          "domain": "adsrvr.org",
+          "owner": "The Trade Desk",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 14,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://js.adsrvr.org/up_loader.1.1.0.js",
+            "https://insight.adsrvr.org/track/cei",
+            "https://match.adsrvr.org/track/cei"
+          ],
+          "cookies": [
+            "TDID",
+            "TDCPM"
+          ],
+          "prevalence": 0.133,
+          "evidence": "identifier",
+          "id_params": [
+            "ttd_tdid",
+            "google_gid"
+          ],
+          "n_sync_requests": 6,
+          "persistent_cookies": [
+            "TDID",
+            "TDCPM"
+          ],
+          "sends_page_url": true
+        },
+        {
+          "domain": "doubleclick.net",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising"
+          ],
+          "n_requests": 8,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://ad.doubleclick.net/ccm/s/collect",
+            "https://stats.g.doubleclick.net/g/collect",
+            "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/658194373/"
+          ],
+          "cookies": [
+            "IDE"
+          ],
+          "prevalence": 0.415,
+          "evidence": "identifier",
+          "id_params": [
+            "auid",
+            "google_hm",
+            "ttd_tdid"
+          ],
+          "n_sync_requests": 2,
+          "persistent_cookies": [
+            "IDE"
+          ],
+          "sends_page_url": true
+        },
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 8,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/gtag/destination",
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
+        }
+      ],
+      "n_trackers": 15,
+      "n_requests": 91,
+      "evidence": {
+        "identifier": 8,
+        "persistent_cookie": 6,
+        "page_url": 0,
+        "loaded": 1
+      }
+    },
+    {
+      "purpose": "analytics",
+      "verdict": "consistent",
+      "reason": "The policy discloses sharing for analytics (1 claim), matching the observed trackers.",
+      "claims": [
+        {
+          "sentence": "Suppliers: Etsy engages third-party companies and individuals (such as research companies, analytics services, and security providers) to help us operate, provide, and advertise the Services.",
+          "polarity": "Does",
+          "purposes": [
+            "advertising",
+            "analytics",
+            "service"
+          ],
+          "certainty": "definite",
+          "has_exception": false,
+          "paragraph_idx": 29,
+          "cues": {}
+        }
+      ],
+      "n_claims": 1,
+      "other_claims": [],
+      "trackers": [
+        {
+          "domain": "googletagmanager.com",
+          "owner": "Google",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Tag Manager",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 8,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://www.googletagmanager.com/gtm.js",
+            "https://www.googletagmanager.com/gtag/destination",
+            "https://www.googletagmanager.com/gtag/js"
+          ],
+          "cookies": [],
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
+        },
+        {
+          "domain": "qualtrics.com",
+          "owner": "Silver Lake",
+          "categories": [
+            "Analytics",
+            "Audience Measurement",
+            "Embedded Content",
+            "Session Replay",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 6,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://zn9qqgp5dwqp1x5zv-etsy.siteintercept.qualtrics.com/WRSiteInterceptEngine/",
+            "https://siteintercept.qualtrics.com/dxjsmodule/64.fb926462e18a8629eccc.chunk.js",
+            "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php"
+          ],
+          "cookies": [
+            "__cf_bm",
+            "_cfuvid"
+          ],
+          "prevalence": 0.00878,
+          "evidence": "page_url",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": true
+        },
+        {
+          "domain": "facebook.com",
+          "owner": "Facebook",
+          "categories": [
+            "Action Pixels",
+            "Ad Fraud",
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Audience Measurement",
+            "Badge",
+            "Embedded Content",
+            "Federated Login",
+            "Social - Comment",
+            "Social - Share",
+            "Social Network"
+          ],
+          "n_requests": 4,
+          "pages": [
+            "https://www.etsy.com/",
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://www.facebook.com/tr"
+          ],
+          "cookies": [
+            "fr"
+          ],
+          "prevalence": 0.166,
+          "evidence": "identifier",
+          "id_params": [
+            "fbp"
+          ],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "fr"
+          ],
+          "sends_page_url": false
+        },
+        {
+          "domain": "tapad.com",
+          "owner": "Tapad",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics",
+            "Third-Party Analytics Marketing"
+          ],
+          "n_requests": 3,
+          "pages": [
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://pixel.tapad.com/idsync/ex/receive",
+            "https://pixel.tapad.com/idsync/ex/receive/check"
+          ],
+          "cookies": [
+            "TapAd_TS",
+            "TapAd_DID",
+            "TapAd_3WAY_SYNCS"
+          ],
+          "prevalence": 0.0854,
+          "evidence": "identifier",
+          "id_params": [
+            "partner_device_id"
+          ],
+          "n_sync_requests": 3,
+          "persistent_cookies": [
+            "TapAd_TS",
+            "TapAd_DID",
+            "TapAd_3WAY_SYNCS"
+          ],
+          "sends_page_url": false
+        },
+        {
+          "domain": "casalemedia.com",
+          "owner": "Index Exchange",
+          "categories": [
+            "Ad Motivated Tracking",
+            "Advertising",
+            "Analytics"
+          ],
+          "n_requests": 2,
+          "pages": [
+            "https://www.etsy.com/r/curated/perfect-stocking-stuffers?sections=1508535879602&ref=120726StockingStuffers_cat_nav&min_price=0&max_price=15"
+          ],
+          "example_urls": [
+            "https://dsum-sec.casalemedia.com/rum"
+          ],
+          "cookies": [
+            "CMID",
+            "CMPS",
+            "CMPRO"
+          ],
+          "prevalence": 0.0976,
+          "evidence": "identifier",
+          "id_params": [
+            "external_user_id"
+          ],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "CMID",
+            "CMPS",
+            "CMPRO"
+          ],
+          "sends_page_url": false
+        }
+      ],
+      "n_trackers": 8,
+      "n_requests": 29,
+      "evidence": {
+        "identifier": 3,
+        "persistent_cookie": 3,
+        "page_url": 1,
+        "loaded": 1
+      }
+    }
+  ],
+  "counts": {
+    "consistent": 2
+  },
+  "versions": {
+    "tracker_radar": {
+      "built_at": "2026-12-12T01:49:01+00:00",
+      "commit": "84a6cd74cf653b04ca65cf6096d28964eced18af",
+      "commit_date": "2026-12-07",
+      "region": "US",
+      "repo": "https://github.com/duckduckgo/tracker-radar"
+    },
+    "models": {
+      "category": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 10,
+          "val_macro_f1": 0.5715650731320934,
+          "val_macro_f1_tuned": 0.6123085285946456
+        }
+      },
+      "polarity": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 1,
+          "val_macro_f1": 0.9197540939013111
+        }
+      },
+      "purpose": {
+        "base_model": "mukund/privbert",
+        "best": {
+          "epoch": 4,
+          "val_macro_f1": 0.5906215138319311,
+          "val_macro_f1_tuned": 0.6556011384830619
+        }
+      }
+    }
+  },
+  "seconds": 39.0
 }

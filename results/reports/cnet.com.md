@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.ziffdavis.com/ztg-privacy-pol
 
 ## Summary
 
-CNET's privacy policy mentions sharing data for analytics and advertising purposes, but the details are vague. The site loads numerous trackers from companies like PubMatic, OpenX, and Google, which align with these purposes, leading to consistent verdicts in both categories despite the lack of specific disclosures in the policy.
+cnet.com's privacy policy is vague about analytics, only mentioning cookies and sharing with Ziff Davis companies. However, the site loads numerous trackers from various third-party services like PubMatic, OpenX, and Criteo, making it unverifiable whether these are for analytics or other purposes. The policy does disclose sharing personal information for advertising, which aligns with the presence of many ad-related trackers such as Google's DoubleClick and Magnite's RubiconProject. Overall, while the site clearly states some privacy practices, the actual tracking activities are extensive and not fully covered by the policy details provided.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ CNET's privacy policy mentions sharing data for analytics and advertising purpos
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The privacy policy at CNET only vaguely mentions using cookies for unspecified Ziff Davis businesses and sharing data with third parties. However, the site loads many analytics trackers from companies like PubMatic, OpenX, and Criteo, which cannot be verified against these vague statements.
+The website’s privacy policy mentions cookies and sharing with Ziff Davis companies but does not provide specific details about analytics. The site loads numerous trackers from companies like PubMatic, OpenX, Criteo, and Index Exchange, which are typically used for analytics. Since the policy only makes vague claims that cannot be verified against these many trackers, the verdict is unverifiable.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The privacy policy at CNET only vaguely mentions using cookies for unspecified Z
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 182 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| openx.net | OpenX | 96 | `https://u.openx.net/w/1.0/cm` |
-| criteo.com | Criteo | 46 | `https://gum.criteo.com/sid/json` |
-| casalemedia.com | Index Exchange | 45 | `https://ssum-sec.casalemedia.com/usermatch` |
-| taboola.com | Taboola | 37 | `https://cdn.taboola.com/libtrc/unip/1479485/tfa.js` |
-| *…63 more* | | | |
+Of these trackers, 43 received a user ID, 14 set a long-lived cookie, 1 received the page URL, 10 only loaded (of 68). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 182 | user ID (`piggybackCookie`, `google_gid`); 38 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| openx.net | OpenX | 96 | user ID (`ttd_puid`, `nuid`); 3 ID-sync requests; long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| criteo.com | Criteo | 46 | 22 ID-sync requests; long-lived cookie (`uid`, `cto_bundle`); page URL | `https://gum.criteo.com/sid/json` |
+| casalemedia.com | Index Exchange | 45 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`) | `https://ssum-sec.casalemedia.com/usermatch` |
+| taboola.com | Taboola | 37 | user ID (`google_gid`, `uid`); 5 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://cdn.taboola.com/libtrc/unip/1479485/tfa.js` |
+| *…63 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-CNET's policy states that it shares data for targeted advertising with other Ziff Davis Companies. The site indeed loads numerous advertising trackers from companies such as Google, PubMatic, and Smartadserver, which matches the disclosed purpose.
+The privacy policy explicitly states sharing personal information for advertising purposes and mentions targeted ads. The site indeed loads a large number of ad-related trackers from companies such as Google (DoubleClick), PubMatic, Magnite (RubiconProject), and Smartadserver. This matches the disclosed purpose in the policy, leading to a consistent verdict.
 
 **What the policy says**
 
@@ -69,14 +71,16 @@ CNET's policy states that it shares data for targeted advertising with other Zif
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 186 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| pubmatic.com | PubMatic | 182 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| smartadserver.com | Smartadserver | 170 | `https://ssbsync-us.smartadserver.com/api/sync` |
-| rubiconproject.com | Magnite | 156 | `https://pixel.rubiconproject.com/exchange/sync.php` |
-| googlesyndication.com | Google | 129 | `https://b5ac2747791ad8e1e46975bd08c555dc.safeframe.googlesyndication.com/safefra` |
-| *…106 more* | | | |
+Of these trackers, 75 received a user ID, 22 set a long-lived cookie, 2 received the page URL, 12 only loaded (of 111). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 186 | user ID (`google_hm`, `google_gid`); 116 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| pubmatic.com | PubMatic | 182 | user ID (`piggybackCookie`, `google_gid`); 38 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| smartadserver.com | Smartadserver | 170 | user ID (`partneruserid`); 16 ID-sync requests; long-lived cookie (`pid`, `TestIfCookieP`) | `https://ssbsync-us.smartadserver.com/api/sync` |
+| rubiconproject.com | Magnite | 156 | user ID (`google_gid`, `nuid`); 94 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://pixel.rubiconproject.com/exchange/sync.php` |
+| googlesyndication.com | Google | 129 | loaded only | `https://b5ac2747791ad8e1e46975bd08c555dc.safeframe.googlesyndication.com/safefra` |
+| *…106 more* | | | | |
 
 ## How this was checked
 

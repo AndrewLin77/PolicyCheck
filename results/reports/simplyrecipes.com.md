@@ -38,14 +38,16 @@ The policy states that personal information may be shared with third parties for
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 219 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| googlesyndication.com | Google | 198 | `https://a4dc356981df5c55f436004ed961775c.safeframe.googlesyndication.com/safefra` |
-| facebook.com | Facebook | 111 | `https://www.facebook.com/tr/` |
-| pubmatic.com | PubMatic | 106 | `https://hbopenbid.pubmatic.com/translator` |
-| amazon-adsystem.com | Amazon.com | 73 | `https://c.amazon-adsystem.com/aax2/apstag.js` |
-| *…100 more* | | | |
+Of these trackers, 70 received a user ID, 16 set a long-lived cookie, 4 received the page URL, 15 only loaded (of 105). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 219 | user ID (`google_hm`, `ppid`); 105 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| googlesyndication.com | Google | 198 | loaded only | `https://a4dc356981df5c55f436004ed961775c.safeframe.googlesyndication.com/safefra` |
+| facebook.com | Facebook | 111 | user ID (`fbp`); long-lived cookie (`fr`); page URL | `https://www.facebook.com/tr/` |
+| pubmatic.com | PubMatic | 106 | user ID (`piggybackCookie`, `google_gid`); 24 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| amazon-adsystem.com | Amazon.com | 73 | long-lived cookie (`ad-id`) | `https://c.amazon-adsystem.com/aax2/apstag.js` |
+| *…100 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -63,14 +65,16 @@ While the policy mentions using data to better understand visitor demographics a
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| facebook.com | Facebook | 111 | `https://www.facebook.com/tr/` |
-| pubmatic.com | PubMatic | 106 | `https://hbopenbid.pubmatic.com/translator` |
-| liadm.com | LiveIntent | 66 | `https://b-code.liadm.com/a-07mo.min.js` |
-| openx.net | OpenX | 54 | `https://rtb.openx.net/esp` |
-| casalemedia.com | Index Exchange | 43 | `https://htlb.casalemedia.com/openrtb/pbjs` |
-| *…62 more* | | | |
+Of these trackers, 40 received a user ID, 12 set a long-lived cookie, 2 received the page URL, 13 only loaded (of 67). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| facebook.com | Facebook | 111 | user ID (`fbp`); long-lived cookie (`fr`); page URL | `https://www.facebook.com/tr/` |
+| pubmatic.com | PubMatic | 106 | user ID (`piggybackCookie`, `google_gid`); 24 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| liadm.com | LiveIntent | 66 | user ID (`bidder_uuid`); 5 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-07mo.min.js` |
+| openx.net | OpenX | 54 | user ID (`ttd_puid`, `nuid`); 3 ID-sync requests; long-lived cookie (`i`); page URL | `https://rtb.openx.net/esp` |
+| casalemedia.com | Index Exchange | 43 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`) | `https://htlb.casalemedia.com/openrtb/pbjs` |
+| *…62 more* | | | | |
 
 ## How this was checked
 

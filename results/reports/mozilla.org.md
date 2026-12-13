@@ -24,10 +24,12 @@ The policy states that data is shared for the purpose of understanding the effec
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| googletagmanager.com | Google | 5 | `https://www.googletagmanager.com/gtm.js` |
-| google-analytics.com | Google | 1 | `https://www.google-analytics.com/g/collect` |
+Of these trackers, 2 only loaded (of 2). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| googletagmanager.com | Google | 5 | loaded only | `https://www.googletagmanager.com/gtm.js` |
+| google-analytics.com | Google | 1 | loaded only | `https://www.google-analytics.com/g/collect` |
 
 ## Analytics: Consistent
 
@@ -48,10 +50,12 @@ The policy mentions using cookies and third-party services like Google Analytics
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| googletagmanager.com | Google | 5 | `https://www.googletagmanager.com/gtm.js` |
-| google-analytics.com | Google | 1 | `https://www.google-analytics.com/g/collect` |
+Of these trackers, 2 only loaded (of 2). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| googletagmanager.com | Google | 5 | loaded only | `https://www.googletagmanager.com/gtm.js` |
+| google-analytics.com | Google | 1 | loaded only | `https://www.google-analytics.com/g/collect` |
 
 ## How this was checked
 

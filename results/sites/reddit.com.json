@@ -3,7 +3,7 @@
   "url": "https://www.reddit.com",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:48:17+00:00",
+  "generated_at": "2026-12-13T10:46:50+00:00",
   "policy_url": "https://www.redditinc.com/policies/privacy-policy",
   "crawl": {
     "started_at": "2026-12-12T02:55:30+00:00",
@@ -67,7 +67,17 @@
         ],
         "cookies": [
           "_GRECAPTCHA"
-        ]
+        ],
+        "id_params": [
+          "client_id",
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "_GRECAPTCHA"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       },
       {
         "domain": "gstatic.com",
@@ -103,7 +113,12 @@
           "https://www.gstatic.com/recaptcha/releases/iIMlVqyIGPIhVKfa-y7tyNNN/styles__ltr.css",
           "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCI.woff2"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "googletagmanager.com",
@@ -139,7 +154,12 @@
           "https://www.googletagmanager.com/gtag/js",
           "https://www.googletagmanager.com/a"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "rlcdn.com",
@@ -178,7 +198,15 @@
         "cookies": [
           "rlas3",
           "pxrc"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "rlas3",
+          "pxrc"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "cdn-apple.com",
@@ -206,7 +234,12 @@
         "example_urls": [
           "https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "doubleclick.net",
@@ -240,7 +273,16 @@
         "cookies": [
           "test_cookie",
           "IDE"
-        ]
+        ],
+        "id_params": [
+          "auid"
+        ],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "IDE"
+        ],
+        "sends_page_url": true,
+        "evidence": "identifier"
       }
     ],
     "same_owner": [
@@ -274,7 +316,12 @@
           "https://preview.redd.it/yo-millennials-come-get-your-people-v0-clkbhlr1s07i1.jpeg",
           "https://external-preview.redd.it/MTB3ODZxZ2dzNTZpMfXc1qnGKgNIMsPdQcPEIbh_bQir_ujQpMu6M4XSUYxF.jpeg"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "redditmedia.com",
@@ -304,7 +351,12 @@
           "https://styles.redditmedia.com/t5_2rxrw/styles/communityIcon_yhvvesso2f7b1.jpg",
           "https://styles.redditmedia.com/t5_2rrlp/styles/communityIcon_06pablpo0le21.png"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "redditstatic.com",
@@ -341,7 +393,12 @@
           "https://www.redditstatic.com/js/concat",
           "https://www.redditstatic.com/shreddit/assets/pix/ads/1.png"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "unclassified": {},
@@ -1629,7 +1686,17 @@
           "cookies": [
             "_GRECAPTCHA"
           ],
-          "prevalence": 0.419
+          "prevalence": 0.419,
+          "evidence": "identifier",
+          "id_params": [
+            "client_id",
+            "auid"
+          ],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "_GRECAPTCHA"
+          ],
+          "sends_page_url": true
         },
         {
           "domain": "googletagmanager.com",
@@ -1652,7 +1719,12 @@
             "https://www.googletagmanager.com/a"
           ],
           "cookies": [],
-          "prevalence": 0.548
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "rlcdn.com",
@@ -1678,7 +1750,15 @@
             "rlas3",
             "pxrc"
           ],
-          "prevalence": 0.0979
+          "prevalence": 0.0979,
+          "evidence": "persistent_cookie",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "rlas3",
+            "pxrc"
+          ],
+          "sends_page_url": false
         },
         {
           "domain": "doubleclick.net",
@@ -1700,11 +1780,26 @@
             "test_cookie",
             "IDE"
           ],
-          "prevalence": 0.415
+          "prevalence": 0.415,
+          "evidence": "identifier",
+          "id_params": [
+            "auid"
+          ],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "IDE"
+          ],
+          "sends_page_url": true
         }
       ],
       "n_trackers": 4,
-      "n_requests": 54
+      "n_requests": 54,
+      "evidence": {
+        "identifier": 2,
+        "persistent_cookie": 1,
+        "page_url": 0,
+        "loaded": 1
+      }
     },
     {
       "purpose": "analytics",
@@ -1764,7 +1859,12 @@
             "https://www.googletagmanager.com/a"
           ],
           "cookies": [],
-          "prevalence": 0.548
+          "prevalence": 0.548,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "rlcdn.com",
@@ -1790,11 +1890,25 @@
             "rlas3",
             "pxrc"
           ],
-          "prevalence": 0.0979
+          "prevalence": 0.0979,
+          "evidence": "persistent_cookie",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "rlas3",
+            "pxrc"
+          ],
+          "sends_page_url": false
         }
       ],
       "n_trackers": 2,
-      "n_requests": 13
+      "n_requests": 13,
+      "evidence": {
+        "identifier": 0,
+        "persistent_cookie": 1,
+        "page_url": 0,
+        "loaded": 1
+      }
     }
   ],
   "counts": {
@@ -1834,5 +1948,5 @@
       }
     }
   },
-  "seconds": 0.9
+  "seconds": 0.7
 }

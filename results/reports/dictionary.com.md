@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.dictionary.com/terms-and-priv
 
 ## Summary
 
-Dictionary.com's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. The site uses multiple companies like Google, PubMatic, and OpenX to track user activity and deliver targeted ads.
+Dictionary.com's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. The site uses numerous tracking services from companies like Google, PubMatic, and OpenX to deliver targeted ads and analyze user behavior.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Dictionary.com's privacy policy clearly states that it shares data for advertisi
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy states that data is shared for advertising purposes, such as delivering targeted ads on other sites. The site loads trackers from companies like Google (DoubleClick), PubMatic, and Amazon, which are commonly used for this purpose.
+The policy explicitly states that data is shared for advertising purposes, including serving advertisements and delivering targeted ads. The site loads trackers from major companies such as Google (DoubleClick), PubMatic, and Amazon, which are commonly used for this purpose.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy states that data is shared for advertising purposes, such as deliveri
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 296 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| pubmatic.com | PubMatic | 285 | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
-| rubiconproject.com | Magnite | 280 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| amazon-adsystem.com | Amazon.com | 180 | `https://c.amazon-adsystem.com/aax2/apstag.js` |
-| googlesyndication.com | Google | 180 | `https://pagead2.googlesyndication.com/pagead/ping` |
-| *…113 more* | | | |
+Of these trackers, 83 received a user ID, 15 set a long-lived cookie, 20 only loaded (of 118). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 296 | user ID (`google_hm`, `google_gid`); 163 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| pubmatic.com | PubMatic | 285 | user ID (`piggybackCookie`, `google_gid`); 109 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
+| rubiconproject.com | Magnite | 280 | user ID (`puid`, `google_gid`); 171 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| amazon-adsystem.com | Amazon.com | 180 | long-lived cookie (`ad-id`) | `https://c.amazon-adsystem.com/aax2/apstag.js` |
+| googlesyndication.com | Google | 180 | loaded only | `https://pagead2.googlesyndication.com/pagead/ping` |
+| *…113 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-Dictionary.com mentions using pixel tags to track user navigation and ad effectiveness. The observed trackers include those from PubMatic, OpenX, RhythmOne, Criteo, and 33Across, all of which are used for analytics.
+The policy mentions using data to analyze website traffic and user behavior through pixel tags and other tracking methods. The site indeed loads trackers from companies like PubMatic, OpenX, and Criteo, which are typical tools for analytics.
 
 **What the policy says**
 
@@ -66,14 +68,16 @@ Dictionary.com mentions using pixel tags to track user navigation and ad effecti
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 285 | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
-| openx.net | OpenX | 119 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| 1rx.io | RhythmOne | 100 | `https://sync.1rx.io/usersync2/beachfront` |
-| criteo.com | Criteo | 76 | `https://ssp-sync.criteo.com/user-sync/redirect` |
-| 33across.com | 33Across | 69 | `https://cdn-ima.33across.com/ima.js` |
-| *…61 more* | | | |
+Of these trackers, 46 received a user ID, 8 set a long-lived cookie, 12 only loaded (of 66). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 285 | user ID (`piggybackCookie`, `google_gid`); 109 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
+| openx.net | OpenX | 119 | user ID (`ttd_puid`, `nuid`); 7 ID-sync requests; long-lived cookie (`i`); page URL | `https://rtb.openx.net/openrtbb/prebidjs` |
+| 1rx.io | RhythmOne | 100 | 100 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/beachfront` |
+| criteo.com | Criteo | 76 | user ID (`uid`); 72 ID-sync requests; long-lived cookie (`uid`, `cto_bundle`); page URL | `https://ssp-sync.criteo.com/user-sync/redirect` |
+| 33across.com | 33Across | 69 | user ID (`external_user_id`, `uid`); 17 ID-sync requests; long-lived cookie (`33x_ps`) | `https://cdn-ima.33across.com/ima.js` |
+| *…61 more* | | | | |
 
 ## How this was checked
 

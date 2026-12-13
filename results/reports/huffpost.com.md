@@ -38,14 +38,16 @@ HuffPost's policy mentions working with third parties to provide products or pro
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 351 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| rubiconproject.com | Magnite | 334 | `https://pixel.rubiconproject.com/exchange/sync.php` |
-| pubmatic.com | PubMatic | 240 | `https://image8.pubmatic.com/AdServer/ImgSync` |
-| amazon-adsystem.com | Amazon.com | 204 | `https://config.aps.amazon-adsystem.com/configs/3713` |
-| googlesyndication.com | Google | 168 | `https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js` |
-| *…124 more* | | | |
+Of these trackers, 91 received a user ID, 21 set a long-lived cookie, 1 received the page URL, 16 only loaded (of 129). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 351 | user ID (`google_hm`, `eo_id_str`); 130 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| rubiconproject.com | Magnite | 334 | user ID (`google_gid`, `uid`); 195 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://pixel.rubiconproject.com/exchange/sync.php` |
+| pubmatic.com | PubMatic | 240 | user ID (`piggybackCookie`, `google_gid`); 107 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image8.pubmatic.com/AdServer/ImgSync` |
+| amazon-adsystem.com | Amazon.com | 204 | long-lived cookie (`ad-id`) | `https://config.aps.amazon-adsystem.com/configs/3713` |
+| googlesyndication.com | Google | 168 | loaded only | `https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js` |
+| *…124 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -74,14 +76,16 @@ The policy discloses that it shares data for analytics purposes, using tools lik
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 240 | `https://image8.pubmatic.com/AdServer/ImgSync` |
-| openx.net | OpenX | 113 | `https://u.openx.net/w/1.0/cm` |
-| 1rx.io | RhythmOne | 101 | `https://sync.1rx.io/usersync2/rmpssp` |
-| outbrain.com | Outbrain | 95 | `https://widgets.outbrain.com/outbrain.js` |
-| 33across.com | 33Across | 88 | `https://ssc-cms.33across.com/ps/` |
-| *…70 more* | | | |
+Of these trackers, 51 received a user ID, 14 set a long-lived cookie, 10 only loaded (of 75). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 240 | user ID (`piggybackCookie`, `google_gid`); 107 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://image8.pubmatic.com/AdServer/ImgSync` |
+| openx.net | OpenX | 113 | user ID (`ttd_puid`, `nuid`); 9 ID-sync requests; long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| 1rx.io | RhythmOne | 101 | user ID (`google_gid`); 101 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| outbrain.com | Outbrain | 95 | user ID (`uid`, `puid`); 66 ID-sync requests; long-lived cookie (`obuid`); page URL | `https://widgets.outbrain.com/outbrain.js` |
+| 33across.com | 33Across | 88 | user ID (`external_user_id`, `uid`); 14 ID-sync requests; long-lived cookie (`33x_ps`) | `https://ssc-cms.33across.com/ps/` |
+| *…70 more* | | | | |
 
 ## How this was checked
 

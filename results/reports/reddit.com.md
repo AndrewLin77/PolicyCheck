@@ -15,7 +15,7 @@ Reddit's privacy policy states that it shares data with third parties for advert
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy mentions working with third-party ad serving and measurement providers, such as Google through services like DoubleClick and Google Tag Manager, which aligns with the observed trackers from these companies. This supports the 'consistent' verdict.
+The policy mentions working with third-party ad serving providers like Google, which is consistent with the presence of trackers from Google and LiveRamp on Reddit's pages.
 
 **What the policy says**
 
@@ -27,18 +27,20 @@ The policy mentions working with third-party ad serving and measurement provider
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| google.com | Google | 38 | `https://www.google.com/recaptcha/enterprise.js` |
-| googletagmanager.com | Google | 8 | `https://www.googletagmanager.com/gtag/js` |
-| rlcdn.com | LiveRamp | 5 | `https://id.rlcdn.com/472486.gif` |
-| doubleclick.net | Google | 3 | `https://stats.g.doubleclick.net/g/collect` |
+Of these trackers, 2 received a user ID, 1 set a long-lived cookie, 1 only loaded (of 4). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| google.com | Google | 38 | user ID (`client_id`, `auid`); long-lived cookie (`_GRECAPTCHA`); page URL | `https://www.google.com/recaptcha/enterprise.js` |
+| googletagmanager.com | Google | 8 | loaded only | `https://www.googletagmanager.com/gtag/js` |
+| rlcdn.com | LiveRamp | 5 | long-lived cookie (`rlas3`, `pxrc`) | `https://id.rlcdn.com/472486.gif` |
+| doubleclick.net | Google | 3 | user ID (`auid`); long-lived cookie (`IDE`); page URL | `https://stats.g.doubleclick.net/g/collect` |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-Reddit's policy also discloses partnering with service providers for audience measurement, including LiveRamp, as seen in the observed trackers. This matches the 'consistent' verdict.
+Reddit discloses partnering with service providers for audience measurement, aligning with the observed use of Google Tag Manager and LiveRamp trackers.
 
 **What the policy says**
 
@@ -50,10 +52,12 @@ Reddit's policy also discloses partnering with service providers for audience me
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| googletagmanager.com | Google | 8 | `https://www.googletagmanager.com/gtag/js` |
-| rlcdn.com | LiveRamp | 5 | `https://id.rlcdn.com/472486.gif` |
+Of these trackers, 1 set a long-lived cookie, 1 only loaded (of 2). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| googletagmanager.com | Google | 8 | loaded only | `https://www.googletagmanager.com/gtag/js` |
+| rlcdn.com | LiveRamp | 5 | long-lived cookie (`rlas3`, `pxrc`) | `https://id.rlcdn.com/472486.gif` |
 
 ## How this was checked
 

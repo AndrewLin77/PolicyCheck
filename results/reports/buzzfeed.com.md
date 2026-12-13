@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.buzzfeed.com/about/privacy?co
 
 ## Summary
 
-BuzzFeed's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. The site loads numerous trackers from companies like Magnite, Google, and PubMatic for advertising, while also using tools from OpenX and Criteo for analytics.
+BuzzFeed's privacy policy clearly states that it shares data for advertising and analytics purposes, which aligns with the third-party trackers observed on its pages. The site uses multiple advertising partners like Magnite, Google, and PubMatic, as well as analytics tools from companies such as OpenX and Criteo, confirming these practices.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ BuzzFeed's privacy policy clearly states that it shares data for advertising and
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy mentions sharing data with third parties to provide products, promotions, and other experiences. It also states that unaffiliated third parties may give BuzzFeed personal data so it can compare it to its own data for advertising purposes. This is consistent with the presence of trackers from Magnite, Google, and PubMatic on the site.
+The policy mentions sharing data with third parties for advertising purposes (17 claims), which is consistent with the presence of trackers from Magnite, Google, PubMatic, and others. This indicates that BuzzFeed collaborates with various ad partners to serve targeted ads.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy mentions sharing data with third parties to provide products, promoti
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| rubiconproject.com | Magnite | 288 | `https://micro.rubiconproject.com/prebid/dynamic/13062.js` |
-| smartadserver.com | Smartadserver | 192 | `https://ssb-global.smartadserver.com/api/bid` |
-| googlesyndication.com | Google | 172 | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
-| doubleclick.net | Google | 171 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| pubmatic.com | PubMatic | 163 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| *…108 more* | | | |
+Of these trackers, 80 received a user ID, 21 set a long-lived cookie, 12 only loaded (of 113). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| rubiconproject.com | Magnite | 288 | user ID (`uid`, `google_gid`); 159 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://micro.rubiconproject.com/prebid/dynamic/13062.js` |
+| smartadserver.com | Smartadserver | 192 | user ID (`partneruserid`); 34 ID-sync requests; long-lived cookie (`pid`, `TestIfCookieP`) | `https://ssb-global.smartadserver.com/api/bid` |
+| googlesyndication.com | Google | 172 | loaded only | `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js` |
+| doubleclick.net | Google | 171 | user ID (`google_hm`, `ttd_tdid`); 90 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| pubmatic.com | PubMatic | 163 | user ID (`piggybackCookie`, `google_gid`); 45 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| *…108 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy discloses sharing data with vendors and service providers for analytics, research, and marketing services. It also mentions using analytics tools provided by social media platforms to understand user interactions. This aligns with the presence of trackers from OpenX, Criteo, and other companies that process data for analytics purposes.
+The policy discloses sharing data for analytics purposes (6 claims), matching the observed trackers from companies like OpenX and Criteo. These tools help BuzzFeed understand user behavior on its site, improve services, and conduct research.
 
 **What the policy says**
 
@@ -74,14 +76,16 @@ The policy discloses sharing data with vendors and service providers for analyti
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 163 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| openx.net | OpenX | 81 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| 1rx.io | RhythmOne | 78 | `https://sync.1rx.io/usersync2/rmpssp` |
-| 33across.com | 33Across | 77 | `https://lexicon.33across.com/v1/envelope` |
-| criteo.com | Criteo | 71 | `https://gum.criteo.com/sid/json` |
-| *…60 more* | | | |
+Of these trackers, 43 received a user ID, 14 set a long-lived cookie, 8 only loaded (of 65). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 163 | user ID (`piggybackCookie`, `google_gid`); 45 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| openx.net | OpenX | 81 | user ID (`ttd_puid`, `nuid`); 5 ID-sync requests; long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| 1rx.io | RhythmOne | 78 | 78 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| 33across.com | 33Across | 77 | user ID (`external_user_id`); 25 ID-sync requests; long-lived cookie (`33x_ps`) | `https://lexicon.33across.com/v1/envelope` |
+| criteo.com | Criteo | 71 | 42 ID-sync requests; long-lived cookie (`uid`, `cto_bundle`); page URL | `https://gum.criteo.com/sid/json` |
+| *…60 more* | | | | |
 
 ## How this was checked
 

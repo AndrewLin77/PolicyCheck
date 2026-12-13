@@ -3,7 +3,7 @@
   "url": "https://github.com",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:48+00:00",
+  "generated_at": "2026-12-13T10:49:45+00:00",
   "policy_url": "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement",
   "crawl": {
     "started_at": "2026-12-12T02:58:52+00:00",
@@ -58,7 +58,12 @@
           "https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4",
           "https://images.ctfassets.net/8aevphvgewt8/home2026-54f60880b50fc4f3dd58664c/93f6ece677753bd92783c83be822c11a/customerStories-logo-1.png"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "doubleclick.net",
@@ -91,7 +96,12 @@
         ],
         "cookies": [
           "test_cookie"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "google.com",
@@ -122,7 +132,12 @@
           "https://www.google.com/gmp/conversion/_dc_unique_id=17758753846185012828;_dc_ptd=ChEIgNvu2AYQj7bm2KfPiYrzARIfABqPeQUGyur09TgbPzJ9XTRsrKYUarHBI5sSL34KeQ;_dc_time=1797044283;src=12280623;dc_pre=CKDvqdHvzJgDFVohfgQdhS0Rwg;u1=;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;npa=;gdpr=;gdpr_consent=;ord=1;cat=githu0;type=do_no0;u2=en-US",
           "https://www.google.com/pagead/1p-conversion/923371515/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "microsoft.com",
@@ -156,7 +171,14 @@
         "cookies": [
           "MC1",
           "MS0"
-        ]
+        ],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [
+          "MC1"
+        ],
+        "sends_page_url": false,
+        "evidence": "persistent_cookie"
       },
       {
         "domain": "googleadservices.com",
@@ -184,7 +206,12 @@
         "example_urls": [
           "https://www.googleadservices.com/pagead/conversion/923371515/"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "same_owner": [
@@ -219,7 +246,12 @@
           "https://github.githubassets.com/assets/react-compiler-runtime-d8f000062e51da3a.js",
           "https://github.githubassets.com/assets/scheduler-d8229947410747eb.js"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "unclassified": {},
@@ -2007,7 +2039,12 @@
           "cookies": [
             "test_cookie"
           ],
-          "prevalence": 0.415
+          "prevalence": 0.415,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "google.com",
@@ -2027,7 +2064,12 @@
             "https://www.google.com/pagead/1p-conversion/923371515/"
           ],
           "cookies": [],
-          "prevalence": 0.419
+          "prevalence": 0.419,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "microsoft.com",
@@ -2049,7 +2091,14 @@
             "MC1",
             "MS0"
           ],
-          "prevalence": 0.00401
+          "prevalence": 0.00401,
+          "evidence": "persistent_cookie",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "MC1"
+          ],
+          "sends_page_url": false
         },
         {
           "domain": "googleadservices.com",
@@ -2066,11 +2115,22 @@
             "https://www.googleadservices.com/pagead/conversion/923371515/"
           ],
           "cookies": [],
-          "prevalence": 0.0607
+          "prevalence": 0.0607,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         }
       ],
       "n_trackers": 4,
-      "n_requests": 8
+      "n_requests": 8,
+      "evidence": {
+        "identifier": 0,
+        "persistent_cookie": 1,
+        "page_url": 0,
+        "loaded": 3
+      }
     },
     {
       "purpose": "analytics",
@@ -2166,7 +2226,12 @@
             "https://images.ctfassets.net/8aevphvgewt8/home2026-54f60880b50fc4f3dd58664c/93f6ece677753bd92783c83be822c11a/customerStories-logo-1.png"
           ],
           "cookies": [],
-          "prevalence": 0.00622
+          "prevalence": 0.00622,
+          "evidence": "loaded",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [],
+          "sends_page_url": false
         },
         {
           "domain": "microsoft.com",
@@ -2188,11 +2253,24 @@
             "MC1",
             "MS0"
           ],
-          "prevalence": 0.00401
+          "prevalence": 0.00401,
+          "evidence": "persistent_cookie",
+          "id_params": [],
+          "n_sync_requests": 0,
+          "persistent_cookies": [
+            "MC1"
+          ],
+          "sends_page_url": false
         }
       ],
       "n_trackers": 2,
-      "n_requests": 89
+      "n_requests": 89,
+      "evidence": {
+        "identifier": 0,
+        "persistent_cookie": 1,
+        "page_url": 0,
+        "loaded": 1
+      }
     }
   ],
   "counts": {
@@ -2232,5 +2310,5 @@
       }
     }
   },
-  "seconds": 0.6
+  "seconds": 0.5
 }

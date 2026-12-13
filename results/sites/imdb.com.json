@@ -5,7 +5,7 @@
   "warnings": [
     "no privacy policy saved for this site; give one with --policy-url"
   ],
-  "generated_at": "2026-12-12T04:48:15+00:00",
+  "generated_at": "2026-12-13T10:46:49+00:00",
   "policy_url": null,
   "crawl": {
     "started_at": "2026-12-12T02:52:24+00:00",
@@ -54,7 +54,12 @@
           "https://fb423e1ef94f.6277d64d.us-east-1.token.awswaf.com/fb423e1ef94f/c3382d439950/916d943f6a58/inputs",
           "https://fb423e1ef94f.6277d64d.us-east-1.token.awswaf.com/fb423e1ef94f/c3382d439950/916d943f6a58/verify"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "unclassified": {},

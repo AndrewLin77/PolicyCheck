@@ -3,7 +3,7 @@
   "url": "https://www.apple.com",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:47+00:00",
+  "generated_at": "2026-12-13T10:49:45+00:00",
   "policy_url": "https://www.apple.com/legal/privacy/en-ww/",
   "crawl": {
     "started_at": "2026-12-12T02:58:28+00:00",
@@ -54,7 +54,12 @@
           "https://store.storeimages.cdn-apple.com/4982/store.apple.com/static-resources/rs-external-1.76.0-d50b4/dist/us/external.css",
           "https://store.storeimages.cdn-apple.com/4982/store.apple.com/static-resources/rs-vendor-1.38.0-f93b7/dist/common-css@1.3.3/dist/common.css"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "mzstatic.com",
@@ -79,7 +84,12 @@
           "https://is1-ssl.mzstatic.com/image/thumb/MJaW6UG5AWriA1A224g-bw/220x54.png",
           "https://is1-ssl.mzstatic.com/image/thumb/eq7iRl26jcc6C4bwg1EFug/980x522sr.jpg"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       },
       {
         "domain": "apple-mapkit.com",
@@ -107,7 +117,12 @@
           "https://cdn.apple-mapkit.com/ma/bootstrap",
           "https://api.apple-mapkit.com/v1/token"
         ],
-        "cookies": []
+        "cookies": [],
+        "id_params": [],
+        "n_sync_requests": 0,
+        "persistent_cookies": [],
+        "sends_page_url": false,
+        "evidence": "loaded"
       }
     ],
     "unclassified": {},

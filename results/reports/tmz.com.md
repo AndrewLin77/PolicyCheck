@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.tmz.com/privacy) · 4 pages v
 
 ## Summary
 
-tmz.com's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. The site loads numerous trackers from companies like Magnite, Google, PubMatic, and Taboola, indicating extensive tracking for both ad delivery and analysis.
+tmz.com's privacy policy clearly states that it shares data for advertising and analytics purposes, which matches the third-party trackers observed on its pages. The site loads numerous trackers from companies like Magnite (formerly Rubicon), Google, PubMatic, Taboola, and OpenX, indicating consistent adherence to the disclosed practices.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ tmz.com's privacy policy clearly states that it shares data for advertising and 
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy states that the company shares data with parties to serve advertisements. This is consistent with the presence of trackers from major advertising networks like Magnite, Google, and PubMatic on the site.
+The policy states that other parties may use technologies to collect information for advertising purposes. The site loads trackers from major companies like Magnite (189 requests), Google (285 requests in total), and PubMatic (168 requests). This matches the disclosed practices.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy states that the company shares data with parties to serve advertiseme
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| rubiconproject.com | Magnite | 189 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| doubleclick.net | Google | 185 | `https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612090101/pubad` |
-| pubmatic.com | PubMatic | 168 | `https://hbopenbid.pubmatic.com/translator` |
-| googlesyndication.com | Google | 122 | `https://pagead2.googlesyndication.com/pagead/osd.js` |
-| google.com | Google | 103 | `https://fundingchoicesmessages.google.com/i/138871148` |
-| *…120 more* | | | |
+Of these trackers, 81 received a user ID, 25 set a long-lived cookie, 4 received the page URL, 15 only loaded (of 125). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| rubiconproject.com | Magnite | 189 | user ID (`google_gid`, `puid`); 108 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| doubleclick.net | Google | 185 | user ID (`google_hm`, `auid`); 82 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612090101/pubad` |
+| pubmatic.com | PubMatic | 168 | user ID (`piggybackCookie`, `google_gid`); 25 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| googlesyndication.com | Google | 122 | loaded only | `https://pagead2.googlesyndication.com/pagead/osd.js` |
+| google.com | Google | 103 | user ID (`auid`); long-lived cookie (`_GRECAPTCHA`); page URL | `https://fundingchoicesmessages.google.com/i/138871148` |
+| *…120 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy mentions sharing data for analytics purposes, which aligns with the observed use of trackers from companies such as Taboola, OpenX, and Mediaocean to conduct research and analysis.
+The policy mentions sharing data with analytics providers. The site uses trackers from companies such as PubMatic (168 requests), Taboola (101 requests), and OpenX (72 requests). This aligns with the disclosed practices for conducting research and analytics.
 
 **What the policy says**
 
@@ -66,14 +68,16 @@ The policy mentions sharing data for analytics purposes, which aligns with the o
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 168 | `https://hbopenbid.pubmatic.com/translator` |
-| taboola.com | Taboola | 101 | `https://cdn.taboola.com/libtrc/foxgroup1-tmz/loader.js` |
-| flashtalking.com | Mediaocean | 100 | `https://servedby.flashtalking.com/imp/8/225291;7892523;201;jsappend;QuantcastAdo` |
-| openx.net | OpenX | 72 | `https://rtb.openx.net/openrtbb/prebidjs` |
-| twitter.com | Twitter | 59 | `https://platform.twitter.com/widgets.js` |
-| *…68 more* | | | |
+Of these trackers, 45 received a user ID, 15 set a long-lived cookie, 2 received the page URL, 11 only loaded (of 73). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 168 | user ID (`piggybackCookie`, `google_gid`); 25 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://hbopenbid.pubmatic.com/translator` |
+| taboola.com | Taboola | 101 | user ID (`google_gid`, `uid`); 45 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`) | `https://cdn.taboola.com/libtrc/foxgroup1-tmz/loader.js` |
+| flashtalking.com | Mediaocean | 100 | long-lived cookie (`flashtalkingad1`, `_D9J`); page URL | `https://servedby.flashtalking.com/imp/8/225291;7892523;201;jsappend;QuantcastAdo` |
+| openx.net | OpenX | 72 | user ID (`ttd_puid`, `nuid`); 5 ID-sync requests; long-lived cookie (`i`) | `https://rtb.openx.net/openrtbb/prebidjs` |
+| twitter.com | Twitter | 59 | page URL | `https://platform.twitter.com/widgets.js` |
+| *…68 more* | | | | |
 
 ## How this was checked
 

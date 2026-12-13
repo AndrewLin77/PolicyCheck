@@ -24,11 +24,13 @@ The site's privacy policy states that it does not share personally identifiable 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| facebook.net | Facebook | 2 | `https://connect.facebook.net/en_US/sdk.js` |
-| google-analytics.com | Google | 1 | `https://www.google-analytics.com/g/collect` |
-| googletagmanager.com | Google | 1 | `https://www.googletagmanager.com/gtag/js` |
+Of these trackers, 1 received the page URL, 2 only loaded (of 3). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| facebook.net | Facebook | 2 | loaded only | `https://connect.facebook.net/en_US/sdk.js` |
+| google-analytics.com | Google | 1 | page URL | `https://www.google-analytics.com/g/collect` |
+| googletagmanager.com | Google | 1 | loaded only | `https://www.googletagmanager.com/gtag/js` |
 
 ## Advertising: Consistent
 
@@ -57,11 +59,13 @@ The privacy policy discloses that personal information can be shared with third 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| facebook.net | Facebook | 2 | `https://connect.facebook.net/en_US/sdk.js` |
-| google-analytics.com | Google | 1 | `https://www.google-analytics.com/g/collect` |
-| googletagmanager.com | Google | 1 | `https://www.googletagmanager.com/gtag/js` |
+Of these trackers, 1 received the page URL, 2 only loaded (of 3). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| facebook.net | Facebook | 2 | loaded only | `https://connect.facebook.net/en_US/sdk.js` |
+| google-analytics.com | Google | 1 | page URL | `https://www.google-analytics.com/g/collect` |
+| googletagmanager.com | Google | 1 | loaded only | `https://www.googletagmanager.com/gtag/js` |
 
 ## How this was checked
 

@@ -33,14 +33,16 @@ The policy states that Healthline shares information for advertising purposes, s
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 214 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| rubiconproject.com | Magnite | 135 | `https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html` |
-| doubleclick.net | Google | 123 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| technoratimedia.com | Synacor | 83 | `https://ad-cdn.technoratimedia.com/html/usersync.html` |
-| openx.net | OpenX | 64 | `https://us-u.openx.net/w/1.0/cm` |
-| *…102 more* | | | |
+Of these trackers, 70 received a user ID, 21 set a long-lived cookie, 16 only loaded (of 107). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 214 | user ID (`piggybackCookie`, `partnerUID`); 39 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| rubiconproject.com | Magnite | 135 | user ID (`google_gid`, `puid`); 88 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`) | `https://secure-assets.rubiconproject.com/utils/xapi/multi-sync.html` |
+| doubleclick.net | Google | 123 | user ID (`google_hm`, `ppid`); 89 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| technoratimedia.com | Synacor | 83 | user ID (`uid`, `nuid`); 78 ID-sync requests; long-lived cookie (`tads_uid`, `tads_uid_cd`) | `https://ad-cdn.technoratimedia.com/html/usersync.html` |
+| openx.net | OpenX | 64 | user ID (`ttd_puid`, `nuid`); 9 ID-sync requests; long-lived cookie (`i`) | `https://us-u.openx.net/w/1.0/cm` |
+| *…102 more* | | | | |
 
 ## Analytics: Consistent
 
@@ -55,14 +57,16 @@ Healthline's policy mentions sharing data with analytics vendors to understand w
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 214 | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
-| openx.net | OpenX | 64 | `https://us-u.openx.net/w/1.0/cm` |
-| 1rx.io | RhythmOne | 52 | `https://sync.1rx.io/usersync2/rmpssp` |
-| 33across.com | 33Across | 36 | `https://cdn-ima.33across.com/ima.js` |
-| casalemedia.com | Index Exchange | 34 | `https://ssum.casalemedia.com/usermatchredir` |
-| *…60 more* | | | |
+Of these trackers, 41 received a user ID, 13 set a long-lived cookie, 11 only loaded (of 65). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 214 | user ID (`piggybackCookie`, `partnerUID`); 39 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/user_sync.html` |
+| openx.net | OpenX | 64 | user ID (`ttd_puid`, `nuid`); 9 ID-sync requests; long-lived cookie (`i`) | `https://us-u.openx.net/w/1.0/cm` |
+| 1rx.io | RhythmOne | 52 | user ID (`google_gid`); 52 ID-sync requests; long-lived cookie (`_rxuuid`) | `https://sync.1rx.io/usersync2/rmpssp` |
+| 33across.com | 33Across | 36 | user ID (`external_user_id`); 11 ID-sync requests; long-lived cookie (`33x_ps`) | `https://cdn-ima.33across.com/ima.js` |
+| casalemedia.com | Index Exchange | 34 | user ID (`external_user_id`, `userId`); long-lived cookie (`CMID`, `CMPS`); page URL | `https://ssum.casalemedia.com/usermatchredir` |
+| *…60 more* | | | | |
 
 ## How this was checked
 

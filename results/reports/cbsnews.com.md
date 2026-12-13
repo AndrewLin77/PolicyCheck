@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.viacomcbsprivacy.com/policy) 
 
 ## Summary
 
-CBS News' privacy policy is vague about analytics, making it unverifiable whether the site shares user data for this purpose. However, the site loads numerous trackers from companies like PubMatic and RhythmOne, suggesting it likely does share data for analytics. The policy clearly states that personal information is shared with advertisers to show relevant ads and track their effectiveness, which matches the presence of many ad-related trackers such as Google and Magnite. Overall, while the exact extent of data sharing for analytics cannot be confirmed due to vague policy language, the site's tracking behavior strongly indicates it engages in this practice for advertising purposes.
+CBS News' privacy policy mentions sharing information for analytics and advertising purposes, but the specific trackers observed do not align with these disclosures. The site loads numerous tracking scripts from various companies like Google, PubMatic, and RhythmOne, which are typically used for advertising and analytics, yet the policy is vague about how this data is shared and used, making it hard to verify their claims. Overall, CBS News appears to be using more trackers than its privacy policy clearly describes or justifies based on stated purposes.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ CBS News' privacy policy is vague about analytics, making it unverifiable whethe
 
 *Unverifiable: the policy only talks about this sharing vaguely, so it can't be checked.*
 
-The CBS News privacy policy mentions sharing personal information with business partners but does not specify analytics. The site loads numerous trackers from companies like PubMatic and RhythmOne, which are commonly used for analytics. Since the policy is vague on this point, it cannot be verified whether these trackers are indeed used for analytics.
+The policy states that the company shares information with business partners for various services, including analytics and market research. However, it does not specify which types of personal data are shared or how they are used. The site loads many trackers from companies like PubMatic, RhythmOne, and Mediaocean, indicating extensive tracking activities. Since the policy is vague about these details, the verdict is 'unverifiable'.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The CBS News privacy policy mentions sharing personal information with business 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| pubmatic.com | PubMatic | 207 | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
-| 1rx.io | RhythmOne | 141 | `https://sync.1rx.io/usersync/liveintent/6f7e54d1-b168-4006-854c-e5b2957a0746` |
-| flashtalking.com | Mediaocean | 111 | `https://servedby.flashtalking.com/imp/8/225291;7892497;201;jsappend;QuantcastAdo` |
-| liadm.com | LiveIntent | 94 | `https://b-code.liadm.com/a-016b.min.js` |
-| openx.net | OpenX | 91 | `https://rtb.openx.net/esp` |
-| *…74 more* | | | |
+Of these trackers, 53 received a user ID, 14 set a long-lived cookie, 2 received the page URL, 10 only loaded (of 79). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| pubmatic.com | PubMatic | 207 | user ID (`piggybackCookie`, `google_gid`); 80 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
+| 1rx.io | RhythmOne | 141 | user ID (`google_gid`); 132 ID-sync requests; long-lived cookie (`_rxuuid`); page URL | `https://sync.1rx.io/usersync/liveintent/6f7e54d1-b168-4006-854c-e5b2957a0746` |
+| flashtalking.com | Mediaocean | 111 | long-lived cookie (`flashtalkingad1`, `_D9J`); page URL | `https://servedby.flashtalking.com/imp/8/225291;7892497;201;jsappend;QuantcastAdo` |
+| liadm.com | LiveIntent | 94 | user ID (`bidder_uuid`); 6 ID-sync requests; long-lived cookie (`_li_ss`, `lidid`); page URL | `https://b-code.liadm.com/a-016b.min.js` |
+| openx.net | OpenX | 91 | user ID (`ttd_puid`, `nuid`); 7 ID-sync requests; long-lived cookie (`i`); page URL | `https://rtb.openx.net/esp` |
+| *…74 more* | | | | |
 
 ## Advertising: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-CBS News explicitly states that personal information is shared with advertisers to show relevant ads and track their effectiveness. The site loads many ad-related trackers from companies such as Google and Magnite, which aligns with the policy's disclosure of sharing for advertising purposes.
+The policy explicitly states that personal information is shared with advertisers to show relevant ads and track their effectiveness. The site indeed loads numerous advertising-related trackers from companies such as Google, Magnite, and Amazon.com, which aligns with the stated purpose. Therefore, the verdict is 'consistent', indicating that the policy matches the observed activities.
 
 **What the policy says**
 
@@ -74,14 +76,16 @@ CBS News explicitly states that personal information is shared with advertisers 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 256 | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
-| rubiconproject.com | Magnite | 245 | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
-| googlesyndication.com | Google | 237 | `https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js` |
-| pubmatic.com | PubMatic | 207 | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
-| amazon-adsystem.com | Amazon.com | 158 | `https://aax.amazon-adsystem.com/e/dtb/bid/72995.53/0/prebid` |
-| *…128 more* | | | |
+Of these trackers, 95 received a user ID, 22 set a long-lived cookie, 3 received the page URL, 13 only loaded (of 133). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 256 | user ID (`google_hm`, `ppid`); 137 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://securepubads.g.doubleclick.net/tag/js/gpt.js` |
+| rubiconproject.com | Magnite | 245 | user ID (`google_gid`, `puid`); 155 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://fastlane.rubiconproject.com/a/api/fastlane.json` |
+| googlesyndication.com | Google | 237 | page URL | `https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js` |
+| pubmatic.com | PubMatic | 207 | user ID (`piggybackCookie`, `google_gid`); 80 ID-sync requests; long-lived cookie (`KADUSERCOOKIE`, `KRTBCOOKIE_80`) | `https://ads.pubmatic.com/AdServer/js/google-esp.js` |
+| amazon-adsystem.com | Amazon.com | 158 | long-lived cookie (`ad-id`) | `https://aax.amazon-adsystem.com/e/dtb/bid/72995.53/0/prebid` |
+| *…128 more* | | | | |
 
 ## How this was checked
 

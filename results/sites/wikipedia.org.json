@@ -3,7 +3,7 @@
   "url": "https://www.wikipedia.org",
   "status": "ok",
   "warnings": [],
-  "generated_at": "2026-12-12T04:49:48+00:00",
+  "generated_at": "2026-12-13T10:49:46+00:00",
   "policy_url": "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy",
   "crawl": {
     "started_at": "2026-12-12T02:59:12+00:00",
@@ -1894,5 +1894,5 @@
       }
     }
   },
-  "seconds": 1.4
+  "seconds": 0.8
 }

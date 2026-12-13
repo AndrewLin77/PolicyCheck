@@ -38,12 +38,14 @@ The policy mentions using third-party cookies for interest-based advertising and
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| doubleclick.net | Google | 3 | `https://ad.doubleclick.net/ddm/activity/src=12280623;u1=;dc_lat=;dc_rdid=;tag_fo` |
-| google.com | Google | 2 | `https://www.google.com/gmp/conversion/_dc_unique_id=17758753846185012828;_dc_ptd` |
-| microsoft.com | Microsoft | 2 | `https://browser.events.data.microsoft.com/OneCollector/1.0/` |
-| googleadservices.com | Google | 1 | `https://www.googleadservices.com/pagead/conversion/923371515/` |
+Of these trackers, 1 set a long-lived cookie, 3 only loaded (of 4). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| doubleclick.net | Google | 3 | loaded only | `https://ad.doubleclick.net/ddm/activity/src=12280623;u1=;dc_lat=;dc_rdid=;tag_fo` |
+| google.com | Google | 2 | loaded only | `https://www.google.com/gmp/conversion/_dc_unique_id=17758753846185012828;_dc_ptd` |
+| microsoft.com | Microsoft | 2 | long-lived cookie (`MC1`) | `https://browser.events.data.microsoft.com/OneCollector/1.0/` |
+| googleadservices.com | Google | 1 | loaded only | `https://www.googleadservices.com/pagead/conversion/923371515/` |
 
 ## Analytics: Consistent
 
@@ -67,10 +69,12 @@ The policy indicates that it uses analytics cookies to understand user behavior 
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| ctfassets.net | Contentful | 87 | `https://images.ctfassets.net/8aevphvgewt8/home2026-9ccb55275227c79b036824fc/b44a` |
-| microsoft.com | Microsoft | 2 | `https://browser.events.data.microsoft.com/OneCollector/1.0/` |
+Of these trackers, 1 set a long-lived cookie, 1 only loaded (of 2). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| ctfassets.net | Contentful | 87 | loaded only | `https://images.ctfassets.net/8aevphvgewt8/home2026-9ccb55275227c79b036824fc/b44a` |
+| microsoft.com | Microsoft | 2 | long-lived cookie (`MC1`) | `https://browser.events.data.microsoft.com/OneCollector/1.0/` |
 
 ## How this was checked
 

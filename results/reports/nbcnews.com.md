@@ -4,7 +4,7 @@ Crawled 2026-12-12 · [privacy policy](https://www.nbcuniversalprivacy.com/priva
 
 ## Summary
 
-The NBCNews.com website consistently discloses sharing personal information for advertising and analytics purposes, which matches the observed trackers from companies like Adobe, Google, Taboola, and others. This indicates that the site is using third-party tools to personalize ads and track user behavior across different services.
+The NBCNews.com website consistently discloses sharing personal information for advertising and analytics purposes, which matches the observed trackers from companies like Adobe, Google, and others. This indicates that the site is using third-party tools to personalize ads and track user behavior across different services.
 
 | Purpose | Verdict | Tracker domains | Requests | Policy sentences |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ The NBCNews.com website consistently discloses sharing personal information for 
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-The policy states that NBCNews.com may share your information with related businesses for advertising purposes, such as providing personalized marketing. The site loads trackers from companies like Adobe, Google, and Taboola, which are commonly used for targeted advertising. This matches the disclosed purpose in the policy.
+The policy states that NBCNews.com may share your information with related businesses for advertising purposes, such as delivering personalized marketing. The site loads trackers from companies like Adobe, Google, and Taboola, which are commonly used for targeted advertising.
 
 **What the policy says**
 
@@ -38,20 +38,22 @@ The policy states that NBCNews.com may share your information with related busin
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| adobedtm.com | Adobe | 176 | `https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js` |
-| taboola.com | Taboola | 126 | `https://cdn.taboola.com/libtrc/nbcnews/loader.js` |
-| doubleclick.net | Google | 85 | `https://cm.g.doubleclick.net/pixel` |
-| googlesyndication.com | Google | 77 | `https://3d66a7cfbcc4c81beac9cdb24983dc2c.safeframe.googlesyndication.com/safefra` |
-| rubiconproject.com | Magnite | 67 | `https://pixel.rubiconproject.com/exchange/sync.php` |
-| *…85 more* | | | |
+Of these trackers, 56 received a user ID, 17 set a long-lived cookie, 2 received the page URL, 15 only loaded (of 90). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| adobedtm.com | Adobe | 176 | loaded only | `https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js` |
+| taboola.com | Taboola | 126 | user ID (`uid`, `google_gid`); 8 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://cdn.taboola.com/libtrc/nbcnews/loader.js` |
+| doubleclick.net | Google | 85 | user ID (`google_hm`, `auid`); 25 ID-sync requests; long-lived cookie (`IDE`, `APC`); page URL | `https://cm.g.doubleclick.net/pixel` |
+| googlesyndication.com | Google | 77 | loaded only | `https://3d66a7cfbcc4c81beac9cdb24983dc2c.safeframe.googlesyndication.com/safefra` |
+| rubiconproject.com | Magnite | 67 | user ID (`google_gid`, `nuid`); 28 ID-sync requests; long-lived cookie (`khaos`, `khaos_p`); page URL | `https://pixel.rubiconproject.com/exchange/sync.php` |
+| *…85 more* | | | | |
 
 ## Analytics: Consistent
 
 *Consistent: the policy discloses sharing for this purpose, and the site loads such trackers.*
 
-NBCNews.com discloses sharing information with analytics providers to measure audience engagement. The site uses trackers from companies such as Adobe, Criteo, and OpenX, which are typical for collecting data on user behavior and content consumption. This aligns with the policy's disclosure of providing information to analytics services.
+NBCNews.com discloses sharing data with analytics providers to measure audience engagement. Trackers from companies such as Adobe, Criteo, and OpenX are observed on the site, confirming this practice.
 
 **What the policy says**
 
@@ -60,14 +62,16 @@ NBCNews.com discloses sharing information with analytics providers to measure au
 
 **What the site loaded**
 
-| Domain | Company | Requests | Example |
-|---|---|---|---|
-| adobedtm.com | Adobe | 176 | `https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js` |
-| taboola.com | Taboola | 126 | `https://cdn.taboola.com/libtrc/nbcnews/loader.js` |
-| casalemedia.com | Index Exchange | 45 | `https://ssum-sec.casalemedia.com/usermatch` |
-| criteo.com | Criteo | 42 | `https://gum.criteo.com/sid/json` |
-| openx.net | OpenX | 32 | `https://u.openx.net/w/1.0/cm` |
-| *…54 more* | | | |
+Of these trackers, 34 received a user ID, 11 set a long-lived cookie, 1 received the page URL, 13 only loaded (of 59). Loading alone shows only that the browser contacted the company; a user ID, a long-lived cookie or the page URL shows that data about the visit reached it.
+
+| Domain | Company | Requests | Data seen | Example |
+|---|---|---|---|---|
+| adobedtm.com | Adobe | 176 | loaded only | `https://assets.adobedtm.com/launch-EN03682f66064449c8b87d78eae3e2fc57.min.js` |
+| taboola.com | Taboola | 126 | user ID (`uid`, `google_gid`); 8 ID-sync requests; long-lived cookie (`t_gid`, `t_pt_gid`); page URL | `https://cdn.taboola.com/libtrc/nbcnews/loader.js` |
+| casalemedia.com | Index Exchange | 45 | user ID (`external_user_id`, `google_gid`); long-lived cookie (`CMID`, `CMPS`); page URL | `https://ssum-sec.casalemedia.com/usermatch` |
+| criteo.com | Criteo | 42 | 22 ID-sync requests; long-lived cookie (`uid`, `cto_bundle`); page URL | `https://gum.criteo.com/sid/json` |
+| openx.net | OpenX | 32 | user ID (`ttd_puid`, `nuid`); long-lived cookie (`i`) | `https://u.openx.net/w/1.0/cm` |
+| *…54 more* | | | | |
 
 ## How this was checked
 
