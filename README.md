@@ -21,7 +21,6 @@ src/policy_practice/
   trackers/              Tracker Radar lookup
   matching/              rule-based verdicts
   report/                LLM report writer
-  baseline/              LLM baseline
   evaluation/            metrics
   pipeline.py            end-to-end for one site
 scripts/                 CLI entry points

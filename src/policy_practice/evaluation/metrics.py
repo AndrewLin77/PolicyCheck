@@ -1,4 +1,4 @@
-"""Per-label + macro F1, bootstrap confidence intervals, flag precision, inter-annotator agreement (Cohen's kappa).
+"""Per-label + macro F1, bootstrap confidence intervals, flag precision.
 
 Label matrices are 0/1 arrays [n_examples, n_labels]. Polarity is one column: 1 = "Does Not".
 """
@@ -84,14 +84,3 @@ def flag_precision(verified_flags, column: str) -> dict:
     judged = n["correct"] + n["incorrect"]
     return {"precision": n["correct"] / judged if judged else None, "n_judged": judged, **n,
             "n_missing": sum(v not in VERIFY_VALUES for v in vals)}
-
-
-def cohen_kappa(a, b) -> float | None:
-    """Cohen's kappa between two annotators' labels for the same items (None if undefined)."""
-    a, b = list(a), list(b)
-    if not a or len(a) != len(b):
-        raise ValueError("kappa needs two equally long, non-empty label lists")
-    cats = sorted(set(a) | set(b))
-    p_o = sum(x == y for x, y in zip(a, b)) / len(a)
-    p_e = sum((a.count(c) / len(a)) * (b.count(c) / len(b)) for c in cats)
-    return None if p_e == 1 else (p_o - p_e) / (1 - p_e)

@@ -2,7 +2,7 @@
 import numpy as np
 import pytest
 
-from policy_practice.evaluation.metrics import (bootstrap_ci, cohen_kappa, flag_precision, macro_f1,
+from policy_practice.evaluation.metrics import (bootstrap_ci, flag_precision, macro_f1,
                                                 paired_bootstrap)
 
 
@@ -20,12 +20,6 @@ def test_bootstrap_is_degenerate_for_perfect_predictions():
     assert bootstrap_ci("category", y, y, ["a", "a", "b", "b"], n=50) == (1.0, 1.0)
     d = paired_bootstrap("category", y, y, 1 - y, ["a", "a", "b", "b"], n=50)
     assert d["diff"] == 1.0 and d["p_not_better"] == 0.0
-
-
-def test_cohen_kappa():
-    assert cohen_kappa(["c", "i", "c", "i"], ["c", "i", "c", "i"]) == 1.0
-    assert cohen_kappa(["c", "c", "i", "i"], ["c", "i", "c", "i"]) == 0.0
-    assert cohen_kappa(["c", "c"], ["c", "c"]) is None  # chance agreement is 1: undefined
 
 
 def test_flag_precision_ignores_unsure_and_blank():
